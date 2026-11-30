@@ -79809,5 +79809,379 @@
       "x_spike_7d": 68.0
     },
     "score": 31.0
+  },
+  {
+    "id": "eve1201-000-Google-推出-Search-Services-History-模型训练控制",
+    "title": "Google 推出 Search Services History 模型训练控制：可保留历史记录并选择不用于训练生成式 AI",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "date": "2026-11-30",
+    "meta": "",
+    "bullets": [
+      "Google 新增一项更细的数据控制：用户可以继续打开 Search Services History，同时选择不让自己在 Search、Maps、Shopping 等搜索服务中的未来活动用于训练生成式 AI 模型。",
+      "该设置将在未来几个月内向全球推出。用户可在 Search Services History 页面查看和管理。这与此前 Search AI Mode 接入个人数据不是同一件事。"
+    ],
+    "links": [
+      {
+        "label": "Google",
+        "title": "We're rolling out a new model training control for Search Services History.",
+        "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+        "date": "2026-11-30",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 80,
+      "breadth": 85,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 55,
+      "x_spike_7d": 55.0
+    },
+    "score": 66.7
+  },
+  {
+    "id": "eve1201-001-Ai2-发布-Olmicro-5-款-275M-2-7B-全开放混合模型-公开训",
+    "title": "Ai2 发布 Olmicro：5 款 275M–2.7B 全开放混合模型，公开训练数据、代码与 1,707 个中间检查点",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "Ai2 发布 Olmicro，一套 2.75 亿至 27 亿参数、共 5 个尺寸的全开放基座语言模型，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，上下文最长 64K。",
+      "完整公开训练数据、代码、评测结果，以及 1,707 个中间检查点。最小的 275M 约可在单台 8 卡 B300 上预训练一天。这是 Beyond the Model 系列四次开放研究发布中的第一项。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 82,
+      "breadth": 55,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 74,
+      "x_spike_7d": 74.0
+    },
+    "score": 65.9
+  },
+  {
+    "id": "eve1201-002-IBM-发布-Granite-Docling-V2-500M-与-2B-开源文档",
+    "title": "IBM 发布 Granite Docling V2：500M 与 2B 开源文档转换视觉模型，单步输出保留版式的 DocLang",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "date": "2026-11-30",
+    "meta": "",
+    "bullets": [
+      "IBM Docling 团队发布 Granite Docling V2，提供 500M 与 2B 两款紧凑开源视觉语言模型，可把整页文档单步转成保留表格、公式、图片和阅读顺序的 DocLang 结构化输出。",
+      "2B 在十项文档转换基准上准确率最高；500M 在单卡上约 18.49 页/秒，准确率接近。模型采用 Apache 2.0，可在 Transformers、vLLM、MLX-VLM 和 Docling 中运行，并有 Flash 版本用于 watsonx。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "date": "2026-11-30",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 70,
+      "actionable": 85,
+      "breadth": 60,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 41,
+      "x_spike_7d": 41.0
+    },
+    "score": 65.5
+  },
+  {
+    "id": "eve1201-003-NVIDIA-开源-AutoFA-面向模型失败模式的针对性分析工具包",
+    "title": "NVIDIA 开源 AutoFA：面向模型失败模式的针对性分析工具包",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "date": "2026-11-30",
+    "meta": "",
+    "bullets": [
+      "NVIDIA 发布开源工具包 AutoFA，用于在汇总分数和静态错误分类之外，系统分析模型「如何失败、为何失败」，以便对训练数据、奖励信号或评测本身做针对性改进。",
+      "以 CharXiv 为例：模型已读懂图表、也意识到没有线始终居上，却仍按「题目通常要选一条线」的惯例选出黄线；这类失败约占 BabyVision 失败的 26%、CharXiv 的 21%。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "date": "2026-11-30",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 78,
+      "breadth": 45,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 18,
+      "x_spike_7d": 18.0
+    },
+    "score": 57.1
+  },
+  {
+    "id": "eve1201-004-Arm-博文展示端侧实时翻译与组合开源模型-Qwen3-TTS-Phonon-等",
+    "title": "Arm 博文展示端侧实时翻译与组合开源模型：Qwen3-TTS、Phonon 等可在设备上运行",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "date": "2026-11-30",
+    "meta": "",
+    "bullets": [
+      "Arm 发表技术博文，介绍如何把开源模型组合到端侧设备上，实现离线、自然的实时翻译，以及语音代理、端侧图像生成与编辑等体验。",
+      "文中举例：Qwen3-TTS 0.6B Base 可在 vivo X300 上用本人声音说中文；Phonon-31M 在 Raspberry Pi 5 单核上约 128ms、比实时快约 2.5 倍。这是演示与方法文，不是新产品发布。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Edge AI in wonderland",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "date": "2026-11-30",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 48,
+      "actionable": 62,
+      "breadth": 50,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 8,
+      "x_spike_7d": 8.0
+    },
+    "score": 48.8
+  },
+  {
+    "id": "eve1201-005-陪朋友逛吃一天-我顺手用-TRAE小助理-2-0-搓了个-86-家中转站监控网关",
+    "title": "陪朋友逛吃一天，我顺手用 TRAE小助理 2.0 搓了个 86 家中转站监控网关",
+    "url": "https://waytoagi.feishu.cn/wiki/Kj2UwGKJHiLWVSkyGQWctYd5nfc?from=from_copylink",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "饼干哥哥分享如何用 TRAE 小助理 2.0，在碎片时间里做出一个覆盖 86 家中转站的监控网关。",
+      "文章面向想利用碎片时间做独立小工具的开发者。这是个人实战教程，不是官方产品发布。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "陪朋友逛吃一天，我顺手用 TRAE小助理 2.0 搓了个 86 家中转站监控网关",
+        "url": "https://waytoagi.feishu.cn/wiki/Kj2UwGKJHiLWVSkyGQWctYd5nfc?from=from_copylink",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 28,
+      "actionable": 78,
+      "breadth": 30,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1.0
+    },
+    "score": 43.6
+  },
+  {
+    "id": "eve1201-006-瓦卡奖-新超创大会-三天内容全记录",
+    "title": "瓦卡奖 / 新超创大会 三天内容全记录",
+    "url": "https://waytoagi.feishu.cn/wiki/EEEZwnPlLiNhi8keEIwcQmALnTb?from=from_copylink",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "一份瓦卡奖／新超创大会资料，汇总 11 月 27 日至 29 日三天的分享，覆盖创作者圆桌、视觉研讨、产品发布、艺术展映和颁奖。",
+      "内容围绕 AI 影像、音乐和数字艺术。这是活动记录，不是单一产品发布。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "瓦卡奖 / 新超创大会 三天内容全记录",
+        "url": "https://waytoagi.feishu.cn/wiki/EEEZwnPlLiNhi8keEIwcQmALnTb?from=from_copylink",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 40,
+      "actionable": 55,
+      "breadth": 40,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 222,
+      "x_spike_7d": 199.5
+    },
+    "score": 43.5
+  },
+  {
+    "id": "eve1201-007-模型越来越便宜-为什么企业-AI-账单反而越来越贵-Agent-时代钱到底该花在",
+    "title": "模型越来越便宜，为什么企业 AI 账单反而越来越贵？Agent 时代钱到底该花在哪里？【AIE 观察 03】",
+    "url": "https://waytoagi.feishu.cn/wiki/OWqrwuugRiUAPOknQm2cmYrxnYc?from=from_copylink",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "大雨结合 AIE Shanghai 一线团队经验，讨论模型单价下降但企业 AI 账单上升的原因，并拆解沙箱、分层存储、推理网关等 Agent 底座成本。",
+      "文中比较了原生 K8s 跑 Agent 沙箱的问题，给出算力采购临界点、网页读取降本思路，以及按业务体量的选型标准和上线自检清单。这是行业观察，不是产品发布。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "模型越来越便宜，为什么企业AI账单反而越来越贵？Agent时代，钱到底该花在哪里？【AIE观察03】",
+        "url": "https://waytoagi.feishu.cn/wiki/OWqrwuugRiUAPOknQm2cmYrxnYc?from=from_copylink",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 72,
+      "breadth": 58,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0.0
+    },
+    "score": 58.2
+  },
+  {
+    "id": "eve1201-008-我如何-0-粉-0-投放-30-天起一个近千万播放的护肤类爆款账号",
+    "title": "我如何 0 粉 0 投放 30 天起一个近千万播放的护肤类爆款账号",
+    "url": "https://waytoagi.feishu.cn/wiki/FkBvw10Ghin3x3kBWrQcu1MCnSc?from=from_copylink",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "赛博大福复盘护肤科普账号「皮囊管理局」的创建过程，讨论为什么 AI 视频画面变精美后观众仍不一定愿意看。",
+      "文章面向内容 IP 和品牌营销，强调让一次创意能持续更新。这是账号运营案例，不是模型或产品发布。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "我如何0粉0投放30天起一个近千万播放的护肤类爆款账号",
+        "url": "https://waytoagi.feishu.cn/wiki/FkBvw10Ghin3x3kBWrQcu1MCnSc?from=from_copylink",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 28,
+      "actionable": 70,
+      "breadth": 40,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0.0
+    },
+    "score": 42.2
+  },
+  {
+    "id": "eve1201-009-公开-1-个能给你任何常用-Agent-装上-AI-视频工作流的新技巧",
+    "title": "公开 1 个能给你任何常用 Agent 装上 AI 视频工作流的新技巧",
+    "url": "https://waytoagi.feishu.cn/wiki/D5PTwPrDUifsWGkHazyc7ObEnof?from=from_copylink",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "卡尔尝试把 Seedance Managed Agents 接到常用 Agent 里，让参考图、脚本和历史任务留在同一段创作过程中，避免改下一版时重新上传素材、交代背景。",
+      "文中用系列海报、产品宣传片和悬疑短剧做了验证，并展示接入后先扩写分镜、生成后再自验收的流程。这是工作流教程，不是官方发布。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "公开1个能给你任何常用Agent装上AI视频工作流的新技巧",
+        "url": "https://waytoagi.feishu.cn/wiki/D5PTwPrDUifsWGkHazyc7ObEnof?from=from_copylink",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 42,
+      "actionable": 80,
+      "breadth": 45,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": -2.5
+    },
+    "score": 51.3
+  },
+  {
+    "id": "eve1201-010-AI-编程的下半场-代码生成已经过剩-评审-测试与验收正在成为瓶颈-AIE-观察",
+    "title": "AI 编程的下半场：代码生成已经过剩，评审、测试与验收正在成为瓶颈【AIE 观察 02】",
+    "url": "https://waytoagi.feishu.cn/wiki/I2N7wnS2fipGttkqr5TcllplnTe?from=from_copylink",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "大雨结合 AIE 大会一线案例指出：AI 写代码变快后，项目上线未必变快，瓶颈已从代码生成转向评审、测试与验收。",
+      "文中提到 OpenClaw 的 Vincent Koc 挂着 300 多个编程智能体、每天产出 1000 到近 2000 个 PR，却只有五六名全职工程师，并给出若干落地思路。这是行业观察，与 AIE 观察 03 不是同一篇文章。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "AI编程的下半场：代码生成已经过剩，评审、测试与验收正在成为瓶颈【AIE观察02】",
+        "url": "https://waytoagi.feishu.cn/wiki/I2N7wnS2fipGttkqr5TcllplnTe?from=from_copylink",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 65,
+      "actionable": 68,
+      "breadth": 60,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0.0
+    },
+    "score": 58.4
   }
 ]
