@@ -23507,7 +23507,7 @@
     "id": "morn-github-pr-target-block",
     "title": "GitHub：pull_request_target 将自 12 月 2 日起默认阻止",
     "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
-    "date": "2026-11-02",
+    "date": "2026-12-02",
     "meta": "",
     "bullets": [
       "GitHub 宣布 pull_request_target 工作流将于 12 月 2 日起默认阻止。",
@@ -23521,22 +23521,29 @@
         "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
         "date": "2026-11-02",
         "same_event": true
+      },
+      {
+        "label": "GitHub",
+        "title": "pull_request_target enforcement begins December 2",
+        "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+        "date": "2026-12-02",
+        "same_event": true
       }
     ],
     "score_parts": {
       "industry": 70,
       "actionable": 88,
       "breadth": 65,
-      "heat": 30
+      "heat": 36
     },
-    "heat": 30,
+    "heat": 36,
     "heat_signals": {
-      "reports": 1,
+      "reports": 2,
       "domains": 1,
       "x_posts_7d": 0,
       "x_spike_7d": 0.0
     },
-    "score": 66.9
+    "score": 68.1
   },
   {
     "id": "eve-aramco-humain",
@@ -82423,5 +82430,413 @@
       "x_spike_7d": 85.5
     },
     "score": 44.8
+  },
+  {
+    "id": "morn1203-000-GitHub-私有漏洞报告正在重塑开源安全",
+    "title": "GitHub：私有漏洞报告正在重塑开源安全",
+    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+    "date": "2026-12-01",
+    "meta": "",
+    "bullets": [
+      "GitHub 介绍私有漏洞报告（Private vulnerability reporting）如何改变开源项目在平台上披露与修复安全问题的方式。",
+      "这是一篇平台安全综述，不是某一特定 CVE 或事故通报。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "date": "2026-12-01",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 55,
+      "breadth": 60,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4,
+      "x_spike_7d": 4.0
+    },
+    "score": 48.5
+  },
+  {
+    "id": "morn1203-001-GitHub-组织级定向模型规则预览即将关闭",
+    "title": "GitHub：组织级定向模型规则预览即将关闭",
+    "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "GitHub 宣布「Targeted organization model rules」预览功能即将关闭，依赖该能力按组织定向模型策略的用户需要迁移。",
+      "这是一条平台变更日志，不是新模型或 Copilot 功能发布。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Targeted organization model rules are closing down",
+        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 70,
+      "breadth": 45,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4,
+      "x_spike_7d": 4.0
+    },
+    "score": 51.5
+  },
+  {
+    "id": "morn1203-002-GitHub-即将实施平台限制以保护客户体验",
+    "title": "GitHub 即将实施平台限制以保护客户体验",
+    "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "GitHub 预告即将推出一批平台限制，用于保护客户体验与服务稳定性。",
+      "这是一条通用平台变更，不是 AI 产品发布。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Upcoming GitHub platform limits protect the customer experience",
+        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 35,
+      "actionable": 50,
+      "breadth": 55,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1.0
+    },
+    "score": 40.5
+  },
+  {
+    "id": "morn1203-003-GitHub-命令面板已重建并正式可用",
+    "title": "GitHub 命令面板已重建并正式可用",
+    "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "GitHub 宣布重建后的命令面板已正式面向用户开放。",
+      "这是一条产品界面更新，不是 AI 功能发布。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "The GitHub command palette, rebuilt",
+        "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 30,
+      "actionable": 55,
+      "breadth": 60,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1.0
+    },
+    "score": 40.5
+  },
+  {
+    "id": "morn1203-004-OpenAI-经济研究-企业用户对前沿推理模型的请求量约七个月增至三倍",
+    "title": "OpenAI 经济研究：企业用户对前沿推理模型的请求量约七个月增至三倍",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "date": "2026-12-03",
+    "meta": "",
+    "bullets": [
+      "OpenAI Economic Research 报告称，企业用户对大型推理模型的请求量约为七个月前的三倍。在 GPT-5.5、GPT-5.6 与 GPT-6 发布后，2026 年 4 月 20 日至 11 月 22 日，活跃企业用户的每周前沿模型请求增长 3.5 倍，同期总体请求仅增长 1.4 倍。",
+      "技术岗位与部门使用前沿模型更频繁；基准成绩提升更大的部门，前沿模型用量增长也更快。这是一份官方经济研究，不是新模型发布。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "The demand for frontier intelligence",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "date": "2026-12-03",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 78,
+      "actionable": 48,
+      "breadth": 74,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 10,
+      "x_spike_7d": 10.0
+    },
+    "score": 59.0
+  },
+  {
+    "id": "morn1203-005-OpenAI-与-Salesforce-扩大合作-将销售-营销与收入运营工作流接",
+    "title": "OpenAI 与 Salesforce 扩大合作：将销售、营销与收入运营工作流接入 ChatGPT 和 dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "双方扩大合作：增强版 Salesforce 插件进入测试，把 Sales Cloud 新技能以及 Marketing Cloud、Revenue Cloud 工作流接入 ChatGPT 和 dots，售前团队可用语音查询客户信息，并把持续跟进交给 dots。",
+      "Salesforce 还将向其全部开发者与知识工作者提供 ChatGPT Enterprise 和 Codex，并继续用 OpenAI 模型构建更多产品。这与 11 月推出的 ChatGPT for Sales 不是同一则公告。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 82,
+      "actionable": 80,
+      "breadth": 82,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 36,
+      "x_spike_7d": 36.0
+    },
+    "score": 71.0
+  },
+  {
+    "id": "morn1203-006-OpenAI-向全球-ChatGPT-Plus-开放-dots-并扩展至欧洲经济",
+    "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。",
+      "dots 可在应用间持续处理事务，例如留意账单异常、按价保政策发起退差价、或按预算跟踪房源。这是新的大规模开放，与 11 月仅向部分 Plus 用户测试不是同一则公告。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "Bringing dots to more people in ChatGPT",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 78,
+      "actionable": 85,
+      "breadth": 85,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 195,
+      "x_spike_7d": 195.0
+    },
+    "score": 72.2
+  },
+  {
+    "id": "morn1203-007-Ai2-发布开源视觉网页智能体-MolmoWeb-2-开放-4B-至-27B-权",
+    "title": "Ai2 发布开源视觉网页智能体 MolmoWeb 2：开放 4B 至 27B 权重与训练数据",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "Ai2 发布基于 Qwen3.5 的视觉网页智能体系列 MolmoWeb 2（4B 至 27B），并开放模型权重、约 3.4 万条浏览轨迹的训练数据、训练代码与技术报告；在监督微调后于真实网站上做强化学习。",
+      "评测中，MolmoWeb 2 27B 可完整完成 46.0% 的复杂任务，优于此前公开训练配方的网页智能体；在 WebTailBench-Refusals 上，仅加入约 4000 条拒答样本后，拒答率从 61.9% 升至 95.5%，并在强化学习后保持。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 88,
+      "breadth": 65,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 98,
+      "x_spike_7d": 98.0
+    },
+    "score": 69.5
+  },
+  {
+    "id": "morn1203-008-ServiceNow-发布-EVA-Multilingual-语音智能体基准扩展",
+    "title": "ServiceNow 发布 EVA-Multilingual：语音智能体基准扩展至 9 种语言",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "ServiceNow-AI 发布 EVA-Bench 的多语言扩展 EVA-Multilingual，将全部 213 个企业语音场景覆盖到英语及其他 8 种语言，共 9 种语言。",
+      "基准针对英语评测难以覆盖的问题，例如字母与数字读音重叠、动词性/敬语一致性，以及在非英语对话中夹杂英语产品名。文章给出了 6 个语音智能体系统的结果。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 55,
+      "actionable": 70,
+      "breadth": 60,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4,
+      "x_spike_7d": 4.0
+    },
+    "score": 55.0
+  },
+  {
+    "id": "morn1203-009-Voice-Code-Bench-加入-Open-ASR-Leaderboard",
+    "title": "Voice Code Bench 加入 Open ASR Leaderboard，新增关键实体匹配指标",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "date": "2026-12-02",
+    "meta": "",
+    "bullets": [
+      "Besimple 的 Voice Code Bench 已纳入 Hugging Face Open ASR Leaderboard 的英语短音频榜，用 Critical Token Entity Match 衡量邮箱、命令行参数、文件路径、电话号码等关键实体是否被准确转写。",
+      "基准含 300 条工作场景人工录音、1482 个标注值。Whisper large-v3 与 NVIDIA Parakeet TDT 0.6B v3 的词错误率都接近 10%，但实体匹配分别为 87.31% 和 78.81%，相差 8.5 个百分点。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Voice Code Bench joins the Open ASR Leaderboard",
+        "url": "https://huggingface.co/blog/voice-code-bench",
+        "date": "2026-12-02",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 72,
+      "breadth": 58,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0.0
+    },
+    "score": 54.2
+  },
+  {
+    "id": "morn1203-010-GitHub-当-AI-编写更多代码时-如何保证安全",
+    "title": "GitHub：当 AI 编写更多代码时，如何保证安全",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+    "date": "2026-12-03",
+    "meta": "",
+    "bullets": [
+      "GitHub 讨论在 AI 编写更多代码、交付更快的情况下，如何把静态分析与 AI 安全分析结合进开发工作流。",
+      "文章强调编码助手带来的速度仍需要人的判断，并介绍 GitHub 将安全能力与 Copilot 一起放在开发者工作界面中。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "How do you build securely when AI is writing more of the code?",
+        "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+        "date": "2026-12-03",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 60,
+      "breadth": 70,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1.0
+    },
+    "score": 54.2
+  },
+  {
+    "id": "morn1203-011-GitHub-AI-用量-REST-API-新增按模型的-token-明细",
+    "title": "GitHub AI 用量 REST API 新增按模型的 token 明细",
+    "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+    "date": "2026-12-03",
+    "meta": "",
+    "bullets": [
+      "GitHub 面向企业、组织和个人的 AI credit 用量 REST API，现可返回按模型拆分的 6 项原始 token 计数：输入、输出、图像输入/输出、缓存读写，且不含价格或折扣调整。",
+      "有相应端点权限的 Copilot Business/Enterprise 管理员以及 Copilot 个人版用户会直接在响应中看到新字段；计数一般从 2026 年 12 月 1 日的用量开始。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Per-model token breakdown in the AI usage REST API",
+        "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+        "date": "2026-12-03",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 48,
+      "actionable": 75,
+      "breadth": 50,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1.0
+    },
+    "score": 52.7
   }
 ]
