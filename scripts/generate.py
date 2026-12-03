@@ -1834,7 +1834,7 @@ def render_repo_card(rank: int, repo: dict, max_week: int, extra: bool = False) 
 
 REPO_DEFAULT_VISIBLE = 3  # ADR 0017: fixed top 3 default; expand to Top 10
 # GitHub 周榜区不展示（仍采集但不渲染）；改 True 可重新渲染总榜+分榜。
-SHOW_REPO_SECTION = False
+SHOW_REPO_SECTION = True
 
 
 def render_repo_section(tabs: dict[str, list[dict]]) -> str:
