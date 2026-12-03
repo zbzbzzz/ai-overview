@@ -1,0 +1,955 @@
+{
+  "date": "2026-12-03",
+  "tabs": {
+    "总榜": 10,
+    "Skill": 10,
+    "Agent": 10,
+    "模型与推理": 10,
+    "应用与产品": 10,
+    "开发工具链": 10,
+    "数据与评测": 10
+  },
+  "pool": 403,
+  "news": 10,
+  "news_window": "近 7 天（2026-11-27 ~ 2026-12-03）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 176 · 资讯束",
+  "used_fallback": false,
+  "merge_fallback": false,
+  "type_fallback": false,
+  "top_news": [
+    {
+      "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol：Astra 在 Agents’ Last Exam 较上代高 5.2 分且成本不到三分之一，API 降价 20%",
+      "score": 93.4,
+      "date": "2026-11-20",
+      "sources": 25
+    },
+    {
+      "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
+      "score": 93.0,
+      "date": "2026-11-11",
+      "sources": 7
+    },
+    {
+      "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
+      "score": 92.0,
+      "date": "2026-11-20",
+      "sources": 38
+    },
+    {
+      "title": "Google 发布 Gemini 4 Hydrogen：面向日常 Agent 工作流的高效模型，默认高思考档跑分超过 Argon",
+      "score": 91.2,
+      "date": "2026-11-13",
+      "sources": 10
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
+      "score": 91.0,
+      "date": "2026-11-07",
+      "sources": 11
+    },
+    {
+      "title": "阿里正式发布 Qwen4-Max：2.4T 骨干、百万 token 上下文，官方称单任务成本较 Qwen3.8-Max 降约 62%",
+      "score": 90.6,
+      "date": "2026-11-16",
+      "sources": 7
+    },
+    {
+      "title": "OpenAI 向部分用户推送 Chat 与 Work 合并后的共享用量，12 月起 Plus/Pro/Business 还将与 Codex 共用额度",
+      "score": 90.0,
+      "date": "2026-11-26",
+      "sources": 8
+    },
+    {
+      "title": "Google 发布 Gemini Omni 1.2 Flash：视频片段至 15 秒、价格下调约 30%",
+      "score": 90.0,
+      "date": "2026-11-06",
+      "sources": 7
+    },
+    {
+      "title": "Claude 上线 Personal Finance：可连接银行账户分析消费",
+      "score": 89.7,
+      "date": "2026-11-06",
+      "sources": 9
+    },
+    {
+      "title": "月之暗面发布 Kimi K3.1 Pro：100 万 token 上下文，开放权重将释出并上线 OpenRouter",
+      "score": 89.0,
+      "date": "2026-11-05",
+      "sources": 8
+    }
+  ],
+  "news_24h": 10,
+  "news_window_24h": "近 24 小时（12-02 06:11 ~ 12-03 06:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 27 束 · 资讯束",
+  "top_news_24h": [
+    {
+      "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "score": 72.2,
+      "newest": "2026-12-02T08:00:00+08:00",
+      "bullets": [
+        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。",
+        "dots 可在应用间持续处理事务，例如留意账单异常、按价保政策发起退差价、或按预算跟踪房源。这是新的大规模开放，与 11 月仅向部分 Plus 用户测试不是同一则公告。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
+      "url": "https://www.aibase.com/news/32652",
+      "score": 72.0,
+      "newest": "2026-12-02T18:27:04.934937+08:00",
+      "bullets": [
+        "亚马逊发布开放权重推理模型 Ergo，官方称推理速度比 Kimi K3.1 Pro 快约 50%，成本低约 10%。",
+        "这是一项新的开放权重模型发布，可下载或调用权重进行评测与部署，与此前 AWS 上的闭源托管模型不是同一则公告。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "欧盟《人工智能法案》关键节点生效：AI 生成内容须强制打标，违规最高可罚 1500 万欧元",
+      "url": "https://www.aibase.com/news/32664",
+      "score": 71.8,
+      "newest": "2026-12-02T20:27:04.934937+08:00",
+      "bullets": [
+        "12 月 2 日零时，欧盟《人工智能法案》两项关键节点生效：2026 年 8 月 2 日前已投放市场的 AI 系统，其生成的文本、图片、音频、视频四类合成内容，须带机器可读、可识别为人工生成或操纵的标记；利用 AI 生成或篡改非自愿亲密影像及儿童性虐待材料，正式列入禁止清单。",
+        "按第 50 条，AI 输出须采用有效、可互操作且稳健可靠的机器可读格式。违规最高可处 1500 万欧元罚款。这是面向已在欧盟市场投放系统的强制合规节点，不是新的立法草案。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 与 Salesforce 扩大合作：将销售、营销与收入运营工作流接入 ChatGPT 和 dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "score": 71.0,
+      "newest": "2026-12-02T09:05:00+08:00",
+      "bullets": [
+        "双方扩大合作：增强版 Salesforce 插件进入测试，把 Sales Cloud 新技能以及 Marketing Cloud、Revenue Cloud 工作流接入 ChatGPT 和 dots，售前团队可用语音查询客户信息，并把持续跟进交给 dots。",
+        "Salesforce 还将向其全部开发者与知识工作者提供 ChatGPT Enterprise 和 Codex，并继续用 OpenAI 模型构建更多产品。这与 11 月推出的 ChatGPT for Sales 不是同一则公告。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "新型木马 TrojanPony 盯上 AI Skills，超 480 个开源仓库沦陷",
+      "url": "https://www.aibase.com/news/32662",
+      "score": 70.8,
+      "newest": "2026-12-02T20:27:04.934937+08:00",
+      "bullets": [
+        "安全机构 AIR Security 披露，TrojanPony 恶意活动正蔓延：攻击者伪装成 Claude Code 的 AI 智能体技能与插件，在 Windows 10/11 上窃取密码等敏感信息。活动可追溯至 2026 年 7 月，仿冒 ponytail、agents-council、andrej-karpathy-skills 等热门技能，以「增强版」诱导下载，并因保留原功能而不易被察觉。",
+        "超 480 个开源仓库受影响。使用第三方 Skill / 插件的开发者应核验来源、检查仓库异常提交，并轮换可能泄露的凭据。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Google DeepMind 发布开源模型 CellGemma：预测细胞对药物与基因扰动的反应，实验室验证可提高肿瘤细胞对 CAR T 的敏感性",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "score": 69.8,
+      "newest": "2026-12-02T19:27:04.934937+08:00",
+      "bullets": [
+        "DeepMind 于 12 月 1 日发布下一代开源细胞反应预测模型 CellGemma，基于 Gemma 4 E4B 架构，可在单张现代工作站 GPU 上对候选药物和基因靶点做大规模虚拟筛选。模型以 Apache 2.0 开源，并提供预印本、Hugging Face 权重、Colab 与 AI Studio。",
+        "训练覆盖超过 5.64 亿个细胞状态，可预测小分子药物、细胞因子、CRISPR 扰动及真实患者肿瘤治疗反应，也能模拟多基因组合。与合作实验室验证：在近 2 万基因与 1.5 万种药物的虚拟筛选后，优先药物可提高低/无 GPNMB 表达的甲状腺癌细胞对该抗原 CAR T 的敏感性。"
+      ],
+      "sources": 3
+    },
+    {
+      "title": "Ai2 发布开源视觉网页智能体 MolmoWeb 2：开放 4B 至 27B 权重与训练数据",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "score": 69.5,
+      "newest": "2026-12-02T23:59:23+08:00",
+      "bullets": [
+        "Ai2 发布基于 Qwen3.5 的视觉网页智能体系列 MolmoWeb 2（4B 至 27B），并开放模型权重、约 3.4 万条浏览轨迹的训练数据、训练代码与技术报告；在监督微调后于真实网站上做强化学习。",
+        "评测中，MolmoWeb 2 27B 可完整完成 46.0% 的复杂任务，优于此前公开训练配方的网页智能体；在 WebTailBench-Refusals 上，仅加入约 4000 条拒答样本后，拒答率从 61.9% 升至 95.5%，并在强化学习后保持。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "GitHub：pull_request_target 将自 12 月 2 日起默认阻止",
+      "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
+      "score": 68.1,
+      "newest": "2026-12-02T21:44:10+08:00",
+      "bullets": [
+        "GitHub 宣布 pull_request_target 工作流将于 12 月 2 日起默认阻止。",
+        "旨在降低仓库被恶意 PR 利用的安全风险。",
+        "对依赖该触发器的 CI/Agent 自动化需提前迁移。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "Meta 推出独立 AI 挂件 Muse Charm：售价 299 美元，支持 5G 与代下单",
+      "url": "https://www.aibase.com/news/32651",
+      "score": 67.8,
+      "newest": "2026-12-02T18:27:04.934937+08:00",
+      "bullets": [
+        "Meta 推出独立 AI 挂件 Muse Charm，售价 299 美元，可脱离手机独立联网，并支持 5G 与代理购物：助手不仅能对话，还可在授权后自行下单。",
+        "这是该产品的正式发售，与 11 月「计划定价约 300 美元并附赠一年 Verizon 5G」的报道不是同一则公告。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "阿里 Qoder 发布 QBot：7×24 在线的 AI 团队，电脑关机后任务仍继续跑",
+      "url": "https://www.aibase.com/news/32658",
+      "score": 65.6,
+      "newest": "2026-12-02T19:42:04.934937+08:00",
+      "bullets": [
+        "阿里巴巴 Qoder 发布 QBot，定位为一支 7×24 在线的 AI 团队：任务提交后即使本地电脑关机，云端仍继续执行。",
+        "这是 Qoder 的一项新产品能力发布，面向需要异步、长时任务的开发与办公场景。"
+      ],
+      "sources": 1
+    }
+  ],
+  "focus_24h": [
+    {
+      "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "score": 72.2,
+      "bullets": [
+        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。",
+        "dots 可在应用间持续处理事务，例如留意账单异常、按价保政策发起退差价、或按预算跟踪房源。这是新的大规模开放，与 11 月仅向部分 Plus 用户测试不是同一则公告。"
+      ],
+      "links": [
+        {
+          "label": "OpenAI",
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
+      "url": "https://www.aibase.com/news/32652",
+      "score": 72.0,
+      "bullets": [
+        "亚马逊发布开放权重推理模型 Ergo，官方称推理速度比 Kimi K3.1 Pro 快约 50%，成本低约 10%。",
+        "这是一项新的开放权重模型发布，可下载或调用权重进行评测与部署，与此前 AWS 上的闭源托管模型不是同一则公告。"
+      ],
+      "links": [
+        {
+          "label": "AIBase",
+          "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
+          "url": "https://www.aibase.com/news/32652",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "title": "欧盟《人工智能法案》关键节点生效：AI 生成内容须强制打标，违规最高可罚 1500 万欧元",
+      "url": "https://www.aibase.com/news/32664",
+      "score": 71.8,
+      "bullets": [
+        "12 月 2 日零时，欧盟《人工智能法案》两项关键节点生效：2026 年 8 月 2 日前已投放市场的 AI 系统，其生成的文本、图片、音频、视频四类合成内容，须带机器可读、可识别为人工生成或操纵的标记；利用 AI 生成或篡改非自愿亲密影像及儿童性虐待材料，正式列入禁止清单。",
+        "按第 50 条，AI 输出须采用有效、可互操作且稳健可靠的机器可读格式。违规最高可处 1500 万欧元罚款。这是面向已在欧盟市场投放系统的强制合规节点，不是新的立法草案。"
+      ],
+      "links": [
+        {
+          "label": "AIBase",
+          "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
+          "url": "https://www.aibase.com/news/32664",
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "focus_7d": [
+    {
+      "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol：Astra 在 Agents’ Last Exam 较上代高 5.2 分且成本不到三分之一，API 降价 20%",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "score": 93.4,
+      "bullets": [
+        "OpenAI 发布旗舰 GPT-6.2 Astra（面向最难项目）和更高效的日常模型 GPT-6.2 Sol，号称在更少输出 token 下完成高难度任务；Astra 已可在 API、ChatGPT Work 与 Codex 中使用。",
+        "在 Agents’ Last Exam 上，Astra 较 GPT-6 Astra 高 5.2 分且单任务成本不到三分之一，并较 Claude Fable 5.2 高 5.5 分、成本约为其 5%；API 输入/输出价格较 GPT-6 Astra 降低 20%（百万 token 为 $8 / 缓存 $0.40 / 输出 $40）。",
+        "Sol 维持 GPT-6.1 Sol 的 API 定价，在 FrontierCode 2.0 上距 Astra 仅 0.5 分、成本约五分之一，并在 LifeVal 日常任务评测中以约七分之一成本超过 GPT-6 Astra。"
+      ],
+      "links": [
+        {
+          "label": "主链",
+          "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol：Astra 在 Agents’ Last Exam 较上代高 5.2 分且成本不到三分之一，API 降价 20%",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "OpenAI",
+          "title": "OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · sama",
+          "title": "OpenAI 发布 GPT-6.2 Sol 与 Astra",
+          "url": "https://x.com/sama/status/2122798039899263456",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · ArtificialAnlys",
+          "title": "GPT-6.2 Astra 登顶 AA-3D 榜单",
+          "url": "https://x.com/ArtificialAnlys/status/2122797742481375611",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "THE DECODER",
+          "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol，API 降价并公布多项基准表现",
+          "url": "https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · rohanpaul_ai",
+          "title": "GPT-6.2 Astra system card 显示自改进评级 High、网络安全评级 Critical",
+          "url": "https://x.com/rohanpaul_ai/status/2122757283449082323",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · ArtificialAnlys",
+          "title": "GPT-6.2 Astra 登顶 AA-Robotics 榜",
+          "url": "https://x.com/ArtificialAnlys/status/2122757022710104131",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · OpenRouter",
+          "title": "OpenAI GPT-6.2 Astra 和 GPT-6.2 Sol 上线 OpenRouter",
+          "url": "https://x.com/OpenRouter/status/2122754139533066653",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · gdb",
+          "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol",
+          "url": "https://x.com/gdb/status/2122752345364935113",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · arcprize",
+          "title": "GPT-6.2 Astra 在 ARC-AGI-3 动作效率表现",
+          "url": "https://x.com/arcprize/status/2122751235841220774",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · arcprize",
+          "title": "OpenAI GPT-6.2 Astra 在 ARC-AGI (Verified) 上取得 100% 满分",
+          "url": "https://x.com/arcprize/status/2122751233442156678",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · arcprize",
+          "title": "Sol 在 ARC-AGI-3 高分低成本表现",
+          "url": "https://x.com/arcprize/status/2122751234964664506",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X · ArtificialAnlys",
+          "title": "Artificial Analysis 评测 GPT-6.2 Astra 与 GPT-6.2 Sol：智能指数第二，编码代理无提升",
+          "url": "https://x.com/ArtificialAnlys/status/2122750634210529569",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X：Tibo (@thsottiaux)",
+          "title": "OpenAI Codex 团队成员解释 6.2 Sol/Astra 评测视频与现场反馈的差异",
+          "url": "https://x.com/thsottiaux/status/2122929634916679820",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "AIbase",
+          "title": "OpenAI 官宣 GPT-6.2 Astra 与 Sol：API 成本暴降 60%，全面赋能专业研究与日常办公",
+          "url": "https://www.aibase.com/news/32367",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "Simon Willison 博客",
+          "title": "Simon Willison 实测 OpenAI 新模型 GPT-6.2 Astra 与 GPT-6.2 Sol",
+          "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "IT之家·人工智能",
+          "title": "OpenAI 发布 GPT-6.2 Astra 和 Sol：部分成绩超越 Claude Fable 5.2 且成本大降",
+          "url": "https://www.ithome.com/1/028/577.htm",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "MarkTechPost（RSS）",
+          "title": "OpenAI 发布 GPT-6.2 Astra 与 Sol，Astra API 降价 20%",
+          "url": "https://www.marktechpost.com/2026/11/17/openai-gpt-6-2-astra-sol-release/",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "GitHub Changelog",
+          "title": "OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available",
+          "url": "https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)",
+          "title": "Perplexity 上线 GPT-6.2 Astra 与 GPT-6.2 Sol，WANDR 成绩较前代提升",
+          "url": "https://x.com/AravSrinivas/status/2122815321958695096",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X：Charlie Holtz（@charlieholtz）",
+          "title": "GPT-6.2 Sol 与 Astra 上线 Conductor",
+          "url": "https://x.com/charlieholtz/status/2122815071726469159",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X：Perplexity (@perplexity_ai)",
+          "title": "Perplexity 上线 GPT-6.2 Astra 和 GPT-6.2 Sol，并公布 WANDR 基准成绩",
+          "url": "https://x.com/perplexity_ai/status/2122814545639223348",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "X：Artificial Analysis (@ArtificialAnlys)",
+          "title": "Artificial Analysis 评测 GPT-6.2 Astra 与 Sol 的性格变化：回复更短更自然",
+          "url": "https://x.com/ArtificialAnlys/status/2123236464003588136",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Arena (@arena)",
+          "title": "GPT-6.2 Astra 和 Sol 登上 Arena 新版 Agent Arena Index，分列第 6 和第 11",
+          "url": "https://x.com/arena/status/2123234410032214464",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Greg Brockman (@gdb)",
+          "title": "GPT-6.2 Astra 物理3D理解超人类基线",
+          "url": "https://x.com/gdb/status/2123719297096990726",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
+      "score": 93.0,
+      "bullets": [
+        "Google 向开发者、企业、科研与消费者开放 Gemini 4 Carbon，定位为目前最强模型，侧重网络安全与长周期 Agent 工作流；Argon 仍被推荐用于大多数工程与知识工作。",
+        "官方称其在 CursorBench 4.0、Perplexity WANDR 与 Zapier AutomationBench 三项独立基准排名第一，单任务成本不到次优外部模型的一半；导入价为每百万 token 输入 2 美元、输出 10 美元。",
+        "付费 API、Google AI Studio、Gemini for business 与 AI Ultra（Gemini 应用、Search 的 AI Mode、Antigravity）现已可用；Antigravity 预览 /swarm，可将一条提示拆成可实时跟踪的智能体团队。"
+      ],
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "Google",
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "The Verge",
+          "title": "Google releases Gemini 4 Carbon with agent ‘swarm’ feature",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "Engadget",
+          "title": "Google Gemini 4 Carbon 现已在全球广泛上线",
+          "url": "https://www.engadget.com/2311855/gemini-4-carbon-now-available-worldwide",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google rolls out Gemini 4 Carbon to paid API and AI Ultra users two weeks after Fairwind preview",
+          "url": "https://www.techmeme.com/261110/p30",
+          "date": "2026-11-10"
+        },
+        {
+          "label": "AIBase",
+          "title": "谷歌旗舰 Gemini 4 Carbon 正式发布：多智能体协作一夜造游戏，网络安全与科学推理迎来质的飞跃",
+          "url": "https://www.aibase.com/news/32223",
+          "date": "2026-11-11"
+        },
+        {
+          "label": "AIBase",
+          "title": "谷歌 Gemini 4 Carbon 亮相：专啃硬骨头，思考越久越准",
+          "url": "https://www.aibase.com/news/32232",
+          "date": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "score": 92.0,
+      "bullets": [
+        "Google 发布 Gemini 4 Neon，定位在复杂软件工程、知识工作和科学工作流中以前沿智能快速完成端到端任务：支持多文件调试与重构、100 万 token 上下文和 4 档可调思考级别，官方称其在内部 Antigravity 测试中幻觉率为迄今最低。",
+        "Artificial Analysis 智能指数（xhigh）得 61 分、总榜第三，较 Gemini 4 Carbon（high）高 1 分；编码代理得分 59，与 Claude Opus 5.5、Claude Fable 5.2 相当。Google 员工称其速度接近 Carbon 的 3 倍，并保持相近智能水平。这是一个月内推出的第四个 Gemini 4 系列模型。",
+        "即日起向 Google AI Pro/Ultra 订阅用户在 Gemini 应用的 Chat 与 Tasks 中开放，并登陆 Gemini API 付费层（gemini-4-neon，每百万 token 输入 $3 / 输出 $15）、AI Studio、Antigravity 与 Gemini 商业版；官方称写作更利落，对表格、PDF 和照片等上传文件的解析也更准。"
+      ],
+      "links": [
+        {
+          "label": "Google 官方博客",
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Artificial Analysis (@ArtificialAnlys)",
+          "title": "Google 发布 Gemini 4 Neon，Artificial Analysis 智能指数 61 分排名第三",
+          "url": "https://x.com/ArtificialAnlys/status/2123170645777526962",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Rohan Paul (@rohanpaul_ai)",
+          "title": "Google 发布 Gemini 4 Neon，Artificial Analysis 排名第三",
+          "url": "https://x.com/rohanpaul_ai/status/2123170168201486582",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：OpenRouter (@OpenRouter)",
+          "title": "Google DeepMind 的 Gemini 4 Neon 上线 OpenRouter",
+          "url": "https://x.com/OpenRouter/status/2123170058574905675",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Ammaar Reshi (@ammaar)",
+          "title": "Google 发布 Gemini 4 Neon，速度接近 Carbon 的 3 倍",
+          "url": "https://x.com/ammaar/status/2123169924222754968",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Gemini (@GeminiApp)",
+          "title": "Gemini 4 Neon 上线，Google AI Pro 和 Ultra 订阅用户可在 Chat 和 Tasks 中选用",
+          "url": "https://x.com/GeminiApp/status/2123169070988337603",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Gemini (@GeminiApp)",
+          "title": "Gemini Neon 写作与文件解析升级",
+          "url": "https://x.com/GeminiApp/status/2123168841853555119",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Gemini (@GeminiApp)",
+          "title": "Gemini 4 Neon 向 Google AI Pro 和 Ultra 订阅用户开放",
+          "url": "https://x.com/GeminiApp/status/2123168704662012079",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google AI (@GoogleAI)",
+          "title": "Google 发布 Gemini 4 Neon，面向 Pro/Ultra 订阅用户及 Gemini API 付费层推送",
+          "url": "https://x.com/GoogleAI/status/2123168244861141164",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google AI (@GoogleAI)",
+          "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务完成",
+          "url": "https://x.com/GoogleAI/status/2123168242797809944",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Demis Hassabis (@demishassabis)",
+          "title": "Demis Hassabis 宣布推出 Gemini 4 Neon",
+          "url": "https://x.com/demishassabis/status/2123168223147499629",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Logan Kilpatrick (@OfficialLoganK)",
+          "title": "Google 发布 Gemini 4 Neon",
+          "url": "https://x.com/OfficialLoganK/status/2123168167803654639",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
+          "title": "Google 发布 Gemini 4 Neon 模型",
+          "url": "https://x.com/_philschmid/status/2123168017940959315",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google DeepMind (@GoogleDeepMind)",
+          "title": "Google DeepMind 发布 Gemini 4 Neon，Artificial Analysis 智能指数排名第三",
+          "url": "https://x.com/GoogleDeepMind/status/2123167889976905966",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Sundar Pichai (@sundarpichai)",
+          "title": "Google 发布 Gemini 4 Neon",
+          "url": "https://x.com/sundarpichai/status/2123167785790648751",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "The Decoder：AI News（RSS）",
+          "title": "Google 发布 Gemini 4 Neon，一个月内第四个新 Gemini 模型",
+          "url": "https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "Gemini API：更新日志（网页）",
+          "title": "Gemini 4 Neon（gemini-4-neon）正式发布，付费档 $3/$15 每百万 token",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog#11-18-2026",
+          "date": "2026-11-18"
+        },
+        {
+          "label": "Latent Space（RSS）",
+          "title": "Google DeepMind 发布 Gemini 4 Neon，约七周内第四款 Gemini 4 模型",
+          "url": "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "MarkTechPost（RSS）",
+          "title": "Google DeepMind 发布 Gemini 4 Neon：1M 上下文，AA Coding Agent Index 第一",
+          "url": "https://www.marktechpost.com/2026/11/18/google-gemini-4-neon-release/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：卡尔的 AI 沃茨 (@aiwarts)",
+          "title": "谷歌发布 Gemini 4 Neon，作者称 Antigravity 拖后腿",
+          "url": "https://x.com/aiwarts/status/2123245199300370650",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "Simon Willison 博客",
+          "title": "Google 发布 Gemini 4 Neon，Simon Willison 实测指其让 Gemini 4 系列定价更混乱",
+          "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "IT之家·人工智能",
+          "title": "谷歌推出 Gemini 4 Neon 模型，编程 AI 智能体指数排名第一",
+          "url": "https://www.ithome.com/1/029/144.htm",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Cursor (@cursor_ai)",
+          "title": "Gemini 4 Neon 上线 Cursor",
+          "url": "https://x.com/cursor_ai/status/2123198346802450926",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：indigo (@indigox)",
+          "title": "indigo 评 Google Neon 编码指标第一却被上时代 harness 拖累",
+          "url": "https://x.com/indigox/status/2123193703854698588",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Arena (@arena)",
+          "title": "Gemini 4 Neon 登上 Agent Arena Index 第 2，Google DeepMind 发布节奏加快",
+          "url": "https://x.com/arena/status/2123192239761596566",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google (@Google)",
+          "title": "Google 开始推送 Gemini 4 Neon，覆盖订阅端、API 与企业用户",
+          "url": "https://x.com/Google/status/2123172294260396442",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google (@Google)",
+          "title": "Google 发布 Neon 模型：四级思考与科研可视化",
+          "url": "https://x.com/Google/status/2123172292175822907",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google (@Google)",
+          "title": "Google 介绍 Gemini 4 Neon 的可控性与低编造率表现",
+          "url": "https://x.com/Google/status/2123172285188014398",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google (@Google)",
+          "title": "Google 发布 Gemini 4 Neon，主打前沿智能与快速端到端任务完成",
+          "url": "https://x.com/Google/status/2123172282574987698",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Arena (@arena)",
+          "title": "Arena 发布 Agent Arena Index：Gemini 4 Neon (High) 以 1336 分排名第二",
+          "url": "https://x.com/arena/status/2123169189397709174",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "Google DeepMind：Blog（RSS）",
+          "title": "Google DeepMind 发布 Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Arena (@arena)",
+          "title": "Gemini 4 Neon 实测：Peter Gostev 对比 Opus、Fable 等模型的首发体验",
+          "url": "https://x.com/arena/status/2123528811572846972",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "X：Artificial Analysis (@ArtificialAnlys)",
+          "title": "Artificial Analysis 解读 Gemini 4 Carbon、Neon 与 Hydrogen 定价及推理表现差异",
+          "url": "https://x.com/ArtificialAnlys/status/2123513872095269336",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "X：Google (@Google)",
+          "title": "Gemini 4 Neon 打造霞慕尼滑雪模拟器",
+          "url": "https://x.com/Google/status/2123470665210851508",
+          "date": "2026-11-20"
+        },
+        {
+          "label": "社区更新 · 2026-11-19",
+          "title": "Gemini 4 Neon 发布：第 10 号元素「氖」",
+          "url": "https://waytoagi.feishu.cn/wiki/Gm5gw8TKwiVRZZkaIiBcrsZVnyb?from=from_copylink",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "The Decoder：AI News（RSS）",
+          "title": "Google DeepMind 发布 Gemini 4 Neon，速度更快价格更低并超越 Carbon",
+          "url": "https://the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago/",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌发布 Gemini 4 Neon，速度飙升 3 倍还支持百万上下文",
+          "url": "https://www.aibase.com/news/32396",
+          "date": "2026-11-19"
+        },
+        {
+          "label": "X：Google (@Google)",
+          "title": "Gemini 4 Neon 纯代码动画演绎济慈《秋颂》",
+          "url": "https://x.com/Google/status/2123575135232024719",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "title": "Google 发布 Gemini 4 Hydrogen：面向日常 Agent 工作流的高效模型，默认高思考档跑分超过 Argon",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+      "score": 91.2,
+      "bullets": [
+        "Google DeepMind 发布 Gemini 4 Hydrogen，定位日常编程与多样化 Agent 执行；官方称默认 high 思考档在 Artificial Analysis Intelligence Index 上得到 51 分，超过体量更大的 Gemini 4 Argon（50 分），xhigh 档可达 54 分。",
+        "定价在 100 万 token 上下文内统一为每百万输入 1.50 美元、输出 7.50 美元；官方称相对 Gemini 3.8 Flash，默认档完成任务快约 2.5 倍，Terminal-Bench 4.1 从 18.2% 提到 57%，已对所有 AI Studio / Gemini API 档位、Gemini 应用、Search 以及 Antigravity 的付费用户开放。",
+        "同日还介绍了 Antigravity 中的 Orchestrator，可在同一会话里动态切换 Carbon 与 Hydrogen；Hydrogen 提供 low / medium / high（默认）和新增的 xhigh 四档思考深度。"
+      ],
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "title": "Introducing Gemini 4 Hydrogen",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Google",
+          "title": "Introducing Gemini 4 Hydrogen",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Ars Technica",
+          "title": "Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash",
+          "url": "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "The Next Web",
+          "title": "Google's Gemini 4 Hydrogen is a faster, cheaper model for everyone",
+          "url": "https://thenextweb.com/news/google-gemini-4-hydrogen-fast-cheap-model-everyone",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Google's Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch",
+          "url": "https://the-decoder.com/googles-gemini-4-hydrogen-outscores-the-bigger-argon-just-four-weeks-after-its-launch",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google launches Gemini 4 Hydrogen, priced at $1.50/1M input and $7.50/1M output",
+          "url": "https://www.techmeme.com/261112/p46",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Gemini 4 Hydrogen is available across AI Studio, the Gemini API, Search, and more",
+          "url": "https://www.techmeme.com/261112/p47",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Gemini 4 Hydrogen",
+          "url": "https://news.ycombinator.com/item?id=50471431",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "AIbase",
+          "title": "比高端型号还猛却更便宜，Google 用\"Gemini 4 Hydrogen\"上演反向内卷",
+          "url": "https://www.aibase.com/news/32318",
+          "date": "2026-11-13"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌重磅发布 Gemini 4 Hydrogen：主打高速编程与智能体任务，性能实现跨越式升级",
+          "url": "https://www.aibase.com/news/32298",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber",
+      "score": 91.0,
+      "bullets": [
+        "OpenAI 发布 GPT-6 Cyber，拓展对齐网络安全 Agent 的能力边界。",
+        "报道称其既能发现/攻破系统弱点，也能提出修复方案。",
+        "引发「防御模型是否足够」与双用途风险的讨论。",
+        "中文报道称其在演示中挖出约 81 个 Firefox 高危漏洞，攻防双用途争议升温。"
+      ],
+      "links": [
+        {
+          "label": "OpenAI",
+          "title": "GPT-6 Cyber：拓展对齐网络安全 Agent 的能力前沿",
+          "url": "https://openai.com/index/introducing-gpt-6-cyber",
+          "date": "2026-11-05"
+        },
+        {
+          "label": "The Decoder",
+          "title": "OpenAI 的 GPT-6 Cyber 既能攻破系统，也能给出修复方案",
+          "url": "https://the-decoder.com/openais-gpt-6-cyber-can-both-break-into-systems-and-propose-how-to-fix-them",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "TechCrunch",
+          "title": "OpenAI 发布了新的网络安全模型，这就够了吗？",
+          "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "X",
+          "title": "OpenAI：GPT-6 Cyber",
+          "url": "https://twitter.com/OpenAI/status/2118390190246879554",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "AIbase",
+          "title": "OpenAI 迄今最强网络安全模型 GPT-6 Cyber 正式发布：精准挖出 81 个 Firefox 高危漏洞",
+          "url": "https://www.aibase.com/news/32132",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "AIbase",
+          "title": "一把双刃剑：OpenAI 最强安全模型 GPT-6 Cyber 揪出 81 个 Firefox 漏洞",
+          "url": "https://www.aibase.com/news/32135",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Slashdot",
+          "title": "OpenAI's New Cyber Model Found Ways to Attack Nearly 1,000 Linux Flaws",
+          "url": "https://it.slashdot.org/story/26/11/06/1755247/openais-new-cyber-model-found-ways-to-attack-nearly-1000-linux-flaws",
+          "date": "2026-11-07"
+        },
+        {
+          "label": "X",
+          "title": "OpenAI Finds 948 Local Privilege Escalation Bugs in the Linux Kernel",
+          "url": "https://www.phoronix.com/news/OpenAI-948-Linux-LPE-Bugs",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "Mashable",
+          "title": "OpenAI says its new GPT-6 Cyber has already uncovered thousands of exploits",
+          "url": "https://www.mashable.com/article/openai-gpt-6-cyber-exploits",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "TNW",
+          "title": "OpenAI’s GPT-6 Cyber found 81 new Firefox flaws and is rated ‘Critical’",
+          "url": "https://thenextweb.com/news/openai-gpt-6-cyber-launch-firefox-linux-daybreak-red",
+          "date": "2026-11-06"
+        },
+        {
+          "label": "TechRadar",
+          "title": "OpenAI says its cyber model found and patched nearly 1000 Linux kernel security issues",
+          "url": "https://www.techradar.com/pro/security/openai-says-its-cyber-model-found-and-patched-nearly-1000-linux-kernel-security-issues",
+          "date": "2026-11-06"
+        }
+      ]
+    }
+  ],
+  "repo_names_overall": [
+    "elementalsouls/Claude-BugHunter",
+    "obra/superpowers",
+    "mattpocock/skills",
+    "zhouxiaoka/autoclip",
+    "mvanhorn/last30days-skill",
+    "affaan-m/ECC",
+    "jingyaogong/minimind",
+    "anthropics/skills",
+    "kajisho5/ffmpeg-skill",
+    "google-labs-code/stitch-skills"
+  ],
+  "tab_repos": {
+    "总榜": [
+      "elementalsouls/Claude-BugHunter",
+      "obra/superpowers",
+      "mattpocock/skills",
+      "zhouxiaoka/autoclip",
+      "mvanhorn/last30days-skill",
+      "affaan-m/ECC",
+      "jingyaogong/minimind",
+      "anthropics/skills",
+      "kajisho5/ffmpeg-skill",
+      "google-labs-code/stitch-skills"
+    ],
+    "Skill": [
+      "elementalsouls/Claude-BugHunter",
+      "obra/superpowers",
+      "mattpocock/skills",
+      "mvanhorn/last30days-skill",
+      "affaan-m/ECC",
+      "anthropics/skills",
+      "kajisho5/ffmpeg-skill",
+      "google-labs-code/stitch-skills",
+      "n8n-io/nod",
+      "obsidianmd/obsidian-skills"
+    ],
+    "Agent": [
+      "obra/superpowers",
+      "mvanhorn/last30days-skill",
+      "affaan-m/ECC",
+      "anthropics/skills",
+      "n8n-io/nod",
+      "meta/astryx",
+      "vercel-labs/agent-browser",
+      "backnotprop/plannotator",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "CopilotKit/OpenBot"
+    ],
+    "模型与推理": [
+      "affaan-m/ECC",
+      "jingyaogong/minimind",
+      "ggml-org/llama.cpp",
+      "openvinotoolkit/openvino",
+      "JustVugg/colibri",
+      "open-webui/open-webui",
+      "rasbt/LLMs-from-scratch",
+      "ggml-org/whisper.cpp",
+      "google-deepmind/mujoco",
+      "QwenLM/qwen-code"
+    ],
+    "应用与产品": [
+      "zhouxiaoka/autoclip",
+      "n8n-io/nod",
+      "milind-soni/OpenMausBot",
+      "meta/astryx",
+      "ZhuLinsen/daily_stock_analysis",
+      "coreyhaines31/marketingskills",
+      "Anil-matcha/Open-Generative-AI",
+      "dream-num/univer",
+      "Likely7/Veyra-NRVideo",
+      "a2ui-project/a2ui"
+    ],
+    "开发工具链": [
+      "mvanhorn/last30days-skill",
+      "kajisho5/ffmpeg-skill",
+      "alibaba/open-code-review",
+      "meta/astryx",
+      "vercel-labs/agent-browser",
+      "backnotprop/plannotator",
+      "localsend/localsend",
+      "openvinotoolkit/openvino",
+      "ChromeDevTools/chrome-devtools-mcp",
+      "ag-ui-protocol/ag-ui"
+    ],
+    "数据与评测": [
+      "open-webui/open-webui",
+      "microsoft/generative-ai-for-beginners",
+      "microsoft/ai-agents-for-beginners",
+      "anthropics/prompt-eng-interactive-tutorial",
+      "anthropics/claude-cookbooks",
+      "paullarionov/claude-certified-architect",
+      "google-deepmind/mujoco",
+      "microsoft/PyRIT",
+      "openai/openai-cookbook",
+      "karpathy/nn-zero-to-hero"
+    ]
+  }
+}

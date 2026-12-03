@@ -1,1 +1,13 @@
 __pycache__/
+
+# Pipeline snapshot under data/gt-update/ should only contain json/txt
+# data products. Keep working leftovers out if they are copied by mistake.
+data/gt-update/__pycache__/
+data/gt-update/**/__pycache__/
+data/gt-update/*.err
+data/gt-update/**/*.err
+data/gt-update/*.py
+data/gt-update/*.py.*
+data/gt-update/email-*
+data/gt-update/articles/
+data/gt-update/articles-*/

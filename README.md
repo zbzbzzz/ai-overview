@@ -6,5 +6,6 @@
 - **往期速览**：[history.html](./history.html)（按月浏览）
 - **月归档**：`archive/YYYY-MM/`
 - **仓库**：[zbzbzzz/ai-overview](https://github.com/zbzbzzz/ai-overview)
+- **流水线数据**：[`data/gt-update/`](./data/gt-update/)（每次定时刷新从 `/tmp/gt-update` 同步）
 
 说明见 [GLOSSARY.md](./GLOSSARY.md) 与 [docs/adr/](./docs/adr/)。
