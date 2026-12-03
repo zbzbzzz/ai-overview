@@ -1,34 +1,10 @@
 [
   {
-    "id": "grp:eve1203-openai-spacex-grok-build",
-    "title": "OpenAI 与 SpaceX 达成新协议：撤销 Cursor 模型断供，Astra 等接入 Grok Build",
-    "query": "(\"Grok Build\" Astra) OR (OpenAI SpaceX (Cursor OR \"Grok Build\")) -is:retweet",
+    "id": "morn1204-000-OpenAI-客户案例-Intuit-与-OpenAI-共建-NightFalc",
+    "title": "OpenAI 客户案例：Intuit 与 OpenAI 共建 NightFalcon，用于复杂工作流的安全审查",
+    "query": "(\"NightFalcon\" Intuit) OR (Intuit OpenAI NightFalcon) -is:retweet",
     "urls": [
-      "https://www.aibase.com/news/32668",
-      "https://www.aibase.com/news/32689"
-    ],
-    "days": [
-      8,
-      19,
-      20,
-      15,
-      33,
-      123,
-      181,
-      2447
-    ],
-    "x_posts_7d": 2846,
-    "x_spike_7d": 2786.0,
-    "baseline_min_prev2": 8,
-    "x_pts": 20
-  },
-  {
-    "id": "grp:eve1203-gemini-4-live",
-    "title": "谷歌发布 Gemini 4 Live 与 Live Translate：首音延迟 0.39 秒，API 维持原价",
-    "query": "(\"Gemini 4 Live\" OR Gemini4Live OR \"Gemini 4 Live Translate\") -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32673",
-      "https://www.aibase.com/news/32674"
+      "https://openai.com/business/customer-stories/intuit"
     ],
     "days": [
       0,
@@ -37,43 +13,20 @@
       0,
       0,
       0,
-      1485,
-      1617
+      0,
+      37
     ],
-    "x_posts_7d": 3102,
-    "x_spike_7d": 3102.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 25
-  },
-  {
-    "id": "grp:eve1203-doubao-ai-colleague",
-    "title": "豆包工作推出「AI 同事」：团队智能体升级并面向全部企业客户开放",
-    "query": "(\"AI同事\" 豆包) OR (\"Doubao\" \"AI colleague\") OR (\"AI Colleague\" Doubao) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32682",
-      "https://www.aibase.com/news/32684"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      1,
-      26
-    ],
-    "x_posts_7d": 28,
-    "x_spike_7d": 28.0,
+    "x_posts_7d": 37,
+    "x_spike_7d": 37.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
   },
   {
-    "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-    "title": "QVAC 发布 VisionPsy2：面向端侧的 850M/490M 视觉语言模型，称低于 4B 档跑分领先",
-    "query": "VisionPsy2 OR \"VisionPsy 2\" -is:retweet",
+    "id": "morn1204-001-Ai2-发布-Molmo-3-开源视觉语言模型加入-3D-理解与空间定位",
+    "title": "Ai2 发布 Molmo 3：开源视觉语言模型加入 3D 理解与空间定位",
+    "query": "(\"Molmo 3\" OR Molmo3 OR \"Molmo-3\") -is:retweet",
     "urls": [
-      "https://huggingface.co/blog/qvac/visionpsy2-blog"
+      "https://huggingface.co/blog/allenai/molmo3"
     ],
     "days": [
       0,
@@ -83,327 +36,19 @@
       0,
       0,
       0,
-      39
+      96
     ],
-    "x_posts_7d": 39,
-    "x_spike_7d": 39.0,
+    "x_posts_7d": 96,
+    "x_spike_7d": 96.0,
     "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32679",
-    "title": "报道：OpenAI 洽购智能体交易平台 Cowboy Labs，谈判进展尚不明朗",
-    "query": "\"Cowboy Labs\" (OpenAI OR acquisition OR 收购) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32679"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      10,
-      22
-    ],
-    "x_posts_7d": 32,
-    "x_spike_7d": 32.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32691",
-    "title": "AWS 宣布 AI Factories：可在企业自有数据中心部署 Claude 与 OpenAI 模型",
-    "query": "\"AI Factories\" (AWS OR Anthropic OR OpenAI OR Claude) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32691"
-    ],
-    "days": [
-      0,
-      4,
-      2,
-      5,
-      12,
-      150,
-      348,
-      458
-    ],
-    "x_posts_7d": 979,
-    "x_spike_7d": 979.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 15
-  },
-  {
-    "id": "https://www.aibase.com/news/32688",
-    "title": "报道：Meta 接近与 Crux AI 达成价值数百亿美元的谷歌 TPU 租赁协议",
-    "query": "(\"Crux AI\" (TPU OR Meta OR Google)) OR (Meta TPU (Blackstone OR Alphabet OR 375)) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32688"
-    ],
-    "days": [
-      1,
-      3,
-      4,
-      9,
-      26,
-      37,
-      334,
-      190
-    ],
-    "x_posts_7d": 604,
-    "x_spike_7d": 596.5,
-    "baseline_min_prev2": 1,
-    "x_pts": 15
-  },
-  {
-    "id": "https://www.aibase.com/news/32687",
-    "title": "即梦 PC 客户端上线：内置本地 Agent，做成桌面端 AI 创作工作台",
-    "query": "(即梦PC OR \"即梦 PC\" OR \"即梦\" 客户端) (Agent OR 本地) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32687"
-    ],
-    "days": [
-      0,
-      0,
-      1,
-      0,
-      1,
-      3,
-      2,
-      3
-    ],
-    "x_posts_7d": 10,
-    "x_spike_7d": 10.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32672",
-    "title": "Instagram 收紧逼真 AI 内容标识：未披露内容将被限制推荐",
-    "query": "Instagram (\"AI label\" OR \"AI labels\" OR \"AI disclosure\" OR \"AI-generated content\") (policy OR rule OR require OR label) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32672"
-    ],
-    "days": [
-      4,
-      6,
-      2,
-      7,
-      1,
-      2,
-      45,
-      38
-    ],
-    "x_posts_7d": 105,
-    "x_spike_7d": 75.0,
-    "baseline_min_prev2": 4,
     "x_pts": 5
   },
   {
-    "id": "https://www.aibase.com/news/32671",
-    "title": "报道：GPT-6.2 Astra 用约 5 小时攻克英国 AISI 最难网安测试，人类出题耗时 5 个月",
-    "query": "(\"GPT-6.2 Astra\" OR \"GPT-6.2Astra\") (AISI OR \"5 hours\" OR \"cyber challenge\" OR 卫报) -is:retweet",
+    "id": "morn1204-002-Hugging-Face-介绍如何在-Hub-上完整运行智能体评测",
+    "title": "Hugging Face：介绍如何在 Hub 上完整运行智能体评测",
+    "query": "(\"Evaluating agents entirely on the Hub\") OR (\"agent evals on the Hub\") -is:retweet",
     "urls": [
-      "https://www.aibase.com/news/32671"
-    ],
-    "days": [
-      0,
-      0,
-      5,
-      7,
-      3,
-      55,
-      278,
-      103
-    ],
-    "x_posts_7d": 451,
-    "x_spike_7d": 451.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 10
-  },
-  {
-    "id": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "title": "OpenAI 等八家公司联合声明：支持加快转向 NIST 后量子密码标准",
-    "query": "\"post-quantum cryptography\" (OpenAI OR Anthropic OR NIST OR \"joint statement\") -is:retweet",
-    "urls": [
-      "https://openai.com/index/joint-statement-post-quantum-cryptography"
-    ],
-    "days": [
-      9,
-      23,
-      25,
-      38,
-      205,
-      295,
-      171,
-      1531
-    ],
-    "x_posts_7d": 2297,
-    "x_spike_7d": 2229.5,
-    "baseline_min_prev2": 9,
-    "x_pts": 20
-  },
-  {
-    "id": "https://www.aibase.com/news/32676",
-    "title": "腾讯混元：Hy4 系列单日 Tokens 调用破 100 万亿，Hy4flash 输入 0.5 元/百万 tokens 且已开源",
-    "query": "(Hy4flash OR \"Hy4 flash\" OR \"Hy4系列\") (100万亿 OR 100T OR 开源 OR tokens) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32676"
-    ],
-    "days": [
-      84,
-      140,
-      67,
-      59,
-      76,
-      43,
-      46,
-      20
-    ],
-    "x_posts_7d": 535,
-    "x_spike_7d": -95.0,
-    "baseline_min_prev2": 84,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32693",
-    "title": "灵光连接器扩至 63 项：新增 Steam、Notion、携程、高德等 9 项服务",
-    "query": "灵光 (Steam OR Notion OR 携程 OR 高德 OR 连接器 OR \"63\") -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32693"
-    ],
-    "days": [
-      0,
-      1,
-      1,
-      2,
-      1,
-      1,
-      1,
-      0
-    ],
-    "x_posts_7d": 7,
-    "x_spike_7d": 7.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32694",
-    "title": "何小鹏：小鹏人形机器人 IRON 定价将超 30 万元，计划 2027 年下半年对外销售",
-    "query": "(小鹏 IRON OR \"XPeng IRON\" OR \"XPeng\" IRON) (30万 OR \"30万\" OR pricing OR 对外销售 OR 4.5) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32694"
-    ],
-    "days": [
-      3,
-      9,
-      1,
-      0,
-      2,
-      6,
-      3,
-      3
-    ],
-    "x_posts_7d": 27,
-    "x_spike_7d": 4.5,
-    "baseline_min_prev2": 3,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32690",
-    "title": "报道：特斯拉取消车载 AI4.5 芯片，内存带宽未达标或影响 FSD 短期迭代",
-    "query": "(\"AI4.5\" OR \"AI 4.5\") (Tesla OR 特斯拉 OR FSD) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32690"
-    ],
-    "days": [
-      5,
-      23,
-      9,
-      6,
-      6,
-      3,
-      3,
-      245
-    ],
-    "x_posts_7d": 300,
-    "x_spike_7d": 262.5,
-    "baseline_min_prev2": 5,
-    "x_pts": 10
-  },
-  {
-    "id": "https://www.aibase.com/news/32677",
-    "title": "Perplexity 复盘 AI 加持网络攻击：因控制服务器裸奔公网而掌握完整攻击链",
-    "query": "Perplexity (\"cyber attack\" OR \"cyberattack\" OR \"control server\" OR 攻击) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32677"
-    ],
-    "days": [
-      1,
-      3,
-      1,
-      2,
-      2,
-      4,
-      31,
-      97
-    ],
-    "x_posts_7d": 141,
-    "x_spike_7d": 133.5,
-    "baseline_min_prev2": 1,
-    "x_pts": 5
-  },
-  {
-    "id": "https://www.aibase.com/news/32678",
-    "title": "消息：苹果在线商店拟引入 AI 导购代理，侧重推荐与隐私而非代下单",
-    "query": "(\"Apple Store\" OR \"苹果\" 商店) (\"AI agent\" OR \"shopping agent\" OR 导购 OR Axios) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32678"
-    ],
-    "days": [
-      1,
-      3,
-      2,
-      5,
-      1,
-      6,
-      7,
-      3
-    ],
-    "x_posts_7d": 28,
-    "x_spike_7d": 20.5,
-    "baseline_min_prev2": 1,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32685",
-    "title": "腾讯「吐司」上线网页版，并在应用宝开设创意应用分发专区",
-    "query": "(\"吐司\" 腾讯) (网页版 OR 应用宝) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32685"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2
-    ],
-    "x_posts_7d": 2,
-    "x_spike_7d": 2.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "https://www.aibase.com/news/32675",
-    "title": "微软调整 Copilot 欢迎通知：2027 年 1 月起自动发给新用户，管理员将无法退出",
-    "query": "MC1575964 OR (\"Copilot\" \"welcome email\" (mandatory OR disable OR admin)) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32675"
+      "https://huggingface.co/blog/agent-evals-on-the-hub"
     ],
     "days": [
       0,
@@ -421,91 +66,179 @@
     "x_pts": 0
   },
   {
-    "id": "https://www.aibase.com/news/32681",
-    "title": "PICO 发布分体式头显 Space Pro：头戴 264 克，支持豆包与 SteamVR",
-    "query": "\"PICO Space Pro\" OR \"PICO SpacePro\" -is:retweet",
+    "id": "morn1204-003-OpenAI-介绍其对齐测量方法-静态评测-训练与部署监测-对抗审计",
+    "title": "OpenAI 介绍其对齐测量方法：静态评测、训练与部署监测、对抗审计",
+    "query": "(\"How we measure alignment\") -is:retweet",
     "urls": [
-      "https://www.aibase.com/news/32681"
-    ],
-    "days": [
-      12,
-      18,
-      7,
-      44,
-      34,
-      27,
-      1436,
-      925
-    ],
-    "x_posts_7d": 2503,
-    "x_spike_7d": 2413.0,
-    "baseline_min_prev2": 12,
-    "x_pts": 20
-  },
-  {
-    "id": "https://www.aibase.com/news/32686",
-    "title": "JetBrains 推出自愿离职计划以精简团队，称将持续投入 IDE 与 Kotlin",
-    "query": "JetBrains (\"voluntary departure\" OR \"voluntary leave\" OR 自愿离职 OR layoff OR downsizing) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32686"
+      "https://openai.com/index/how-we-measure-alignment"
     ],
     "days": [
       0,
       0,
-      1,
       0,
       0,
-      7,
-      62,
-      25
+      0,
+      0,
+      0,
+      12
     ],
-    "x_posts_7d": 95,
-    "x_spike_7d": 95.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 5
-  },
-  {
-    "id": "https://www.aibase.com/news/32680",
-    "title": "韩国公共 AI「AI for Everyone」自研模型实测落后海外，最低仅 8 分",
-    "query": "(\"AI for Everyone\" Korea) OR (\"공공 AI\" OR \"한국\" \"AI for Everyone\") OR (Korea \"Artificial Analysis\" 8) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32680"
-    ],
-    "days": [
-      0,
-      1,
-      0,
-      2,
-      0,
-      8,
-      10,
-      5
-    ],
-    "x_posts_7d": 26,
-    "x_spike_7d": 26.0,
+    "x_posts_7d": 12,
+    "x_spike_7d": 12.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
   },
   {
-    "id": "https://www.aibase.com/news/32669",
-    "title": "谷歌内部路线图曝光：搜索拟升级为「个人知识 AI 管家」，转型节点看到 2027 年",
-    "query": "(\"personal knowledge\" (Google OR Search) (Reid OR 2027 OR roadmap OR steward OR butler)) OR (\"个人知识\" 谷歌 搜索) -is:retweet",
+    "id": "morn1204-004-Gemini-API-预览支持对话中途更新系统指令和工具-并保留提示缓存",
+    "title": "Gemini API 预览支持对话中途更新系统指令和工具，并保留提示缓存",
+    "query": "(\"mid-conversation\" \"Gemini API\") OR (\"mid-conversation system instructions\") OR (Gemini API system_input) -is:retweet",
     "urls": [
-      "https://www.aibase.com/news/32669"
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
     ],
     "days": [
       0,
-      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      58
+    ],
+    "x_posts_7d": 58,
+    "x_spike_7d": 58.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 5
+  },
+  {
+    "id": "morn1204-005-GitHub-SHA-256-仓库进入公开预览",
+    "title": "GitHub：SHA-256 仓库进入公开预览",
+    "query": "(\"SHA-256 Git repositories\" OR \"SHA-256 Git\" preview) GitHub -is:retweet",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview"
+    ],
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "x_posts_7d": 1,
+    "x_spike_7d": 1.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
+  },
+  {
+    "id": "morn1204-006-OpenAI-客户案例-Pillsbury-探索用-AI-调取律所既有法律知识",
+    "title": "OpenAI 客户案例：Pillsbury 探索用 AI 调取律所既有法律知识",
+    "query": "(Pillsbury OpenAI) OR (\"Pillsbury\" \"legal knowledge\") -is:retweet",
+    "urls": [
+      "https://openai.com/business/customer-stories/pillsbury"
+    ],
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    "x_posts_7d": 3,
+    "x_spike_7d": 3.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
+  },
+  {
+    "id": "morn1204-007-GitHub-专注议题时间线进入公开预览",
+    "title": "GitHub：专注议题时间线进入公开预览",
+    "query": "(\"focused issue timeline\" GitHub) -is:retweet",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview"
+    ],
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "x_posts_7d": 2,
+    "x_spike_7d": 2.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
+  },
+  {
+    "id": "morn1204-008-GitHub-Copilot-新增-17-项连接器-可对接-Azure-DevO",
+    "title": "GitHub Copilot 新增 17 项连接器：可对接 Azure DevOps、Trello、Cypress 等",
+    "query": "(\"Connect Azure DevOps, Trello, Cypress, and more to Copilot\") OR (Copilot connectors (\"Azure DevOps\" OR Cypress OR Trello)) -is:retweet",
+    "urls": [
+      "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot"
+    ],
+    "days": [
+      0,
       0,
       1,
-      120,
-      104,
-      49,
-      24
+      0,
+      0,
+      0,
+      0,
+      5
     ],
-    "x_posts_7d": 299,
-    "x_spike_7d": 299.0,
+    "x_posts_7d": 6,
+    "x_spike_7d": 6.0,
     "baseline_min_prev2": 0,
-    "x_pts": 10
+    "x_pts": 0
+  },
+  {
+    "id": "morn1204-009-谷歌汇总-2026-年-11-月-AI-进展-回顾-Gemini-4-Neon-",
+    "title": "谷歌汇总 2026 年 11 月 AI 进展：回顾 Gemini 4 Neon、Carbon 与 Hydrogen 等发布",
+    "query": "(\"Google AI updates November 2026\") OR (\"latest AI news we announced in November 2026\") -is:retweet",
+    "urls": [
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
+    ],
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "x_posts_7d": 5,
+    "x_spike_7d": 5.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
+  },
+  {
+    "id": "morn1204-010-谷歌分享-Gemini-假期使用趋势-并给出礼品-出行和厨房替换等提示词",
+    "title": "谷歌分享 Gemini 假期使用趋势，并给出礼品、出行和厨房替换等提示词",
+    "query": "(\"Gemini holiday trends\") OR (\"3 Gemini holiday trends\") -is:retweet",
+    "urls": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
+    ],
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "x_posts_7d": 4,
+    "x_spike_7d": 4.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
   }
 ]
