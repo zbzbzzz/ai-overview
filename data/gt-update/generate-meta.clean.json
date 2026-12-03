@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 403,
+  "pool": 404,
   "news": 10,
-  "news_window": "近 7 天（2026-11-27 ~ 2026-12-03）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 176 · 资讯束",
+  "news_window": "近 7 天（2026-11-27 ~ 2026-12-03）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 217 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,27 +78,49 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-02 06:11 ~ 12-03 06:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 27 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-02 19:15 ~ 12-03 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 51 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "谷歌发布 Gemini 4 Live 与 Live Translate：首音延迟 0.39 秒，API 维持原价",
+      "url": "https://www.aibase.com/news/32674",
+      "score": 81.4,
+      "newest": "2026-12-03T09:56:50.088000+08:00",
+      "bullets": [
+        "12 月 3 日谷歌发布两款实时音频模型：Gemini 4 Live 主打实时语音交互，Gemini 4 Live Translate 做实时语音翻译，作为 Gemini 3.8 Live 的继任者，面向开发者及谷歌核心应用。",
+        "谷歌称 Gemini 4 Live 高思考模式下首次音频响应约 0.39 秒，Artificial Analysis 数据显示响应快于 OpenAI 对标产品；API 价格维持原价。"
+      ],
+      "sources": 2
+    },
     {
       "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "score": 72.2,
-      "newest": "2026-12-02T08:00:00+08:00",
+      "score": 78.7,
+      "newest": "2026-12-03T17:19:40.337000+08:00",
       "bullets": [
-        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。",
-        "dots 可在应用间持续处理事务，例如留意账单异常、按价保政策发起退差价、或按预算跟踪房源。这是新的大规模开放，与 11 月仅向部分 Plus 用户测试不是同一则公告。"
+        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。dots 已支持超过 1 万款插件，并配备独立虚拟环境处理跨应用任务。",
+        "同一场媒体吹风会还披露，ChatGPT 周活跃用户已超过 12 亿，付费用户（个人订阅与企业席位合计）突破 1 亿。这与 11 月仅向部分 Plus 用户测试 dots 不是同一则公告。"
       ],
-      "sources": 1
+      "sources": 4
     },
     {
-      "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
-      "url": "https://www.aibase.com/news/32652",
-      "score": 72.0,
-      "newest": "2026-12-02T18:27:04.934937+08:00",
+      "title": "OpenAI 与 SpaceX 达成新协议：撤销 Cursor 模型断供，Astra 等接入 Grok Build",
+      "url": "https://www.aibase.com/news/32689",
+      "score": 77.2,
+      "newest": "2026-12-03T15:15:29.661000+08:00",
       "bullets": [
-        "亚马逊发布开放权重推理模型 Ergo，官方称推理速度比 Kimi K3.1 Pro 快约 50%，成本低约 10%。",
-        "这是一项新的开放权重模型发布，可下载或调用权重进行评测与部署，与此前 AWS 上的闭源托管模型不是同一则公告。"
+        "当地时间 12 月 2 日，OpenAI 宣布与 SpaceX 达成新协议，撤销今年 8 月计划切断 Cursor 模型供应的安排，含 11 月 30 日发布的 GPT-6 Astra 在内的 OpenAI 模型将重新进入 Grok Build（Cursor 更名后的编程工具）。",
+        "协议还扩大 Astra 向更多开发者与企业的开放范围。这是继 12 月 1 日马斯克宣布 Cursor 并入 Grok Build 品牌之后的新供应协议，不是同一则公告。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "AWS 宣布 AI Factories：可在企业自有数据中心部署 Claude 与 OpenAI 模型",
+      "url": "https://www.aibase.com/news/32691",
+      "score": 76.0,
+      "newest": "2026-12-03T15:46:35.400000+08:00",
+      "bullets": [
+        "亚马逊 12 月 2 日在 re:Invent 宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic Claude 与 OpenAI 先进模型，推理过程留在客户受控设施内。",
+        "官方称这是首次把这两家前沿模型的本地化部署带入企业机房，面向对数据驻留有要求的行业客户。"
       ],
       "sources": 1
     },
@@ -114,17 +136,6 @@
       "sources": 1
     },
     {
-      "title": "OpenAI 与 Salesforce 扩大合作：将销售、营销与收入运营工作流接入 ChatGPT 和 dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "score": 71.0,
-      "newest": "2026-12-02T09:05:00+08:00",
-      "bullets": [
-        "双方扩大合作：增强版 Salesforce 插件进入测试，把 Sales Cloud 新技能以及 Marketing Cloud、Revenue Cloud 工作流接入 ChatGPT 和 dots，售前团队可用语音查询客户信息，并把持续跟进交给 dots。",
-        "Salesforce 还将向其全部开发者与知识工作者提供 ChatGPT Enterprise 和 Codex，并继续用 OpenAI 模型构建更多产品。这与 11 月推出的 ChatGPT for Sales 不是同一则公告。"
-      ],
-      "sources": 1
-    },
-    {
       "title": "新型木马 TrojanPony 盯上 AI Skills，超 480 个开源仓库沦陷",
       "url": "https://www.aibase.com/news/32662",
       "score": 70.8,
@@ -134,6 +145,17 @@
         "超 480 个开源仓库受影响。使用第三方 Skill / 插件的开发者应核验来源、检查仓库异常提交，并轮换可能泄露的凭据。"
       ],
       "sources": 1
+    },
+    {
+      "title": "豆包工作推出「AI 同事」：团队智能体升级并面向全部企业客户开放",
+      "url": "https://www.aibase.com/news/32682",
+      "score": 70.5,
+      "newest": "2026-12-03T13:55:28+08:00",
+      "bullets": [
+        "豆包工作将此前的团队智能体「豆包工作伙伴」升级并更名为「AI 同事」，现已向所有企业客户开放；管理员在后台开启创建权限后即可接入，定位为可做项目管理、数据分析和异常排查的数字员工。",
+        "首批接入飞书，员工搜索创建后需审批加入组织，目前提供 14 天免费试用；官方称康师傅、吉利等企业已在使用。这是对 9 月「工作伙伴」的升级发布，不是同一则公告。"
+      ],
+      "sources": 2
     },
     {
       "title": "Google DeepMind 发布开源模型 CellGemma：预测细胞对药物与基因扰动的反应，实验室验证可提高肿瘤细胞对 CAR T 的敏感性",
@@ -158,48 +180,48 @@
       "sources": 1
     },
     {
-      "title": "GitHub：pull_request_target 将自 12 月 2 日起默认阻止",
-      "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2",
-      "score": 68.1,
-      "newest": "2026-12-02T21:44:10+08:00",
+      "title": "腾讯混元：Hy4 系列单日 Tokens 调用破 100 万亿，Hy4flash 输入 0.5 元/百万 tokens 且已开源",
+      "url": "https://www.aibase.com/news/32676",
+      "score": 68.7,
+      "newest": "2026-12-03T10:09:12+08:00",
       "bullets": [
-        "GitHub 宣布 pull_request_target 工作流将于 12 月 2 日起默认阻止。",
-        "旨在降低仓库被恶意 PR 利用的安全风险。",
-        "对依赖该触发器的 CI/Agent 自动化需提前迁移。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "Meta 推出独立 AI 挂件 Muse Charm：售价 299 美元，支持 5G 与代下单",
-      "url": "https://www.aibase.com/news/32651",
-      "score": 67.8,
-      "newest": "2026-12-02T18:27:04.934937+08:00",
-      "bullets": [
-        "Meta 推出独立 AI 挂件 Muse Charm，售价 299 美元，可脱离手机独立联网，并支持 5G 与代理购物：助手不仅能对话，还可在授权后自行下单。",
-        "这是该产品的正式发售，与 11 月「计划定价约 300 美元并附赠一年 Verizon 5G」的报道不是同一则公告。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "阿里 Qoder 发布 QBot：7×24 在线的 AI 团队，电脑关机后任务仍继续跑",
-      "url": "https://www.aibase.com/news/32658",
-      "score": 65.6,
-      "newest": "2026-12-02T19:42:04.934937+08:00",
-      "bullets": [
-        "阿里巴巴 Qoder 发布 QBot，定位为一支 7×24 在线的 AI 团队：任务提交后即使本地电脑关机，云端仍继续执行。",
-        "这是 Qoder 的一项新产品能力发布，面向需要异步、长时任务的开发与办公场景。"
+        "腾讯混元 12 月 2 日宣布，Hy4 系列单日 Tokens 调用量首次突破 100 万亿。Hy4flash 定价为每百万 tokens 输入 0.5 元，官方称两款模型均已开源。",
+        "据 OpenCode 数据，11 月 16 日至 30 日 Hy4flash 在该平台累计处理 125 万亿 tokens，独立试用用户约 16.48 万。这是用量与定价/开源进展，不是 Hy4 flash 首次发布。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
     {
+      "title": "谷歌发布 Gemini 4 Live 与 Live Translate：首音延迟 0.39 秒，API 维持原价",
+      "url": "https://www.aibase.com/news/32674",
+      "score": 81.4,
+      "bullets": [
+        "12 月 3 日谷歌发布两款实时音频模型：Gemini 4 Live 主打实时语音交互，Gemini 4 Live Translate 做实时语音翻译，作为 Gemini 3.8 Live 的继任者，面向开发者及谷歌核心应用。",
+        "谷歌称 Gemini 4 Live 高思考模式下首次音频响应约 0.39 秒，Artificial Analysis 数据显示响应快于 OpenAI 对标产品；API 价格维持原价。"
+      ],
+      "links": [
+        {
+          "label": "AIBase",
+          "title": "谷歌发布 Gemini 4 两款音频模型：Gemini 4 Live 0.39 秒开口，响应超 OpenAI",
+          "url": "https://www.aibase.com/news/32674",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "AIBase",
+          "title": "谷歌发布 Gemini4Live 与 Live Translate:首音延迟降至0.39秒，API 维持原价",
+          "url": "https://www.aibase.com/news/32673",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
       "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "score": 72.2,
+      "score": 78.7,
       "bullets": [
-        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。",
-        "dots 可在应用间持续处理事务，例如留意账单异常、按价保政策发起退差价、或按预算跟踪房源。这是新的大规模开放，与 11 月仅向部分 Plus 用户测试不是同一则公告。"
+        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。dots 已支持超过 1 万款插件，并配备独立虚拟环境处理跨应用任务。",
+        "同一场媒体吹风会还披露，ChatGPT 周活跃用户已超过 12 亿，付费用户（个人订阅与企业席位合计）突破 1 亿。这与 11 月仅向部分 Plus 用户测试 dots 不是同一则公告。"
       ],
       "links": [
         {
@@ -207,40 +229,47 @@
           "title": "Bringing dots to more people in ChatGPT",
           "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
           "date": "2026-12-02"
+        },
+        {
+          "label": "AIBase",
+          "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
+          "url": "https://www.aibase.com/news/32670",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "AIBase",
+          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
+          "url": "https://www.aibase.com/news/32683",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "AIBase",
+          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+          "url": "https://www.aibase.com/news/32695",
+          "date": "2026-12-03"
         }
       ]
     },
     {
-      "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
-      "url": "https://www.aibase.com/news/32652",
-      "score": 72.0,
+      "title": "OpenAI 与 SpaceX 达成新协议：撤销 Cursor 模型断供，Astra 等接入 Grok Build",
+      "url": "https://www.aibase.com/news/32689",
+      "score": 77.2,
       "bullets": [
-        "亚马逊发布开放权重推理模型 Ergo，官方称推理速度比 Kimi K3.1 Pro 快约 50%，成本低约 10%。",
-        "这是一项新的开放权重模型发布，可下载或调用权重进行评测与部署，与此前 AWS 上的闭源托管模型不是同一则公告。"
+        "当地时间 12 月 2 日，OpenAI 宣布与 SpaceX 达成新协议，撤销今年 8 月计划切断 Cursor 模型供应的安排，含 11 月 30 日发布的 GPT-6 Astra 在内的 OpenAI 模型将重新进入 Grok Build（Cursor 更名后的编程工具）。",
+        "协议还扩大 Astra 向更多开发者与企业的开放范围。这是继 12 月 1 日马斯克宣布 Cursor 并入 Grok Build 品牌之后的新供应协议，不是同一则公告。"
       ],
       "links": [
         {
           "label": "AIBase",
-          "title": "亚马逊发布开放权重推理模型 Ergo：自称比 Kimi K3.1 Pro 快 50%、便宜 10%",
-          "url": "https://www.aibase.com/news/32652",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "title": "欧盟《人工智能法案》关键节点生效：AI 生成内容须强制打标，违规最高可罚 1500 万欧元",
-      "url": "https://www.aibase.com/news/32664",
-      "score": 71.8,
-      "bullets": [
-        "12 月 2 日零时，欧盟《人工智能法案》两项关键节点生效：2026 年 8 月 2 日前已投放市场的 AI 系统，其生成的文本、图片、音频、视频四类合成内容，须带机器可读、可识别为人工生成或操纵的标记；利用 AI 生成或篡改非自愿亲密影像及儿童性虐待材料，正式列入禁止清单。",
-        "按第 50 条，AI 输出须采用有效、可互操作且稳健可靠的机器可读格式。违规最高可处 1500 万欧元罚款。这是面向已在欧盟市场投放系统的强制合规节点，不是新的立法草案。"
-      ],
-      "links": [
+          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+          "url": "https://www.aibase.com/news/32689",
+          "date": "2026-12-03"
+        },
         {
           "label": "AIBase",
-          "title": "重罚最高1500万欧元!欧盟AI生成内容“强制打标”新规今起正式执行",
-          "url": "https://www.aibase.com/news/32664",
-          "date": "2026-12-02"
+          "title": "闹掰四个月后握手言和：OpenAI 与 SpaceX 达成协议，含 Astra 在内的模型接入 Grok Build",
+          "url": "https://www.aibase.com/news/32668",
+          "date": "2026-12-03"
         }
       ]
     }
@@ -859,12 +888,12 @@
     "obra/superpowers",
     "mattpocock/skills",
     "zhouxiaoka/autoclip",
-    "mvanhorn/last30days-skill",
     "affaan-m/ECC",
+    "mvanhorn/last30days-skill",
     "jingyaogong/minimind",
     "anthropics/skills",
-    "kajisho5/ffmpeg-skill",
-    "google-labs-code/stitch-skills"
+    "n8n-io/nod",
+    "kajisho5/ffmpeg-skill"
   ],
   "tab_repos": {
     "总榜": [
@@ -872,36 +901,36 @@
       "obra/superpowers",
       "mattpocock/skills",
       "zhouxiaoka/autoclip",
-      "mvanhorn/last30days-skill",
       "affaan-m/ECC",
+      "mvanhorn/last30days-skill",
       "jingyaogong/minimind",
       "anthropics/skills",
-      "kajisho5/ffmpeg-skill",
-      "google-labs-code/stitch-skills"
+      "n8n-io/nod",
+      "kajisho5/ffmpeg-skill"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
       "obra/superpowers",
       "mattpocock/skills",
-      "mvanhorn/last30days-skill",
       "affaan-m/ECC",
+      "mvanhorn/last30days-skill",
       "anthropics/skills",
+      "n8n-io/nod",
       "kajisho5/ffmpeg-skill",
       "google-labs-code/stitch-skills",
-      "n8n-io/nod",
-      "obsidianmd/obsidian-skills"
+      "emilkowalski/skills"
     ],
     "Agent": [
       "obra/superpowers",
-      "mvanhorn/last30days-skill",
       "affaan-m/ECC",
+      "mvanhorn/last30days-skill",
       "anthropics/skills",
       "n8n-io/nod",
       "meta/astryx",
       "vercel-labs/agent-browser",
       "backnotprop/plannotator",
-      "ChromeDevTools/chrome-devtools-mcp",
-      "CopilotKit/OpenBot"
+      "CopilotKit/OpenBot",
+      "ChromeDevTools/chrome-devtools-mcp"
     ],
     "模型与推理": [
       "affaan-m/ECC",
@@ -920,12 +949,12 @@
       "n8n-io/nod",
       "milind-soni/OpenMausBot",
       "meta/astryx",
-      "ZhuLinsen/daily_stock_analysis",
       "coreyhaines31/marketingskills",
+      "ZhuLinsen/daily_stock_analysis",
       "Anil-matcha/Open-Generative-AI",
       "dream-num/univer",
       "Likely7/Veyra-NRVideo",
-      "a2ui-project/a2ui"
+      "XiaomingX/ai-money-maker-handbook"
     ],
     "开发工具链": [
       "mvanhorn/last30days-skill",
@@ -937,7 +966,7 @@
       "localsend/localsend",
       "openvinotoolkit/openvino",
       "ChromeDevTools/chrome-devtools-mcp",
-      "ag-ui-protocol/ag-ui"
+      "DigitalPlatDev/FreeDomain"
     ],
     "数据与评测": [
       "open-webui/open-webui",
