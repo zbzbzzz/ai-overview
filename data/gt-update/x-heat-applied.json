@@ -240,5 +240,44 @@
     "x_spike_7d": 4.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
+  },
+  {
+    "id": "eve1204-qwen4-35b-a3b",
+    "title": "千问开源 Qwen4-35B-A3B：仅激活 3B，面向端侧，量化版可单卡运行",
+    "query": "Qwen4-35B-A3B OR \"Qwen4-35B\" OR \"Qwen 4-35B-A3B\" -is:retweet",
+    "urls": [
+      "https://huggingface.co/blog/qwen4",
+      "https://www.aibase.com/news/32709"
+    ],
+    "x_posts_7d": 9165,
+    "x_spike_7d": 9150.0,
+    "baseline_min_prev2": 2,
+    "x_pts": 30
+  },
+  {
+    "id": "eve1204-minimax-m4",
+    "title": "MiniMax 发布 M4：2.74 万亿总参数、激活 660 亿，支持百万上下文",
+    "query": "\"MiniMax M4\" OR \"Minimax M4\" OR MiniMaxM4 OR (MiniMax M4) -is:retweet",
+    "urls": [
+      "https://www.aibase.com/news/32702",
+      "https://waytoagi.feishu.cn/wiki/Y3x6wGM5giye3nkLbqacJID4nRe?from=from_copylink"
+    ],
+    "x_posts_7d": 10530,
+    "x_spike_7d": 10530.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 30
+  },
+  {
+    "id": "eve1204-openai-q4-revenue",
+    "title": "报道：OpenAI 四季度营收落后内部目标近 20%，年化仍约 500 亿美元",
+    "query": "OpenAI (\"annualized revenue\" OR \"internal target\" OR \"behind internal\") (\"50 billion\" OR \"$50 billion\" OR \"fourth quarter\" OR Q4) -is:retweet",
+    "urls": [
+      "https://www.aibase.com/news/32714",
+      "https://www.aibase.com/news/32717"
+    ],
+    "x_posts_7d": 380,
+    "x_spike_7d": 380.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 10
   }
 ]

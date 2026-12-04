@@ -1,3 +1,4 @@
+[merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
   "date": "2026-12-04",
   "tabs": {
@@ -11,7 +12,7 @@
   },
   "pool": 405,
   "news": 10,
-  "news_window": "近 7 天（2026-11-28 ~ 2026-12-04）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 189 · 资讯束",
+  "news_window": "近 7 天（2026-11-28 ~ 2026-12-04）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 225 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,8 +79,30 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-03 06:16 ~ 12-04 06:16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 35 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-03 19:15 ~ 12-04 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 57 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "千问开源 Qwen4-35B-A3B：仅激活 3B，面向端侧，量化版可单卡运行",
+      "url": "https://huggingface.co/blog/qwen4",
+      "score": 84.4,
+      "newest": "2026-12-04T18:13:04.942108+08:00",
+      "bullets": [
+        "千问正式开源原生多模态模型 Qwen4-35B-A3B：总参数约 35B，每次推理仅激活 3B，支持百万上下文；官方称部分能力可媲美千亿参数的 Qwen3.8-Flash，量化版可在单卡运行，并已适配 SGLang、vLLM、llama.cpp、Ollama、MLX 等框架。",
+        "权重以 Apache 2.0 在 Hugging Face 与魔搭开源，面向本地和端侧部署。这是 Qwen 4 家族的端侧开源规格，与 11 月中旬的 Qwen4-Max 旗舰发布不是同一则公告。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "MiniMax 发布 M4：2.74 万亿总参数、激活 660 亿，支持百万上下文",
+      "url": "https://www.aibase.com/news/32702",
+      "score": 79.0,
+      "newest": "2026-12-04T10:01:55.439151+08:00",
+      "bullets": [
+        "12 月 4 日 MiniMax 发布新一代模型 M4：总参数 2.74 万亿，每次推理激活 660 亿，支持百万上下文和多模态；采用稀疏注意力把显存需求降至约四分之一，并称在华为 950DT 上推理速度可达竞品的 3 倍。",
+        "国内输入报价每百万 Token 5 元。官方称代码成绩仍落后于 Claude Opus 5.5，高危能力已在公开版限制，目前尚无第三方独立评测复现。"
+      ],
+      "sources": 2
+    },
     {
       "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -114,6 +137,39 @@
       "sources": 1
     },
     {
+      "title": "Gemini Tasks 向全球约 190 个国家和地区免费开放，可在后台执行多步任务",
+      "url": "https://www.aibase.com/news/32711",
+      "score": 74.0,
+      "newest": "2026-12-04T18:40:04.942108+08:00",
+      "bullets": [
+        "谷歌宣布 Gemini Tasks 免费扩展至全球约 190 个国家和地区：用户可在 Gemini 中把模式从 Chat 切到 Task，让 AI 在后台执行多步任务和定时工作流，免费用户最多可同时运行 15 项任务。",
+        "此次扩展暂不包括欧洲经济区、英国、瑞士和尼日利亚等地区，且需年满 18 岁的个人账号。这是覆盖范围扩大，与 11 月中旬在美日韩加澳印的免费测试不是同一则公告。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "谷歌发布开源医疗模型 MedGemma 2：26B 与端侧 E4B，辅助查阅病历和指南",
+      "url": "https://www.aibase.com/news/32696",
+      "score": 72.0,
+      "newest": "2026-12-04T10:01:55.439151+08:00",
+      "bullets": [
+        "谷歌推出基于 Gemma 4 的开源医疗模型 MedGemma 2，可帮助医生查阅电子病历、核对应指南并给出带出处的参考；提供 26B（推理约激活 40 亿参数，适合医院本地）和面向手机/平板离线使用的 E4B 版本。",
+        "谷歌明确它不是医疗设备、不能替代医生诊断，已通过 Hugging Face、Ollama、LiteRT-LM 和谷歌云提供。这是 MedGemma 系列的新版本，不是此前 Gemma 通用模型发布。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 等八家公司联合声明：支持加快转向 NIST 后量子密码标准",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "score": 70.7,
+      "newest": "2026-12-04T10:01:55.439151+08:00",
+      "bullets": [
+        "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 发表联合声明，支持美国加快采用 NIST 后量子密码标准。",
+        "这是跨公司政策立场，不是单一产品发布；对需要做密码迁移的团队有行动参考价值。"
+      ],
+      "sources": 2
+    },
+    {
       "title": "豆包工作推出「AI 同事」：团队智能体升级并面向全部企业客户开放",
       "url": "https://www.aibase.com/news/32682",
       "score": 70.5,
@@ -125,73 +181,64 @@
       "sources": 2
     },
     {
-      "title": "腾讯混元：Hy4 系列单日 Tokens 调用破 100 万亿，Hy4flash 输入 0.5 元/百万 tokens 且已开源",
-      "url": "https://www.aibase.com/news/32676",
-      "score": 68.7,
-      "newest": "2026-12-03T18:34:32.678944+08:00",
+      "title": "微软发布 MAI-Transcribe-2.5：提速提准、价格仍为每小时 0.10 美元",
+      "url": "https://www.aibase.com/news/32719",
+      "score": 69.3,
+      "newest": "2026-12-04T18:40:04.942108+08:00",
       "bullets": [
-        "腾讯混元 12 月 2 日宣布，Hy4 系列单日 Tokens 调用量首次突破 100 万亿。Hy4flash 定价为每百万 tokens 输入 0.5 元，官方称两款模型均已开源。",
-        "据 OpenCode 数据，11 月 16 日至 30 日 Hy4flash 在该平台累计处理 125 万亿 tokens，独立试用用户约 16.48 万。这是用量与定价/开源进展，不是 Hy4 flash 首次发布。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Gemini API 预览支持对话中途更新系统指令和工具，并保留提示缓存",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "score": 68.3,
-      "newest": "2026-12-04T02:00:00+08:00",
-      "bullets": [
-        "谷歌在 Gemini API 的 Interactions API 中预览上线 mid-conversation 更新：开发者可在多轮对话中途用 system_input 修改系统指令或工具，效力等同顶层系统指令，且不必使既有提示缓存失效。",
-        "面向长程智能体在规则、权限和工具会中途变化的场景，可避免为改指令而重读整段对话、推高成本。这是 API 能力更新，不是新模型发布，也与此前的 Tool Retrieval 不是同一则公告。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "即梦 PC 客户端上线：内置本地 Agent，做成桌面端 AI 创作工作台",
-      "url": "https://www.aibase.com/news/32687",
-      "score": 67.3,
-      "newest": "2026-12-03T22:34:32.678944+08:00",
-      "bullets": [
-        "即梦推出面向专业视频创作者的 PC 客户端，重点是本地 Agent 协作、桌面端画布和本地资产管理。本地 Agent 可操作浏览器搜集参考、调用本地素材，并联动飞书、百度网盘、ComfyUI、Blender 等工具。",
-        "这是客户端形态的新产品发布，不是网页版的一次常规更新。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "GitHub Copilot 新增 17 项连接器：可对接 Azure DevOps、Trello、Cypress 等",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "score": 67.0,
-      "newest": "2026-12-04T04:05:47+08:00",
-      "bullets": [
-        "GitHub 宣布 Copilot 连接器（经 GitHub 验证的 MCP 服务器）新增 17 项服务并进入公开预览，包括 Azure DevOps、Trello 和 Cypress，加入已有的 Slack、Figma、Sentry 等 30 余种服务。",
-        "例如可让 Copilot 实现一条 Azure DevOps 工作项，或查询 Cypress Cloud 中失败的测试并在同一会话里改代码。所有 Copilot 方案均可预览；Business/Enterprise 需管理员开启 Editor preview，并在未使用通配符的 MCP 允许名单中加入新连接器。这是新的连接器扩展，与此前 Copilot 更新不是同一则公告。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Ai2 发布 Molmo 3：开源视觉语言模型加入 3D 理解与空间定位",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "score": 66.8,
-      "newest": "2026-12-03T23:55:32+08:00",
-      "bullets": [
-        "Allen Institute for AI 发布 Molmo 3 视觉语言模型系列，开放权重、数据和代码，在保留 Molmo 2 通用图像与视频理解的同时，加入场景几何、3D grounding 以及空间/具身推理能力。",
-        "模型可估计物体距离、识别表面朝向，并在不同视角间定位同一点；面向机器人、AR 和 3D 重建等场景。这是「Beyond the Model」四周开放研究发布中的最后一项，与此前的 MolmoWeb 2 不是同一则发布。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "QVAC 发布 VisionPsy2：面向端侧的 850M/490M 视觉语言模型，称低于 4B 档跑分领先",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "score": 65.3,
-      "newest": "2026-12-03T13:01:31+08:00",
-      "bullets": [
-        "Hugging Face 博客介绍 VisionPsy2 两款端侧视觉语言模型：旗舰 VisionPsy2-850M 与更压缩的 VisionPsy2-490M，针对手机等设备上 2B–4B 模型过热、耗电和延迟的问题。",
-        "作者称 850M 在 26 项多模态基准平均 69.30，是其评测中 4B 以下最高，并超过多款 2B 级模型。这是新的开源/端侧模型发布。"
+        "微软发布语音转录模型 MAI-Transcribe-2.5，价格仍为每小时音频 0.10 美元；称可在不到 6 秒内转录一小时音频，并在 64 语言 FLEURS 上平均词错误率约 4.5%，多人场景说话人归属错误减少 66%。",
+        "已通过 Microsoft Foundry、OpenRouter、Microsoft Labs 和 Vercel 向开发者开放，支持 65 种语言。这是 2.5 版本更新，与此前的 MAI-Transcribe-2 不是同一则发布。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
+    {
+      "title": "千问开源 Qwen4-35B-A3B：仅激活 3B，面向端侧，量化版可单卡运行",
+      "url": "https://huggingface.co/blog/qwen4",
+      "score": 84.4,
+      "bullets": [
+        "千问正式开源原生多模态模型 Qwen4-35B-A3B：总参数约 35B，每次推理仅激活 3B，支持百万上下文；官方称部分能力可媲美千亿参数的 Qwen3.8-Flash，量化版可在单卡运行，并已适配 SGLang、vLLM、llama.cpp、Ollama、MLX 等框架。",
+        "权重以 Apache 2.0 在 Hugging Face 与魔搭开源，面向本地和端侧部署。这是 Qwen 4 家族的端侧开源规格，与 11 月中旬的 Qwen4-Max 旗舰发布不是同一则公告。"
+      ],
+      "links": [
+        {
+          "label": "Hugging Face",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "AIBase",
+          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
+          "url": "https://www.aibase.com/news/32709",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "title": "MiniMax 发布 M4：2.74 万亿总参数、激活 660 亿，支持百万上下文",
+      "url": "https://www.aibase.com/news/32702",
+      "score": 79.0,
+      "bullets": [
+        "12 月 4 日 MiniMax 发布新一代模型 M4：总参数 2.74 万亿，每次推理激活 660 亿，支持百万上下文和多模态；采用稀疏注意力把显存需求降至约四分之一，并称在华为 950DT 上推理速度可达竞品的 3 倍。",
+        "国内输入报价每百万 Token 5 元。官方称代码成绩仍落后于 Claude Opus 5.5，高危能力已在公开版限制，目前尚无第三方独立评测复现。"
+      ],
+      "links": [
+        {
+          "label": "AIBase",
+          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+          "url": "https://www.aibase.com/news/32702",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "WayToAGI",
+          "title": "MiniMax M4！国模新一哥诞生！",
+          "url": "https://waytoagi.feishu.cn/wiki/Y3x6wGM5giye3nkLbqacJID4nRe?from=from_copylink",
+          "date": "2026-12-04"
+        }
+      ]
+    },
     {
       "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
@@ -223,46 +270,6 @@
           "label": "AIBase",
           "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
           "url": "https://www.aibase.com/news/32695",
-          "date": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI 与 SpaceX 达成新协议：撤销 Cursor 模型断供，Astra 等接入 Grok Build",
-      "url": "https://www.aibase.com/news/32689",
-      "score": 77.2,
-      "bullets": [
-        "当地时间 12 月 2 日，OpenAI 宣布与 SpaceX 达成新协议，撤销今年 8 月计划切断 Cursor 模型供应的安排，含 11 月 30 日发布的 GPT-6 Astra 在内的 OpenAI 模型将重新进入 Grok Build（Cursor 更名后的编程工具）。",
-        "协议还扩大 Astra 向更多开发者与企业的开放范围。这是继 12 月 1 日马斯克宣布 Cursor 并入 Grok Build 品牌之后的新供应协议，不是同一则公告。"
-      ],
-      "links": [
-        {
-          "label": "AIBase",
-          "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
-          "url": "https://www.aibase.com/news/32689",
-          "date": "2026-12-03"
-        },
-        {
-          "label": "AIBase",
-          "title": "闹掰四个月后握手言和：OpenAI 与 SpaceX 达成协议，含 Astra 在内的模型接入 Grok Build",
-          "url": "https://www.aibase.com/news/32668",
-          "date": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "title": "AWS 宣布 AI Factories：可在企业自有数据中心部署 Claude 与 OpenAI 模型",
-      "url": "https://www.aibase.com/news/32691",
-      "score": 76.0,
-      "bullets": [
-        "亚马逊 12 月 2 日在 re:Invent 宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic Claude 与 OpenAI 先进模型，推理过程留在客户受控设施内。",
-        "官方称这是首次把这两家前沿模型的本地化部署带入企业机房，面向对数据驻留有要求的行业客户。"
-      ],
-      "links": [
-        {
-          "label": "AIBase",
-          "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
-          "url": "https://www.aibase.com/news/32691",
           "date": "2026-12-03"
         }
       ]
@@ -881,26 +888,26 @@
     "elementalsouls/Claude-BugHunter",
     "obra/superpowers",
     "mattpocock/skills",
-    "zhouxiaoka/autoclip",
     "affaan-m/ECC",
+    "zhouxiaoka/autoclip",
     "mvanhorn/last30days-skill",
     "jingyaogong/minimind",
     "anthropics/skills",
-    "n8n-io/nod",
-    "kajisho5/ffmpeg-skill"
+    "google-labs-code/stitch-skills",
+    "n8n-io/nod"
   ],
   "tab_repos": {
     "总榜": [
       "elementalsouls/Claude-BugHunter",
       "obra/superpowers",
       "mattpocock/skills",
-      "zhouxiaoka/autoclip",
       "affaan-m/ECC",
+      "zhouxiaoka/autoclip",
       "mvanhorn/last30days-skill",
       "jingyaogong/minimind",
       "anthropics/skills",
-      "n8n-io/nod",
-      "kajisho5/ffmpeg-skill"
+      "google-labs-code/stitch-skills",
+      "n8n-io/nod"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
@@ -909,9 +916,9 @@
       "affaan-m/ECC",
       "mvanhorn/last30days-skill",
       "anthropics/skills",
+      "google-labs-code/stitch-skills",
       "n8n-io/nod",
       "kajisho5/ffmpeg-skill",
-      "google-labs-code/stitch-skills",
       "emilkowalski/skills"
     ],
     "Agent": [
@@ -930,8 +937,8 @@
       "affaan-m/ECC",
       "jingyaogong/minimind",
       "ggml-org/llama.cpp",
-      "openvinotoolkit/openvino",
       "JustVugg/colibri",
+      "openvinotoolkit/openvino",
       "open-webui/open-webui",
       "rasbt/LLMs-from-scratch",
       "ggml-org/whisper.cpp",
@@ -942,8 +949,8 @@
       "zhouxiaoka/autoclip",
       "n8n-io/nod",
       "milind-soni/OpenMausBot",
-      "meta/astryx",
       "coreyhaines31/marketingskills",
+      "meta/astryx",
       "ZhuLinsen/daily_stock_analysis",
       "Anil-matcha/Open-Generative-AI",
       "dream-num/univer",
@@ -956,8 +963,8 @@
       "alibaba/open-code-review",
       "meta/astryx",
       "vercel-labs/agent-browser",
-      "backnotprop/plannotator",
       "localsend/localsend",
+      "backnotprop/plannotator",
       "openvinotoolkit/openvino",
       "ChromeDevTools/chrome-devtools-mcp",
       "DigitalPlatDev/FreeDomain"
@@ -965,14 +972,14 @@
     "数据与评测": [
       "open-webui/open-webui",
       "microsoft/generative-ai-for-beginners",
-      "anthropics/prompt-eng-interactive-tutorial",
       "anthropics/claude-cookbooks",
-      "paullarionov/claude-certified-architect",
+      "anthropics/prompt-eng-interactive-tutorial",
       "google-deepmind/mujoco",
+      "paullarionov/claude-certified-architect",
       "microsoft/PyRIT",
-      "openai/openai-cookbook",
+      "microsoft/ML-For-Beginners",
       "karpathy/nn-zero-to-hero",
-      "microsoft/ML-For-Beginners"
+      "openai/openai-cookbook"
     ]
   }
 }
