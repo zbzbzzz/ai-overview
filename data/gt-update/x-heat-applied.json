@@ -1,30 +1,10 @@
 [
   {
-    "title": "OpenAI 与加州达成全州协议，向州和地方政府公务人员开放 AI 工具",
-    "query": "(\"OpenAI for Government\" California) OR (OpenAI California \"public servants\") OR (\"Expanding AI access\" California) -is:retweet",
+    "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
+    "query": "\"recent advances in cryptography\" (OpenAI OR Anthropic) -is:retweet",
     "urls": [
-      "https://openai.com/index/expanding-ai-access-california-government"
-    ],
-    "days": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      6,
-      2
-    ],
-    "x_posts_7d": 9,
-    "x_spike_7d": 9.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "title": "Multiverse Computing 发布端侧物理 AI 模型 Ash：压缩 π0.5，可在 Jetson 运行",
-    "query": "(\"Ash-Droid\" OR \"Ash-Libero\" OR (Ash CompactifAI) OR (Ash \"Multiverse Computing\") OR (\"Physical AI\" Ash (edge OR π0.5 OR pi0.5))) -is:retweet",
-    "urls": [
-      "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+      "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "https://www.anthropic.com/news/joint-statement-cryptography"
     ],
     "days": [
       0,
@@ -32,139 +12,14 @@
       0,
       0,
       0,
-      0,
-      36,
-      37
-    ],
-    "x_posts_7d": 73,
-    "x_spike_7d": 73.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 5
-  },
-  {
-    "title": "GitHub Copilot 11 月 VS Code 更新：Agent 可用浏览器，并新增 Inbox 与独立聊天窗",
-    "query": "(\"GitHub Copilot\" \"VS Code\" (\"November 2026\" OR \"v1.145\" OR \"Inbox mode\" OR \"Browser Use\")) -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases"
-    ],
-    "days": [
-      0,
-      1,
-      1,
       1,
       0,
-      0,
-      1,
-      4
+      91
     ],
-    "x_posts_7d": 8,
-    "x_spike_7d": 8.0,
+    "x_posts_7d": 92,
+    "x_spike_7d": 92.0,
     "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "title": "GitHub Code Quality 推出仓库代码覆盖率视图，现为公开预览",
-    "query": "(\"GitHub Code Quality\" \"code coverage\" (view OR preview)) OR (\"Repository code coverage view\") -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      1
-    ],
-    "x_posts_7d": 2,
-    "x_spike_7d": 2.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "title": "OpenAI 客户案例：Sierra 用 Codex 两天完成原需三个月的内部平台工作",
-    "query": "(Sierra Codex (\"3 months\" OR \"internal AI\" OR Pinecone OR \"app server\" OR \"customer stories\")) OR (\"Sierra completes\" Codex) -is:retweet",
-    "urls": [
-      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      0,
-      3,
-      12
-    ],
-    "x_posts_7d": 17,
-    "x_spike_7d": 17.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "title": "GitHub 支持验证账单联系人邮箱，降低被冒用风险",
-    "query": "(\"Billing contact email verification\" GitHub) OR (\"billing contact emails\" verification GitHub) -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ],
-    "x_posts_7d": 0,
-    "x_spike_7d": 0.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "title": "GitHub：2027 年 1 月 5 日起新注册应用只支持会过期的用户令牌",
-    "query": "(\"expiring user tokens\" \"GitHub Apps\") OR (\"expiring user access tokens\" (\"January 5, 2027\" OR \"5 January 2027\" OR \"2027-01-05\")) -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      3
-    ],
-    "x_posts_7d": 3,
-    "x_spike_7d": 3.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
-    "query": "(\"Copilot usage metrics API\" \"pull request\") OR (\"pull_requests object\" Copilot) OR (\"Copilot usage metrics\" \"pull request activity\") -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      2,
-      0
-    ],
-    "x_posts_7d": 2,
-    "x_spike_7d": 2.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
+    "x_pts": 5,
+    "queried_at": "2026-12-06T06:11:34.555146+08:00"
   }
 ]

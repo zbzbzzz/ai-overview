@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 451,
+  "pool": 452,
   "news": 10,
-  "news_window": "近 7 天（2026-11-29 ~ 2026-12-05）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 232 · 资讯束",
+  "news_window": "近 7 天（2026-11-30 ~ 2026-12-06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 227 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,41 +78,19 @@
       "sources": 8
     }
   ],
-  "news_24h": 7,
-  "news_window_24h": "近 24 小时（12-04 19:15 ~ 12-05 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 7 束 · 资讯束",
+  "news_24h": 4,
+  "news_window_24h": "近 24 小时（12-05 06:12 ~ 12-06 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 4 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "Multiverse Computing 发布端侧物理 AI 模型 Ash：压缩 π0.5，可在 Jetson 运行",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "score": 64.7,
-      "newest": "2026-12-04T23:30:06+08:00",
+      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 67.5,
+      "newest": "2026-12-05T17:00:00+08:00",
       "bullets": [
-        "Multiverse Computing 用 CompactifAI 压缩 Physical Intelligence 的开源机器人模型 π0.5，发布 Ash-Droid 与 Ash-Libero：参数约减 60%（约 1.5B），权重约 3GB，官方自测在多项机器人基准上高于原版，延迟和显存约降一半。",
-        "原版在 8GB Jetson Orin Nano Super 上无法以默认精度装入，Ash 可运行（约 220–230ms）；也给出树莓派 5 的 INT8 结果。这是面向端侧的新 VLA 发布，不是通用大模型或医疗模型更新。"
+        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
+        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
       ],
-      "sources": 1
-    },
-    {
-      "title": "GitHub Copilot 11 月 VS Code 更新：Agent 可用浏览器，并新增 Inbox 与独立聊天窗",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "score": 64.2,
-      "newest": "2026-12-05T04:53:47+08:00",
-      "bullets": [
-        "GitHub 汇总了 VS Code v1.145–v1.148 中的 Copilot 更新：预览中的 Browser Use 可让 Agent 操作本机 Chrome/Edge（含已登录会话），集成浏览器也能预览远程工作区中的 HTML。",
-        "同时实验性 Inbox 模式把需要关注的 Agent 会话置顶，聊天还可在独立窗口中并行进行，并改进沙箱权限和远程环境/Dev Container 管理。这是 11 月功能合集，不是此前的 Copilot 鉴权或依赖扫描公告。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "OpenAI 与加州达成全州协议，向州和地方政府公务人员开放 AI 工具",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "score": 57.7,
-      "newest": "2026-12-05T00:00:00+08:00",
-      "bullets": [
-        "OpenAI for Government 宣布与加州达成全州协议，向州和地方政府公务人员提供其 AI 工具，用于处理文件、预算和日常行政工作，并服务该州近 4000 万居民。",
-        "官方举例称，类似做法已在明尼苏达用于翻译、在北卡罗来纳用于查找应退给居民的款项；该协议是 OpenAI 扩大联邦、州、地方和部落政府使用的一部分，与加州总检察长相关诉讼不是同一事件。"
-      ],
-      "sources": 1
+      "sources": 2
     },
     {
       "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
@@ -137,17 +115,6 @@
       "sources": 1
     },
     {
-      "title": "GitHub Code Quality 推出仓库代码覆盖率视图，现为公开预览",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "score": 40.4,
-      "newest": "2026-12-05T02:06:45+08:00",
-      "bullets": [
-        "GitHub Code Quality 新增仓库代码覆盖率视图（公开预览），可查看当前覆盖率、变化趋势，并与目标比较；需启用 Code Quality 并在默认分支上传 Cobertura XML 报告。",
-        "该视图面向 GitHub Enterprise Cloud 和 GitHub Team，不支持 GitHub Enterprise Server。这是代码质量功能，不是 AI 产品发布。"
-      ],
-      "sources": 1
-    },
-    {
       "title": "GitHub 支持验证账单联系人邮箱，降低被冒用风险",
       "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
       "score": 36.2,
@@ -161,52 +128,58 @@
   ],
   "focus_24h": [
     {
-      "title": "Multiverse Computing 发布端侧物理 AI 模型 Ash：压缩 π0.5，可在 Jetson 运行",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "score": 64.7,
+      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 67.5,
       "bullets": [
-        "Multiverse Computing 用 CompactifAI 压缩 Physical Intelligence 的开源机器人模型 π0.5，发布 Ash-Droid 与 Ash-Libero：参数约减 60%（约 1.5B），权重约 3GB，官方自测在多项机器人基准上高于原版，延迟和显存约降一半。",
-        "原版在 8GB Jetson Orin Nano Super 上无法以默认精度装入，Ash 可运行（约 220–230ms）；也给出树莓派 5 的 INT8 结果。这是面向端侧的新 VLA 发布，不是通用大模型或医疗模型更新。"
+        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
+        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
       ],
       "links": [
         {
-          "label": "Hugging Face",
-          "title": "Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "title": "GitHub Copilot 11 月 VS Code 更新：Agent 可用浏览器，并新增 Inbox 与独立聊天窗",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "score": 64.2,
-      "bullets": [
-        "GitHub 汇总了 VS Code v1.145–v1.148 中的 Copilot 更新：预览中的 Browser Use 可让 Agent 操作本机 Chrome/Edge（含已登录会话），集成浏览器也能预览远程工作区中的 HTML。",
-        "同时实验性 Inbox 模式把需要关注的 Agent 会话置顶，聊天还可在独立窗口中并行进行，并改进沙箱权限和远程环境/Dev Container 管理。这是 11 月功能合集，不是此前的 Copilot 鉴权或依赖扫描公告。"
-      ],
-      "links": [
+          "label": "OpenAI",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "date": "2026-12-05"
+        },
         {
-          "label": "GitHub",
-          "title": "GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "label": "Anthropic",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "date": "2026-12-05"
         }
       ]
     },
     {
-      "title": "OpenAI 与加州达成全州协议，向州和地方政府公务人员开放 AI 工具",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "score": 57.7,
+      "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "score": 51.8,
       "bullets": [
-        "OpenAI for Government 宣布与加州达成全州协议，向州和地方政府公务人员提供其 AI 工具，用于处理文件、预算和日常行政工作，并服务该州近 4000 万居民。",
-        "官方举例称，类似做法已在明尼苏达用于翻译、在北卡罗来纳用于查找应退给居民的款项；该协议是 OpenAI 扩大联邦、州、地方和部落政府使用的一部分，与加州总检察长相关诉讼不是同一事件。"
+        "Copilot usage metrics API 的用户级 1 天和 28 天报告，现为企业和组织提供 pull_requests 对象，统计每名用户创建、审查和合并的拉取请求，以及其中涉及 Copilot 云端 Agent 与代码审查的比例。",
+        "此前这些指标只在企业/组织/仓库汇总报告中提供。这是用量 API 的扩展，不是 Copilot 审查功能本身的新能力。"
       ],
       "links": [
         {
-          "label": "OpenAI",
-          "title": "Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "label": "GitHub",
+          "title": "Copilot usage metrics API adds user pull request activity",
+          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "title": "GitHub：2027 年 1 月 5 日起新注册应用只支持会过期的用户令牌",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "score": 49.0,
+      "bullets": [
+        "GitHub 宣布自 2027 年 1 月 5 日起，新注册的 GitHub App 和 OAuth App 只能使用会过期的用户访问令牌，不再允许在注册时选择永不过期；此前已签发的令牌不受影响。",
+        "新应用需要支持刷新令牌流程。这是平台安全策略变更，不是 Copilot 或模型更新。"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
           "date": "2026-12-05"
         }
       ]
