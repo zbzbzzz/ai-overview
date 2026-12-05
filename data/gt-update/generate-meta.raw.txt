@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 405,
+  "pool": 451,
   "news": 10,
-  "news_window": "近 7 天（2026-11-28 ~ 2026-12-04）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 225 · 资讯束",
+  "news_window": "近 7 天（2026-11-29 ~ 2026-12-05）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 232 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,199 +78,136 @@
       "sources": 8
     }
   ],
-  "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-03 19:15 ~ 12-04 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 57 束 · 资讯束",
+  "news_24h": 7,
+  "news_window_24h": "近 24 小时（12-04 19:15 ~ 12-05 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 7 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "千问开源 Qwen4-35B-A3B：仅激活 3B，面向端侧，量化版可单卡运行",
-      "url": "https://huggingface.co/blog/qwen4",
-      "score": 84.4,
-      "newest": "2026-12-04T18:13:04.942108+08:00",
+      "title": "Multiverse Computing 发布端侧物理 AI 模型 Ash：压缩 π0.5，可在 Jetson 运行",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "score": 64.7,
+      "newest": "2026-12-04T23:30:06+08:00",
       "bullets": [
-        "千问正式开源原生多模态模型 Qwen4-35B-A3B：总参数约 35B，每次推理仅激活 3B，支持百万上下文；官方称部分能力可媲美千亿参数的 Qwen3.8-Flash，量化版可在单卡运行，并已适配 SGLang、vLLM、llama.cpp、Ollama、MLX 等框架。",
-        "权重以 Apache 2.0 在 Hugging Face 与魔搭开源，面向本地和端侧部署。这是 Qwen 4 家族的端侧开源规格，与 11 月中旬的 Qwen4-Max 旗舰发布不是同一则公告。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "MiniMax 发布 M4：2.74 万亿总参数、激活 660 亿，支持百万上下文",
-      "url": "https://www.aibase.com/news/32702",
-      "score": 79.0,
-      "newest": "2026-12-04T10:01:55.439151+08:00",
-      "bullets": [
-        "12 月 4 日 MiniMax 发布新一代模型 M4：总参数 2.74 万亿，每次推理激活 660 亿，支持百万上下文和多模态；采用稀疏注意力把显存需求降至约四分之一，并称在华为 950DT 上推理速度可达竞品的 3 倍。",
-        "国内输入报价每百万 Token 5 元。官方称代码成绩仍落后于 Claude Opus 5.5，高危能力已在公开版限制，目前尚无第三方独立评测复现。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "score": 78.7,
-      "newest": "2026-12-04T00:34:32.678944+08:00",
-      "bullets": [
-        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。dots 已支持超过 1 万款插件，并配备独立虚拟环境处理跨应用任务。",
-        "同一场媒体吹风会还披露，ChatGPT 周活跃用户已超过 12 亿，付费用户（个人订阅与企业席位合计）突破 1 亿。这与 11 月仅向部分 Plus 用户测试 dots 不是同一则公告。"
-      ],
-      "sources": 4
-    },
-    {
-      "title": "OpenAI 与 SpaceX 达成新协议：撤销 Cursor 模型断供，Astra 等接入 Grok Build",
-      "url": "https://www.aibase.com/news/32689",
-      "score": 77.2,
-      "newest": "2026-12-03T23:34:32.678944+08:00",
-      "bullets": [
-        "当地时间 12 月 2 日，OpenAI 宣布与 SpaceX 达成新协议，撤销今年 8 月计划切断 Cursor 模型供应的安排，含 11 月 30 日发布的 GPT-6 Astra 在内的 OpenAI 模型将重新进入 Grok Build（Cursor 更名后的编程工具）。",
-        "协议还扩大 Astra 向更多开发者与企业的开放范围。这是继 12 月 1 日马斯克宣布 Cursor 并入 Grok Build 品牌之后的新供应协议，不是同一则公告。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "AWS 宣布 AI Factories：可在企业自有数据中心部署 Claude 与 OpenAI 模型",
-      "url": "https://www.aibase.com/news/32691",
-      "score": 76.0,
-      "newest": "2026-12-03T23:43:32.678944+08:00",
-      "bullets": [
-        "亚马逊 12 月 2 日在 re:Invent 宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic Claude 与 OpenAI 先进模型，推理过程留在客户受控设施内。",
-        "官方称这是首次把这两家前沿模型的本地化部署带入企业机房，面向对数据驻留有要求的行业客户。"
+        "Multiverse Computing 用 CompactifAI 压缩 Physical Intelligence 的开源机器人模型 π0.5，发布 Ash-Droid 与 Ash-Libero：参数约减 60%（约 1.5B），权重约 3GB，官方自测在多项机器人基准上高于原版，延迟和显存约降一半。",
+        "原版在 8GB Jetson Orin Nano Super 上无法以默认精度装入，Ash 可运行（约 220–230ms）；也给出树莓派 5 的 INT8 结果。这是面向端侧的新 VLA 发布，不是通用大模型或医疗模型更新。"
       ],
       "sources": 1
     },
     {
-      "title": "Gemini Tasks 向全球约 190 个国家和地区免费开放，可在后台执行多步任务",
-      "url": "https://www.aibase.com/news/32711",
-      "score": 74.0,
-      "newest": "2026-12-04T18:40:04.942108+08:00",
+      "title": "GitHub Copilot 11 月 VS Code 更新：Agent 可用浏览器，并新增 Inbox 与独立聊天窗",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "score": 64.2,
+      "newest": "2026-12-05T04:53:47+08:00",
       "bullets": [
-        "谷歌宣布 Gemini Tasks 免费扩展至全球约 190 个国家和地区：用户可在 Gemini 中把模式从 Chat 切到 Task，让 AI 在后台执行多步任务和定时工作流，免费用户最多可同时运行 15 项任务。",
-        "此次扩展暂不包括欧洲经济区、英国、瑞士和尼日利亚等地区，且需年满 18 岁的个人账号。这是覆盖范围扩大，与 11 月中旬在美日韩加澳印的免费测试不是同一则公告。"
+        "GitHub 汇总了 VS Code v1.145–v1.148 中的 Copilot 更新：预览中的 Browser Use 可让 Agent 操作本机 Chrome/Edge（含已登录会话），集成浏览器也能预览远程工作区中的 HTML。",
+        "同时实验性 Inbox 模式把需要关注的 Agent 会话置顶，聊天还可在独立窗口中并行进行，并改进沙箱权限和远程环境/Dev Container 管理。这是 11 月功能合集，不是此前的 Copilot 鉴权或依赖扫描公告。"
       ],
       "sources": 1
     },
     {
-      "title": "谷歌发布开源医疗模型 MedGemma 2：26B 与端侧 E4B，辅助查阅病历和指南",
-      "url": "https://www.aibase.com/news/32696",
-      "score": 72.0,
-      "newest": "2026-12-04T10:01:55.439151+08:00",
+      "title": "OpenAI 与加州达成全州协议，向州和地方政府公务人员开放 AI 工具",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "score": 57.7,
+      "newest": "2026-12-05T00:00:00+08:00",
       "bullets": [
-        "谷歌推出基于 Gemma 4 的开源医疗模型 MedGemma 2，可帮助医生查阅电子病历、核对应指南并给出带出处的参考；提供 26B（推理约激活 40 亿参数，适合医院本地）和面向手机/平板离线使用的 E4B 版本。",
-        "谷歌明确它不是医疗设备、不能替代医生诊断，已通过 Hugging Face、Ollama、LiteRT-LM 和谷歌云提供。这是 MedGemma 系列的新版本，不是此前 Gemma 通用模型发布。"
+        "OpenAI for Government 宣布与加州达成全州协议，向州和地方政府公务人员提供其 AI 工具，用于处理文件、预算和日常行政工作，并服务该州近 4000 万居民。",
+        "官方举例称，类似做法已在明尼苏达用于翻译、在北卡罗来纳用于查找应退给居民的款项；该协议是 OpenAI 扩大联邦、州、地方和部落政府使用的一部分，与加州总检察长相关诉讼不是同一事件。"
       ],
       "sources": 1
     },
     {
-      "title": "OpenAI 等八家公司联合声明：支持加快转向 NIST 后量子密码标准",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "score": 70.7,
-      "newest": "2026-12-04T10:01:55.439151+08:00",
+      "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "score": 51.8,
+      "newest": "2026-12-05T06:38:42+08:00",
       "bullets": [
-        "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 发表联合声明，支持美国加快采用 NIST 后量子密码标准。",
-        "这是跨公司政策立场，不是单一产品发布；对需要做密码迁移的团队有行动参考价值。"
+        "Copilot usage metrics API 的用户级 1 天和 28 天报告，现为企业和组织提供 pull_requests 对象，统计每名用户创建、审查和合并的拉取请求，以及其中涉及 Copilot 云端 Agent 与代码审查的比例。",
+        "此前这些指标只在企业/组织/仓库汇总报告中提供。这是用量 API 的扩展，不是 Copilot 审查功能本身的新能力。"
       ],
-      "sources": 2
+      "sources": 1
     },
     {
-      "title": "豆包工作推出「AI 同事」：团队智能体升级并面向全部企业客户开放",
-      "url": "https://www.aibase.com/news/32682",
-      "score": 70.5,
-      "newest": "2026-12-03T22:34:32.678944+08:00",
+      "title": "GitHub：2027 年 1 月 5 日起新注册应用只支持会过期的用户令牌",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "score": 49.0,
+      "newest": "2026-12-05T06:59:55+08:00",
       "bullets": [
-        "豆包工作将此前的团队智能体「豆包工作伙伴」升级并更名为「AI 同事」，现已向所有企业客户开放；管理员在后台开启创建权限后即可接入，定位为可做项目管理、数据分析和异常排查的数字员工。",
-        "首批接入飞书，员工搜索创建后需审批加入组织，目前提供 14 天免费试用；官方称康师傅、吉利等企业已在使用。这是对 9 月「工作伙伴」的升级发布，不是同一则公告。"
+        "GitHub 宣布自 2027 年 1 月 5 日起，新注册的 GitHub App 和 OAuth App 只能使用会过期的用户访问令牌，不再允许在注册时选择永不过期；此前已签发的令牌不受影响。",
+        "新应用需要支持刷新令牌流程。这是平台安全策略变更，不是 Copilot 或模型更新。"
       ],
-      "sources": 2
+      "sources": 1
     },
     {
-      "title": "微软发布 MAI-Transcribe-2.5：提速提准、价格仍为每小时 0.10 美元",
-      "url": "https://www.aibase.com/news/32719",
-      "score": 69.3,
-      "newest": "2026-12-04T18:40:04.942108+08:00",
+      "title": "GitHub Code Quality 推出仓库代码覆盖率视图，现为公开预览",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "score": 40.4,
+      "newest": "2026-12-05T02:06:45+08:00",
       "bullets": [
-        "微软发布语音转录模型 MAI-Transcribe-2.5，价格仍为每小时音频 0.10 美元；称可在不到 6 秒内转录一小时音频，并在 64 语言 FLEURS 上平均词错误率约 4.5%，多人场景说话人归属错误减少 66%。",
-        "已通过 Microsoft Foundry、OpenRouter、Microsoft Labs 和 Vercel 向开发者开放，支持 65 种语言。这是 2.5 版本更新，与此前的 MAI-Transcribe-2 不是同一则发布。"
+        "GitHub Code Quality 新增仓库代码覆盖率视图（公开预览），可查看当前覆盖率、变化趋势，并与目标比较；需启用 Code Quality 并在默认分支上传 Cobertura XML 报告。",
+        "该视图面向 GitHub Enterprise Cloud 和 GitHub Team，不支持 GitHub Enterprise Server。这是代码质量功能，不是 AI 产品发布。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "GitHub 支持验证账单联系人邮箱，降低被冒用风险",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
+      "score": 36.2,
+      "newest": "2026-12-05T07:13:59+08:00",
+      "bullets": [
+        "GitHub 为组织和企业账户增加账单联系人邮箱验证，管理员可查看验证状态并重发验证邮件，以减少他人填写外部公司邮箱造成的品牌冒用风险。",
+        "未验证邮箱仍会收到账单邮件。这是账单安全更新，不是 AI 功能发布。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "千问开源 Qwen4-35B-A3B：仅激活 3B，面向端侧，量化版可单卡运行",
-      "url": "https://huggingface.co/blog/qwen4",
-      "score": 84.4,
+      "title": "Multiverse Computing 发布端侧物理 AI 模型 Ash：压缩 π0.5，可在 Jetson 运行",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "score": 64.7,
       "bullets": [
-        "千问正式开源原生多模态模型 Qwen4-35B-A3B：总参数约 35B，每次推理仅激活 3B，支持百万上下文；官方称部分能力可媲美千亿参数的 Qwen3.8-Flash，量化版可在单卡运行，并已适配 SGLang、vLLM、llama.cpp、Ollama、MLX 等框架。",
-        "权重以 Apache 2.0 在 Hugging Face 与魔搭开源，面向本地和端侧部署。这是 Qwen 4 家族的端侧开源规格，与 11 月中旬的 Qwen4-Max 旗舰发布不是同一则公告。"
+        "Multiverse Computing 用 CompactifAI 压缩 Physical Intelligence 的开源机器人模型 π0.5，发布 Ash-Droid 与 Ash-Libero：参数约减 60%（约 1.5B），权重约 3GB，官方自测在多项机器人基准上高于原版，延迟和显存约降一半。",
+        "原版在 8GB Jetson Orin Nano Super 上无法以默认精度装入，Ash 可运行（约 220–230ms）；也给出树莓派 5 的 INT8 结果。这是面向端侧的新 VLA 发布，不是通用大模型或医疗模型更新。"
       ],
       "links": [
         {
           "label": "Hugging Face",
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "url": "https://huggingface.co/blog/qwen4",
-          "date": "2026-12-04"
-        },
-        {
-          "label": "AIBase",
-          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/news/32709",
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
           "date": "2026-12-04"
         }
       ]
     },
     {
-      "title": "MiniMax 发布 M4：2.74 万亿总参数、激活 660 亿，支持百万上下文",
-      "url": "https://www.aibase.com/news/32702",
-      "score": 79.0,
+      "title": "GitHub Copilot 11 月 VS Code 更新：Agent 可用浏览器，并新增 Inbox 与独立聊天窗",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "score": 64.2,
       "bullets": [
-        "12 月 4 日 MiniMax 发布新一代模型 M4：总参数 2.74 万亿，每次推理激活 660 亿，支持百万上下文和多模态；采用稀疏注意力把显存需求降至约四分之一，并称在华为 950DT 上推理速度可达竞品的 3 倍。",
-        "国内输入报价每百万 Token 5 元。官方称代码成绩仍落后于 Claude Opus 5.5，高危能力已在公开版限制，目前尚无第三方独立评测复现。"
+        "GitHub 汇总了 VS Code v1.145–v1.148 中的 Copilot 更新：预览中的 Browser Use 可让 Agent 操作本机 Chrome/Edge（含已登录会话），集成浏览器也能预览远程工作区中的 HTML。",
+        "同时实验性 Inbox 模式把需要关注的 Agent 会话置顶，聊天还可在独立窗口中并行进行，并改进沙箱权限和远程环境/Dev Container 管理。这是 11 月功能合集，不是此前的 Copilot 鉴权或依赖扫描公告。"
       ],
       "links": [
         {
-          "label": "AIBase",
-          "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
-          "url": "https://www.aibase.com/news/32702",
-          "date": "2026-12-04"
-        },
-        {
-          "label": "WayToAGI",
-          "title": "MiniMax M4！国模新一哥诞生！",
-          "url": "https://waytoagi.feishu.cn/wiki/Y3x6wGM5giye3nkLbqacJID4nRe?from=from_copylink",
-          "date": "2026-12-04"
+          "label": "GitHub",
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+          "date": "2026-12-05"
         }
       ]
     },
     {
-      "title": "OpenAI 向全球 ChatGPT Plus 开放 dots，并扩展至欧洲经济区、英国和瑞士",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "score": 78.7,
+      "title": "OpenAI 与加州达成全州协议，向州和地方政府公务人员开放 AI 工具",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "score": 57.7,
       "bullets": [
-        "OpenAI 宣布向全球 ChatGPT Plus 用户开放主动性个人助手 dots，并把可用性扩展到欧洲经济区、英国和瑞士；Plus、Pro、Business Standard 与 Business Premium 已在全球推出，ChatGPT Enterprise 默认开启。dots 已支持超过 1 万款插件，并配备独立虚拟环境处理跨应用任务。",
-        "同一场媒体吹风会还披露，ChatGPT 周活跃用户已超过 12 亿，付费用户（个人订阅与企业席位合计）突破 1 亿。这与 11 月仅向部分 Plus 用户测试 dots 不是同一则公告。"
+        "OpenAI for Government 宣布与加州达成全州协议，向州和地方政府公务人员提供其 AI 工具，用于处理文件、预算和日常行政工作，并服务该州近 4000 万居民。",
+        "官方举例称，类似做法已在明尼苏达用于翻译、在北卡罗来纳用于查找应退给居民的款项；该协议是 OpenAI 扩大联邦、州、地方和部落政府使用的一部分，与加州总检察长相关诉讼不是同一事件。"
       ],
       "links": [
         {
           "label": "OpenAI",
-          "title": "Bringing dots to more people in ChatGPT",
-          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "date": "2026-12-02"
-        },
-        {
-          "label": "AIBase",
-          "title": "OpenAI向ChatGPT Plus用户开放Dots智能体，集成超万款插件并新增独立虚拟环境",
-          "url": "https://www.aibase.com/news/32670",
-          "date": "2026-12-03"
-        },
-        {
-          "label": "AIBase",
-          "title": "ChatGPT 周活破 12 亿，付费用户超 1 亿，个人与企业双线增长",
-          "url": "https://www.aibase.com/news/32683",
-          "date": "2026-12-03"
-        },
-        {
-          "label": "AIBase",
-          "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
-          "url": "https://www.aibase.com/news/32695",
-          "date": "2026-12-03"
+          "title": "Expanding AI access for California’s public servants",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "date": "2026-12-05"
         }
       ]
     }
@@ -885,101 +822,101 @@
     }
   ],
   "repo_names_overall": [
+    "stablyai/orca",
     "elementalsouls/Claude-BugHunter",
     "obra/superpowers",
+    "firecrawl/firecrawl",
     "mattpocock/skills",
+    "DietrichGebert/ponytail",
+    "Nutlope/hallmark",
     "affaan-m/ECC",
-    "zhouxiaoka/autoclip",
-    "mvanhorn/last30days-skill",
-    "jingyaogong/minimind",
-    "anthropics/skills",
-    "google-labs-code/stitch-skills",
-    "n8n-io/nod"
+    "cathrynlavery/diagram-design",
+    "zhouxiaoka/autoclip"
   ],
   "tab_repos": {
     "总榜": [
+      "stablyai/orca",
       "elementalsouls/Claude-BugHunter",
       "obra/superpowers",
+      "firecrawl/firecrawl",
       "mattpocock/skills",
+      "DietrichGebert/ponytail",
+      "Nutlope/hallmark",
       "affaan-m/ECC",
-      "zhouxiaoka/autoclip",
-      "mvanhorn/last30days-skill",
-      "jingyaogong/minimind",
-      "anthropics/skills",
-      "google-labs-code/stitch-skills",
-      "n8n-io/nod"
+      "cathrynlavery/diagram-design",
+      "zhouxiaoka/autoclip"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
       "obra/superpowers",
       "mattpocock/skills",
+      "DietrichGebert/ponytail",
+      "Nutlope/hallmark",
       "affaan-m/ECC",
+      "cathrynlavery/diagram-design",
       "mvanhorn/last30days-skill",
-      "anthropics/skills",
-      "google-labs-code/stitch-skills",
-      "n8n-io/nod",
-      "kajisho5/ffmpeg-skill",
-      "emilkowalski/skills"
+      "mjmirza/app-store-compliance",
+      "anthropics/skills"
     ],
     "Agent": [
+      "stablyai/orca",
       "obra/superpowers",
+      "firecrawl/firecrawl",
+      "DietrichGebert/ponytail",
       "affaan-m/ECC",
       "mvanhorn/last30days-skill",
+      "HKUDS/CLI-Anything",
+      "VoltAgent/awesome-design-md",
       "anthropics/skills",
-      "n8n-io/nod",
-      "meta/astryx",
-      "vercel-labs/agent-browser",
-      "backnotprop/plannotator",
-      "CopilotKit/OpenBot",
-      "ChromeDevTools/chrome-devtools-mcp"
+      "msitarzewski/agency-agents"
     ],
     "模型与推理": [
+      "firecrawl/firecrawl",
       "affaan-m/ECC",
       "jingyaogong/minimind",
+      "thesysdev/openui",
       "ggml-org/llama.cpp",
       "JustVugg/colibri",
       "openvinotoolkit/openvino",
+      "magnitudedev/magnitude",
       "open-webui/open-webui",
-      "rasbt/LLMs-from-scratch",
-      "ggml-org/whisper.cpp",
-      "google-deepmind/mujoco",
-      "QwenLM/qwen-code"
+      "rasbt/LLMs-from-scratch"
     ],
     "应用与产品": [
       "zhouxiaoka/autoclip",
+      "Alishahryar1/free-claude-code",
       "n8n-io/nod",
       "milind-soni/OpenMausBot",
+      "WhiteTowerAI/ohmygame",
       "coreyhaines31/marketingskills",
       "meta/astryx",
+      "thesysdev/openui",
       "ZhuLinsen/daily_stock_analysis",
-      "Anil-matcha/Open-Generative-AI",
-      "dream-num/univer",
-      "Likely7/Veyra-NRVideo",
-      "XiaomingX/ai-money-maker-handbook"
+      "Anil-matcha/Open-Generative-AI"
     ],
     "开发工具链": [
+      "firecrawl/firecrawl",
+      "DietrichGebert/ponytail",
       "mvanhorn/last30days-skill",
+      "HKUDS/CLI-Anything",
+      "Alishahryar1/free-claude-code",
+      "mjmirza/app-store-compliance",
       "kajisho5/ffmpeg-skill",
-      "alibaba/open-code-review",
-      "meta/astryx",
-      "vercel-labs/agent-browser",
-      "localsend/localsend",
-      "backnotprop/plannotator",
-      "openvinotoolkit/openvino",
-      "ChromeDevTools/chrome-devtools-mcp",
-      "DigitalPlatDev/FreeDomain"
+      "Tracer-Cloud/opensre",
+      "cursor/plugins",
+      "ayghri/i-have-adhd"
     ],
     "数据与评测": [
+      "VoltAgent/awesome-design-md",
+      "anthropics/formal-math",
       "open-webui/open-webui",
       "microsoft/generative-ai-for-beginners",
       "anthropics/claude-cookbooks",
       "anthropics/prompt-eng-interactive-tutorial",
       "google-deepmind/mujoco",
       "paullarionov/claude-certified-architect",
-      "microsoft/PyRIT",
-      "microsoft/ML-For-Beginners",
-      "karpathy/nn-zero-to-hero",
-      "openai/openai-cookbook"
+      "HandsOnLLM/Hands-On-Large-Language-Models",
+      "microsoft/PyRIT"
     ]
   }
 }

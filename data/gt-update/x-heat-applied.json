@@ -1,10 +1,30 @@
 [
   {
-    "id": "morn1204-000-OpenAI-客户案例-Intuit-与-OpenAI-共建-NightFalc",
-    "title": "OpenAI 客户案例：Intuit 与 OpenAI 共建 NightFalcon，用于复杂工作流的安全审查",
-    "query": "(\"NightFalcon\" Intuit) OR (Intuit OpenAI NightFalcon) -is:retweet",
+    "title": "OpenAI 与加州达成全州协议，向州和地方政府公务人员开放 AI 工具",
+    "query": "(\"OpenAI for Government\" California) OR (OpenAI California \"public servants\") OR (\"Expanding AI access\" California) -is:retweet",
     "urls": [
-      "https://openai.com/business/customer-stories/intuit"
+      "https://openai.com/index/expanding-ai-access-california-government"
+    ],
+    "days": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      6,
+      2
+    ],
+    "x_posts_7d": 9,
+    "x_spike_7d": 9.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
+  },
+  {
+    "title": "Multiverse Computing 发布端侧物理 AI 模型 Ash：压缩 π0.5，可在 Jetson 运行",
+    "query": "(\"Ash-Droid\" OR \"Ash-Libero\" OR (Ash CompactifAI) OR (Ash \"Multiverse Computing\") OR (\"Physical AI\" Ash (edge OR π0.5 OR pi0.5))) -is:retweet",
+    "urls": [
+      "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
     ],
     "days": [
       0,
@@ -13,64 +33,40 @@
       0,
       0,
       0,
-      0,
+      36,
       37
     ],
-    "x_posts_7d": 37,
-    "x_spike_7d": 37.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "morn1204-001-Ai2-发布-Molmo-3-开源视觉语言模型加入-3D-理解与空间定位",
-    "title": "Ai2 发布 Molmo 3：开源视觉语言模型加入 3D 理解与空间定位",
-    "query": "(\"Molmo 3\" OR Molmo3 OR \"Molmo-3\") -is:retweet",
-    "urls": [
-      "https://huggingface.co/blog/allenai/molmo3"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      96
-    ],
-    "x_posts_7d": 96,
-    "x_spike_7d": 96.0,
+    "x_posts_7d": 73,
+    "x_spike_7d": 73.0,
     "baseline_min_prev2": 0,
     "x_pts": 5
   },
   {
-    "id": "morn1204-002-Hugging-Face-介绍如何在-Hub-上完整运行智能体评测",
-    "title": "Hugging Face：介绍如何在 Hub 上完整运行智能体评测",
-    "query": "(\"Evaluating agents entirely on the Hub\") OR (\"agent evals on the Hub\") -is:retweet",
+    "title": "GitHub Copilot 11 月 VS Code 更新：Agent 可用浏览器，并新增 Inbox 与独立聊天窗",
+    "query": "(\"GitHub Copilot\" \"VS Code\" (\"November 2026\" OR \"v1.145\" OR \"Inbox mode\" OR \"Browser Use\")) -is:retweet",
     "urls": [
-      "https://huggingface.co/blog/agent-evals-on-the-hub"
+      "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases"
     ],
     "days": [
       0,
+      1,
+      1,
+      1,
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      1
+      1,
+      4
     ],
-    "x_posts_7d": 1,
-    "x_spike_7d": 1.0,
+    "x_posts_7d": 8,
+    "x_spike_7d": 8.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
   },
   {
-    "id": "morn1204-003-OpenAI-介绍其对齐测量方法-静态评测-训练与部署监测-对抗审计",
-    "title": "OpenAI 介绍其对齐测量方法：静态评测、训练与部署监测、对抗审计",
-    "query": "(\"How we measure alignment\") -is:retweet",
+    "title": "GitHub Code Quality 推出仓库代码覆盖率视图，现为公开预览",
+    "query": "(\"GitHub Code Quality\" \"code coverage\" (view OR preview)) OR (\"Repository code coverage view\") -is:retweet",
     "urls": [
-      "https://openai.com/index/how-we-measure-alignment"
+      "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview"
     ],
     "days": [
       0,
@@ -79,20 +75,40 @@
       0,
       0,
       0,
+      1,
+      1
+    ],
+    "x_posts_7d": 2,
+    "x_spike_7d": 2.0,
+    "baseline_min_prev2": 0,
+    "x_pts": 0
+  },
+  {
+    "title": "OpenAI 客户案例：Sierra 用 Codex 两天完成原需三个月的内部平台工作",
+    "query": "(Sierra Codex (\"3 months\" OR \"internal AI\" OR Pinecone OR \"app server\" OR \"customer stories\")) OR (\"Sierra completes\" Codex) -is:retweet",
+    "urls": [
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    ],
+    "days": [
       0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      3,
       12
     ],
-    "x_posts_7d": 12,
-    "x_spike_7d": 12.0,
+    "x_posts_7d": 17,
+    "x_spike_7d": 17.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
   },
   {
-    "id": "morn1204-004-Gemini-API-预览支持对话中途更新系统指令和工具-并保留提示缓存",
-    "title": "Gemini API 预览支持对话中途更新系统指令和工具，并保留提示缓存",
-    "query": "(\"mid-conversation\" \"Gemini API\") OR (\"mid-conversation system instructions\") OR (Gemini API system_input) -is:retweet",
+    "title": "GitHub 支持验证账单联系人邮箱，降低被冒用风险",
+    "query": "(\"Billing contact email verification\" GitHub) OR (\"billing contact emails\" verification GitHub) -is:retweet",
     "urls": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification"
     ],
     "days": [
       0,
@@ -102,41 +118,18 @@
       0,
       0,
       0,
-      58
+      0
     ],
-    "x_posts_7d": 58,
-    "x_spike_7d": 58.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 5
-  },
-  {
-    "id": "morn1204-005-GitHub-SHA-256-仓库进入公开预览",
-    "title": "GitHub：SHA-256 仓库进入公开预览",
-    "query": "(\"SHA-256 Git repositories\" OR \"SHA-256 Git\" preview) GitHub -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      1
-    ],
-    "x_posts_7d": 1,
-    "x_spike_7d": 1.0,
+    "x_posts_7d": 0,
+    "x_spike_7d": 0.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
   },
   {
-    "id": "morn1204-006-OpenAI-客户案例-Pillsbury-探索用-AI-调取律所既有法律知识",
-    "title": "OpenAI 客户案例：Pillsbury 探索用 AI 调取律所既有法律知识",
-    "query": "(Pillsbury OpenAI) OR (\"Pillsbury\" \"legal knowledge\") -is:retweet",
+    "title": "GitHub：2027 年 1 月 5 日起新注册应用只支持会过期的用户令牌",
+    "query": "(\"expiring user tokens\" \"GitHub Apps\") OR (\"expiring user access tokens\" (\"January 5, 2027\" OR \"5 January 2027\" OR \"2027-01-05\")) -is:retweet",
     "urls": [
-      "https://openai.com/business/customer-stories/pillsbury"
+      "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga"
     ],
     "days": [
       0,
@@ -154,11 +147,10 @@
     "x_pts": 0
   },
   {
-    "id": "morn1204-007-GitHub-专注议题时间线进入公开预览",
-    "title": "GitHub：专注议题时间线进入公开预览",
-    "query": "(\"focused issue timeline\" GitHub) -is:retweet",
+    "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
+    "query": "(\"Copilot usage metrics API\" \"pull request\") OR (\"pull_requests object\" Copilot) OR (\"Copilot usage metrics\" \"pull request activity\") -is:retweet",
     "urls": [
-      "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview"
+      "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports"
     ],
     "days": [
       0,
@@ -167,117 +159,12 @@
       0,
       0,
       0,
-      0,
-      2
+      2,
+      0
     ],
     "x_posts_7d": 2,
     "x_spike_7d": 2.0,
     "baseline_min_prev2": 0,
     "x_pts": 0
-  },
-  {
-    "id": "morn1204-008-GitHub-Copilot-新增-17-项连接器-可对接-Azure-DevO",
-    "title": "GitHub Copilot 新增 17 项连接器：可对接 Azure DevOps、Trello、Cypress 等",
-    "query": "(\"Connect Azure DevOps, Trello, Cypress, and more to Copilot\") OR (Copilot connectors (\"Azure DevOps\" OR Cypress OR Trello)) -is:retweet",
-    "urls": [
-      "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot"
-    ],
-    "days": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      0,
-      0,
-      5
-    ],
-    "x_posts_7d": 6,
-    "x_spike_7d": 6.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "morn1204-009-谷歌汇总-2026-年-11-月-AI-进展-回顾-Gemini-4-Neon-",
-    "title": "谷歌汇总 2026 年 11 月 AI 进展：回顾 Gemini 4 Neon、Carbon 与 Hydrogen 等发布",
-    "query": "(\"Google AI updates November 2026\") OR (\"latest AI news we announced in November 2026\") -is:retweet",
-    "urls": [
-      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      5
-    ],
-    "x_posts_7d": 5,
-    "x_spike_7d": 5.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "morn1204-010-谷歌分享-Gemini-假期使用趋势-并给出礼品-出行和厨房替换等提示词",
-    "title": "谷歌分享 Gemini 假期使用趋势，并给出礼品、出行和厨房替换等提示词",
-    "query": "(\"Gemini holiday trends\") OR (\"3 Gemini holiday trends\") -is:retweet",
-    "urls": [
-      "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026"
-    ],
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      4
-    ],
-    "x_posts_7d": 4,
-    "x_spike_7d": 4.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 0
-  },
-  {
-    "id": "eve1204-qwen4-35b-a3b",
-    "title": "千问开源 Qwen4-35B-A3B：仅激活 3B，面向端侧，量化版可单卡运行",
-    "query": "Qwen4-35B-A3B OR \"Qwen4-35B\" OR \"Qwen 4-35B-A3B\" -is:retweet",
-    "urls": [
-      "https://huggingface.co/blog/qwen4",
-      "https://www.aibase.com/news/32709"
-    ],
-    "x_posts_7d": 9165,
-    "x_spike_7d": 9150.0,
-    "baseline_min_prev2": 2,
-    "x_pts": 30
-  },
-  {
-    "id": "eve1204-minimax-m4",
-    "title": "MiniMax 发布 M4：2.74 万亿总参数、激活 660 亿，支持百万上下文",
-    "query": "\"MiniMax M4\" OR \"Minimax M4\" OR MiniMaxM4 OR (MiniMax M4) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32702",
-      "https://waytoagi.feishu.cn/wiki/Y3x6wGM5giye3nkLbqacJID4nRe?from=from_copylink"
-    ],
-    "x_posts_7d": 10530,
-    "x_spike_7d": 10530.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 30
-  },
-  {
-    "id": "eve1204-openai-q4-revenue",
-    "title": "报道：OpenAI 四季度营收落后内部目标近 20%，年化仍约 500 亿美元",
-    "query": "OpenAI (\"annualized revenue\" OR \"internal target\" OR \"behind internal\") (\"50 billion\" OR \"$50 billion\" OR \"fourth quarter\" OR Q4) -is:retweet",
-    "urls": [
-      "https://www.aibase.com/news/32714",
-      "https://www.aibase.com/news/32717"
-    ],
-    "x_posts_7d": 380,
-    "x_spike_7d": 380.0,
-    "baseline_min_prev2": 0,
-    "x_pts": 10
   }
 ]
