@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 452,
+  "pool": 462,
   "news": 10,
-  "news_window": "近 7 天（2026-11-30 ~ 2026-12-06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 227 · 资讯束",
+  "news_window": "近 7 天（2026-11-30 ~ 2026-12-06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 226 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -77,52 +77,19 @@
       "sources": 8
     }
   ],
-  "news_24h": 4,
-  "news_window_24h": "近 24 小时（12-05 06:12 ~ 12-06 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 4 束 · 资讯束",
+  "news_24h": 1,
+  "news_window_24h": "近 24 小时（12-05 19:11 ~ 12-06 19:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 1 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "score": 67.5,
-      "newest": "2026-12-05T17:00:00+08:00",
+      "newest": "2026-12-06T01:22:31+08:00",
       "bullets": [
         "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
         "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
       ],
       "sources": 2
-    },
-    {
-      "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "score": 51.8,
-      "newest": "2026-12-05T06:38:42+08:00",
-      "bullets": [
-        "Copilot usage metrics API 的用户级 1 天和 28 天报告，现为企业和组织提供 pull_requests 对象，统计每名用户创建、审查和合并的拉取请求，以及其中涉及 Copilot 云端 Agent 与代码审查的比例。",
-        "此前这些指标只在企业/组织/仓库汇总报告中提供。这是用量 API 的扩展，不是 Copilot 审查功能本身的新能力。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "GitHub：2027 年 1 月 5 日起新注册应用只支持会过期的用户令牌",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "score": 49.0,
-      "newest": "2026-12-05T06:59:55+08:00",
-      "bullets": [
-        "GitHub 宣布自 2027 年 1 月 5 日起，新注册的 GitHub App 和 OAuth App 只能使用会过期的用户访问令牌，不再允许在注册时选择永不过期；此前已签发的令牌不受影响。",
-        "新应用需要支持刷新令牌流程。这是平台安全策略变更，不是 Copilot 或模型更新。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "GitHub 支持验证账单联系人邮箱，降低被冒用风险",
-      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "score": 36.2,
-      "newest": "2026-12-05T07:13:59+08:00",
-      "bullets": [
-        "GitHub 为组织和企业账户增加账单联系人邮箱验证，管理员可查看验证状态并重发验证邮件，以减少他人填写外部公司邮箱造成的品牌冒用风险。",
-        "未验证邮箱仍会收到账单邮件。这是账单安全更新，不是 AI 功能发布。"
-      ],
-      "sources": 1
     }
   ],
   "focus_24h": [
@@ -145,40 +112,6 @@
           "label": "Anthropic",
           "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "date": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "title": "GitHub Copilot 用量指标 API 新增用户级拉取请求活动",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "score": 51.8,
-      "bullets": [
-        "Copilot usage metrics API 的用户级 1 天和 28 天报告，现为企业和组织提供 pull_requests 对象，统计每名用户创建、审查和合并的拉取请求，以及其中涉及 Copilot 云端 Agent 与代码审查的比例。",
-        "此前这些指标只在企业/组织/仓库汇总报告中提供。这是用量 API 的扩展，不是 Copilot 审查功能本身的新能力。"
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "title": "Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "date": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "title": "GitHub：2027 年 1 月 5 日起新注册应用只支持会过期的用户令牌",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "score": 49.0,
-      "bullets": [
-        "GitHub 宣布自 2027 年 1 月 5 日起，新注册的 GitHub App 和 OAuth App 只能使用会过期的用户访问令牌，不再允许在注册时选择永不过期；此前已签发的令牌不受影响。",
-        "新应用需要支持刷新令牌流程。这是平台安全策略变更，不是 Copilot 或模型更新。"
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
           "date": "2026-12-05"
         }
       ]
@@ -796,86 +729,86 @@
   "repo_names_overall": [
     "stablyai/orca",
     "elementalsouls/Claude-BugHunter",
+    "mattpocock/skills",
     "obra/superpowers",
     "firecrawl/firecrawl",
-    "mattpocock/skills",
-    "DietrichGebert/ponytail",
     "Nutlope/hallmark",
     "affaan-m/ECC",
+    "DietrichGebert/ponytail",
     "cathrynlavery/diagram-design",
-    "zhouxiaoka/autoclip"
+    "VoltAgent/awesome-design-md"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "elementalsouls/Claude-BugHunter",
+      "mattpocock/skills",
       "obra/superpowers",
       "firecrawl/firecrawl",
-      "mattpocock/skills",
-      "DietrichGebert/ponytail",
       "Nutlope/hallmark",
       "affaan-m/ECC",
+      "DietrichGebert/ponytail",
       "cathrynlavery/diagram-design",
-      "zhouxiaoka/autoclip"
+      "VoltAgent/awesome-design-md"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
-      "obra/superpowers",
       "mattpocock/skills",
-      "DietrichGebert/ponytail",
+      "obra/superpowers",
       "Nutlope/hallmark",
       "affaan-m/ECC",
+      "DietrichGebert/ponytail",
       "cathrynlavery/diagram-design",
       "mvanhorn/last30days-skill",
-      "mjmirza/app-store-compliance",
+      "RinDig/icm-architect",
       "anthropics/skills"
     ],
     "Agent": [
       "stablyai/orca",
       "obra/superpowers",
       "firecrawl/firecrawl",
-      "DietrichGebert/ponytail",
       "affaan-m/ECC",
-      "mvanhorn/last30days-skill",
-      "HKUDS/CLI-Anything",
+      "DietrichGebert/ponytail",
       "VoltAgent/awesome-design-md",
-      "anthropics/skills",
-      "msitarzewski/agency-agents"
+      "mvanhorn/last30days-skill",
+      "RinDig/icm-architect",
+      "HKUDS/CLI-Anything",
+      "anthropics/skills"
     ],
     "模型与推理": [
       "firecrawl/firecrawl",
       "affaan-m/ECC",
+      "Niko1221/Strata",
       "jingyaogong/minimind",
       "thesysdev/openui",
       "ggml-org/llama.cpp",
       "JustVugg/colibri",
       "openvinotoolkit/openvino",
-      "magnitudedev/magnitude",
       "open-webui/open-webui",
-      "rasbt/LLMs-from-scratch"
+      "magnitudedev/magnitude"
     ],
     "应用与产品": [
       "zhouxiaoka/autoclip",
+      "Niko1221/Strata",
       "Alishahryar1/free-claude-code",
-      "n8n-io/nod",
       "milind-soni/OpenMausBot",
+      "n8n-io/nod",
+      "thesysdev/openui",
       "WhiteTowerAI/ohmygame",
       "coreyhaines31/marketingskills",
       "meta/astryx",
-      "thesysdev/openui",
-      "ZhuLinsen/daily_stock_analysis",
-      "Anil-matcha/Open-Generative-AI"
+      "ZhuLinsen/daily_stock_analysis"
     ],
     "开发工具链": [
       "firecrawl/firecrawl",
       "DietrichGebert/ponytail",
       "mvanhorn/last30days-skill",
       "HKUDS/CLI-Anything",
+      "Niko1221/Strata",
       "Alishahryar1/free-claude-code",
       "mjmirza/app-store-compliance",
       "kajisho5/ffmpeg-skill",
       "Tracer-Cloud/opensre",
-      "cursor/plugins",
       "ayghri/i-have-adhd"
     ],
     "数据与评测": [
@@ -886,9 +819,9 @@
       "anthropics/claude-cookbooks",
       "anthropics/prompt-eng-interactive-tutorial",
       "google-deepmind/mujoco",
-      "paullarionov/claude-certified-architect",
       "HandsOnLLM/Hands-On-Large-Language-Models",
-      "microsoft/PyRIT"
+      "microsoft/PyRIT",
+      "microsoft/ML-For-Beginners"
     ]
   }
 }
