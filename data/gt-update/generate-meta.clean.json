@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 462,
+  "pool": 463,
   "news": 10,
-  "news_window": "近 7 天（2026-11-30 ~ 2026-12-06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 226 · 资讯束",
+  "news_window": "近 7 天（2026-12-01 ~ 2026-12-07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 185 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -77,42 +77,103 @@
       "sources": 8
     }
   ],
-  "news_24h": 1,
-  "news_window_24h": "近 24 小时（12-05 19:11 ~ 12-06 19:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 1 束 · 资讯束",
+  "news_24h": 4,
+  "news_window_24h": "近 24 小时（12-06 06:13 ~ 12-07 06:13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 4 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "score": 67.5,
-      "newest": "2026-12-06T01:22:31+08:00",
+      "title": "WayToAGI：用 Gemini 4 Neon 做设计师级别的 UI 动效",
+      "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
+      "score": 49.5,
+      "newest": "2026-12-06T22:25:15.593967+08:00",
       "bullets": [
-        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
-        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
+        "作者指出让 AI 做界面时容易落入渐变、发光和毛玻璃等套路。",
+        "分享了自己的 UI 动效库 dinggao，以及用 Gemini 反复打磨组件的过程。"
       ],
-      "sources": 2
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：Antigravity + Gemini 4 自动化剪辑教程（0-1）",
+      "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
+      "score": 49.0,
+      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "bullets": [
+        "叶小叔对比了为何有的 AI 剪辑像成片、有的像 PPT，并结合实践拆了三种做法。",
+        "做法包括用 Editroom 操作剪辑时间轴、用 HyperFrames 做代码动效，以及参考对标视频为数字人口播编排字幕、画面和声音。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：从 Linux 文件系统理解 Agent 为何用 .md 写提示词",
+      "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
+      "score": 47.2,
+      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "bullets": [
+        "从 Markdown 的纯文本特点讲起，解释为何 Agent 规则文件常用 .md，以及提示词有时像没被读到。",
+        "用目录树和「当前位置」比喻串起全局配置、项目规则、绝对/相对路径与隐藏文件，面向刚接触 Claude Code、Codex 和 Skill 的读者。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：奇点之后，我们应当如何生存",
+      "url": "https://waytoagi.feishu.cn/wiki/LAxtw2bRLiAWkVkmd6GcgCLynxd?from=from_copylink",
+      "score": 32.4,
+      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "bullets": [
+        "文章以「奇点之后」为设想，讨论智力成本下降可能如何影响职业、组织与社会分配。",
+        "把问题落到个人选择：哪些任务可以交出去，哪些权限和判断必须留在自己手里。"
+      ],
+      "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "score": 67.5,
+      "title": "WayToAGI：用 Gemini 4 Neon 做设计师级别的 UI 动效",
+      "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
+      "score": 49.5,
       "bullets": [
-        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
-        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
+        "作者指出让 AI 做界面时容易落入渐变、发光和毛玻璃等套路。",
+        "分享了自己的 UI 动效库 dinggao，以及用 Gemini 反复打磨组件的过程。"
       ],
       "links": [
         {
-          "label": "OpenAI",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "date": "2026-12-05"
-        },
+          "label": "WayToAGI",
+          "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效",
+          "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "WayToAGI：Antigravity + Gemini 4 自动化剪辑教程（0-1）",
+      "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
+      "score": 49.0,
+      "bullets": [
+        "叶小叔对比了为何有的 AI 剪辑像成片、有的像 PPT，并结合实践拆了三种做法。",
+        "做法包括用 Editroom 操作剪辑时间轴、用 HyperFrames 做代码动效，以及参考对标视频为数字人口播编排字幕、画面和声音。"
+      ],
+      "links": [
         {
-          "label": "Anthropic",
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "date": "2026-12-05"
+          "label": "WayToAGI",
+          "title": "超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1",
+          "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "title": "WayToAGI：从 Linux 文件系统理解 Agent 为何用 .md 写提示词",
+      "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
+      "score": 47.2,
+      "bullets": [
+        "从 Markdown 的纯文本特点讲起，解释为何 Agent 规则文件常用 .md，以及提示词有时像没被读到。",
+        "用目录树和「当前位置」比喻串起全局配置、项目规则、绝对/相对路径与隐藏文件，面向刚接触 Claude Code、Codex 和 Skill 的读者。"
+      ],
+      "links": [
+        {
+          "label": "WayToAGI",
+          "title": "为什么 AI Agent 都爱用 .md 写提示词？从一份文档看懂 Linux 文件系统",
+          "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
+          "date": "2026-12-06"
         }
       ]
     }
@@ -733,10 +794,10 @@
     "obra/superpowers",
     "firecrawl/firecrawl",
     "Nutlope/hallmark",
-    "affaan-m/ECC",
     "DietrichGebert/ponytail",
     "cathrynlavery/diagram-design",
-    "VoltAgent/awesome-design-md"
+    "VoltAgent/awesome-design-md",
+    "zhouxiaoka/autoclip"
   ],
   "tab_repos": {
     "总榜": [
@@ -746,58 +807,58 @@
       "obra/superpowers",
       "firecrawl/firecrawl",
       "Nutlope/hallmark",
-      "affaan-m/ECC",
       "DietrichGebert/ponytail",
       "cathrynlavery/diagram-design",
-      "VoltAgent/awesome-design-md"
+      "VoltAgent/awesome-design-md",
+      "zhouxiaoka/autoclip"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
       "mattpocock/skills",
       "obra/superpowers",
       "Nutlope/hallmark",
-      "affaan-m/ECC",
       "DietrichGebert/ponytail",
       "cathrynlavery/diagram-design",
       "mvanhorn/last30days-skill",
       "RinDig/icm-architect",
-      "anthropics/skills"
+      "mjmirza/app-store-compliance",
+      "google-labs-code/stitch-skills"
     ],
     "Agent": [
       "stablyai/orca",
       "obra/superpowers",
       "firecrawl/firecrawl",
-      "affaan-m/ECC",
       "DietrichGebert/ponytail",
       "VoltAgent/awesome-design-md",
       "mvanhorn/last30days-skill",
       "RinDig/icm-architect",
       "HKUDS/CLI-Anything",
-      "anthropics/skills"
+      "msitarzewski/agency-agents",
+      "n8n-io/nod"
     ],
     "模型与推理": [
       "firecrawl/firecrawl",
-      "affaan-m/ECC",
       "Niko1221/Strata",
       "jingyaogong/minimind",
       "thesysdev/openui",
-      "ggml-org/llama.cpp",
-      "JustVugg/colibri",
       "openvinotoolkit/openvino",
       "open-webui/open-webui",
-      "magnitudedev/magnitude"
+      "magnitudedev/magnitude",
+      "jundot/omlx",
+      "rasbt/LLMs-from-scratch",
+      "karpathy/llama2.c"
     ],
     "应用与产品": [
       "zhouxiaoka/autoclip",
       "Niko1221/Strata",
       "Alishahryar1/free-claude-code",
-      "milind-soni/OpenMausBot",
       "n8n-io/nod",
       "thesysdev/openui",
       "WhiteTowerAI/ohmygame",
       "coreyhaines31/marketingskills",
-      "meta/astryx",
-      "ZhuLinsen/daily_stock_analysis"
+      "XiaomingX/ai-money-maker-handbook",
+      "BitterSecurity/Decepticon",
+      "jundot/omlx"
     ],
     "开发工具链": [
       "firecrawl/firecrawl",
@@ -807,21 +868,21 @@
       "Niko1221/Strata",
       "Alishahryar1/free-claude-code",
       "mjmirza/app-store-compliance",
-      "kajisho5/ffmpeg-skill",
-      "Tracer-Cloud/opensre",
-      "ayghri/i-have-adhd"
+      "ayghri/i-have-adhd",
+      "cursor/plugins",
+      "localsend/localsend"
     ],
     "数据与评测": [
       "VoltAgent/awesome-design-md",
       "anthropics/formal-math",
       "open-webui/open-webui",
-      "microsoft/generative-ai-for-beginners",
-      "anthropics/claude-cookbooks",
       "anthropics/prompt-eng-interactive-tutorial",
-      "google-deepmind/mujoco",
       "HandsOnLLM/Hands-On-Large-Language-Models",
-      "microsoft/PyRIT",
-      "microsoft/ML-For-Beginners"
+      "chen-006/meow-ai-arena",
+      "GokuMohandas/Made-With-ML",
+      "aimeoa/hanshuang-codex",
+      "slavakurilyak/awesome-ai-agents",
+      "paullarionov/claude-certified-architect"
     ]
   }
 }
