@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 463,
+  "pool": 464,
   "news": 10,
-  "news_window": "近 7 天（2026-12-01 ~ 2026-12-07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 185 · 资讯束",
+  "news_window": "近 7 天（2026-12-01 ~ 2026-12-07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 219 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -77,103 +77,211 @@
       "sources": 8
     }
   ],
-  "news_24h": 4,
-  "news_window_24h": "近 24 小时（12-06 06:13 ~ 12-07 06:13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 4 束 · 资讯束",
+  "news_24h": 10,
+  "news_window_24h": "近 24 小时（12-06 19:21 ~ 12-07 19:21）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 33 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "WayToAGI：用 Gemini 4 Neon 做设计师级别的 UI 动效",
-      "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
-      "score": 49.5,
-      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 70.9,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
       "bullets": [
-        "作者指出让 AI 做界面时容易落入渐变、发光和毛玻璃等套路。",
-        "分享了自己的 UI 动效库 dinggao，以及用 Gemini 反复打磨组件的过程。"
+        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
+        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
+      ],
+      "sources": 4
+    },
+    {
+      "title": "YouTube 宣布将「完全由 AI 生成」的音乐排除出订阅分成池，并推出声音克隆检测工具",
+      "url": "https://www.aibase.com/news/32723",
+      "score": 67.0,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
+      "bullets": [
+        "YouTube 于 12 月 5 日更新音乐治理与分成政策，明确在向音乐人分配订阅收入时完全排除「完全由人工智能创作」的曲目，但目前仍允许这类作品留在平台，并未一刀切下架。",
+        "政策针对的是完全 AI 生成的音乐，而不是仅含部分 AI 辅助的作品；平台同时推出声音克隆检测工具。"
       ],
       "sources": 1
     },
     {
-      "title": "WayToAGI：Antigravity + Gemini 4 自动化剪辑教程（0-1）",
-      "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
-      "score": 49.0,
-      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖含逾 210 万未成年人记录的聊天数据",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "score": 65.9,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
       "bullets": [
-        "叶小叔对比了为何有的 AI 剪辑像成片、有的像 PPT，并结合实践拆了三种做法。",
-        "做法包括用 Editroom 操作剪辑时间轴、用 HyperFrames 做代码动效，以及参考对标视频为数字人口播编排字幕、画面和声音。"
+        "42 个州的总检察长介入 Character.AI 破产程序，试图阻止拍卖用户私密聊天数据。数据集覆盖超过 2100 万美国账户，其中逾 210 万属于未成年人；12 月 1 日拍卖中，11 月成立的匿名竞拍方 Smirks and Pangs Acquisition LLC 把现金报价提高到 2470 万美元。",
+        "联盟指拟议协议未约束买方遵守隐私政策，并质疑该竞拍方持股与资金来源不透明。这是同一场破产拍卖与州检察长异议的后续报道，不是另一次独立事件。"
+      ],
+      "sources": 5
+    },
+    {
+      "title": "MiniMax 合作伙伴日：闫俊杰披露 M4 研发细节，过去一年重建约 80% 基础设施",
+      "url": "https://www.aibase.com/news/32726",
+      "score": 65.9,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
+      "bullets": [
+        "12 月 6 日 MiniMax 合作伙伴日上，创始人闫俊杰介绍旗舰模型 M4：总参数 2.74 万亿、每 Token 激活 660 亿，支持百万上下文；他称内部评分仍只有 50 分，整体还处于早期。",
+        "团队过去一年重建了约 80% 的 AI 原生基础设施，并引入新结构 MSA2，以应对国内算力约束。这是发布后的技术细节披露，与 12 月 4 日 M4 发布公告不是同一则。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "DeepMind 开源 Formal Papers：用 AI 形式化验证约 2.4 万篇论文，1109 篇关键结论被标为不符原文",
+      "url": "https://www.aibase.com/news/32736",
+      "score": 64.3,
+      "newest": "2026-12-07T17:53:42.242501+08:00",
+      "bullets": [
+        "Google DeepMind 在 GitHub 开源 Formal Papers，用 AI 对约 1500–2026 年的约 2.4 万篇数学与计算机论文做形式化验证，并把 Lean 代码、说明和逐篇解释放到 43 个仓库。",
+        "其中 1109 篇被标为「关键结论被证伪」，指定理表述与原文不符。项目基于 Lean 4，并把不完整证明的占位符改成编译错误以便筛查。"
       ],
       "sources": 1
     },
     {
-      "title": "WayToAGI：从 Linux 文件系统理解 Agent 为何用 .md 写提示词",
-      "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
-      "score": 47.2,
-      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "title": "Jeff Dean 等谷歌四人创办 Discovery Loop，种子轮融资 12 亿美元",
+      "url": "https://www.aibase.com/news/32732",
+      "score": 62.7,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
       "bullets": [
-        "从 Markdown 的纯文本特点讲起，解释为何 Agent 规则文件常用 .md，以及提示词有时像没被读到。",
-        "用目录树和「当前位置」比喻串起全局配置、项目规则、绝对/相对路径与隐藏文件，面向刚接触 Claude Code、Codex 和 Skill 的读者。"
+        "前谷歌首席科学家 Jeff Dean 与 Sanjay Ghemawat、Quoc Le、Oriol Vinyals 于今年 8 月共同创办 Discovery Loop；17 岁前 Kimi 成员陈光宇近日加入。",
+        "Jeff Dean 于 12 月 2 日宣布完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Alphabet 参投，个人投资者包括 Geoffrey Hinton、Yann LeCun 和李飞飞。公司仍处早期，尚未公布产品。"
       ],
       "sources": 1
     },
     {
-      "title": "WayToAGI：奇点之后，我们应当如何生存",
-      "url": "https://waytoagi.feishu.cn/wiki/LAxtw2bRLiAWkVkmd6GcgCLynxd?from=from_copylink",
-      "score": 32.4,
-      "newest": "2026-12-06T22:25:15.593967+08:00",
+      "title": "报道：美国国家安全局拟收紧 AI 公司密码学研究，谷歌、OpenAI、Anthropic 已暂停相关工作",
+      "url": "https://www.aibase.com/news/32721",
+      "score": 62.5,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
       "bullets": [
-        "文章以「奇点之后」为设想，讨论智力成本下降可能如何影响职业、组织与社会分配。",
-        "把问题落到个人选择：哪些任务可以交出去，哪些权限和判断必须留在自己手里。"
+        "知情人士称，美国国家安全局正在考虑限制 AI 公司的密码学研究，包括要求从事敏感密码学的人员持有安全许可，并限制商业用户用 AI 搜寻密码学漏洞；重大破译发现或需先经情报机构审阅。",
+        "报道称谷歌、OpenAI 和 Anthropic 已应要求暂停 AI 驱动的密码学研究，其中谷歌约在 11 月实质停摆，Anthropic 自 10 月起暂停。相关规则是否强制执行尚不明确。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "彭博情报：AI 新云厂商 2027–2030 年资本开支预期下调约四成，数据中心扩建卡在融资和审批",
+      "url": "https://www.aibase.com/news/32746",
+      "score": 60.5,
+      "newest": "2026-12-07T17:53:42.242501+08:00",
+      "bullets": [
+        "彭博情报称，向微软、Meta、Anthropic 等提供 AI 算力的新云厂商（CoreWeave、Nebius、Nscale、Iren 等）2027–2030 年资本开支预期将从 1.27 万亿美元下调至约 7548 亿美元，降幅约 40%，主因是数据中心在融资、审批和建设上频频受阻。",
+        "同期对微软和亚马逊等超大规模云厂商的资本开支预期也分别下调了 11% 和 2%。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "估值 1 亿美元的 vibe-coding 创业公司 Anything 将关停应用构建与托管服务",
+      "url": "https://www.aibase.com/news/32720",
+      "score": 60.3,
+      "newest": "2026-12-07T12:16:38.785146+08:00",
+      "bullets": [
+        "旧金山创业公司 Anything 宣布，将于 12 月 11 日关停核心 AI 应用构建编辑器，并于 2027 年 1 月 4 日停止托管，届时所有在线应用将下线。公司一年多前以 1 亿美元估值融资 1100 万美元。",
+        "用户须在 2027 年 3 月 4 日前把代码、数据库和密钥打包迁移到 Replit 等平台，逾期数据将被永久删除。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "eBay 全球禁售面向儿童、可连接陪伴式 AI 聊天机器人的玩具",
+      "url": "https://www.aibase.com/news/32739",
+      "score": 60.2,
+      "newest": "2026-12-07T17:53:42.242501+08:00",
+      "bullets": [
+        "eBay 于 12 月 4 日更新政策，在全球范围内禁止上架专门面向儿童、可连接陪伴式 AI 聊天机器人的玩具，并已通知卖家限期下架；传统互动玩具和仅有非对话式 AI 功能的产品仍可销售。",
+        "此事紧跟亚马逊本周早些时候在美加站点下架 AI 玩具，显示主流电商正在收紧儿童 AI 产品合规。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "WayToAGI：用 Gemini 4 Neon 做设计师级别的 UI 动效",
-      "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
-      "score": 49.5,
+      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "score": 70.9,
       "bullets": [
-        "作者指出让 AI 做界面时容易落入渐变、发光和毛玻璃等套路。",
-        "分享了自己的 UI 动效库 dinggao，以及用 Gemini 反复打磨组件的过程。"
+        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
+        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
       ],
       "links": [
         {
-          "label": "WayToAGI",
-          "title": "怎么让 Gemini 4 Neon 做出设计师级别的 UI 动效",
-          "url": "https://waytoagi.feishu.cn/wiki/ABRAwrBZqiXRA1kn476cMyRLnZc?from=from_copylink",
-          "date": "2026-12-06"
+          "label": "OpenAI",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "Anthropic",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "AIBase",
+          "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
+          "url": "https://www.aibase.com/news/32733",
+          "date": "2026-12-07"
+        },
+        {
+          "label": "AIBase",
+          "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
+          "url": "https://www.aibase.com/news/32722",
+          "date": "2026-12-07"
         }
       ]
     },
     {
-      "title": "WayToAGI：Antigravity + Gemini 4 自动化剪辑教程（0-1）",
-      "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
-      "score": 49.0,
+      "title": "YouTube 宣布将「完全由 AI 生成」的音乐排除出订阅分成池，并推出声音克隆检测工具",
+      "url": "https://www.aibase.com/news/32723",
+      "score": 67.0,
       "bullets": [
-        "叶小叔对比了为何有的 AI 剪辑像成片、有的像 PPT，并结合实践拆了三种做法。",
-        "做法包括用 Editroom 操作剪辑时间轴、用 HyperFrames 做代码动效，以及参考对标视频为数字人口播编排字幕、画面和声音。"
+        "YouTube 于 12 月 5 日更新音乐治理与分成政策，明确在向音乐人分配订阅收入时完全排除「完全由人工智能创作」的曲目，但目前仍允许这类作品留在平台，并未一刀切下架。",
+        "政策针对的是完全 AI 生成的音乐，而不是仅含部分 AI 辅助的作品；平台同时推出声音克隆检测工具。"
       ],
       "links": [
         {
-          "label": "WayToAGI",
-          "title": "超详细｜Antigravity + Gemini 4 自动化剪辑教程 0-1",
-          "url": "https://waytoagi.feishu.cn/wiki/Ba8Nww54DilPFpkMHhtcayFpn7b?from=from_copylink",
-          "date": "2026-12-06"
+          "label": "AIBase",
+          "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
+          "url": "https://www.aibase.com/news/32723",
+          "date": "2026-12-07"
         }
       ]
     },
     {
-      "title": "WayToAGI：从 Linux 文件系统理解 Agent 为何用 .md 写提示词",
-      "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
-      "score": 47.2,
+      "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖含逾 210 万未成年人记录的聊天数据",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "score": 65.9,
       "bullets": [
-        "从 Markdown 的纯文本特点讲起，解释为何 Agent 规则文件常用 .md，以及提示词有时像没被读到。",
-        "用目录树和「当前位置」比喻串起全局配置、项目规则、绝对/相对路径与隐藏文件，面向刚接触 Claude Code、Codex 和 Skill 的读者。"
+        "42 个州的总检察长介入 Character.AI 破产程序，试图阻止拍卖用户私密聊天数据。数据集覆盖超过 2100 万美国账户，其中逾 210 万属于未成年人；12 月 1 日拍卖中，11 月成立的匿名竞拍方 Smirks and Pangs Acquisition LLC 把现金报价提高到 2470 万美元。",
+        "联盟指拟议协议未约束买方遵守隐私政策，并质疑该竞拍方持股与资金来源不透明。这是同一场破产拍卖与州检察长异议的后续报道，不是另一次独立事件。"
       ],
       "links": [
         {
-          "label": "WayToAGI",
-          "title": "为什么 AI Agent 都爱用 .md 写提示词？从一份文档看懂 Linux 文件系统",
-          "url": "https://waytoagi.feishu.cn/wiki/PXBywSCa8ioTLJkyLIccygp2n9b?from=from_copylink",
-          "date": "2026-12-06"
+          "label": "TechCrunch：AI（RSS）",
+          "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖用户私密聊天记录",
+          "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "IT之家·人工智能",
+          "title": "美国 41 州总检察长质疑 Character.AI 破产出售中的儿童数据安全",
+          "url": "https://www.ithome.com/1/031/288.htm",
+          "date": "2026-11-24"
+        },
+        {
+          "label": "The Verge：AI（RSS）",
+          "title": "42 州总检察长试图阻止破产中的 Character.AI 出售用户聊天记录",
+          "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+          "date": "2026-11-26"
+        },
+        {
+          "label": "X：X.PIN (@thexpin)",
+          "title": "Character AI 破产致超 2100 万账户聊天记录被出售，含 210 万未成年人账户",
+          "url": "https://x.com/thexpin/status/2126252587251122429",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "AIBase",
+          "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
+          "url": "https://www.aibase.com/news/32729",
+          "date": "2026-12-07"
         }
       ]
     }
@@ -791,26 +899,26 @@
     "stablyai/orca",
     "elementalsouls/Claude-BugHunter",
     "mattpocock/skills",
+    "VoltAgent/awesome-design-md",
     "obra/superpowers",
     "firecrawl/firecrawl",
     "Nutlope/hallmark",
     "DietrichGebert/ponytail",
     "cathrynlavery/diagram-design",
-    "VoltAgent/awesome-design-md",
-    "zhouxiaoka/autoclip"
+    "RinDig/icm-architect"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "elementalsouls/Claude-BugHunter",
       "mattpocock/skills",
+      "VoltAgent/awesome-design-md",
       "obra/superpowers",
       "firecrawl/firecrawl",
       "Nutlope/hallmark",
       "DietrichGebert/ponytail",
       "cathrynlavery/diagram-design",
-      "VoltAgent/awesome-design-md",
-      "zhouxiaoka/autoclip"
+      "RinDig/icm-architect"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
@@ -819,54 +927,54 @@
       "Nutlope/hallmark",
       "DietrichGebert/ponytail",
       "cathrynlavery/diagram-design",
-      "mvanhorn/last30days-skill",
       "RinDig/icm-architect",
-      "mjmirza/app-store-compliance",
-      "google-labs-code/stitch-skills"
+      "mvanhorn/last30days-skill",
+      "google-labs-code/stitch-skills",
+      "mjmirza/app-store-compliance"
     ],
     "Agent": [
       "stablyai/orca",
+      "VoltAgent/awesome-design-md",
       "obra/superpowers",
       "firecrawl/firecrawl",
       "DietrichGebert/ponytail",
-      "VoltAgent/awesome-design-md",
-      "mvanhorn/last30days-skill",
       "RinDig/icm-architect",
+      "mvanhorn/last30days-skill",
       "HKUDS/CLI-Anything",
-      "msitarzewski/agency-agents",
-      "n8n-io/nod"
+      "thesysdev/openui",
+      "ayghri/i-have-adhd"
     ],
     "模型与推理": [
       "firecrawl/firecrawl",
       "Niko1221/Strata",
-      "jingyaogong/minimind",
       "thesysdev/openui",
+      "jingyaogong/minimind",
+      "magnitudedev/magnitude",
+      "jesdga95/basalt",
       "openvinotoolkit/openvino",
       "open-webui/open-webui",
-      "magnitudedev/magnitude",
       "jundot/omlx",
-      "rasbt/LLMs-from-scratch",
-      "karpathy/llama2.c"
+      "rasbt/LLMs-from-scratch"
     ],
     "应用与产品": [
-      "zhouxiaoka/autoclip",
       "Niko1221/Strata",
+      "zhouxiaoka/autoclip",
       "Alishahryar1/free-claude-code",
-      "n8n-io/nod",
       "thesysdev/openui",
+      "n8n-io/nod",
       "WhiteTowerAI/ohmygame",
       "coreyhaines31/marketingskills",
-      "XiaomingX/ai-money-maker-handbook",
+      "elviscjn-cjn/antigravity-context-viewer",
       "BitterSecurity/Decepticon",
       "jundot/omlx"
     ],
     "开发工具链": [
       "firecrawl/firecrawl",
       "DietrichGebert/ponytail",
-      "mvanhorn/last30days-skill",
-      "HKUDS/CLI-Anything",
       "Niko1221/Strata",
+      "mvanhorn/last30days-skill",
       "Alishahryar1/free-claude-code",
+      "HKUDS/CLI-Anything",
       "mjmirza/app-store-compliance",
       "ayghri/i-have-adhd",
       "cursor/plugins",
@@ -877,12 +985,12 @@
       "anthropics/formal-math",
       "open-webui/open-webui",
       "anthropics/prompt-eng-interactive-tutorial",
-      "HandsOnLLM/Hands-On-Large-Language-Models",
       "chen-006/meow-ai-arena",
-      "GokuMohandas/Made-With-ML",
       "aimeoa/hanshuang-codex",
+      "HandsOnLLM/Hands-On-Large-Language-Models",
+      "GokuMohandas/Made-With-ML",
       "slavakurilyak/awesome-ai-agents",
-      "paullarionov/claude-certified-architect"
+      "NVIDIA-NeMo/Nemotron"
     ]
   }
 }
