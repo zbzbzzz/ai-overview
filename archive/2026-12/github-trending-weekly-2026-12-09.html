@@ -1,0 +1,2896 @@
+<!DOCTYPE html>
+<!-- cache-bust: repo-default3-0017 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 速览 · 2026-12-09</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <style>
+
+:root {
+  --snow: #FFFFFF;
+  --ice: #EAF3FB;
+  --mist: #C8DCEF;
+  --navy: #0A3558;
+  --sky: #1A7AB8;
+  --aqua: #3B9BD4;
+  --ink: #1E3348;
+  --mute: #5A7085;
+  --soft: #F5F9FC;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { color-scheme: light; }
+body {
+  background: var(--snow);
+  background-image:
+    radial-gradient(ellipse 80% 40% at 10% -10%, #D9ECF8 0%, transparent 55%),
+    radial-gradient(ellipse 60% 30% at 100% 0%, #EAF3FB 0%, transparent 50%);
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: "Manrope", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+a:hover { color: var(--sky); }
+a:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.wrap {
+  width: min(44rem, calc(100% - 1.75rem));
+  margin: 0 auto;
+  padding: 1.75rem 0 3.5rem;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  margin-bottom: 1.35rem;
+}
+.hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+}
+.badge-date {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  padding: 0.35rem 0.7rem;
+  background: var(--ice);
+  border: 1px solid var(--mist);
+  border-radius: 999px;
+  color: var(--navy);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.badge-date .dot {
+  width: 0.45rem; height: 0.45rem;
+  border-radius: 50%;
+  background: var(--aqua);
+  display: inline-block;
+}
+h1 {
+  font-family: "Source Serif 4", "Noto Serif SC", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(1.65rem, 4.5vw, 2.15rem);
+  line-height: 1.2;
+  color: var(--navy);
+  letter-spacing: -0.02em;
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 650;
+}
+.nav a {
+  text-decoration: none;
+  padding: 0.35rem 0.75rem;
+  background: var(--snow);
+  border: 1px solid var(--mist);
+  border-radius: 999px;
+  color: var(--navy);
+}
+.nav a:hover { background: var(--ice); border-color: var(--aqua); }
+
+
+.repo-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.85rem 0 0.15rem;
+}
+.repo-tab {
+  appearance: none;
+  border: 1px solid var(--mist);
+  background: var(--snow);
+  color: var(--navy);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 0.38rem 0.78rem;
+  border-radius: 999px;
+  cursor: pointer;
+  line-height: 1.2;
+}
+.repo-tab:hover { background: var(--ice); border-color: var(--aqua); }
+.repo-tab[aria-selected="true"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+.repo-tab .cnt {
+  font-weight: 650;
+  opacity: 0.75;
+  margin-left: 0.2rem;
+}
+.repo-panel[hidden] { display: none !important; }
+.news-tabs { margin: 0.35rem 0 0.15rem; }
+.news-panel[hidden] { display: none !important; }
+.news-panel .section-meta { display: block; margin-top: 0.55rem; }
+.news-empty {
+  margin-top: 0.85rem;
+  padding: 1rem 1.1rem;
+  background: var(--ice);
+  border: 1px dashed var(--mist);
+  border-radius: 12px;
+  color: var(--mute);
+  font-size: 0.9rem;
+}
+.repo-panel .cards { margin-top: 0.85rem; }
+.repo-empty {
+  margin-top: 0.85rem;
+  padding: 1rem 1.1rem;
+  background: var(--ice);
+  border: 1px dashed var(--mist);
+  border-radius: 12px;
+  color: var(--mute);
+  font-size: 0.9rem;
+}
+
+.cards {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.15rem;
+}
+.card {
+  background: var(--ice);
+  border: 1px solid var(--mist);
+  border-radius: 16px;
+  padding: 1.15rem 1.2rem 1.2rem;
+  position: relative;
+}
+.card::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 1rem; bottom: 1rem;
+  width: 3px;
+  background: var(--navy);
+  border-radius: 0 2px 2px 0;
+}
+.card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding-left: 0.35rem;
+}
+.rank {
+  flex: 0 0 auto;
+  width: 2.55rem;
+  height: 2.55rem;
+  display: grid;
+  place-items: center;
+  background: var(--snow);
+  border: 1.5px solid var(--navy);
+  border-radius: 10px;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 650;
+  font-size: 1.05rem;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+.card-title { min-width: 0; flex: 1; }
+.name {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--navy);
+  text-decoration: none;
+  word-break: break-word;
+  letter-spacing: -0.01em;
+}
+.name:hover { color: var(--sky); text-decoration: underline; }
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  margin-top: 0.4rem;
+}
+.lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: var(--navy);
+  background: var(--snow);
+  border: 1px solid var(--mist);
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem 0.15rem 0.4rem;
+}
+.lang i {
+  width: 0.55rem; height: 0.55rem;
+  border-radius: 50%;
+  display: inline-block;
+}
+.pill {
+  font-size: 0.75rem;
+  font-weight: 650;
+  color: var(--mute);
+  font-variant-numeric: tabular-nums;
+}
+.pill strong { color: var(--ink); font-weight: 700; }
+.pill.week strong { color: var(--sky); }
+.purpose {
+  margin: 0.95rem 0 0;
+  padding: 0.75rem 0.85rem;
+  background: var(--snow);
+  border: 1px dashed var(--mist);
+  border-radius: 12px;
+}
+.purpose-label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--sky);
+  margin-bottom: 0.55rem;
+}
+.purpose-label .tag {
+  background: #DFF0FA;
+  color: var(--navy);
+  border: 1px solid var(--mist);
+  border-radius: 6px;
+  padding: 0.12rem 0.45rem;
+  font-size: 0.75rem;
+}
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+.flow .step {
+  background: var(--ice);
+  border: 1px solid var(--mist);
+  color: var(--navy);
+  font-size: 0.75rem;
+  font-weight: 650;
+  padding: 0.28rem 0.55rem;
+  border-radius: 8px;
+}
+.flow .arrow {
+  color: var(--aqua);
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1;
+}
+.diagram {
+  margin-top: 0.15rem;
+  width: 100%;
+  overflow-x: auto;
+}
+.intro {
+  margin-top: 0.7rem;
+  font-size: 0.9rem;
+  color: var(--ink);
+  line-height: 1.5;
+  max-width: 40em;
+  padding-left: 0.35rem;
+}
+.news-note {
+  margin-top: 0.55rem;
+  padding-left: 1.05rem;
+  font-size: 0.84rem;
+  color: var(--ink);
+  line-height: 1.55;
+}
+.news-note li { margin: 0.2rem 0; }
+.news-note li::marker { color: var(--sky); }
+.bar-block {
+  margin-top: 0.9rem;
+  padding-left: 0.35rem;
+}
+.bar-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: var(--mute);
+}
+.bar-head .v { color: var(--sky); font-variant-numeric: tabular-nums; }
+.bar-track {
+  height: 0.65rem;
+  background: #D6E7F5;
+  border: 1px solid var(--mist);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7BC0E6, #1A7AB8);
+  border-radius: 999px;
+}
+.foot {
+  margin-top: 1.75rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--mist);
+  font-size: 0.8125rem;
+  color: var(--mute);
+}
+.foot a { font-weight: 700; }
+@media (max-width: 520px) {
+  .card { padding: 1rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .card { transition: border-color 0.15s ease, background 0.15s ease; }
+  .card:hover { border-color: var(--aqua); background: #E3F0FA; }
+}
+
+.section {
+  margin-top: 0.35rem;
+  margin-bottom: 1.5rem;
+}
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  margin-bottom: 0.75rem;
+}
+.section-head h2 {
+  font-family: "Source Serif 4", "Noto Serif SC", Georgia, serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--navy);
+  letter-spacing: -0.01em;
+}
+.section-meta {
+  font-size: 0.75rem;
+  color: var(--mute);
+  font-weight: 600;
+}
+.news-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.news-card {
+  background: var(--snow);
+  border: 1px solid var(--mist);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+}
+.news-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.4rem 0.55rem;
+}
+.news-card a.title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--navy);
+  text-decoration: none;
+  line-height: 1.4;
+  flex: 1 1 12rem;
+  min-width: 0;
+}
+.news-card a.title:hover { color: var(--sky); text-decoration: underline; }
+.badge-focus {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  background: #DFF0FA;
+  border: 1px solid var(--mist);
+  color: var(--navy);
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+.news-meta {
+  margin-top: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 650;
+  color: var(--sky);
+}
+.section-divider {
+  height: 1px;
+  background: var(--mist);
+  margin: 1.35rem 0 0.25rem;
+  border: 0;
+}
+.news-list.is-collapsed .news-card.news-extra { display: none; }
+.cards.is-collapsed .card.repo-extra { display: none; }
+.news-toggle-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.85rem;
+}
+.news-toggle {
+  appearance: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--navy);
+  background: var(--snow);
+  border: 1px solid var(--mist);
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  line-height: 1.3;
+}
+.news-toggle:hover {
+  background: var(--ice);
+  border-color: var(--aqua);
+  color: var(--sky);
+}
+.news-toggle:focus-visible {
+  outline: 2px solid var(--sky);
+  outline-offset: 3px;
+}
+.news-related {
+  margin-top: 0.45rem;
+  font-size: 0.75rem;
+  color: var(--mute);
+  line-height: 1.45;
+}
+.news-related summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--sky);
+  list-style: none;
+}
+.news-related summary::-webkit-details-marker { display: none; }
+.news-related summary::before {
+  content: "▸ ";
+  color: var(--aqua);
+}
+.news-related[open] summary::before { content: "▾ "; }
+.news-related ul {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+.news-related a {
+  color: var(--navy);
+  font-weight: 650;
+  text-decoration: none;
+}
+.news-related a:hover { color: var(--sky); text-decoration: underline; }
+.news-related .src {
+  color: var(--mute);
+  font-weight: 600;
+  margin-right: 0.35rem;
+}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <div class="badge-date"><span class="dot" aria-hidden="true"></span>2026-12-09 · 周三</div>
+          <h1>AI 速览</h1>
+        </div>
+        <nav class="nav" aria-label="站点导航">
+          <a href="history.html" target="_blank" rel="noopener noreferrer">往期速览</a>
+          <a href="https://github.com/trending?since=weekly" target="_blank" rel="noopener noreferrer">GitHub Trending</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="news-heading">
+      <div class="section-head">
+        <h2 id="news-heading">本周 AI 资讯</h2>
+      </div>
+      <div class="repo-tabs news-tabs" id="news-tabs" role="tablist" aria-label="资讯时间窗">
+        <button type="button" class="repo-tab news-tab" role="tab" id="news-tab-24h" aria-selected="true" aria-controls="news-panel-24h" data-tab-index="0">24 小时</button>
+        <button type="button" class="repo-tab news-tab" role="tab" id="news-tab-7d" aria-selected="false" aria-controls="news-panel-7d" data-tab-index="1">近 7 天</button>
+      </div>
+      <div class="news-panel" role="tabpanel" id="news-panel-24h" aria-labelledby="news-tab-24h">
+        <span class="section-meta">近 24 小时（12-08 06:12 ~ 12-09 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 35 束 · 资讯束 · 雷达 2026-12-08 19:54 北京时间 · <a href="https://news.learnprompt.pro" target="_blank" rel="noopener noreferrer">news.learnprompt.pro</a> · 默认 3 条（重点） · 可展开至 10 条</span>
+      <ol class="news-list is-collapsed" id="news-list-24h">
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">Google DeepMind · Google · 另 1 篇报道 · 最新 12-09 01:00</div>
+        <ul class="news-note">
+          <li>Google 发布新一代图像模型 Nano Banana 3，主打精准创作控制：可通过点击、涂抹或文字描述定位单个对象并单独编辑，其余画面保持不变；还能把平面图拆成背景、物体和文字图层，并补全被遮挡部分。</li>
+          <li>支持按十六进制色值重新上色、按字体名调整文字样式、生成透明背景的贴纸和图标，API 与 Google Flow 可输出可编辑的 SVG；多轮编辑中角色与产品一致性更好，支持 1K/2K 原生输出并最高放大到 8K。</li>
+          <li>即日起在 Gemini 应用、Google AI Studio、Gemini API、Google Flow 以及 Google 搜索中陆续上线，并接入 Adobe、Figma Weave、Comfy、Unreal Engine 等创意工具；生成或编辑的图片都带有不可见的 SynthID 水印。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 1 篇报道</summary>
+          <ul>
+            <li><span class="src">Google</span><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener noreferrer">Create and edit images in Search with Nano Banana 3</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32755" target="_blank" rel="noopener noreferrer">阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">AIBase · 另 1 篇报道 · 最新 12-08 13:41</div>
+        <ul class="news-note">
+          <li>阿里 ATH 多模态生成实验室基于 Wan 与 HappyHorse 推出新一代视频生成模型 HappyWan，单次可生成最长 45 秒视频，最多可组合 70 个参考输入（50 张图片、10 段视频、10 段音频）。</li>
+          <li>支持按叙事逻辑安排长视频分镜，跨镜头保持人物外貌、服装与位置关系一致，可用线稿、预演站位图和白模视频控制构图与运镜；覆盖数十种语言和方言。</li>
+          <li>已在官网、千问相关平台及 LibTV、Flova 等渠道上线，API 最低每秒 0.3 元，45 秒成片起价约 13.5 元。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 1 篇报道</summary>
+          <ul>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32749" target="_blank" rel="noopener noreferrer">阿里发布视频生成模型HappyWan:45秒直出，支持70个参考输入</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32761" target="_blank" rel="noopener noreferrer">NVIDIA、OpenAI、微软与 Notion 发布联合公开信：推动 AI 智能体上下文互通标准，扩展 MCP、AGENTS.md、Agent Skills 等</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">AIBase · 另 1 篇报道 · 最新 12-08 13:41</div>
+        <ul class="news-note">
+          <li>当地时间 12 月 7 日，NVIDIA、OpenAI、微软与 Notion 发布联合公开信，宣布共同推动 AI 智能体上下文互通标准，降低用户更换 AI 工具时的数据迁移成本。</li>
+          <li>四方将采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准，并邀请更多公司加入工作组制定新上下文类型的统一规范；聊天记录、记忆和个性化设置可按需留在原系统。</li>
+          <li>Notion 创始人 Ivan Zhao 透露，上个月 Notion 中由 AI 智能体生成的数据量已超过人类生成的数据量。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 1 篇报道</summary>
+          <ul>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32752" target="_blank" rel="noopener noreferrer">AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32756" target="_blank" rel="noopener noreferrer">MiniMax 开源 MFlashKV：基于 PD 分离架构用 SSD 动态加载 KV Cache，M4 实验中性能与全显存方案持平、成本约降 99.4%</a>
+          
+        </div>
+        <div class="news-meta">AIBase · 2026-12-08 · 最新 12-08 13:41</div>
+        <ul class="news-note">
+          <li>MiniMax 开源其 M4 所依赖的推理加速组件 MFlashKV，面向稀疏注意力大模型推理，在 PD 分离架构的解码侧用 SSD 动态加载 KV Cache。</li>
+          <li>加速器可直接异步读写远端 NVMe SSD 中的 KV 块，并利用 MSA2 提前两层选出的 KV 块在计算同时批量取数，扩大 KV 容量、降低单请求 HBM 占用。</li>
+          <li>在 MiniMax M4 实验中，SSD 方案的每输出 token 耗时等指标与全显存方案持平；按 2026 年 11 月单价，全国产 SSD 方案成本约降 99.4%。</li>
+        </ul>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32758" target="_blank" rel="noopener noreferrer">微软开源 Sico-GUI：基于阿里千问 3.5 的四档端侧模型，可代用户操作安卓应用</a>
+          
+        </div>
+        <div class="news-meta">AIBase · 另 1 篇报道 · 最新 12-08 13:41</div>
+        <ul class="news-note">
+          <li>微软发布研究型手机操作 AI「Sico-GUI」，基于阿里 Qwen3.5 构建，提供 8 亿、20 亿、40 亿、90 亿四档参数，以 MIT 许可开源，完全在本地运行。</li>
+          <li>模型接收指令、历史轨迹和实时截图，输出点击、输入或滑动动作，并通过「数据与模型共同进化」机制把有效轨迹转为训练数据。</li>
+          <li>在含 116 个任务的 AndroidWorld 基准上，9B 版本经七阶段迭代成功率从 45.4% 升至 61.5%；目前仍有误触风险，更适合作为技术实验。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 1 篇报道</summary>
+          <ul>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32762" target="_blank" rel="noopener noreferrer">微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32772" target="_blank" rel="noopener noreferrer">Kimi Code 桌面版上线「内置浏览器」：右侧实时展示 Agent 网页操作，可随时接管并圈选网页批注修改</a>
+          
+        </div>
+        <div class="news-meta">AIBase · 2026-12-08 · 最新 12-08 16:12</div>
+        <ul class="news-note">
+          <li>Kimi 官方微博宣布 Kimi Code 桌面版上线「内置浏览器」，把任务涉及的网页放在对话右侧，用户可实时看到 Agent 查资料、点链接、下载文件的过程。</li>
+          <li>用户可点击「我来接管」手动操作，也可用「批注网页」点选元素或框选区域写下修改意见，再加入输入框交给 Agent。</li>
+        </ul>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32760" target="_blank" rel="noopener noreferrer">字节扣子将于 12 月 11 日更名「TRAE 轻量版」并入 TRAE 生态，官网迁至 lite.trae.cn</a>
+          
+        </div>
+        <div class="news-meta">AIBase · 2026-12-08 · 最新 12-08 13:41</div>
+        <ul class="news-note">
+          <li>字节跳动宣布扣子（Coze）将于 12 月 11 日正式升级为 TRAE Lite，网页、桌面客户端和 App 同步更换名称与标识，并入 TRAE 产品与生态。</li>
+          <li>12 月 11 日起扣子官网从 coze.cn 迁至 lite.trae.cn，Coze Coding 迁至 code-lite.trae.cn；到 2027 年 1 月 7 日前访问旧网址会自动跳转。</li>
+        </ul>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener noreferrer">Hugging Face 将于 12 月 9 日 09:00 UTC 轮换 Hub 的 SSH 主机密钥，新密钥组包含后量子主机密钥</a>
+          
+        </div>
+        <div class="news-meta">Hugging Face · 2026-12-08 · 最新 12-08 08:00</div>
+        <ul class="news-note">
+          <li>Hugging Face 宣布将于 12 月 9 日 09:00 UTC（北京时间 17:00）轮换 hf.co（Git over SSH）、ssh.hf.space（Spaces）与 ssh.hf.jobs（Jobs）的 SSH 主机密钥，每组新密钥都包含一把后量子主机密钥。</li>
+          <li>受影响的是通过 SSH 连接 Hub 的本机和 CI；使用 https://huggingface.co/ 远程地址、Token 和 HTTPS 访问不受影响。用户也可选择在账号上使用后量子 SSH 密钥。</li>
+        </ul>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32768" target="_blank" rel="noopener noreferrer">Anthropic 数学家 Alpöge 称借助 Claude 攻克 abc 猜想、Vojta 猜想等数十道数论难题，暂只发布 41 个占位 Lean 文件</a>
+          
+        </div>
+        <div class="news-meta">AIBase · 2026-12-08 · 最新 12-08 16:12</div>
+        <ul class="news-note">
+          <li>12 月 8 日，Anthropic 数学家 Levent Alpöge 发帖称，他与一位未具名合作者大量借助 Claude，解决了数域上 abc 猜想的统一版本、Vojta 猜想、Roth 定理有效版本、Mordell 猜想有效版本、Zilber-Pink 猜想有效版本等数十道数论核心问题，并得到扩展黎曼假设（ERH）更简单的新证明。</li>
+          <li>为防止竞争者用顶级 AI 模型抢先复现，团队目前只发布含 41 个 Lean 文件、7424 行代码的压缩包，仅保留定理陈述，证明主体全部以 sorry 占位，完整证明预计很快发布。</li>
+        </ul>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.aibase.com/news/32748" target="_blank" rel="noopener noreferrer">OpenAI 请求法院驳回加拿大 Tumbler Ridge 校园枪击案相关诉讼，称无义务向警方报告 ChatGPT 用户行为</a>
+          
+        </div>
+        <div class="news-meta">AIBase · 另 1 篇报道 · 最新 12-08 13:41</div>
+        <ul class="news-note">
+          <li>12 月 7 日披露的解封法庭文件显示，OpenAI 正式请求联邦法院驳回多起由加拿大 Tumbler Ridge 校园枪击案引发的诉讼，核心论点是公司没有法定义务向执法部门报告枪手与 ChatGPT 的交互。</li>
+          <li>OpenAI 否认聊天机器人开发者负有类似心理治疗师的「特殊警示义务」，并称 ChatGPT 累计拒绝该用户危险提示超 1800 次、建议其寻求专业帮助超 500 次；此前法官已驳回 OpenAI 封存相关聊天记录的请求。</li>
+          <li>受害者家属指控 OpenAI 存在过失并协助教唆；此案被视为界定生成式 AI 公司对用户行为注意义务的重要判例。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 1 篇报道</summary>
+          <ul>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32750" target="_blank" rel="noopener noreferrer">AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩</a></li>
+          </ul>
+        </details>
+      </li>
+      </ol>
+      <div class="news-toggle-wrap">
+        <button type="button" class="news-toggle" id="news-toggle-24h" aria-expanded="false" aria-controls="news-list-24h">展开更多</button>
+      </div>
+      <script>
+      (function () {
+        var btn = document.getElementById("news-toggle-24h");
+        var list = document.getElementById("news-list-24h");
+        if (!btn || !list) return;
+        btn.addEventListener("click", function () {
+          var collapsed = list.classList.toggle("is-collapsed");
+          btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+          btn.textContent = collapsed ? "展开更多" : "收起";
+        });
+      })();
+      </script>
+      </div>
+      <div class="news-panel" role="tabpanel" id="news-panel-7d" aria-labelledby="news-tab-7d" hidden>
+        <span class="section-meta">近 7 天（2026-12-03 ~ 2026-12-09）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 173 · 资讯束 · 雷达 2026-12-08 19:54 北京时间 · <a href="https://news.learnprompt.pro" target="_blank" rel="noopener noreferrer">news.learnprompt.pro</a> · 默认 5 条（重点） · 可展开至 10 条</span>
+      <ol class="news-list is-collapsed" id="news-list-7d">
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://openai.com/index/introducing-gpt-6-2-astra-sol" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Astra 与 Sol：Astra 在 Agents’ Last Exam 较上代高 5.2 分且成本不到三分之一，API 降价 20%</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">OpenAI · X · sama · X · ArtificialAnlys · 另 24 篇报道</div>
+        <ul class="news-note">
+          <li>OpenAI 发布旗舰 GPT-6.2 Astra（面向最难项目）和更高效的日常模型 GPT-6.2 Sol，号称在更少输出 token 下完成高难度任务；Astra 已可在 API、ChatGPT Work 与 Codex 中使用。</li>
+          <li>在 Agents’ Last Exam 上，Astra 较 GPT-6 Astra 高 5.2 分且单任务成本不到三分之一，并较 Claude Fable 5.2 高 5.5 分、成本约为其 5%；API 输入/输出价格较 GPT-6 Astra 降低 20%（百万 token 为 $8 / 缓存 $0.40 / 输出 $40）。</li>
+          <li>Sol 维持 GPT-6.1 Sol 的 API 定价，在 FrontierCode 2.0 上距 Astra 仅 0.5 分、成本约五分之一，并在 LifeVal 日常任务评测中以约七分之一成本超过 GPT-6 Astra。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 24 篇报道</summary>
+          <ul>
+            <li><span class="src">OpenAI</span><a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol</a></li>
+            <li><span class="src">X · sama</span><a href="https://x.com/sama/status/2122798039899263456" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Sol 与 Astra</a></li>
+            <li><span class="src">X · ArtificialAnlys</span><a href="https://x.com/ArtificialAnlys/status/2122797742481375611" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra 登顶 AA-3D 榜单</a></li>
+            <li><span class="src">THE DECODER</span><a href="https://the-decoder.com/openai-launches-gpt-6-2-astra-and-sol-with-lower-api-prices-and-some-benchmark-gains/" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Astra 与 Sol，API 降价并公布多项基准表现</a></li>
+            <li><span class="src">X · rohanpaul_ai</span><a href="https://x.com/rohanpaul_ai/status/2122757283449082323" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra system card 显示自改进评级 High、网络安全评级 Critical</a></li>
+            <li><span class="src">X · ArtificialAnlys</span><a href="https://x.com/ArtificialAnlys/status/2122757022710104131" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra 登顶 AA-Robotics 榜</a></li>
+            <li><span class="src">X · OpenRouter</span><a href="https://x.com/OpenRouter/status/2122754139533066653" target="_blank" rel="noopener noreferrer">OpenAI GPT-6.2 Astra 和 GPT-6.2 Sol 上线 OpenRouter</a></li>
+            <li><span class="src">X · gdb</span><a href="https://x.com/gdb/status/2122752345364935113" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Astra 与 Sol</a></li>
+            <li><span class="src">X · arcprize</span><a href="https://x.com/arcprize/status/2122751235841220774" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra 在 ARC-AGI-3 动作效率表现</a></li>
+            <li><span class="src">X · arcprize</span><a href="https://x.com/arcprize/status/2122751233442156678" target="_blank" rel="noopener noreferrer">OpenAI GPT-6.2 Astra 在 ARC-AGI (Verified) 上取得 100% 满分</a></li>
+            <li><span class="src">X · arcprize</span><a href="https://x.com/arcprize/status/2122751234964664506" target="_blank" rel="noopener noreferrer">Sol 在 ARC-AGI-3 高分低成本表现</a></li>
+            <li><span class="src">X · ArtificialAnlys</span><a href="https://x.com/ArtificialAnlys/status/2122750634210529569" target="_blank" rel="noopener noreferrer">Artificial Analysis 评测 GPT-6.2 Astra 与 GPT-6.2 Sol：智能指数第二，编码代理无提升</a></li>
+            <li><span class="src">X：Tibo (@thsottiaux)</span><a href="https://x.com/thsottiaux/status/2122929634916679820" target="_blank" rel="noopener noreferrer">OpenAI Codex 团队成员解释 6.2 Sol/Astra 评测视频与现场反馈的差异</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32367" target="_blank" rel="noopener noreferrer">OpenAI 官宣 GPT-6.2 Astra 与 Sol：API 成本暴降 60%，全面赋能专业研究与日常办公</a></li>
+            <li><span class="src">Simon Willison 博客</span><a href="https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/" target="_blank" rel="noopener noreferrer">Simon Willison 实测 OpenAI 新模型 GPT-6.2 Astra 与 GPT-6.2 Sol</a></li>
+            <li><span class="src">IT之家·人工智能</span><a href="https://www.ithome.com/1/028/577.htm" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Astra 和 Sol：部分成绩超越 Claude Fable 5.2 且成本大降</a></li>
+            <li><span class="src">MarkTechPost（RSS）</span><a href="https://www.marktechpost.com/2026/11/17/openai-gpt-6-2-astra-sol-release/" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6.2 Astra 与 Sol，Astra API 降价 20%</a></li>
+            <li><span class="src">GitHub Changelog</span><a href="https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available" target="_blank" rel="noopener noreferrer">OpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now available</a></li>
+            <li><span class="src">X：Aravind Srinivas（Perplexity CEO） (@AravSrinivas)</span><a href="https://x.com/AravSrinivas/status/2122815321958695096" target="_blank" rel="noopener noreferrer">Perplexity 上线 GPT-6.2 Astra 与 GPT-6.2 Sol，WANDR 成绩较前代提升</a></li>
+            <li><span class="src">X：Charlie Holtz（@charlieholtz）</span><a href="https://x.com/charlieholtz/status/2122815071726469159" target="_blank" rel="noopener noreferrer">GPT-6.2 Sol 与 Astra 上线 Conductor</a></li>
+            <li><span class="src">X：Perplexity (@perplexity_ai)</span><a href="https://x.com/perplexity_ai/status/2122814545639223348" target="_blank" rel="noopener noreferrer">Perplexity 上线 GPT-6.2 Astra 和 GPT-6.2 Sol，并公布 WANDR 基准成绩</a></li>
+            <li><span class="src">X：Artificial Analysis (@ArtificialAnlys)</span><a href="https://x.com/ArtificialAnlys/status/2123236464003588136" target="_blank" rel="noopener noreferrer">Artificial Analysis 评测 GPT-6.2 Astra 与 Sol 的性格变化：回复更短更自然</a></li>
+            <li><span class="src">X：Arena (@arena)</span><a href="https://x.com/arena/status/2123234410032214464" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra 和 Sol 登上 Arena 新版 Agent Arena Index，分列第 6 和第 11</a></li>
+            <li><span class="src">X：Greg Brockman (@gdb)</span><a href="https://x.com/gdb/status/2123719297096990726" target="_blank" rel="noopener noreferrer">GPT-6.2 Astra 物理3D理解超人类基线</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://deepmind.google/blog/gemini-4-carbon-is-now-available" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">Google DeepMind · Google · The Verge · 另 6 篇报道</div>
+        <ul class="news-note">
+          <li>Google 向开发者、企业、科研与消费者开放 Gemini 4 Carbon，定位为目前最强模型，侧重网络安全与长周期 Agent 工作流；Argon 仍被推荐用于大多数工程与知识工作。</li>
+          <li>官方称其在 CursorBench 4.0、Perplexity WANDR 与 Zapier AutomationBench 三项独立基准排名第一，单任务成本不到次优外部模型的一半；导入价为每百万 token 输入 2 美元、输出 10 美元。</li>
+          <li>付费 API、Google AI Studio、Gemini for business 与 AI Ultra（Gemini 应用、Search 的 AI Mode、Antigravity）现已可用；Antigravity 预览 /swarm，可将一条提示拆成可实时跟踪的智能体团队。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 6 篇报道</summary>
+          <ul>
+            <li><span class="src">Google</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available" target="_blank" rel="noopener noreferrer">Gemini 4 Carbon is now available</a></li>
+            <li><span class="src">The Verge</span><a href="https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout" target="_blank" rel="noopener noreferrer">Google releases Gemini 4 Carbon with agent ‘swarm’ feature</a></li>
+            <li><span class="src">Engadget</span><a href="https://www.engadget.com/2311855/gemini-4-carbon-now-available-worldwide" target="_blank" rel="noopener noreferrer">Google Gemini 4 Carbon 现已在全球广泛上线</a></li>
+            <li><span class="src">Techmeme</span><a href="https://www.techmeme.com/261110/p30" target="_blank" rel="noopener noreferrer">Google rolls out Gemini 4 Carbon to paid API and AI Ultra users two weeks after Fairwind preview</a></li>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32223" target="_blank" rel="noopener noreferrer">谷歌旗舰 Gemini 4 Carbon 正式发布：多智能体协作一夜造游戏，网络安全与科学推理迎来质的飞跃</a></li>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32232" target="_blank" rel="noopener noreferrer">谷歌 Gemini 4 Carbon 亮相：专啃硬骨头，思考越久越准</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">Google 官方博客 · X：Artificial Analysis (@ArtificialAnlys) · X：Rohan Paul (@rohanpaul_ai) · 另 37 篇报道</div>
+        <ul class="news-note">
+          <li>Google 发布 Gemini 4 Neon，定位在复杂软件工程、知识工作和科学工作流中以前沿智能快速完成端到端任务：支持多文件调试与重构、100 万 token 上下文和 4 档可调思考级别，官方称其在内部 Antigravity 测试中幻觉率为迄今最低。</li>
+          <li>Artificial Analysis 智能指数（xhigh）得 61 分、总榜第三，较 Gemini 4 Carbon（high）高 1 分；编码代理得分 59，与 Claude Opus 5.5、Claude Fable 5.2 相当。Google 员工称其速度接近 Carbon 的 3 倍，并保持相近智能水平。这是一个月内推出的第四个 Gemini 4 系列模型。</li>
+          <li>即日起向 Google AI Pro/Ultra 订阅用户在 Gemini 应用的 Chat 与 Tasks 中开放，并登陆 Gemini API 付费层（gemini-4-neon，每百万 token 输入 $3 / 输出 $15）、AI Studio、Antigravity 与 Gemini 商业版；官方称写作更利落，对表格、PDF 和照片等上传文件的解析也更准。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 37 篇报道</summary>
+          <ul>
+            <li><span class="src">X：Artificial Analysis (@ArtificialAnlys)</span><a href="https://x.com/ArtificialAnlys/status/2123170645777526962" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，Artificial Analysis 智能指数 61 分排名第三</a></li>
+            <li><span class="src">X：Rohan Paul (@rohanpaul_ai)</span><a href="https://x.com/rohanpaul_ai/status/2123170168201486582" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，Artificial Analysis 排名第三</a></li>
+            <li><span class="src">X：OpenRouter (@OpenRouter)</span><a href="https://x.com/OpenRouter/status/2123170058574905675" target="_blank" rel="noopener noreferrer">Google DeepMind 的 Gemini 4 Neon 上线 OpenRouter</a></li>
+            <li><span class="src">X：Ammaar Reshi (@ammaar)</span><a href="https://x.com/ammaar/status/2123169924222754968" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，速度接近 Carbon 的 3 倍</a></li>
+            <li><span class="src">X：Gemini (@GeminiApp)</span><a href="https://x.com/GeminiApp/status/2123169070988337603" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 上线，Google AI Pro 和 Ultra 订阅用户可在 Chat 和 Tasks 中选用</a></li>
+            <li><span class="src">X：Gemini (@GeminiApp)</span><a href="https://x.com/GeminiApp/status/2123168841853555119" target="_blank" rel="noopener noreferrer">Gemini Neon 写作与文件解析升级</a></li>
+            <li><span class="src">X：Gemini (@GeminiApp)</span><a href="https://x.com/GeminiApp/status/2123168704662012079" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 向 Google AI Pro 和 Ultra 订阅用户开放</a></li>
+            <li><span class="src">X：Google AI (@GoogleAI)</span><a href="https://x.com/GoogleAI/status/2123168244861141164" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，面向 Pro/Ultra 订阅用户及 Gemini API 付费层推送</a></li>
+            <li><span class="src">X：Google AI (@GoogleAI)</span><a href="https://x.com/GoogleAI/status/2123168242797809944" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon：主打快速端到端任务完成</a></li>
+            <li><span class="src">X：Demis Hassabis (@demishassabis)</span><a href="https://x.com/demishassabis/status/2123168223147499629" target="_blank" rel="noopener noreferrer">Demis Hassabis 宣布推出 Gemini 4 Neon</a></li>
+            <li><span class="src">X：Logan Kilpatrick (@OfficialLoganK)</span><a href="https://x.com/OfficialLoganK/status/2123168167803654639" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon</a></li>
+            <li><span class="src">X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)</span><a href="https://x.com/_philschmid/status/2123168017940959315" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon 模型</a></li>
+            <li><span class="src">X：Google DeepMind (@GoogleDeepMind)</span><a href="https://x.com/GoogleDeepMind/status/2123167889976905966" target="_blank" rel="noopener noreferrer">Google DeepMind 发布 Gemini 4 Neon，Artificial Analysis 智能指数排名第三</a></li>
+            <li><span class="src">X：Sundar Pichai (@sundarpichai)</span><a href="https://x.com/sundarpichai/status/2123167785790648751" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon</a></li>
+            <li><span class="src">The Decoder：AI News（RSS）</span><a href="https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，一个月内第四个新 Gemini 模型</a></li>
+            <li><span class="src">Gemini API：更新日志（网页）</span><a href="https://ai.google.dev/gemini-api/docs/changelog#11-18-2026" target="_blank" rel="noopener noreferrer">Gemini 4 Neon（gemini-4-neon）正式发布，付费档 $3/$15 每百万 token</a></li>
+            <li><span class="src">Latent Space（RSS）</span><a href="https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/" target="_blank" rel="noopener noreferrer">Google DeepMind 发布 Gemini 4 Neon，约七周内第四款 Gemini 4 模型</a></li>
+            <li><span class="src">MarkTechPost（RSS）</span><a href="https://www.marktechpost.com/2026/11/18/google-gemini-4-neon-release/" target="_blank" rel="noopener noreferrer">Google DeepMind 发布 Gemini 4 Neon：1M 上下文，AA Coding Agent Index 第一</a></li>
+            <li><span class="src">X：卡尔的 AI 沃茨 (@aiwarts)</span><a href="https://x.com/aiwarts/status/2123245199300370650" target="_blank" rel="noopener noreferrer">谷歌发布 Gemini 4 Neon，作者称 Antigravity 拖后腿</a></li>
+            <li><span class="src">Simon Willison 博客</span><a href="https://simonwillison.net/2026/Nov/18/llm-gemini/" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，Simon Willison 实测指其让 Gemini 4 系列定价更混乱</a></li>
+            <li><span class="src">IT之家·人工智能</span><a href="https://www.ithome.com/1/029/144.htm" target="_blank" rel="noopener noreferrer">谷歌推出 Gemini 4 Neon 模型，编程 AI 智能体指数排名第一</a></li>
+            <li><span class="src">X：Cursor (@cursor_ai)</span><a href="https://x.com/cursor_ai/status/2123198346802450926" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 上线 Cursor</a></li>
+            <li><span class="src">X：indigo (@indigox)</span><a href="https://x.com/indigox/status/2123193703854698588" target="_blank" rel="noopener noreferrer">indigo 评 Google Neon 编码指标第一却被上时代 harness 拖累</a></li>
+            <li><span class="src">X：Arena (@arena)</span><a href="https://x.com/arena/status/2123192239761596566" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 登上 Agent Arena Index 第 2，Google DeepMind 发布节奏加快</a></li>
+            <li><span class="src">X：Google (@Google)</span><a href="https://x.com/Google/status/2123172294260396442" target="_blank" rel="noopener noreferrer">Google 开始推送 Gemini 4 Neon，覆盖订阅端、API 与企业用户</a></li>
+            <li><span class="src">X：Google (@Google)</span><a href="https://x.com/Google/status/2123172292175822907" target="_blank" rel="noopener noreferrer">Google 发布 Neon 模型：四级思考与科研可视化</a></li>
+            <li><span class="src">X：Google (@Google)</span><a href="https://x.com/Google/status/2123172285188014398" target="_blank" rel="noopener noreferrer">Google 介绍 Gemini 4 Neon 的可控性与低编造率表现</a></li>
+            <li><span class="src">X：Google (@Google)</span><a href="https://x.com/Google/status/2123172282574987698" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Neon，主打前沿智能与快速端到端任务完成</a></li>
+            <li><span class="src">X：Arena (@arena)</span><a href="https://x.com/arena/status/2123169189397709174" target="_blank" rel="noopener noreferrer">Arena 发布 Agent Arena Index：Gemini 4 Neon (High) 以 1336 分排名第二</a></li>
+            <li><span class="src">Google DeepMind：Blog（RSS）</span><a href="https://deepmind.google/blog/introducing-gemini-4-neon/" target="_blank" rel="noopener noreferrer">Google DeepMind 发布 Gemini 4 Neon</a></li>
+            <li><span class="src">X：Arena (@arena)</span><a href="https://x.com/arena/status/2123528811572846972" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 实测：Peter Gostev 对比 Opus、Fable 等模型的首发体验</a></li>
+            <li><span class="src">X：Artificial Analysis (@ArtificialAnlys)</span><a href="https://x.com/ArtificialAnlys/status/2123513872095269336" target="_blank" rel="noopener noreferrer">Artificial Analysis 解读 Gemini 4 Carbon、Neon 与 Hydrogen 定价及推理表现差异</a></li>
+            <li><span class="src">X：Google (@Google)</span><a href="https://x.com/Google/status/2123470665210851508" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 打造霞慕尼滑雪模拟器</a></li>
+            <li><span class="src">社区更新 · 2026-11-19</span><a href="https://waytoagi.feishu.cn/wiki/Gm5gw8TKwiVRZZkaIiBcrsZVnyb?from=from_copylink" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 发布：第 10 号元素「氖」</a></li>
+            <li><span class="src">The Decoder：AI News（RSS）</span><a href="https://the-decoder.com/googles-latest-ai-model-is-faster-cheaper-and-smarter-than-its-flagship-predecessor-from-just-weeks-ago/" target="_blank" rel="noopener noreferrer">Google DeepMind 发布 Gemini 4 Neon，速度更快价格更低并超越 Carbon</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32396" target="_blank" rel="noopener noreferrer">谷歌发布 Gemini 4 Neon，速度飙升 3 倍还支持百万上下文</a></li>
+            <li><span class="src">X：Google (@Google)</span><a href="https://x.com/Google/status/2123575135232024719" target="_blank" rel="noopener noreferrer">Gemini 4 Neon 纯代码动画演绎济慈《秋颂》</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://deepmind.google/blog/introducing-gemini-4-hydrogen" target="_blank" rel="noopener noreferrer">Google 发布 Gemini 4 Hydrogen：面向日常 Agent 工作流的高效模型，默认高思考档跑分超过 Argon</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">Google DeepMind · Google · Ars Technica · 另 9 篇报道</div>
+        <ul class="news-note">
+          <li>Google DeepMind 发布 Gemini 4 Hydrogen，定位日常编程与多样化 Agent 执行；官方称默认 high 思考档在 Artificial Analysis Intelligence Index 上得到 51 分，超过体量更大的 Gemini 4 Argon（50 分），xhigh 档可达 54 分。</li>
+          <li>定价在 100 万 token 上下文内统一为每百万输入 1.50 美元、输出 7.50 美元；官方称相对 Gemini 3.8 Flash，默认档完成任务快约 2.5 倍，Terminal-Bench 4.1 从 18.2% 提到 57%，已对所有 AI Studio / Gemini API 档位、Gemini 应用、Search 以及 Antigravity 的付费用户开放。</li>
+          <li>同日还介绍了 Antigravity 中的 Orchestrator，可在同一会话里动态切换 Carbon 与 Hydrogen；Hydrogen 提供 low / medium / high（默认）和新增的 xhigh 四档思考深度。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 9 篇报道</summary>
+          <ul>
+            <li><span class="src">Google</span><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen" target="_blank" rel="noopener noreferrer">Introducing Gemini 4 Hydrogen</a></li>
+            <li><span class="src">Ars Technica</span><a href="https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash" target="_blank" rel="noopener noreferrer">Google rolls out Gemini 4 Hydrogen, finally replacing 3.8 Flash</a></li>
+            <li><span class="src">The Next Web</span><a href="https://thenextweb.com/news/google-gemini-4-hydrogen-fast-cheap-model-everyone" target="_blank" rel="noopener noreferrer">Google&#x27;s Gemini 4 Hydrogen is a faster, cheaper model for everyone</a></li>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/googles-gemini-4-hydrogen-outscores-the-bigger-argon-just-four-weeks-after-its-launch" target="_blank" rel="noopener noreferrer">Google&#x27;s Gemini 4 Hydrogen outscores the bigger Argon just four weeks after its launch</a></li>
+            <li><span class="src">Techmeme</span><a href="https://www.techmeme.com/261112/p46" target="_blank" rel="noopener noreferrer">Google launches Gemini 4 Hydrogen, priced at $1.50/1M input and $7.50/1M output</a></li>
+            <li><span class="src">Techmeme</span><a href="https://www.techmeme.com/261112/p47" target="_blank" rel="noopener noreferrer">Gemini 4 Hydrogen is available across AI Studio, the Gemini API, Search, and more</a></li>
+            <li><span class="src">Hacker News</span><a href="https://news.ycombinator.com/item?id=50471431" target="_blank" rel="noopener noreferrer">Gemini 4 Hydrogen</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32318" target="_blank" rel="noopener noreferrer">比高端型号还猛却更便宜，Google 用&quot;Gemini 4 Hydrogen&quot;上演反向内卷</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32298" target="_blank" rel="noopener noreferrer">谷歌重磅发布 Gemini 4 Hydrogen：主打高速编程与智能体任务，性能实现跨越式升级</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card">
+        <div class="news-card-head">
+          <a class="title" href="https://openai.com/index/introducing-gpt-6-cyber" target="_blank" rel="noopener noreferrer">OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型</a>
+          <span class="badge-focus">重点</span>
+        </div>
+        <div class="news-meta">OpenAI · The Decoder · TechCrunch · 另 10 篇报道</div>
+        <ul class="news-note">
+          <li>OpenAI 发布 GPT-6 Cyber，拓展对齐网络安全 Agent 的能力边界。</li>
+          <li>报道称其既能发现/攻破系统弱点，也能提出修复方案。</li>
+          <li>引发「防御模型是否足够」与双用途风险的讨论。</li>
+          <li>中文报道称其在演示中挖出约 81 个 Firefox 高危漏洞，攻防双用途争议升温。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 10 篇报道</summary>
+          <ul>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/openais-gpt-6-cyber-can-both-break-into-systems-and-propose-how-to-fix-them" target="_blank" rel="noopener noreferrer">OpenAI 的 GPT-6 Cyber 既能攻破系统，也能给出修复方案</a></li>
+            <li><span class="src">TechCrunch</span><a href="https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough" target="_blank" rel="noopener noreferrer">OpenAI 发布了新的网络安全模型，这就够了吗？</a></li>
+            <li><span class="src">X</span><a href="https://twitter.com/OpenAI/status/2118390190246879554" target="_blank" rel="noopener noreferrer">OpenAI：GPT-6 Cyber</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32132" target="_blank" rel="noopener noreferrer">OpenAI 迄今最强网络安全模型 GPT-6 Cyber 正式发布：精准挖出 81 个 Firefox 高危漏洞</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32135" target="_blank" rel="noopener noreferrer">一把双刃剑：OpenAI 最强安全模型 GPT-6 Cyber 揪出 81 个 Firefox 漏洞</a></li>
+            <li><span class="src">Slashdot</span><a href="https://it.slashdot.org/story/26/11/06/1755247/openais-new-cyber-model-found-ways-to-attack-nearly-1000-linux-flaws" target="_blank" rel="noopener noreferrer">OpenAI&#x27;s New Cyber Model Found Ways to Attack Nearly 1,000 Linux Flaws</a></li>
+            <li><span class="src">X</span><a href="https://www.phoronix.com/news/OpenAI-948-Linux-LPE-Bugs" target="_blank" rel="noopener noreferrer">OpenAI Finds 948 Local Privilege Escalation Bugs in the Linux Kernel</a></li>
+            <li><span class="src">Mashable</span><a href="https://www.mashable.com/article/openai-gpt-6-cyber-exploits" target="_blank" rel="noopener noreferrer">OpenAI says its new GPT-6 Cyber has already uncovered thousands of exploits</a></li>
+            <li><span class="src">TNW</span><a href="https://thenextweb.com/news/openai-gpt-6-cyber-launch-firefox-linux-daybreak-red" target="_blank" rel="noopener noreferrer">OpenAI’s GPT-6 Cyber found 81 new Firefox flaws and is rated ‘Critical’</a></li>
+            <li><span class="src">TechRadar</span><a href="https://www.techradar.com/pro/security/openai-says-its-cyber-model-found-and-patched-nearly-1000-linux-kernel-security-issues" target="_blank" rel="noopener noreferrer">OpenAI says its cyber model found and patched nearly 1000 Linux kernel security issues</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://qwen.ai/blog?id=qwen4-max" target="_blank" rel="noopener noreferrer">阿里正式发布 Qwen4-Max：2.4T 骨干、百万 token 上下文，官方称单任务成本较 Qwen3.8-Max 降约 62%</a>
+          
+        </div>
+        <div class="news-meta">Qwen · X · Qwen · X · Arena · 另 6 篇报道</div>
+        <ul class="news-note">
+          <li>通义千问官方宣布正式发布 Qwen4-Max，基于新的 Qwen4 架构：2.4T 骨干参数、每 token 激活 71B，另有 328B N-gram Embedding 参数，具备原生视觉能力与 100 万 token 上下文。官方称预训练过程稳定，全程无 loss spike。</li>
+          <li>官方评测称，相较 Qwen3.8-Max，Work360 上 token 用量约降 24%–35%，Terminal-Bench 4.0 约降 48%–49%，平均单任务成本从 4.43 美元降至 1.67 美元，降幅约 62%。模型已在 QwenCloud 提供 Token Plan 与 API，也可在 QwenWork、Qoder、QwenStudio 使用；官方同时表示 Qwen4 系列更小模型将逐步开源，Qwen4-Max 本身不开放权重。</li>
+          <li>通义千问还援引 Artificial Analysis：Intelligence Index 得 43 分，较 Qwen3.8-Max 高 9 分、落后 Kimi K3.1 Pro 3 分，单任务成本约 3.27 美元。Arena 称其在 Agent Arena 以约 1.47 万次真实会话净提升 7.5%、总榜第 14，成为榜上第一的中国模型，阿里巴巴实验室升至总榜第 5。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 6 篇报道</summary>
+          <ul>
+            <li><span class="src">X · Qwen</span><a href="https://x.com/Alibaba_Qwen/status/2122174463479542126" target="_blank" rel="noopener noreferrer">通义千问发布 Qwen4 Max，Intelligence Index 较 Qwen3.8 Max 高 9 分且成本更低</a></li>
+            <li><span class="src">X · Arena</span><a href="https://x.com/arena/status/2122153116959482051" target="_blank" rel="noopener noreferrer">Qwen4-Max 登顶 Agent Arena 中国模型榜首，Alibaba 排名升至总榜第14</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32332" target="_blank" rel="noopener noreferrer">阿里千问发布 Qwen4-Max: 以架构升级压低 token 消耗，单任务费用降58%</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32334" target="_blank" rel="noopener noreferrer">千问 AI 平台首发 Qwen4-Max: 以 Token 用量减半、得分升近28% 切入开发者市场</a></li>
+            <li><span class="src">Bloomberg</span><a href="https://www.bloomberg.com/news/articles/2026-11-16/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals" target="_blank" rel="noopener noreferrer">Alibaba unveils new flagship AI model in riposte to US rivals</a></li>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/alibabas-qwen4-max-takes-on-opus-5-5-gpt-6-and-kimi-k3-1-pro-at-much-lower-prices" target="_blank" rel="noopener noreferrer">阿里巴巴Qwen4-Max以低得多的价格迎战Opus 5.5、GPT-6和Kimi K3.1 Pro</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/" target="_blank" rel="noopener noreferrer">OpenAI 向部分用户推送 Chat 与 Work 合并后的共享用量，12 月起 Plus/Pro/Business 还将与 Codex 共用额度</a>
+          
+        </div>
+        <div class="news-meta">TechCrunch：AI（RSS） · The Decoder · Curated Media · 另 7 篇报道</div>
+        <ul class="news-note">
+          <li>OpenAI 开始向一小部分 ChatGPT Pro 用户推送 Chat 与 Work 合并后的体验，产品负责人 Thibault Sottiaux 在 X 上确认；两者共用一个用量计数，使用 Instant 模型的对话不计入且超限后仍可继续使用。发言人称多数用户不会更频繁触发重置，但少部分最重度用户可能更早到达上限。</li>
+          <li>另有报道称，12 月起 Plus、Pro 和 Business 套餐的用量将按 token 在 ChatGPT 与 Codex 之间共享，Work 模式的智能体能力并入主 ChatGPT 体验；用户可在 Settings → Usage 查看合并后的剩余用量和重置时间，达到上限可等待重置、升级套餐或购买 credits。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 7 篇报道</summary>
+          <ul>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/openais-upcoming-chat-and-work-merger-in-chatgpt-signals-the-end-of-all-you-can-prompt-pricing" target="_blank" rel="noopener noreferrer">OpenAI即将在ChatGPT中融合聊天与工作功能，预示着无限提示词定价模式的终结</a></li>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/openai-is-steering-chatgpt-users-toward-more-paid-usage" target="_blank" rel="noopener noreferrer">OpenAI正引导ChatGPT用户更多地为使用付费</a></li>
+            <li><span class="src">Curated Media</span><a href="https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs" target="_blank" rel="noopener noreferrer">OpenAI 终于要把 ChatGPT 的 Chat 和 Work 两个标签页合并了</a></li>
+            <li><span class="src">TechURLs</span><a href="https://www.techmeme.com/261102/p21" target="_blank" rel="noopener noreferrer">Email: OpenAI plans to merge ChatGPT&#x27;s Chat and Work tabs on desktop, rolling out to select users before a wider release; Codex remains a separate experience (Ivan Mehta/TechCrunch)</a></li>
+            <li><span class="src">IT之家·人工智能</span><a href="https://www.ithome.com/1/032/599.htm" target="_blank" rel="noopener noreferrer">OpenAI 开始合并 ChatGPT 聊天与工作模式，重度用户或更早触及限额</a></li>
+            <li><span class="src">X：Rohan Paul (@rohanpaul_ai)</span><a href="https://x.com/rohanpaul_ai/status/2125768849782120797" target="_blank" rel="noopener noreferrer">OpenAI 将让 ChatGPT 与 Codex 共享用量额度，重度用户可能更早触及上限</a></li>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/32533" target="_blank" rel="noopener noreferrer">OpenAI启动ChatGPT聊天与工作模式整合，重度用户高级推理额度或受限</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash" target="_blank" rel="noopener noreferrer">Google 发布 Gemini Omni 1.2 Flash：视频片段至 15 秒、价格下调约 30%</a>
+          
+        </div>
+        <div class="news-meta">Google · The Decoder · TNW · 另 6 篇报道</div>
+        <ul class="news-note">
+          <li>Google 推出 Gemini Omni 1.2 Flash，强调更快速度与更高性价比。</li>
+          <li>AI 视频片段最长可至约 15 秒，报道称价格下调约 30%。</li>
+          <li>强化 Google 在可控短视频生成上的产品竞争力。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 6 篇报道</summary>
+          <ul>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/googles-gemini-omni-1-2-flash-stretches-ai-video-clips-to-15-seconds-and-cuts-pricing-by-30-percent" target="_blank" rel="noopener noreferrer">Google 的 Gemini Omni 1.2 Flash 把 AI 视频片段延长到 15 秒，价格下调 30%</a></li>
+            <li><span class="src">TNW</span><a href="https://thenextweb.com/news/google-gemini-omni-1-2-flash-video-15-seconds-price-cut" target="_blank" rel="noopener noreferrer">Google 的 Gemini Omni 1.2 Flash 以更低成本生成 15 秒 AI 视频</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32146" target="_blank" rel="noopener noreferrer">谷歌发布 Gemini Omni1.2Flash:单次时长增至15秒，成本降幅达30%</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32149" target="_blank" rel="noopener noreferrer">谷歌重磅发布 Omni 1.2 Flash：视频生成上限延长至 15 秒，API 价格大降 30%</a></li>
+            <li><span class="src">TechMeme</span><a href="https://www.techmeme.com/261105/p70" target="_blank" rel="noopener noreferrer">Google rolls out Gemini Omni 1.2 Flash, clips up to 15 seconds</a></li>
+            <li><span class="src">Official</span><a href="https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips" target="_blank" rel="noopener noreferrer">Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://techcrunch.com/2026/11/05/claude-can-now-analyze-your-spending-with-its-new-personal-finance-tool" target="_blank" rel="noopener noreferrer">Claude 上线 Personal Finance：可连接银行账户分析消费</a>
+          
+        </div>
+        <div class="news-meta">TechCrunch · TechMeme · The Verge · 另 8 篇报道</div>
+        <ul class="news-note">
+          <li>Anthropic 为 Claude 推出 Personal Finance 工具，可分析个人消费。</li>
+          <li>报道称可通过 Plaid 等连接银行账户。</li>
+          <li>把助手能力延伸到高敏感个人财务场景，隐私与授权成关键。</li>
+          <li>后续报道强调经 Plaid 只读接入银行账户，不可转账；美国 beta。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 8 篇报道</summary>
+          <ul>
+            <li><span class="src">TechMeme</span><a href="https://www.techmeme.com/261105/p44" target="_blank" rel="noopener noreferrer">Anthropic launches Personal Finance in Claude</a></li>
+            <li><span class="src">The Verge</span><a href="https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance" target="_blank" rel="noopener noreferrer">Claude AI 可以直接接入你的银行账户</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32128" target="_blank" rel="noopener noreferrer">Anthropic 推出 Claude 个人理财功能，支持智能消费分析与账单追踪</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32126" target="_blank" rel="noopener noreferrer">能看穿你的账单，却碰不了你的钱：Claude 杀入个人理财</a></li>
+            <li><span class="src">X</span><a href="https://x.com/claudeai/status/2118403117779988744" target="_blank" rel="noopener noreferrer">Claude：Personal Finance 无广告，美国 Pro/Max/Ultra 可用</a></li>
+            <li><span class="src">The Decoder</span><a href="https://the-decoder.com/anthropic-adds-bank-account-access-to-claude-so-users-can-track-their-spending" target="_blank" rel="noopener noreferrer">Anthropic adds bank account access to Claude so users can track their spending</a></li>
+            <li><span class="src">Mac Rumors</span><a href="https://www.macrumors.com/2026/11/05/claude-personal-finance" target="_blank" rel="noopener noreferrer">Claude Gets Personal Finance Feature With Bank Account Linking</a></li>
+            <li><span class="src">TNW</span><a href="https://thenextweb.com/news/anthropic-claude-personal-finance-plaid-read-only-beta" target="_blank" rel="noopener noreferrer">Anthropic lets Claude read your bank accounts, but not move money</a></li>
+          </ul>
+        </details>
+      </li>
+      <li class="news-card news-extra">
+        <div class="news-card-head">
+          <a class="title" href="https://www.kimi.com/blog/kimi-k3-1-pro" target="_blank" rel="noopener noreferrer">月之暗面发布 Kimi K3.1 Pro：100 万 token 上下文，开放权重将释出并上线 OpenRouter</a>
+          
+        </div>
+        <div class="news-meta">AIHot · AIBase · WayToAGI · 另 7 篇报道</div>
+        <ul class="news-note">
+          <li>月之暗面发布开源旗舰 Kimi K3.1 Pro，报道称参数与上下文规格显著提升。</li>
+          <li>中文媒体称其支持百万级上下文并计划开放权重。</li>
+          <li>属国产开源旗舰路线的新一波发布。</li>
+        </ul>
+        <details class="news-related">
+          <summary>另 7 篇报道</summary>
+          <ul>
+            <li><span class="src">AIHot</span><a href="https://artificialanalysis.ai/articles/kimi-k3-1-pro-launch-benchmarks" target="_blank" rel="noopener noreferrer">Kimi K3.1 Pro 发布，以 55 分位列 Artificial Analysis Intelligence Index 第 4</a></li>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/31846" target="_blank" rel="noopener noreferrer">月之暗面放 K3.1 预热视频，发布日期仍捂着</a></li>
+            <li><span class="src">AIHot</span><a href="https://x.com/OpenRouter/status/2113699820124934334" target="_blank" rel="noopener noreferrer">月之暗面 Kimi K3.1 Pro 上线 OpenRouter，1M 上下文多模态开源权重模型</a></li>
+            <li><span class="src">WayToAGI</span><a href="https://waytoagi.feishu.cn/wiki/ORN6wAYH9inauakETvgcJHtonQf?from=from_copylink" target="_blank" rel="noopener noreferrer">Kimi K3.1 Pro：智能前沿，更进一步</a></li>
+            <li><span class="src">AIHot</span><a href="https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&amp;mid=2647687627&amp;idx=1&amp;sn=4816c8130f378587885913b465fd686f" target="_blank" rel="noopener noreferrer">Kimi 发布开源旗舰模型 K3.1 Pro：2.8T 参数、100万 Token 上下文，实测 3D 与视频动效</a></li>
+            <li><span class="src">AIBase</span><a href="https://www.aibase.com/news/31903" target="_blank" rel="noopener noreferrer">参数直逼2.8T、支持百万上下文：月之暗面发布开源旗舰大模型K3.1 Pro</a></li>
+            <li><span class="src">AIbase</span><a href="https://www.aibase.com/news/32100" target="_blank" rel="noopener noreferrer">月之暗面开放 2.8 万亿参数 Kimi K3.1 Pro 权重，强势登顶 Agent Arena 开源榜</a></li>
+          </ul>
+        </details>
+      </li>
+      </ol>
+      <div class="news-toggle-wrap">
+        <button type="button" class="news-toggle" id="news-toggle-7d" aria-expanded="false" aria-controls="news-list-7d">展开更多</button>
+      </div>
+      <script>
+      (function () {
+        var btn = document.getElementById("news-toggle-7d");
+        var list = document.getElementById("news-list-7d");
+        if (!btn || !list) return;
+        btn.addEventListener("click", function () {
+          var collapsed = list.classList.toggle("is-collapsed");
+          btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+          btn.textContent = collapsed ? "展开更多" : "收起";
+        });
+      })();
+      </script>
+      </div>
+      <script>
+      (function () {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll("#news-tabs .news-tab"));
+        var panels = Array.prototype.slice.call(document.querySelectorAll(".news-panel"));
+        tabs.forEach(function (btn, i) {
+          btn.addEventListener("click", function () {
+            tabs.forEach(function (b, j) {
+              b.setAttribute("aria-selected", j === i ? "true" : "false");
+              if (panels[j]) {
+                if (j === i) panels[j].removeAttribute("hidden");
+                else panels[j].setAttribute("hidden", "");
+              }
+            });
+          });
+        });
+      })();
+      </script>
+    </section>
+
+    <hr class="section-divider" />
+
+    <div class="section-head" style="margin-top:1.15rem;margin-bottom:0">
+      <h2>AI 周榜仓库</h2>
+      <span class="section-meta">总榜 + 分榜 · 按本周新增星标 · 可多榜 · 默认前 3 · 可展开至 10</span>
+    </div>
+    <div class="repo-tabs" id="repo-tabs" role="tablist" aria-label="仓库分榜">
+            <button type="button" class="repo-tab" role="tab" id="repo-tab-0" aria-selected="true" aria-controls="repo-panel-0" data-tab-index="0">总榜</button>
+      <button type="button" class="repo-tab" role="tab" id="repo-tab-1" aria-selected="false" aria-controls="repo-panel-1" data-tab-index="1">Skill</button>
+      <button type="button" class="repo-tab" role="tab" id="repo-tab-2" aria-selected="false" aria-controls="repo-panel-2" data-tab-index="2">Agent</button>
+      <button type="button" class="repo-tab" role="tab" id="repo-tab-3" aria-selected="false" aria-controls="repo-panel-3" data-tab-index="3">模型与推理</button>
+      <button type="button" class="repo-tab" role="tab" id="repo-tab-4" aria-selected="false" aria-controls="repo-panel-4" data-tab-index="4">应用与产品</button>
+      <button type="button" class="repo-tab" role="tab" id="repo-tab-5" aria-selected="false" aria-controls="repo-panel-5" data-tab-index="5">开发工具链</button>
+      <button type="button" class="repo-tab" role="tab" id="repo-tab-6" aria-selected="false" aria-controls="repo-panel-6" data-tab-index="6">数据与评测</button>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-0" aria-labelledby="repo-tab-0">
+<ol class="cards is-collapsed" id="repo-list-0">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">stablyai/orca</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 166,282</strong></span>
+              <span class="pill week">本周 <strong>+15,894</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Orca lets you run a fleet of bots with…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+15,894</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">elementalsouls/Claude-BugHunter</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 36,709</strong></span>
+              <span class="pill week">本周 <strong>+6,959</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A Claude Code skill bundle for bug hunt…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,959</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 44%">
+            <div class="bar-fill" style="width:44%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener noreferrer">VoltAgent/awesome-design-md</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i></span>
+              <span class="pill">星标 <strong>★ 137,472</strong></span>
+              <span class="pill week">本周 <strong>+6,680</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A collection of DESIGN.md files analysi…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,680</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 42%">
+            <div class="bar-fill" style="width:42%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">BaaRai/ARTEX</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#00ADD8"></i>Go</span>
+              <span class="pill">星标 <strong>★ 34,833</strong></span>
+              <span class="pill week">本周 <strong>+6,601</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">ARTEX: AI autonomous penetration testin…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,601</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 42%">
+            <div class="bar-fill" style="width:42%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 57,679</strong></span>
+              <span class="pill week">本周 <strong>+6,488</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Big AI models on any consumer hardware:…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,488</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 41%">
+            <div class="bar-fill" style="width:41%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#89e051"></i>Shell</span>
+              <span class="pill">星标 <strong>★ 342,831</strong></span>
+              <span class="pill week">本周 <strong>+5,874</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">Agent 技能库</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：复制技能 → 装进 Agent → 复用能力"><span class="step">复制技能</span><span class="arrow" aria-hidden="true">→</span><span class="step">装进 Agent</span><span class="arrow" aria-hidden="true">→</span><span class="step">复用能力</span></div></div>
+        </div>
+        <p class="intro">开源 Agent Skills 合集，复制即用。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,874</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 37%">
+            <div class="bar-fill" style="width:37%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener noreferrer">RinDig/icm-architect</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 9,953</strong></span>
+              <span class="pill week">本周 <strong>+5,720</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Agent skill: design any process, idea…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,720</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 36%">
+            <div class="bar-fill" style="width:36%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#89e051"></i>Shell</span>
+              <span class="pill">星标 <strong>★ 335,001</strong></span>
+              <span class="pill week">本周 <strong>+5,405</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">An agentic skills framework &amp; software…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,405</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 34%">
+            <div class="bar-fill" style="width:34%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">affaan-m/ECC</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 319,462</strong></span>
+              <span class="pill week">本周 <strong>+5,241</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The agent harness performance optimizat…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,241</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 33%">
+            <div class="bar-fill" style="width:33%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Nutlope/hallmark" target="_blank" rel="noopener noreferrer">Nutlope/hallmark</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>CSS</span>
+              <span class="pill">星标 <strong>★ 68,605</strong></span>
+              <span class="pill week">本周 <strong>+4,812</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Anti-AI-slop design skill for Claude Co…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+4,812</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 30%">
+            <div class="bar-fill" style="width:30%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-0" aria-expanded="false" aria-controls="repo-list-0">展开更多</button>
+    </div>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-1" aria-labelledby="repo-tab-1" hidden>
+<ol class="cards is-collapsed" id="repo-list-1">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/elementalsouls/Claude-BugHunter" target="_blank" rel="noopener noreferrer">elementalsouls/Claude-BugHunter</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 36,709</strong></span>
+              <span class="pill week">本周 <strong>+6,959</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A Claude Code skill bundle for bug hunt…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,959</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#89e051"></i>Shell</span>
+              <span class="pill">星标 <strong>★ 342,831</strong></span>
+              <span class="pill week">本周 <strong>+5,874</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">Agent 技能库</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：复制技能 → 装进 Agent → 复用能力"><span class="step">复制技能</span><span class="arrow" aria-hidden="true">→</span><span class="step">装进 Agent</span><span class="arrow" aria-hidden="true">→</span><span class="step">复用能力</span></div></div>
+        </div>
+        <p class="intro">开源 Agent Skills 合集，复制即用。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,874</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 84%">
+            <div class="bar-fill" style="width:84%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener noreferrer">RinDig/icm-architect</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 9,953</strong></span>
+              <span class="pill week">本周 <strong>+5,720</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Agent skill: design any process, idea…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,720</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 82%">
+            <div class="bar-fill" style="width:82%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#89e051"></i>Shell</span>
+              <span class="pill">星标 <strong>★ 335,001</strong></span>
+              <span class="pill week">本周 <strong>+5,405</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">An agentic skills framework &amp; software…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,405</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 78%">
+            <div class="bar-fill" style="width:78%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">affaan-m/ECC</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 319,462</strong></span>
+              <span class="pill week">本周 <strong>+5,241</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The agent harness performance optimizat…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,241</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 75%">
+            <div class="bar-fill" style="width:75%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Nutlope/hallmark" target="_blank" rel="noopener noreferrer">Nutlope/hallmark</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>CSS</span>
+              <span class="pill">星标 <strong>★ 68,605</strong></span>
+              <span class="pill week">本周 <strong>+4,812</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Anti-AI-slop design skill for Claude Co…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+4,812</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 69%">
+            <div class="bar-fill" style="width:69%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/cathrynlavery/diagram-design" target="_blank" rel="noopener noreferrer">cathrynlavery/diagram-design</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>HTML</span>
+              <span class="pill">星标 <strong>★ 80,771</strong></span>
+              <span class="pill week">本周 <strong>+4,403</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">图表技能</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：装技能 → 出图示 → 少 Mermaid 烂图"><span class="step">装技能</span><span class="arrow" aria-hidden="true">→</span><span class="step">出图示</span><span class="arrow" aria-hidden="true">→</span><span class="step">少 Mermaid 烂图</span></div></div>
+        </div>
+        <p class="intro">给编程 Agent 的编辑级图表设计技能。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+4,403</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 63%">
+            <div class="bar-fill" style="width:63%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener noreferrer">mvanhorn/last30days-skill</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 82,364</strong></span>
+              <span class="pill week">本周 <strong>+3,959</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The #1 agentic social search engine。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,959</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 57%">
+            <div class="bar-fill" style="width:57%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">tt-a1i/archify</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 106,277</strong></span>
+              <span class="pill week">本周 <strong>+3,666</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Turn any idea, plan, or codebase into a…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,666</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 53%">
+            <div class="bar-fill" style="width:53%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/google-labs-code/stitch-skills" target="_blank" rel="noopener noreferrer">google-labs-code/stitch-skills</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 17,386</strong></span>
+              <span class="pill week">本周 <strong>+2,534</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A library of Agent Skills designed to w…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+2,534</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 36%">
+            <div class="bar-fill" style="width:36%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-1" aria-expanded="false" aria-controls="repo-list-1">展开更多</button>
+    </div>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-2" aria-labelledby="repo-tab-2" hidden>
+<ol class="cards is-collapsed" id="repo-list-2">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/stablyai/orca" target="_blank" rel="noopener noreferrer">stablyai/orca</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 166,282</strong></span>
+              <span class="pill week">本周 <strong>+15,894</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Orca lets you run a fleet of bots with…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+15,894</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener noreferrer">VoltAgent/awesome-design-md</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i></span>
+              <span class="pill">星标 <strong>★ 137,472</strong></span>
+              <span class="pill week">本周 <strong>+6,680</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A collection of DESIGN.md files analysi…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,680</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 42%">
+            <div class="bar-fill" style="width:42%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener noreferrer">BaaRai/ARTEX</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#00ADD8"></i>Go</span>
+              <span class="pill">星标 <strong>★ 34,833</strong></span>
+              <span class="pill week">本周 <strong>+6,601</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">ARTEX: AI autonomous penetration testin…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,601</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 42%">
+            <div class="bar-fill" style="width:42%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/RinDig/icm-architect" target="_blank" rel="noopener noreferrer">RinDig/icm-architect</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 9,953</strong></span>
+              <span class="pill week">本周 <strong>+5,720</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Agent skill: design any process, idea…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,720</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 36%">
+            <div class="bar-fill" style="width:36%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#89e051"></i>Shell</span>
+              <span class="pill">星标 <strong>★ 335,001</strong></span>
+              <span class="pill week">本周 <strong>+5,405</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">An agentic skills framework &amp; software…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,405</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 34%">
+            <div class="bar-fill" style="width:34%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">affaan-m/ECC</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 319,462</strong></span>
+              <span class="pill week">本周 <strong>+5,241</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The agent harness performance optimizat…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,241</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 33%">
+            <div class="bar-fill" style="width:33%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 21,464</strong></span>
+              <span class="pill week">本周 <strong>+4,419</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The Open Standard for Generative UI。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+4,419</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 28%">
+            <div class="bar-fill" style="width:28%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener noreferrer">mvanhorn/last30days-skill</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 82,364</strong></span>
+              <span class="pill week">本周 <strong>+3,959</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The #1 agentic social search engine。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,959</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 25%">
+            <div class="bar-fill" style="width:25%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">tt-a1i/archify</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 106,277</strong></span>
+              <span class="pill week">本周 <strong>+3,666</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Turn any idea, plan, or codebase into a…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,666</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 23%">
+            <div class="bar-fill" style="width:23%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">andrewyng/openworker</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 22,137</strong></span>
+              <span class="pill week">本周 <strong>+2,146</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">本周周榜上的 AI / Agent 相关仓库。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+2,146</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 14%">
+            <div class="bar-fill" style="width:14%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-2" aria-expanded="false" aria-controls="repo-list-2">展开更多</button>
+    </div>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-3" aria-labelledby="repo-tab-3" hidden>
+<ol class="cards is-collapsed" id="repo-list-3">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 57,679</strong></span>
+              <span class="pill week">本周 <strong>+6,488</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Big AI models on any consumer hardware:…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,488</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">affaan-m/ECC</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 319,462</strong></span>
+              <span class="pill week">本周 <strong>+5,241</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The agent harness performance optimizat…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5,241</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 81%">
+            <div class="bar-fill" style="width:81%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 21,464</strong></span>
+              <span class="pill week">本周 <strong>+4,419</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The Open Standard for Generative UI。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+4,419</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 68%">
+            <div class="bar-fill" style="width:68%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#dea584"></i>Rust</span>
+              <span class="pill">星标 <strong>★ 12,960</strong></span>
+              <span class="pill week">本周 <strong>+2,079</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Open source inference engine that sprea…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+2,079</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 32%">
+            <div class="bar-fill" style="width:32%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener noreferrer">unslothai/unsloth</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 82,506</strong></span>
+              <span class="pill week">本周 <strong>+1,815</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Local UI to run and train LLMs and diff…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,815</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 28%">
+            <div class="bar-fill" style="width:28%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">jesdga95/basalt</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 4,553</strong></span>
+              <span class="pill week">本周 <strong>+1,296</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Local inference engine optimized for NV…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,296</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 20%">
+            <div class="bar-fill" style="width:20%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer">jundot/omlx</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 25,149</strong></span>
+              <span class="pill week">本周 <strong>+867</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">LLM inference server with continuous ba…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+867</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 13%">
+            <div class="bar-fill" style="width:13%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/open-webui/open-webui" target="_blank" rel="noopener noreferrer">open-webui/open-webui</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Svelte</span>
+              <span class="pill">星标 <strong>★ 160,551</strong></span>
+              <span class="pill week">本周 <strong>+668</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">User-friendly AI Interface (Supports Ol…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+668</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 10%">
+            <div class="bar-fill" style="width:10%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/openvinotoolkit/openvino" target="_blank" rel="noopener noreferrer">openvinotoolkit/openvino</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 13,829</strong></span>
+              <span class="pill week">本周 <strong>+578</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">OpenVINO™ is an open source toolkit for…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+578</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 9%">
+            <div class="bar-fill" style="width:9%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/incoai/splash" target="_blank" rel="noopener noreferrer">incoai/splash</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 3,645</strong></span>
+              <span class="pill week">本周 <strong>+442</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A local inference engine for Apple sili…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+442</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 7%">
+            <div class="bar-fill" style="width:7%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-3" aria-expanded="false" aria-controls="repo-list-3">展开更多</button>
+    </div>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-4" aria-labelledby="repo-tab-4" hidden>
+<ol class="cards is-collapsed" id="repo-list-4">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 57,679</strong></span>
+              <span class="pill week">本周 <strong>+6,488</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Big AI models on any consumer hardware:…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,488</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/thesysdev/openui" target="_blank" rel="noopener noreferrer">thesysdev/openui</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 21,464</strong></span>
+              <span class="pill week">本周 <strong>+4,419</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The Open Standard for Generative UI。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+4,419</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 68%">
+            <div class="bar-fill" style="width:68%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/zhouxiaoka/autoclip" target="_blank" rel="noopener noreferrer">zhouxiaoka/autoclip</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 23,338</strong></span>
+              <span class="pill week">本周 <strong>+3,834</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">AutoClip｜The open-source OpusClip alter…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,834</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 59%">
+            <div class="bar-fill" style="width:59%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 78,235</strong></span>
+              <span class="pill week">本周 <strong>+3,528</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Use Claude Code, Codex, Antigravity, VS…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,528</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 54%">
+            <div class="bar-fill" style="width:54%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/andrewyng/openworker" target="_blank" rel="noopener noreferrer">andrewyng/openworker</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 22,137</strong></span>
+              <span class="pill week">本周 <strong>+2,146</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">本周周榜上的 AI / Agent 相关仓库。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+2,146</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 33%">
+            <div class="bar-fill" style="width:33%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener noreferrer">unslothai/unsloth</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 82,506</strong></span>
+              <span class="pill week">本周 <strong>+1,815</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Local UI to run and train LLMs and diff…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,815</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 28%">
+            <div class="bar-fill" style="width:28%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/WhiteTowerAI/ohmygame" target="_blank" rel="noopener noreferrer">WhiteTowerAI/ohmygame</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 5,897</strong></span>
+              <span class="pill week">本周 <strong>+1,790</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The open-source studio for making games…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,790</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 28%">
+            <div class="bar-fill" style="width:28%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener noreferrer">coreyhaines31/marketingskills</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#f1e05a"></i>JavaScript</span>
+              <span class="pill">星标 <strong>★ 65,217</strong></span>
+              <span class="pill week">本周 <strong>+1,449</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">营销技能</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：装技能 → 做增长 → 出文案"><span class="step">装技能</span><span class="arrow" aria-hidden="true">→</span><span class="step">做增长</span><span class="arrow" aria-hidden="true">→</span><span class="step">出文案</span></div></div>
+        </div>
+        <p class="intro">面向 Claude Code 等 Agent 的营销与增长技能包。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,449</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 22%">
+            <div class="bar-fill" style="width:22%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">BitterSecurity/Decepticon</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 9,153</strong></span>
+              <span class="pill week">本周 <strong>+1,309</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Autonomous Hacking Agent for Red Team。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,309</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 20%">
+            <div class="bar-fill" style="width:20%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/jundot/omlx" target="_blank" rel="noopener noreferrer">jundot/omlx</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 25,149</strong></span>
+              <span class="pill week">本周 <strong>+867</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">LLM inference server with continuous ba…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+867</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 13%">
+            <div class="bar-fill" style="width:13%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-4" aria-expanded="false" aria-controls="repo-list-4">展开更多</button>
+    </div>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-5" aria-labelledby="repo-tab-5" hidden>
+<ol class="cards is-collapsed" id="repo-list-5">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Niko1221/Strata" target="_blank" rel="noopener noreferrer">Niko1221/Strata</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 57,679</strong></span>
+              <span class="pill week">本周 <strong>+6,488</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Big AI models on any consumer hardware:…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,488</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener noreferrer">mvanhorn/last30days-skill</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 82,364</strong></span>
+              <span class="pill week">本周 <strong>+3,959</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">The #1 agentic social search engine。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,959</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 61%">
+            <div class="bar-fill" style="width:61%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Alishahryar1/free-claude-code" target="_blank" rel="noopener noreferrer">Alishahryar1/free-claude-code</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 78,235</strong></span>
+              <span class="pill week">本周 <strong>+3,528</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Use Claude Code, Codex, Antigravity, VS…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+3,528</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 54%">
+            <div class="bar-fill" style="width:54%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/ayghri/i-have-adhd" target="_blank" rel="noopener noreferrer">ayghri/i-have-adhd</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3572A5"></i>Python</span>
+              <span class="pill">星标 <strong>★ 65,534</strong></span>
+              <span class="pill week">本周 <strong>+2,113</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A skill to stop your coding agent from…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+2,113</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 33%">
+            <div class="bar-fill" style="width:33%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/magnitudedev/magnitude" target="_blank" rel="noopener noreferrer">magnitudedev/magnitude</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#dea584"></i>Rust</span>
+              <span class="pill">星标 <strong>★ 12,960</strong></span>
+              <span class="pill week">本周 <strong>+2,079</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Open source inference engine that sprea…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+2,079</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 32%">
+            <div class="bar-fill" style="width:32%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener noreferrer">ChromeDevTools/chrome-devtools-mcp</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 62,197</strong></span>
+              <span class="pill week">本周 <strong>+1,989</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Chrome DevTools for coding agents。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,989</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 31%">
+            <div class="bar-fill" style="width:31%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">cursor/plugins</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#3178c6"></i>TypeScript</span>
+              <span class="pill">星标 <strong>★ 22,541</strong></span>
+              <span class="pill week">本周 <strong>+1,750</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">编辑器扩展</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：读规范 → 写插件 → 增强 Cursor"><span class="step">读规范</span><span class="arrow" aria-hidden="true">→</span><span class="step">写插件</span><span class="arrow" aria-hidden="true">→</span><span class="step">增强 Cursor</span></div></div>
+        </div>
+        <p class="intro">Cursor 官方插件规范与插件集，用来扩展 Agent Skill。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,750</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 27%">
+            <div class="bar-fill" style="width:27%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/trycua/cua" target="_blank" rel="noopener noreferrer">trycua/cua</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#dea584"></i>Rust</span>
+              <span class="pill">星标 <strong>★ 35,119</strong></span>
+              <span class="pill week">本周 <strong>+1,532</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Scale computer-use 2.0 with open-source…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,532</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 24%">
+            <div class="bar-fill" style="width:24%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/jesdga95/basalt" target="_blank" rel="noopener noreferrer">jesdga95/basalt</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>C++</span>
+              <span class="pill">星标 <strong>★ 4,553</strong></span>
+              <span class="pill week">本周 <strong>+1,296</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Local inference engine optimized for NV…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,296</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 20%">
+            <div class="bar-fill" style="width:20%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/localsend/localsend" target="_blank" rel="noopener noreferrer">localsend/localsend</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Dart</span>
+              <span class="pill">星标 <strong>★ 102,892</strong></span>
+              <span class="pill week">本周 <strong>+1,152</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">An open-source cross-platform alternati…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,152</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 18%">
+            <div class="bar-fill" style="width:18%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-5" aria-expanded="false" aria-controls="repo-list-5">展开更多</button>
+    </div>
+    </div>
+<div class="repo-panel" role="tabpanel" id="repo-panel-6" aria-labelledby="repo-tab-6" hidden>
+<ol class="cards is-collapsed" id="repo-list-6">
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">01</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/VoltAgent/awesome-design-md" target="_blank" rel="noopener noreferrer">VoltAgent/awesome-design-md</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i></span>
+              <span class="pill">星标 <strong>★ 137,472</strong></span>
+              <span class="pill week">本周 <strong>+6,680</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A collection of DESIGN.md files analysi…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+6,680</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 100%">
+            <div class="bar-fill" style="width:100%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">02</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/anthropics/formal-math" target="_blank" rel="noopener noreferrer">anthropics/formal-math</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Lean</span>
+              <span class="pill">星标 <strong>★ 2,310</strong></span>
+              <span class="pill week">本周 <strong>+1,039</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">本周周榜上的 AI / Agent 相关仓库。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+1,039</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 16%">
+            <div class="bar-fill" style="width:16%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">03</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/open-webui/open-webui" target="_blank" rel="noopener noreferrer">open-webui/open-webui</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Svelte</span>
+              <span class="pill">星标 <strong>★ 160,551</strong></span>
+              <span class="pill week">本周 <strong>+668</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">User-friendly AI Interface (Supports Ol…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+668</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 10%">
+            <div class="bar-fill" style="width:10%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">04</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/aimeoa/hanshuang-codex" target="_blank" rel="noopener noreferrer">aimeoa/hanshuang-codex</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Lua</span>
+              <span class="pill">星标 <strong>★ 1,277</strong></span>
+              <span class="pill week">本周 <strong>+121</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">针对GPT 6.0,workbuddyV4.1flash的破甲实验项目。</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+121</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 2%">
+            <div class="bar-fill" style="width:2%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">05</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/GokuMohandas/Made-With-ML" target="_blank" rel="noopener noreferrer">GokuMohandas/Made-With-ML</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Jupyter Notebook</span>
+              <span class="pill">星标 <strong>★ 50,383</strong></span>
+              <span class="pill week">本周 <strong>+109</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Learn how to develop, deploy and iterat…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+109</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 2%">
+            <div class="bar-fill" style="width:2%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">06</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/NVIDIA-NeMo/Nemotron" target="_blank" rel="noopener noreferrer">NVIDIA-NeMo/Nemotron</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Jupyter Notebook</span>
+              <span class="pill">星标 <strong>★ 2,542</strong></span>
+              <span class="pill week">本周 <strong>+105</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Developer Asset Hub for NVIDIA Nemotron…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+105</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 2%">
+            <div class="bar-fill" style="width:2%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">07</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/HandsOnLLM/Hands-On-Large-Language-Models" target="_blank" rel="noopener noreferrer">HandsOnLLM/Hands-On-Large-Language-Models</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Jupyter Notebook</span>
+              <span class="pill">星标 <strong>★ 30,621</strong></span>
+              <span class="pill week">本周 <strong>+100</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Official code repo for the O&#x27;Reilly Boo…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+100</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 1%">
+            <div class="bar-fill" style="width:1%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">08</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/DataTalksClub/llm-zoomcamp" target="_blank" rel="noopener noreferrer">DataTalksClub/llm-zoomcamp</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Jupyter Notebook</span>
+              <span class="pill">星标 <strong>★ 7,859</strong></span>
+              <span class="pill week">本周 <strong>+63</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">LLM Zoomcamp - a free online course abo…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+63</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 1%">
+            <div class="bar-fill" style="width:1%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">09</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/Difegue/LANraragi" target="_blank" rel="noopener noreferrer">Difegue/LANraragi</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Perl</span>
+              <span class="pill">星标 <strong>★ 3,168</strong></span>
+              <span class="pill week">本周 <strong>+9</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">Web application for archival and readin…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+9</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 0%">
+            <div class="bar-fill" style="width:0%"></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="card repo-extra">
+        <div class="card-head">
+          <span class="rank" aria-hidden="true">10</span>
+          <div class="card-title">
+            <a class="name" href="https://github.com/OpenKore/openkore" target="_blank" rel="noopener noreferrer">OpenKore/openkore</a>
+            <div class="meta">
+              <span class="lang"><i style="background:#8b9bb4"></i>Perl</span>
+              <span class="pill">星标 <strong>★ 1,563</strong></span>
+              <span class="pill week">本周 <strong>+5</strong></span>
+            </div>
+          </div>
+        </div>
+        <div class="purpose" aria-label="项目作用">
+          <div class="purpose-label">作用 <span class="tag">AI 相关</span></div>
+          <div class="diagram"><div class="flow" role="img" aria-label="流程：了解 → 试用"><span class="step">了解</span><span class="arrow" aria-hidden="true">→</span><span class="step">试用</span></div></div>
+        </div>
+        <p class="intro">A free/open source client and automatio…</p>
+        <div class="bar-block">
+          <div class="bar-head"><span>本周星标</span><span class="v">+5</span></div>
+          <div class="bar-track" role="img" aria-label="本周星标占比 0%">
+            <div class="bar-fill" style="width:0%"></div>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+    <div class="news-toggle-wrap">
+      <button type="button" class="news-toggle" id="repo-toggle-6" aria-expanded="false" aria-controls="repo-list-6">展开更多</button>
+    </div>
+    </div>
+
+      <script>
+      (function () {
+        var tabs = Array.prototype.slice.call(document.querySelectorAll("#repo-tabs .repo-tab"));
+        var panels = Array.prototype.slice.call(document.querySelectorAll(".repo-panel"));
+        if (!tabs.length) return;
+        function collapsePanel(panel) {
+          if (!panel) return;
+          var list = panel.querySelector("ol.cards");
+          var btn = panel.querySelector(".news-toggle");
+          if (list) list.classList.add("is-collapsed");
+          if (btn) {
+            btn.setAttribute("aria-expanded", "false");
+            btn.textContent = "展开更多";
+          }
+        }
+        function activate(idx) {
+          tabs.forEach(function (btn, i) {
+            var on = i === idx;
+            btn.setAttribute("aria-selected", on ? "true" : "false");
+            if (panels[i]) {
+              if (on) panels[i].removeAttribute("hidden");
+              else panels[i].setAttribute("hidden", "");
+            }
+          });
+          panels.forEach(collapsePanel);
+        }
+        tabs.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            activate(parseInt(btn.getAttribute("data-tab-index"), 10) || 0);
+          });
+        });
+        panels.forEach(function (panel) {
+          var list = panel.querySelector("ol.cards");
+          var btn = panel.querySelector(".news-toggle");
+          if (!btn || !list) return;
+          btn.addEventListener("click", function () {
+            var collapsed = list.classList.toggle("is-collapsed");
+            btn.setAttribute("aria-expanded", collapsed ? "false" : "true");
+            btn.textContent = collapsed ? "展开更多" : "收起";
+            if (collapsed) {
+              panel.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          });
+        });
+      })();
+      </script>
+
+    <footer class="foot">
+      <p>最新页始终等于当天 AI 周榜日快照。往期见 <a href="history.html" target="_blank" rel="noopener noreferrer">往期速览</a>。数据抓取时间：2026-12-09（Asia/Shanghai）。资讯分「24 小时」「近 7 天」两窗、各按资讯束重要度排序（ADR 0013/0014）；仓库分榜见 ADR 0012/0017。</p>
+    </footer>
+  </div>
+</body>
+</html>

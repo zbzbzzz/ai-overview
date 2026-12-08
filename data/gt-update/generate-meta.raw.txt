@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 477,
+  "pool": 479,
   "news": 10,
-  "news_window": "近 7 天（2026-12-02 ~ 2026-12-08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 208 · 资讯束",
+  "news_window": "近 7 天（2026-12-03 ~ 2026-12-09）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 173 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,8 +79,20 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-07 19:15 ~ 12-08 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 31 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-08 06:12 ~ 12-09 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 35 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "score": 78.6,
+      "newest": "2026-12-09T01:00:00+08:00",
+      "bullets": [
+        "Google 发布新一代图像模型 Nano Banana 3，主打精准创作控制：可通过点击、涂抹或文字描述定位单个对象并单独编辑，其余画面保持不变；还能把平面图拆成背景、物体和文字图层，并补全被遮挡部分。",
+        "支持按十六进制色值重新上色、按字体名调整文字样式、生成透明背景的贴纸和图标，API 与 Google Flow 可输出可编辑的 SVG；多轮编辑中角色与产品一致性更好，支持 1K/2K 原生输出并最高放大到 8K。",
+        "即日起在 Gemini 应用、Google AI Studio、Gemini API、Google Flow 以及 Google 搜索中陆续上线，并接入 Adobe、Figma Weave、Comfy、Unreal Engine 等创意工具；生成或编辑的图片都带有不可见的 SynthID 水印。"
+      ],
+      "sources": 2
+    },
     {
       "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
       "url": "https://www.aibase.com/news/32755",
@@ -92,17 +104,6 @@
         "已在官网、千问相关平台及 LibTV、Flova 等渠道上线，API 最低每秒 0.3 元，45 秒成片起价约 13.5 元。"
       ],
       "sources": 2
-    },
-    {
-      "title": "GitHub 详解 Copilot Fusion：Artificial Analysis 编程 Agent 指数第一，单任务成本约为 Claude Code + Opus 5.5 的三分之一",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 69.0,
-      "newest": "2026-12-08T00:54:29+08:00",
-      "bullets": [
-        "GitHub 介绍 Copilot Fusion 已在所有 Copilot 计划全面可用：它源自研究预览 Project HydraFusion，每一轮按需选择工作流（Single、Cascade、Critique）、模型与推理强度，用户可选 Standard、High、Max 三档。",
-        "GitHub 称在独立的 Artificial Analysis Coding Agent Index 上 Copilot Fusion Max 排名第一，单任务成本约为 Claude Code 搭配 Claude Opus 5.5（max）的三分之一；Terminal-Bench 4.1 解决率 71.2%，领先 Opus 5.5 与 Fable 5.2 共 5.4 个百分点。这是 11 月 17 日 Fusion 更新之后的新一篇技术博客。"
-      ],
-      "sources": 1
     },
     {
       "title": "NVIDIA、OpenAI、微软与 Notion 发布联合公开信：推动 AI 智能体上下文互通标准，扩展 MCP、AGENTS.md、Agent Skills 等",
@@ -199,6 +200,30 @@
   ],
   "focus_24h": [
     {
+      "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "score": 78.6,
+      "bullets": [
+        "Google 发布新一代图像模型 Nano Banana 3，主打精准创作控制：可通过点击、涂抹或文字描述定位单个对象并单独编辑，其余画面保持不变；还能把平面图拆成背景、物体和文字图层，并补全被遮挡部分。",
+        "支持按十六进制色值重新上色、按字体名调整文字样式、生成透明背景的贴纸和图标，API 与 Google Flow 可输出可编辑的 SVG；多轮编辑中角色与产品一致性更好，支持 1K/2K 原生输出并最高放大到 8K。",
+        "即日起在 Gemini 应用、Google AI Studio、Gemini API、Google Flow 以及 Google 搜索中陆续上线，并接入 Adobe、Figma Weave、Comfy、Unreal Engine 等创意工具；生成或编辑的图片都带有不可见的 SynthID 水印。"
+      ],
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "title": "Introducing Nano Banana 3",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "Google",
+          "title": "Create and edit images in Search with Nano Banana 3",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
       "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
       "url": "https://www.aibase.com/news/32755",
       "score": 78.6,
@@ -218,23 +243,6 @@
           "label": "AIBase",
           "title": "阿里发布视频生成模型HappyWan:45秒直出，支持70个参考输入",
           "url": "https://www.aibase.com/news/32749",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "title": "GitHub 详解 Copilot Fusion：Artificial Analysis 编程 Agent 指数第一，单任务成本约为 Claude Code + Opus 5.5 的三分之一",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 69.0,
-      "bullets": [
-        "GitHub 介绍 Copilot Fusion 已在所有 Copilot 计划全面可用：它源自研究预览 Project HydraFusion，每一轮按需选择工作流（Single、Cascade、Critique）、模型与推理强度，用户可选 Standard、High、Max 三档。",
-        "GitHub 称在独立的 Artificial Analysis Coding Agent Index 上 Copilot Fusion Max 排名第一，单任务成本约为 Claude Code 搭配 Claude Opus 5.5（max）的三分之一；Terminal-Bench 4.1 解决率 71.2%，领先 Opus 5.5 与 Fable 5.2 共 5.4 个百分点。这是 11 月 17 日 Fusion 更新之后的新一篇技术博客。"
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
           "date": "2026-12-08"
         }
       ]
@@ -877,26 +885,26 @@
     "stablyai/orca",
     "elementalsouls/Claude-BugHunter",
     "VoltAgent/awesome-design-md",
+    "BaaRai/ARTEX",
     "Niko1221/Strata",
     "mattpocock/skills",
     "RinDig/icm-architect",
     "obra/superpowers",
     "affaan-m/ECC",
-    "Nutlope/hallmark",
-    "thesysdev/openui"
+    "Nutlope/hallmark"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "elementalsouls/Claude-BugHunter",
       "VoltAgent/awesome-design-md",
+      "BaaRai/ARTEX",
       "Niko1221/Strata",
       "mattpocock/skills",
       "RinDig/icm-architect",
       "obra/superpowers",
       "affaan-m/ECC",
-      "Nutlope/hallmark",
-      "thesysdev/openui"
+      "Nutlope/hallmark"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
@@ -913,14 +921,14 @@
     "Agent": [
       "stablyai/orca",
       "VoltAgent/awesome-design-md",
+      "BaaRai/ARTEX",
       "RinDig/icm-architect",
       "obra/superpowers",
       "affaan-m/ECC",
       "thesysdev/openui",
       "mvanhorn/last30days-skill",
       "tt-a1i/archify",
-      "andrewyng/openworker",
-      "ayghri/i-have-adhd"
+      "andrewyng/openworker"
     ],
     "模型与推理": [
       "Niko1221/Strata",
