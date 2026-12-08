@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 473,
+  "pool": 477,
   "news": 10,
-  "news_window": "近 7 天（2026-12-02 ~ 2026-12-08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 173 · 资讯束",
+  "news_window": "近 7 天（2026-12-02 ~ 2026-12-08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 208 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,23 +78,24 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-07 06:10 ~ 12-08 06:10）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 32 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-07 19:15 ~ 12-08 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 31 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "score": 70.9,
-      "newest": "2026-12-07T12:16:38.785146+08:00",
+      "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
+      "url": "https://www.aibase.com/news/32755",
+      "score": 78.6,
+      "newest": "2026-12-08T13:41:10.697754+08:00",
       "bullets": [
-        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
-        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
+        "阿里 ATH 多模态生成实验室基于 Wan 与 HappyHorse 推出新一代视频生成模型 HappyWan，单次可生成最长 45 秒视频，最多可组合 70 个参考输入（50 张图片、10 段视频、10 段音频）。",
+        "支持按叙事逻辑安排长视频分镜，跨镜头保持人物外貌、服装与位置关系一致，可用线稿、预演站位图和白模视频控制构图与运镜；覆盖数十种语言和方言。",
+        "已在官网、千问相关平台及 LibTV、Flova 等渠道上线，API 最低每秒 0.3 元，45 秒成片起价约 13.5 元。"
       ],
-      "sources": 4
+      "sources": 2
     },
     {
       "title": "GitHub 详解 Copilot Fusion：Artificial Analysis 编程 Agent 指数第一，单任务成本约为 Claude Code + Opus 5.5 的三分之一",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 68.0,
+      "score": 69.0,
       "newest": "2026-12-08T00:54:29+08:00",
       "bullets": [
         "GitHub 介绍 Copilot Fusion 已在所有 Copilot 计划全面可用：它源自研究预览 Project HydraFusion，每一轮按需选择工作流（Single、Cascade、Critique）、模型与推理强度，用户可选 Standard、High、Max 三档。",
@@ -103,134 +104,127 @@
       "sources": 1
     },
     {
-      "title": "YouTube 宣布将「完全由 AI 生成」的音乐排除出订阅分成池，并推出声音克隆检测工具",
-      "url": "https://www.aibase.com/news/32723",
-      "score": 67.0,
-      "newest": "2026-12-07T12:16:38.785146+08:00",
+      "title": "NVIDIA、OpenAI、微软与 Notion 发布联合公开信：推动 AI 智能体上下文互通标准，扩展 MCP、AGENTS.md、Agent Skills 等",
+      "url": "https://www.aibase.com/news/32761",
+      "score": 65.6,
+      "newest": "2026-12-08T13:41:10.697754+08:00",
       "bullets": [
-        "YouTube 于 12 月 5 日更新音乐治理与分成政策，明确在向音乐人分配订阅收入时完全排除「完全由人工智能创作」的曲目，但目前仍允许这类作品留在平台，并未一刀切下架。",
-        "政策针对的是完全 AI 生成的音乐，而不是仅含部分 AI 辅助的作品；平台同时推出声音克隆检测工具。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "42 州总检察长介入 Character.AI 破产程序，反对拍卖含逾 210 万未成年人记录的聊天数据",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "score": 65.9,
-      "newest": "2026-12-07T12:16:38.785146+08:00",
-      "bullets": [
-        "42 个州的总检察长介入 Character.AI 破产程序，试图阻止拍卖用户私密聊天数据。数据集覆盖超过 2100 万美国账户，其中逾 210 万属于未成年人；12 月 1 日拍卖中，11 月成立的匿名竞拍方 Smirks and Pangs Acquisition LLC 把现金报价提高到 2470 万美元。",
-        "联盟指拟议协议未约束买方遵守隐私政策，并质疑该竞拍方持股与资金来源不透明。这是同一场破产拍卖与州检察长异议的后续报道，不是另一次独立事件。"
-      ],
-      "sources": 5
-    },
-    {
-      "title": "MiniMax 合作伙伴日：闫俊杰披露 M4 研发细节，过去一年重建约 80% 基础设施",
-      "url": "https://www.aibase.com/news/32726",
-      "score": 65.9,
-      "newest": "2026-12-07T12:16:38.785146+08:00",
-      "bullets": [
-        "12 月 6 日 MiniMax 合作伙伴日上，创始人闫俊杰介绍旗舰模型 M4：总参数 2.74 万亿、每 Token 激活 660 亿，支持百万上下文；他称内部评分仍只有 50 分，整体还处于早期。",
-        "团队过去一年重建了约 80% 的 AI 原生基础设施，并引入新结构 MSA2，以应对国内算力约束。这是发布后的技术细节披露，与 12 月 4 日 M4 发布公告不是同一则。"
+        "当地时间 12 月 7 日，NVIDIA、OpenAI、微软与 Notion 发布联合公开信，宣布共同推动 AI 智能体上下文互通标准，降低用户更换 AI 工具时的数据迁移成本。",
+        "四方将采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准，并邀请更多公司加入工作组制定新上下文类型的统一规范；聊天记录、记忆和个性化设置可按需留在原系统。",
+        "Notion 创始人 Ivan Zhao 透露，上个月 Notion 中由 AI 智能体生成的数据量已超过人类生成的数据量。"
       ],
       "sources": 2
     },
     {
-      "title": "DeepMind 开源 Formal Papers：用 AI 形式化验证约 2.4 万篇论文，1109 篇关键结论被标为不符原文",
-      "url": "https://www.aibase.com/news/32736",
-      "score": 64.3,
-      "newest": "2026-12-07T17:53:42.242501+08:00",
+      "title": "MiniMax 开源 MFlashKV：基于 PD 分离架构用 SSD 动态加载 KV Cache，M4 实验中性能与全显存方案持平、成本约降 99.4%",
+      "url": "https://www.aibase.com/news/32756",
+      "score": 65.0,
+      "newest": "2026-12-08T13:41:10.697754+08:00",
       "bullets": [
-        "Google DeepMind 在 GitHub 开源 Formal Papers，用 AI 对约 1500–2026 年的约 2.4 万篇数学与计算机论文做形式化验证，并把 Lean 代码、说明和逐篇解释放到 43 个仓库。",
-        "其中 1109 篇被标为「关键结论被证伪」，指定理表述与原文不符。项目基于 Lean 4，并把不完整证明的占位符改成编译错误以便筛查。"
+        "MiniMax 开源其 M4 所依赖的推理加速组件 MFlashKV，面向稀疏注意力大模型推理，在 PD 分离架构的解码侧用 SSD 动态加载 KV Cache。",
+        "加速器可直接异步读写远端 NVMe SSD 中的 KV 块，并利用 MSA2 提前两层选出的 KV 块在计算同时批量取数，扩大 KV 容量、降低单请求 HBM 占用。",
+        "在 MiniMax M4 实验中，SSD 方案的每输出 token 耗时等指标与全显存方案持平；按 2026 年 11 月单价，全国产 SSD 方案成本约降 99.4%。"
       ],
       "sources": 1
     },
     {
-      "title": "报道：美国国家安全局拟收紧 AI 公司密码学研究，谷歌、OpenAI、Anthropic 已暂停相关工作",
-      "url": "https://www.aibase.com/news/32721",
-      "score": 63.5,
-      "newest": "2026-12-07T12:16:38.785146+08:00",
-      "bullets": [
-        "知情人士称，美国国家安全局正在考虑限制 AI 公司的密码学研究，包括要求从事敏感密码学的人员持有安全许可，并限制商业用户用 AI 搜寻密码学漏洞；重大破译发现或需先经情报机构审阅。",
-        "报道称谷歌、OpenAI 和 Anthropic 已应要求暂停 AI 驱动的密码学研究，其中谷歌约在 11 月实质停摆，Anthropic 自 10 月起暂停。相关规则是否强制执行尚不明确。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Jeff Dean 等谷歌四人创办 Discovery Loop，种子轮融资 12 亿美元",
-      "url": "https://www.aibase.com/news/32732",
-      "score": 62.7,
-      "newest": "2026-12-07T12:16:38.785146+08:00",
-      "bullets": [
-        "前谷歌首席科学家 Jeff Dean 与 Sanjay Ghemawat、Quoc Le、Oriol Vinyals 于今年 8 月共同创办 Discovery Loop；17 岁前 Kimi 成员陈光宇近日加入。",
-        "Jeff Dean 于 12 月 2 日宣布完成 12 亿美元种子轮，由 Radical Ventures 与 Khosla Ventures 领投，Alphabet 参投，个人投资者包括 Geoffrey Hinton、Yann LeCun 和李飞飞。公司仍处早期，尚未公布产品。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "彭博情报：AI 新云厂商 2027–2030 年资本开支预期下调约四成，数据中心扩建卡在融资和审批",
-      "url": "https://www.aibase.com/news/32746",
-      "score": 61.5,
-      "newest": "2026-12-07T17:53:42.242501+08:00",
-      "bullets": [
-        "彭博情报称，向微软、Meta、Anthropic 等提供 AI 算力的新云厂商（CoreWeave、Nebius、Nscale、Iren 等）2027–2030 年资本开支预期将从 1.27 万亿美元下调至约 7548 亿美元，降幅约 40%，主因是数据中心在融资、审批和建设上频频受阻。",
-        "同期对微软和亚马逊等超大规模云厂商的资本开支预期也分别下调了 11% 和 2%。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Hugging Face 发布「Harness Adapters for All」：社区可按同一配方为自有模型训练 harness 适配器",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "微软开源 Sico-GUI：基于阿里千问 3.5 的四档端侧模型，可代用户操作安卓应用",
+      "url": "https://www.aibase.com/news/32758",
       "score": 60.4,
-      "newest": "2026-12-07T08:00:00+08:00",
+      "newest": "2026-12-08T13:41:10.697754+08:00",
       "bullets": [
-        "Hugging Face 总结社区训练 harness adapters 的经验：为 Inkling 2 Mini 训练了 6 个 harness 的适配器，并公开训练配方，教开发者为自己的模型和 harness 训练适配器。",
-        "在 Terminal-Bench 2.1 上，Inkling 2 Mini 的 Pi 适配器三次尝试内至少解决一次的比例为 70.8%，基础模型为 56.2%；Hub 上已有约 200 个带 harness-adapter 标签的训练记录。这是 11 月 20 日 harness adapters 发布之后的新一篇方法与配方文章。"
+        "微软发布研究型手机操作 AI「Sico-GUI」，基于阿里 Qwen3.5 构建，提供 8 亿、20 亿、40 亿、90 亿四档参数，以 MIT 许可开源，完全在本地运行。",
+        "模型接收指令、历史轨迹和实时截图，输出点击、输入或滑动动作，并通过「数据与模型共同进化」机制把有效轨迹转为训练数据。",
+        "在含 116 个任务的 AndroidWorld 基准上，9B 版本经七阶段迭代成功率从 45.4% 升至 61.5%；目前仍有误触风险，更适合作为技术实验。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "Kimi Code 桌面版上线「内置浏览器」：右侧实时展示 Agent 网页操作，可随时接管并圈选网页批注修改",
+      "url": "https://www.aibase.com/news/32772",
+      "score": 51.5,
+      "newest": "2026-12-08T16:12:01.540028+08:00",
+      "bullets": [
+        "Kimi 官方微博宣布 Kimi Code 桌面版上线「内置浏览器」，把任务涉及的网页放在对话右侧，用户可实时看到 Agent 查资料、点链接、下载文件的过程。",
+        "用户可点击「我来接管」手动操作，也可用「批注网页」点选元素或框选区域写下修改意见，再加入输入框交给 Agent。"
       ],
       "sources": 1
+    },
+    {
+      "title": "字节扣子将于 12 月 11 日更名「TRAE 轻量版」并入 TRAE 生态，官网迁至 lite.trae.cn",
+      "url": "https://www.aibase.com/news/32760",
+      "score": 51.0,
+      "newest": "2026-12-08T13:41:10.697754+08:00",
+      "bullets": [
+        "字节跳动宣布扣子（Coze）将于 12 月 11 日正式升级为 TRAE Lite，网页、桌面客户端和 App 同步更换名称与标识，并入 TRAE 产品与生态。",
+        "12 月 11 日起扣子官网从 coze.cn 迁至 lite.trae.cn，Coze Coding 迁至 code-lite.trae.cn；到 2027 年 1 月 7 日前访问旧网址会自动跳转。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Hugging Face 将于 12 月 9 日 09:00 UTC 轮换 Hub 的 SSH 主机密钥，新密钥组包含后量子主机密钥",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "score": 50.3,
+      "newest": "2026-12-08T08:00:00+08:00",
+      "bullets": [
+        "Hugging Face 宣布将于 12 月 9 日 09:00 UTC（北京时间 17:00）轮换 hf.co（Git over SSH）、ssh.hf.space（Spaces）与 ssh.hf.jobs（Jobs）的 SSH 主机密钥，每组新密钥都包含一把后量子主机密钥。",
+        "受影响的是通过 SSH 连接 Hub 的本机和 CI；使用 https://huggingface.co/ 远程地址、Token 和 HTTPS 访问不受影响。用户也可选择在账号上使用后量子 SSH 密钥。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Anthropic 数学家 Alpöge 称借助 Claude 攻克 abc 猜想、Vojta 猜想等数十道数论难题，暂只发布 41 个占位 Lean 文件",
+      "url": "https://www.aibase.com/news/32768",
+      "score": 50.0,
+      "newest": "2026-12-08T16:12:01.540028+08:00",
+      "bullets": [
+        "12 月 8 日，Anthropic 数学家 Levent Alpöge 发帖称，他与一位未具名合作者大量借助 Claude，解决了数域上 abc 猜想的统一版本、Vojta 猜想、Roth 定理有效版本、Mordell 猜想有效版本、Zilber-Pink 猜想有效版本等数十道数论核心问题，并得到扩展黎曼假设（ERH）更简单的新证明。",
+        "为防止竞争者用顶级 AI 模型抢先复现，团队目前只发布含 41 个 Lean 文件、7424 行代码的压缩包，仅保留定理陈述，证明主体全部以 sorry 占位，完整证明预计很快发布。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 请求法院驳回加拿大 Tumbler Ridge 校园枪击案相关诉讼，称无义务向警方报告 ChatGPT 用户行为",
+      "url": "https://www.aibase.com/news/32748",
+      "score": 49.7,
+      "newest": "2026-12-08T13:41:10.697754+08:00",
+      "bullets": [
+        "12 月 7 日披露的解封法庭文件显示，OpenAI 正式请求联邦法院驳回多起由加拿大 Tumbler Ridge 校园枪击案引发的诉讼，核心论点是公司没有法定义务向执法部门报告枪手与 ChatGPT 的交互。",
+        "OpenAI 否认聊天机器人开发者负有类似心理治疗师的「特殊警示义务」，并称 ChatGPT 累计拒绝该用户危险提示超 1800 次、建议其寻求专业帮助超 500 次；此前法官已驳回 OpenAI 封存相关聊天记录的请求。",
+        "受害者家属指控 OpenAI 存在过失并协助教唆；此案被视为界定生成式 AI 公司对用户行为注意义务的重要判例。"
+      ],
+      "sources": 2
     }
   ],
   "focus_24h": [
     {
-      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分互联网密码学弱点，并支持加快转向后量子标准",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "score": 70.9,
+      "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
+      "url": "https://www.aibase.com/news/32755",
+      "score": 78.6,
       "bullets": [
-        "OpenAI 与 Anthropic 于 12 月 5 日发布联合声明：近几个月在测试未发布模型时，两家实验室分别发现部分现行互联网密码学存在数学层面的固有弱点，并已向美国政府通报；政府在 12 月 2 日的公告中提及了这些发现。",
-        "声明称这些弱点不影响 NIST 后量子密码标准，两家公司支持加快迁移，并计划把自身系统的迁移提前到 2027 年上半年。这是两家实验室的新声明，与 12 月 2 日八家公司联署的后量子迁移呼吁不是同一篇公告。"
+        "阿里 ATH 多模态生成实验室基于 Wan 与 HappyHorse 推出新一代视频生成模型 HappyWan，单次可生成最长 45 秒视频，最多可组合 70 个参考输入（50 张图片、10 段视频、10 段音频）。",
+        "支持按叙事逻辑安排长视频分镜，跨镜头保持人物外貌、服装与位置关系一致，可用线稿、预演站位图和白模视频控制构图与运镜；覆盖数十种语言和方言。",
+        "已在官网、千问相关平台及 LibTV、Flova 等渠道上线，API 最低每秒 0.3 元，45 秒成片起价约 13.5 元。"
       ],
       "links": [
         {
-          "label": "OpenAI",
-          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "date": "2026-12-05"
-        },
-        {
-          "label": "Anthropic",
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "date": "2026-12-05"
+          "label": "AIBase",
+          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
+          "url": "https://www.aibase.com/news/32755",
+          "date": "2026-12-08"
         },
         {
           "label": "AIBase",
-          "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
-          "url": "https://www.aibase.com/news/32733",
-          "date": "2026-12-07"
-        },
-        {
-          "label": "AIBase",
-          "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
-          "url": "https://www.aibase.com/news/32722",
-          "date": "2026-12-07"
+          "title": "阿里发布视频生成模型HappyWan:45秒直出，支持70个参考输入",
+          "url": "https://www.aibase.com/news/32749",
+          "date": "2026-12-08"
         }
       ]
     },
     {
       "title": "GitHub 详解 Copilot Fusion：Artificial Analysis 编程 Agent 指数第一，单任务成本约为 Claude Code + Opus 5.5 的三分之一",
       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "score": 68.0,
+      "score": 69.0,
       "bullets": [
         "GitHub 介绍 Copilot Fusion 已在所有 Copilot 计划全面可用：它源自研究预览 Project HydraFusion，每一轮按需选择工作流（Single、Cascade、Critique）、模型与推理强度，用户可选 Standard、High、Max 三档。",
         "GitHub 称在独立的 Artificial Analysis Coding Agent Index 上 Copilot Fusion Max 排名第一，单任务成本约为 Claude Code 搭配 Claude Opus 5.5（max）的三分之一；Terminal-Bench 4.1 解决率 71.2%，领先 Opus 5.5 与 Fable 5.2 共 5.4 个百分点。这是 11 月 17 日 Fusion 更新之后的新一篇技术博客。"
@@ -245,19 +239,26 @@
       ]
     },
     {
-      "title": "YouTube 宣布将「完全由 AI 生成」的音乐排除出订阅分成池，并推出声音克隆检测工具",
-      "url": "https://www.aibase.com/news/32723",
-      "score": 67.0,
+      "title": "NVIDIA、OpenAI、微软与 Notion 发布联合公开信：推动 AI 智能体上下文互通标准，扩展 MCP、AGENTS.md、Agent Skills 等",
+      "url": "https://www.aibase.com/news/32761",
+      "score": 65.6,
       "bullets": [
-        "YouTube 于 12 月 5 日更新音乐治理与分成政策，明确在向音乐人分配订阅收入时完全排除「完全由人工智能创作」的曲目，但目前仍允许这类作品留在平台，并未一刀切下架。",
-        "政策针对的是完全 AI 生成的音乐，而不是仅含部分 AI 辅助的作品；平台同时推出声音克隆检测工具。"
+        "当地时间 12 月 7 日，NVIDIA、OpenAI、微软与 Notion 发布联合公开信，宣布共同推动 AI 智能体上下文互通标准，降低用户更换 AI 工具时的数据迁移成本。",
+        "四方将采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准，并邀请更多公司加入工作组制定新上下文类型的统一规范；聊天记录、记忆和个性化设置可按需留在原系统。",
+        "Notion 创始人 Ivan Zhao 透露，上个月 Notion 中由 AI 智能体生成的数据量已超过人类生成的数据量。"
       ],
       "links": [
         {
           "label": "AIBase",
-          "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
-          "url": "https://www.aibase.com/news/32723",
-          "date": "2026-12-07"
+          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "url": "https://www.aibase.com/news/32761",
+          "date": "2026-12-08"
+        },
+        {
+          "label": "AIBase",
+          "title": "AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据",
+          "url": "https://www.aibase.com/news/32752",
+          "date": "2026-12-08"
         }
       ]
     }
@@ -874,99 +875,99 @@
   "repo_names_overall": [
     "stablyai/orca",
     "elementalsouls/Claude-BugHunter",
-    "mattpocock/skills",
     "VoltAgent/awesome-design-md",
-    "obra/superpowers",
-    "firecrawl/firecrawl",
-    "Nutlope/hallmark",
-    "cathrynlavery/diagram-design",
+    "Niko1221/Strata",
+    "mattpocock/skills",
     "RinDig/icm-architect",
-    "Niko1221/Strata"
+    "obra/superpowers",
+    "affaan-m/ECC",
+    "Nutlope/hallmark",
+    "thesysdev/openui"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "elementalsouls/Claude-BugHunter",
-      "mattpocock/skills",
       "VoltAgent/awesome-design-md",
-      "obra/superpowers",
-      "firecrawl/firecrawl",
-      "Nutlope/hallmark",
-      "cathrynlavery/diagram-design",
+      "Niko1221/Strata",
+      "mattpocock/skills",
       "RinDig/icm-architect",
-      "Niko1221/Strata"
+      "obra/superpowers",
+      "affaan-m/ECC",
+      "Nutlope/hallmark",
+      "thesysdev/openui"
     ],
     "Skill": [
       "elementalsouls/Claude-BugHunter",
       "mattpocock/skills",
+      "RinDig/icm-architect",
       "obra/superpowers",
+      "affaan-m/ECC",
       "Nutlope/hallmark",
       "cathrynlavery/diagram-design",
-      "RinDig/icm-architect",
       "mvanhorn/last30days-skill",
       "tt-a1i/archify",
-      "google-labs-code/stitch-skills",
-      "mjmirza/app-store-compliance"
+      "google-labs-code/stitch-skills"
     ],
     "Agent": [
       "stablyai/orca",
       "VoltAgent/awesome-design-md",
-      "obra/superpowers",
-      "firecrawl/firecrawl",
       "RinDig/icm-architect",
+      "obra/superpowers",
+      "affaan-m/ECC",
+      "thesysdev/openui",
       "mvanhorn/last30days-skill",
       "tt-a1i/archify",
-      "thesysdev/openui",
-      "ayghri/i-have-adhd",
-      "msitarzewski/agency-agents"
+      "andrewyng/openworker",
+      "ayghri/i-have-adhd"
     ],
     "模型与推理": [
-      "firecrawl/firecrawl",
       "Niko1221/Strata",
+      "affaan-m/ECC",
       "thesysdev/openui",
-      "jingyaogong/minimind",
-      "ggml-org/llama.cpp",
       "magnitudedev/magnitude",
+      "unslothai/unsloth",
       "jesdga95/basalt",
-      "openvinotoolkit/openvino",
+      "jundot/omlx",
       "open-webui/open-webui",
-      "jundot/omlx"
+      "openvinotoolkit/openvino",
+      "incoai/splash"
     ],
     "应用与产品": [
       "Niko1221/Strata",
+      "thesysdev/openui",
       "zhouxiaoka/autoclip",
       "Alishahryar1/free-claude-code",
-      "thesysdev/openui",
+      "andrewyng/openworker",
+      "unslothai/unsloth",
       "WhiteTowerAI/ohmygame",
       "coreyhaines31/marketingskills",
-      "elviscjn-cjn/antigravity-context-viewer",
       "BitterSecurity/Decepticon",
-      "jundot/omlx",
-      "XiaomingX/ai-money-maker-handbook"
+      "jundot/omlx"
     ],
     "开发工具链": [
-      "firecrawl/firecrawl",
       "Niko1221/Strata",
       "mvanhorn/last30days-skill",
       "Alishahryar1/free-claude-code",
-      "mjmirza/app-store-compliance",
       "ayghri/i-have-adhd",
-      "cursor/plugins",
-      "localsend/localsend",
       "magnitudedev/magnitude",
-      "jesdga95/basalt"
+      "ChromeDevTools/chrome-devtools-mcp",
+      "cursor/plugins",
+      "trycua/cua",
+      "jesdga95/basalt",
+      "localsend/localsend"
     ],
     "数据与评测": [
       "VoltAgent/awesome-design-md",
       "anthropics/formal-math",
       "open-webui/open-webui",
-      "anthropics/claude-cookbooks",
-      "anthropics/prompt-eng-interactive-tutorial",
-      "HandsOnLLM/Hands-On-Large-Language-Models",
+      "aimeoa/hanshuang-codex",
       "GokuMohandas/Made-With-ML",
       "NVIDIA-NeMo/Nemotron",
-      "ed-donner/agents",
-      "Difegue/LANraragi"
+      "HandsOnLLM/Hands-On-Large-Language-Models",
+      "DataTalksClub/llm-zoomcamp",
+      "Difegue/LANraragi",
+      "OpenKore/openkore"
     ]
   }
 }
