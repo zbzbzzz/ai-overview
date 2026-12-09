@@ -1,13 +1,99 @@
 [
  {
-  "full": "BaaRai/ARTEX",
-  "name": "ARTEX",
-  "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-  "lang": "Go",
-  "stars": 34833,
-  "week": 6601,
+  "full": "PurpleDoubleD/locally-uncensored",
+  "name": "locally-uncensored",
+  "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "lang": "TypeScript",
+  "stars": 5698,
+  "week": 844,
   "topics": [],
-  "url": "https://github.com/BaaRai/ARTEX",
+  "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "_sources": [
+   "typescript"
+  ],
+  "types": [
+   "模型与推理",
+   "应用与产品"
+  ]
+ },
+ {
+  "full": "langbot-app/LangBot",
+  "name": "LangBot",
+  "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+  "lang": "Python",
+  "stars": 20247,
+  "week": 733,
+  "topics": [],
+  "url": "https://github.com/langbot-app/LangBot",
+  "_sources": [
+   "python"
+  ],
+  "types": [
+   "Agent",
+   "模型与推理",
+   "应用与产品",
+   "开发工具链"
+  ]
+ },
+ {
+  "full": "mksglu/context-mode",
+  "name": "context-mode",
+  "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "lang": "JavaScript",
+  "stars": 35204,
+  "week": 550,
+  "topics": [],
+  "url": "https://github.com/mksglu/context-mode",
+  "_sources": [
+   "javascript"
+  ],
+  "types": [
+   "Skill",
+   "Agent"
+  ]
+ },
+ {
+  "full": "krillinai/OpenCreator",
+  "name": "OpenCreator",
+  "desc": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+  "lang": "TypeScript",
+  "stars": 14984,
+  "week": 356,
+  "topics": [],
+  "url": "https://github.com/krillinai/OpenCreator",
+  "_sources": [
+   "typescript"
+  ],
+  "types": [
+   "Agent",
+   "开发工具链"
+  ]
+ },
+ {
+  "full": "whitecircle/halo",
+  "name": "halo",
+  "desc": "Halo is an open-source framework built by White Circle for training large language and multimodal models",
+  "lang": "Python",
+  "stars": 2541,
+  "week": 388,
+  "topics": [],
+  "url": "https://github.com/whitecircle/halo",
+  "_sources": [
+   "python"
+  ],
+  "types": [
+   "模型与推理"
+  ]
+ },
+ {
+  "full": "RuoJi6/ARTEX",
+  "name": "ARTEX",
+  "desc": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
+  "lang": "Go",
+  "stars": 3477,
+  "week": 589,
+  "topics": [],
+  "url": "https://github.com/RuoJi6/ARTEX",
   "_sources": [
    "go"
   ],
@@ -16,20 +102,68 @@
   ]
  },
  {
-  "full": "udaysharmadev/Gravitas",
-  "name": "Gravitas",
-  "desc": "Make Gemini code like Claude Models. Forces it to inspect files before editing, plan changes, test its work, and back up every “done” with actual evidence.",
-  "lang": "Python",
-  "stars": 1195,
-  "week": 249,
+  "full": "zarazhangrui/codebase-to-course",
+  "name": "codebase-to-course",
+  "desc": "A Claude Code skill that turns any codebase into a beautiful, interactive single-page HTML course for non-technical vibe coders.",
+  "lang": "CSS",
+  "stars": 5874,
+  "week": 37,
   "topics": [],
-  "url": "https://github.com/udaysharmadev/Gravitas",
+  "url": "https://github.com/zarazhangrui/codebase-to-course",
   "_sources": [
-   "python"
+   "css"
   ],
   "types": [
-   "Agent",
-   "开发工具链"
+   "Skill"
+  ]
+ },
+ {
+  "full": "openclaw/Peekaboo",
+  "name": "Peekaboo",
+  "desc": "Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.",
+  "lang": "Swift",
+  "stars": 5593,
+  "week": 37,
+  "topics": [],
+  "url": "https://github.com/openclaw/Peekaboo",
+  "_sources": [
+   "swift"
+  ],
+  "types": [
+   "Skill",
+   "Agent"
+  ]
+ },
+ {
+  "full": "ZWD11/house-plan-designer",
+  "name": "house-plan-designer",
+  "desc": "一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型",
+  "lang": "HTML",
+  "stars": 1118,
+  "week": 213,
+  "topics": [],
+  "url": "https://github.com/ZWD11/house-plan-designer",
+  "_sources": [
+   "html"
+  ],
+  "types": [
+   "Skill"
+  ]
+ },
+ {
+  "full": "tianma-if/edgeever",
+  "name": "edgeever",
+  "desc": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+  "lang": "TypeScript",
+  "stars": 4184,
+  "week": 326,
+  "topics": [],
+  "url": "https://github.com/tianma-if/edgeever",
+  "_sources": [
+   "typescript"
+  ],
+  "types": [
+   "应用与产品"
   ]
  }
 ]

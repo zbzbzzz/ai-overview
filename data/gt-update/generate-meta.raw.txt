@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 479,
+  "pool": 489,
   "news": 10,
-  "news_window": "近 7 天（2026-12-03 ~ 2026-12-09）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 173 · 资讯束",
+  "news_window": "近 7 天（2026-12-03 ~ 2026-12-09）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 215 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,130 +79,134 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-08 06:12 ~ 12-09 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 35 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-08 19:13 ~ 12-09 19:13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 41 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "score": 78.6,
-      "newest": "2026-12-09T01:00:00+08:00",
+      "score": 83.0,
+      "newest": "2026-12-09T16:11:00+08:00",
       "bullets": [
         "Google 发布新一代图像模型 Nano Banana 3，主打精准创作控制：可通过点击、涂抹或文字描述定位单个对象并单独编辑，其余画面保持不变；还能把平面图拆成背景、物体和文字图层，并补全被遮挡部分。",
         "支持按十六进制色值重新上色、按字体名调整文字样式、生成透明背景的贴纸和图标，API 与 Google Flow 可输出可编辑的 SVG；多轮编辑中角色与产品一致性更好，支持 1K/2K 原生输出并最高放大到 8K。",
         "即日起在 Gemini 应用、Google AI Studio、Gemini API、Google Flow 以及 Google 搜索中陆续上线，并接入 Adobe、Figma Weave、Comfy、Unreal Engine 等创意工具；生成或编辑的图片都带有不可见的 SynthID 水印。"
       ],
-      "sources": 2
+      "sources": 4
     },
     {
-      "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
-      "url": "https://www.aibase.com/news/32755",
-      "score": 78.6,
-      "newest": "2026-12-08T13:41:10.697754+08:00",
+      "title": "昆仑万维发布并开源全音频一体化模型 SkyAudio：统一语音、音乐、音效的理解、生成与编辑，74 项编辑功能、支持 400 多种语言",
+      "url": "https://www.aibase.com/news/32789",
+      "score": 63.6,
+      "newest": "2026-12-09T15:41:07.937461+08:00",
       "bullets": [
-        "阿里 ATH 多模态生成实验室基于 Wan 与 HappyHorse 推出新一代视频生成模型 HappyWan，单次可生成最长 45 秒视频，最多可组合 70 个参考输入（50 张图片、10 段视频、10 段音频）。",
-        "支持按叙事逻辑安排长视频分镜，跨镜头保持人物外貌、服装与位置关系一致，可用线稿、预演站位图和白模视频控制构图与运镜；覆盖数十种语言和方言。",
-        "已在官网、千问相关平台及 LibTV、Flova 等渠道上线，API 最低每秒 0.3 元，45 秒成片起价约 13.5 元。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "NVIDIA、OpenAI、微软与 Notion 发布联合公开信：推动 AI 智能体上下文互通标准，扩展 MCP、AGENTS.md、Agent Skills 等",
-      "url": "https://www.aibase.com/news/32761",
-      "score": 65.6,
-      "newest": "2026-12-08T13:41:10.697754+08:00",
-      "bullets": [
-        "当地时间 12 月 7 日，NVIDIA、OpenAI、微软与 Notion 发布联合公开信，宣布共同推动 AI 智能体上下文互通标准，降低用户更换 AI 工具时的数据迁移成本。",
-        "四方将采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准，并邀请更多公司加入工作组制定新上下文类型的统一规范；聊天记录、记忆和个性化设置可按需留在原系统。",
-        "Notion 创始人 Ivan Zhao 透露，上个月 Notion 中由 AI 智能体生成的数据量已超过人类生成的数据量。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "MiniMax 开源 MFlashKV：基于 PD 分离架构用 SSD 动态加载 KV Cache，M4 实验中性能与全显存方案持平、成本约降 99.4%",
-      "url": "https://www.aibase.com/news/32756",
-      "score": 65.0,
-      "newest": "2026-12-08T13:41:10.697754+08:00",
-      "bullets": [
-        "MiniMax 开源其 M4 所依赖的推理加速组件 MFlashKV，面向稀疏注意力大模型推理，在 PD 分离架构的解码侧用 SSD 动态加载 KV Cache。",
-        "加速器可直接异步读写远端 NVMe SSD 中的 KV 块，并利用 MSA2 提前两层选出的 KV 块在计算同时批量取数，扩大 KV 容量、降低单请求 HBM 占用。",
-        "在 MiniMax M4 实验中，SSD 方案的每输出 token 耗时等指标与全显存方案持平；按 2026 年 11 月单价，全国产 SSD 方案成本约降 99.4%。"
+        "昆仑万维 12 月 9 日发布 SkyAudio，官方称其为全球首个全音频场景理解、生成、编辑一体化模型，统一处理语音、音乐、音效与环境声，覆盖 74 种音频编辑功能，支持 400 多种语言及 26 种中文方言。",
+        "生成侧可在一段描述中指定音色、情绪与多人角色，按时间码排布台词与声音事件，语音单次最长 5 分钟；编辑侧最多输入 1 段源音频与 3 段参考音频，只改动被点名部分。",
+        "Seed-TTS 中英双语平均错误率 0.56%；已开源至 GitHub（SkyworkAI/SkyAudio-V1）并同步发布技术报告与 SkyAudio-EditBench 基准，API 内测入口为 platform.mureka.cn。"
       ],
       "sources": 1
     },
     {
-      "title": "微软开源 Sico-GUI：基于阿里千问 3.5 的四档端侧模型，可代用户操作安卓应用",
-      "url": "https://www.aibase.com/news/32758",
-      "score": 60.4,
-      "newest": "2026-12-08T13:41:10.697754+08:00",
+      "title": "OpenAI 为 Dots 智能体开通 @dotmail.com 专属邮箱：可邮件派任务、转发信息或拉入邮件会话协同",
+      "url": "https://www.aibase.com/news/32782",
+      "score": 61.2,
+      "newest": "2026-12-09T10:38:40.748138+08:00",
       "bullets": [
-        "微软发布研究型手机操作 AI「Sico-GUI」，基于阿里 Qwen3.5 构建，提供 8 亿、20 亿、40 亿、90 亿四档参数，以 MIT 许可开源，完全在本地运行。",
-        "模型接收指令、历史轨迹和实时截图，输出点击、输入或滑动动作，并通过「数据与模型共同进化」机制把有效轨迹转为训练数据。",
-        "在含 116 个任务的 AndroidWorld 基准上，9B 版本经七阶段迭代成功率从 45.4% 升至 61.5%；目前仍有误触风险，更适合作为技术实验。"
+        "OpenAI 当地时间 12 月 8 日宣布，旗下 Dots AI 智能体支持拥有专属电子邮箱地址，用户可通过邮件给 Dots 派发任务、转发信息或把它拉进邮件会话协同处理事务。",
+        "在网页端或桌面应用的 Dots 个人主页即可设置，系统分配 @dotmail.com 地址，未绑定个人邮箱也能使用；可用于标出合同改动条款、协调开会时间、把收据整理成报销单。",
+        "目前向 Pro、Business 和 Enterprise 用户开放，Plus 用户近期陆续支持。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "苹果开源实时交互视频模型 FastFrames：按键到画面响应延迟最低 14 毫秒，较同类前沿模型最高降低 10.6 倍",
+      "url": "https://www.aibase.com/news/32778",
+      "score": 56.7,
+      "newest": "2026-12-09T10:38:40.748138+08:00",
+      "bullets": [
+        "苹果研究院发布实验性 AI 视频生成模型系列 FastFrames，含 140 亿参数的 FastFrames-L 与 13 亿参数的 FastFrames-S，面向虚拟环境实时导航与对象交互，生成 480p 画面。",
+        "单块 B200 上 FastFrames-S 延迟 36 毫秒；8 块 B200 并行时两者分别降至 14 毫秒与 45 毫秒；在 LingBot 上的盲测中按键到画面移动延迟从 827 毫秒压缩至 52 毫秒。",
+        "代码与模型权重已在 GitHub 和 Hugging Face 开源，暂不支持苹果自研芯片，后续计划提升分辨率、长期一致性与端侧运行。"
       ],
       "sources": 2
     },
     {
-      "title": "Kimi Code 桌面版上线「内置浏览器」：右侧实时展示 Agent 网页操作，可随时接管并圈选网页批注修改",
-      "url": "https://www.aibase.com/news/32772",
-      "score": 51.5,
-      "newest": "2026-12-08T16:12:01.540028+08:00",
+      "title": "腾讯混元 3D 发布智能拓扑模型 Hy3D PolyGen 3.0：最快 15 秒生成原生四边面中低模，几何精度提升至 4K",
+      "url": "https://www.aibase.com/news/32801",
+      "score": 52.8,
+      "newest": "2026-12-09T16:11:00+08:00",
       "bullets": [
-        "Kimi 官方微博宣布 Kimi Code 桌面版上线「内置浏览器」，把任务涉及的网页放在对话右侧，用户可实时看到 Agent 查资料、点链接、下载文件的过程。",
-        "用户可点击「我来接管」手动操作，也可用「批注网页」点选元素或框选区域写下修改意见，再加入输入框交给 Agent。"
+        "腾讯混元 3D 于 12 月 9 日发布 Hy3D PolyGen 3.0，旗舰版与快速版 flash 同步上线，flash 最快 15 秒完成拓扑，旗舰版 30 秒交付终版资产。",
+        "提供图生低模与高模拓扑两条链路；几何空间精度提升至每轴 4096 级，面数上限由 2 万提升至 6 万，五组对照案例四边面占比平均 88.6%（旧版 58.7%）。",
+        "已上线腾讯游戏资产生成平台 LAP、Miora、WorkRally、腾讯云 TokenHub 及智能体开发平台 ADP，可通过 TokenHub 调用 API 或在混元 3D Studio 使用。"
       ],
       "sources": 1
     },
     {
-      "title": "字节扣子将于 12 月 11 日更名「TRAE 轻量版」并入 TRAE 生态，官网迁至 lite.trae.cn",
-      "url": "https://www.aibase.com/news/32760",
-      "score": 51.0,
-      "newest": "2026-12-08T13:41:10.697754+08:00",
+      "title": "谷歌 Gemini Notebook 上线多格漫画：基于 Nano Banana 3，四种画风、支持简体中文、逐页修改与 PDF 导出",
+      "url": "https://www.aibase.com/news/32783",
+      "score": 51.9,
+      "newest": "2026-12-09T10:38:40.748138+08:00",
       "bullets": [
-        "字节跳动宣布扣子（Coze）将于 12 月 11 日正式升级为 TRAE Lite，网页、桌面客户端和 App 同步更换名称与标识，并入 TRAE 产品与生态。",
-        "12 月 11 日起扣子官网从 coze.cn 迁至 lite.trae.cn，Coze Coding 迁至 code-lite.trae.cn；到 2027 年 1 月 7 日前访问旧网址会自动跳转。"
+        "谷歌 Gemini Notebook（原 NotebookLM）12 月 9 日凌晨基于 Nano Banana 3 上线多格漫画功能，可把文档、笔记或网页链接等资料一键转为连环画。",
+        "提供默认、水彩、可爱、奇幻四种风格，支持简体中文、横向或纵向版式及三档时长，可指定参考文件与创作要求，支持后台排队生成。",
+        "成稿可逐页修改、幻灯片播放、分享与下载 PDF；Ultra 会员可开启移除水印。"
       ],
       "sources": 1
     },
     {
-      "title": "Hugging Face 将于 12 月 9 日 09:00 UTC 轮换 Hub 的 SSH 主机密钥，新密钥组包含后量子主机密钥",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "score": 50.3,
-      "newest": "2026-12-08T08:00:00+08:00",
+      "title": "OpenAI 介绍用 Codex 协同应对关键漏洞：联合 Searchlight Cyber 追踪 .NET「NemesIIS」漏洞在 Exchange 与 SharePoint 中的影响",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "score": 50.5,
+      "newest": "2026-12-09T15:41:07.937461+08:00",
       "bullets": [
-        "Hugging Face 宣布将于 12 月 9 日 09:00 UTC（北京时间 17:00）轮换 hf.co（Git over SSH）、ssh.hf.space（Spaces）与 ssh.hf.jobs（Jobs）的 SSH 主机密钥，每组新密钥都包含一把后量子主机密钥。",
-        "受影响的是通过 SSH 连接 Hub 的本机和 CI；使用 https://huggingface.co/ 远程地址、Token 和 HTTPS 访问不受影响。用户也可选择在账号上使用后量子 SSH 密钥。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Anthropic 数学家 Alpöge 称借助 Claude 攻克 abc 猜想、Vojta 猜想等数十道数论难题，暂只发布 41 个占位 Lean 文件",
-      "url": "https://www.aibase.com/news/32768",
-      "score": 50.0,
-      "newest": "2026-12-08T16:12:01.540028+08:00",
-      "bullets": [
-        "12 月 8 日，Anthropic 数学家 Levent Alpöge 发帖称，他与一位未具名合作者大量借助 Claude，解决了数域上 abc 猜想的统一版本、Vojta 猜想、Roth 定理有效版本、Mordell 猜想有效版本、Zilber-Pink 猜想有效版本等数十道数论核心问题，并得到扩展黎曼假设（ERH）更简单的新证明。",
-        "为防止竞争者用顶级 AI 模型抢先复现，团队目前只发布含 41 个 Lean 文件、7424 行代码的压缩包，仅保留定理陈述，证明主体全部以 sorry 占位，完整证明预计很快发布。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "OpenAI 请求法院驳回加拿大 Tumbler Ridge 校园枪击案相关诉讼，称无义务向警方报告 ChatGPT 用户行为",
-      "url": "https://www.aibase.com/news/32748",
-      "score": 49.7,
-      "newest": "2026-12-08T13:41:10.697754+08:00",
-      "bullets": [
-        "12 月 7 日披露的解封法庭文件显示，OpenAI 正式请求联邦法院驳回多起由加拿大 Tumbler Ridge 校园枪击案引发的诉讼，核心论点是公司没有法定义务向执法部门报告枪手与 ChatGPT 的交互。",
-        "OpenAI 否认聊天机器人开发者负有类似心理治疗师的「特殊警示义务」，并称 ChatGPT 累计拒绝该用户危险提示超 1800 次、建议其寻求专业帮助超 500 次；此前法官已驳回 OpenAI 封存相关聊天记录的请求。",
-        "受害者家属指控 OpenAI 存在过失并协助教唆；此案被视为界定生成式 AI 公司对用户行为注意义务的重要判例。"
+        "OpenAI 发文介绍其协同漏洞响应工作：联合安全研究人员、软件厂商和安全服务商，在公开披露前用 Codex 和前沿模型追踪漏洞在多个产品中的影响、判断客户暴露面，并在补丁发布前测试临时防护。",
+        "案例：Searchlight Cyber 用 Codex 发现 .NET 中的严重漏洞 NemesIIS，涉及 Exchange Server 与 SharePoint Server 共用的软件；OpenAI 用 Codex 分析两款产品的二进制，确认测试的 Exchange 可被未认证远程执行代码，而 SharePoint 需要有站点编辑权限的账户。双方共同向微软报告并通知了美国 CISA。",
+        "OpenAI 还提到此前与 Wiz、Cloudflare 等协同处理 PHP 严重漏洞，并扩大面向可信安全研究人员、开源维护者和关键服务运营方的 Daybreak 访问。"
       ],
       "sources": 2
+    },
+    {
+      "title": "蚂蚁灵光 App 接入支付宝“AI 付”：同一对话内完成点餐、下单与支付",
+      "url": "https://www.aibase.com/news/32797",
+      "score": 49.5,
+      "newest": "2026-12-09T15:41:07.937461+08:00",
+      "bullets": [
+        "12 月 9 日消息，蚂蚁集团旗下灵光 App 接入支付宝“AI 付”，用户在同一对话中即可完成服务查找、商品选择、下单和支付。",
+        "首批覆盖瑞幸、肯德基、星巴克、乐乐茶、蜜雪冰城等商家的支付宝小程序支付服务；首次使用需授权，支付时需刷脸、指纹或密码核验。",
+        "灵光目前已累计接入包括支付宝在内的 79 项外部连接器。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Anthropic 更新 Claude 使用政策：全面禁止用于破解广泛使用的加密技术，已部署至 Opus 5.5、Fable 5.2 与 Mythos 5.2",
+      "url": "https://www.aibase.com/news/32780",
+      "score": 48.7,
+      "newest": "2026-12-09T10:38:40.748138+08:00",
+      "bullets": [
+        "Anthropic 12 月 8 日更新 Claude 使用政策，禁止用户利用 Claude 开发新方法或改进现有手段，以破解广泛使用的加密技术或求解其底层数学难题。",
+        "新防护已同步部署至 Opus 5.5、Fable 5.2 及 Mythos 5.2，Anthropic 称对 Opus 常规会话影响不足 0.006%；为应用部署加密或排查代码漏洞不受限制。",
+        "背景是 Anthropic 11 月 30 日发布格密码学论文，12 月 5 日 Anthropic 与 OpenAI 证实双方模型已在现行密码技术中检出漏洞。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Ai2 发布科学文献与专利检索嵌入模型 SPECTER3：4 款模型（270M–4B 参数）及评测集 SPECTER-Bench",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "score": 48.5,
+      "newest": "2026-12-09T04:06:21+08:00",
+      "bullets": [
+        "Allen Institute for AI（Ai2）发布 SPECTER3 系列嵌入模型，面向科学论文与专利检索，共 4 款，参数量从 2.7 亿到 40 亿，同时公开训练数据集和评测代码。",
+        "SPECTER3 把基于大语言模型的嵌入方法和训练方式适配到科研人员及科研 Agent 常用的检索任务；前代 SPECTER2 在 Hugging Face 下载量超过 1200 万次。",
+        "同步发布 SPECTER-Bench，用于训练和评估科学检索与专利检索系统，官方建议原先使用 SciRepEval 的用户改用 SPECTER-Bench。"
+      ],
+      "sources": 1
     }
   ],
   "focus_24h": [
     {
       "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "score": 78.6,
+      "score": 83.0,
       "bullets": [
         "Google 发布新一代图像模型 Nano Banana 3，主打精准创作控制：可通过点击、涂抹或文字描述定位单个对象并单独编辑，其余画面保持不变；还能把平面图拆成背景、物体和文字图层，并补全被遮挡部分。",
         "支持按十六进制色值重新上色、按字体名调整文字样式、生成透明背景的贴纸和图标，API 与 Google Flow 可输出可编辑的 SVG；多轮编辑中角色与产品一致性更好，支持 1K/2K 原生输出并最高放大到 8K。",
@@ -220,54 +224,54 @@
           "title": "Create and edit images in Search with Nano Banana 3",
           "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
           "date": "2026-12-09"
+        },
+        {
+          "label": "AIBase",
+          "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
+          "url": "https://www.aibase.com/news/32786",
+          "date": "2026-12-09"
+        },
+        {
+          "label": "AIBase",
+          "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+          "url": "https://www.aibase.com/news/32802",
+          "date": "2026-12-09"
         }
       ]
     },
     {
-      "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
-      "url": "https://www.aibase.com/news/32755",
-      "score": 78.6,
+      "title": "昆仑万维发布并开源全音频一体化模型 SkyAudio：统一语音、音乐、音效的理解、生成与编辑，74 项编辑功能、支持 400 多种语言",
+      "url": "https://www.aibase.com/news/32789",
+      "score": 63.6,
       "bullets": [
-        "阿里 ATH 多模态生成实验室基于 Wan 与 HappyHorse 推出新一代视频生成模型 HappyWan，单次可生成最长 45 秒视频，最多可组合 70 个参考输入（50 张图片、10 段视频、10 段音频）。",
-        "支持按叙事逻辑安排长视频分镜，跨镜头保持人物外貌、服装与位置关系一致，可用线稿、预演站位图和白模视频控制构图与运镜；覆盖数十种语言和方言。",
-        "已在官网、千问相关平台及 LibTV、Flova 等渠道上线，API 最低每秒 0.3 元，45 秒成片起价约 13.5 元。"
+        "昆仑万维 12 月 9 日发布 SkyAudio，官方称其为全球首个全音频场景理解、生成、编辑一体化模型，统一处理语音、音乐、音效与环境声，覆盖 74 种音频编辑功能，支持 400 多种语言及 26 种中文方言。",
+        "生成侧可在一段描述中指定音色、情绪与多人角色，按时间码排布台词与声音事件，语音单次最长 5 分钟；编辑侧最多输入 1 段源音频与 3 段参考音频，只改动被点名部分。",
+        "Seed-TTS 中英双语平均错误率 0.56%；已开源至 GitHub（SkyworkAI/SkyAudio-V1）并同步发布技术报告与 SkyAudio-EditBench 基准，API 内测入口为 platform.mureka.cn。"
       ],
       "links": [
         {
           "label": "AIBase",
-          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-          "url": "https://www.aibase.com/news/32755",
-          "date": "2026-12-08"
-        },
-        {
-          "label": "AIBase",
-          "title": "阿里发布视频生成模型HappyWan:45秒直出，支持70个参考输入",
-          "url": "https://www.aibase.com/news/32749",
-          "date": "2026-12-08"
+          "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
+          "url": "https://www.aibase.com/news/32789",
+          "date": "2026-12-09"
         }
       ]
     },
     {
-      "title": "NVIDIA、OpenAI、微软与 Notion 发布联合公开信：推动 AI 智能体上下文互通标准，扩展 MCP、AGENTS.md、Agent Skills 等",
-      "url": "https://www.aibase.com/news/32761",
-      "score": 65.6,
+      "title": "OpenAI 为 Dots 智能体开通 @dotmail.com 专属邮箱：可邮件派任务、转发信息或拉入邮件会话协同",
+      "url": "https://www.aibase.com/news/32782",
+      "score": 61.2,
       "bullets": [
-        "当地时间 12 月 7 日，NVIDIA、OpenAI、微软与 Notion 发布联合公开信，宣布共同推动 AI 智能体上下文互通标准，降低用户更换 AI 工具时的数据迁移成本。",
-        "四方将采用并扩展 MCP、AGENTS.md、Agent Skills、Agent Plugins 等现有标准，并邀请更多公司加入工作组制定新上下文类型的统一规范；聊天记录、记忆和个性化设置可按需留在原系统。",
-        "Notion 创始人 Ivan Zhao 透露，上个月 Notion 中由 AI 智能体生成的数据量已超过人类生成的数据量。"
+        "OpenAI 当地时间 12 月 8 日宣布，旗下 Dots AI 智能体支持拥有专属电子邮箱地址，用户可通过邮件给 Dots 派发任务、转发信息或把它拉进邮件会话协同处理事务。",
+        "在网页端或桌面应用的 Dots 个人主页即可设置，系统分配 @dotmail.com 地址，未绑定个人邮箱也能使用；可用于标出合同改动条款、协调开会时间、把收据整理成报销单。",
+        "目前向 Pro、Business 和 Enterprise 用户开放，Plus 用户近期陆续支持。"
       ],
       "links": [
         {
           "label": "AIBase",
-          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
-          "url": "https://www.aibase.com/news/32761",
-          "date": "2026-12-08"
-        },
-        {
-          "label": "AIBase",
-          "title": "AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据",
-          "url": "https://www.aibase.com/news/32752",
-          "date": "2026-12-08"
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "url": "https://www.aibase.com/news/32782",
+          "date": "2026-12-09"
         }
       ]
     }
@@ -883,98 +887,98 @@
   ],
   "repo_names_overall": [
     "stablyai/orca",
-    "elementalsouls/Claude-BugHunter",
+    "Niko1221/Strata",
+    "RinDig/icm-architect",
     "VoltAgent/awesome-design-md",
     "BaaRai/ARTEX",
-    "Niko1221/Strata",
     "mattpocock/skills",
-    "RinDig/icm-architect",
-    "obra/superpowers",
+    "thesysdev/openui",
     "affaan-m/ECC",
+    "obra/superpowers",
     "Nutlope/hallmark"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
-      "elementalsouls/Claude-BugHunter",
+      "Niko1221/Strata",
+      "RinDig/icm-architect",
       "VoltAgent/awesome-design-md",
       "BaaRai/ARTEX",
-      "Niko1221/Strata",
       "mattpocock/skills",
-      "RinDig/icm-architect",
-      "obra/superpowers",
+      "thesysdev/openui",
       "affaan-m/ECC",
+      "obra/superpowers",
       "Nutlope/hallmark"
     ],
     "Skill": [
-      "elementalsouls/Claude-BugHunter",
-      "mattpocock/skills",
       "RinDig/icm-architect",
-      "obra/superpowers",
+      "mattpocock/skills",
       "affaan-m/ECC",
+      "obra/superpowers",
       "Nutlope/hallmark",
+      "tt-a1i/archify",
       "cathrynlavery/diagram-design",
       "mvanhorn/last30days-skill",
-      "tt-a1i/archify",
+      "ayghri/i-have-adhd",
       "google-labs-code/stitch-skills"
     ],
     "Agent": [
       "stablyai/orca",
+      "RinDig/icm-architect",
       "VoltAgent/awesome-design-md",
       "BaaRai/ARTEX",
-      "RinDig/icm-architect",
-      "obra/superpowers",
-      "affaan-m/ECC",
       "thesysdev/openui",
-      "mvanhorn/last30days-skill",
+      "affaan-m/ECC",
+      "obra/superpowers",
       "tt-a1i/archify",
+      "mvanhorn/last30days-skill",
       "andrewyng/openworker"
     ],
     "模型与推理": [
       "Niko1221/Strata",
-      "affaan-m/ECC",
       "thesysdev/openui",
+      "affaan-m/ECC",
       "magnitudedev/magnitude",
       "unslothai/unsloth",
       "jesdga95/basalt",
+      "ggml-org/llama.cpp",
+      "ollama/ollama",
       "jundot/omlx",
-      "open-webui/open-webui",
-      "openvinotoolkit/openvino",
-      "incoai/splash"
+      "PurpleDoubleD/locally-uncensored"
     ],
     "应用与产品": [
       "Niko1221/Strata",
       "thesysdev/openui",
       "zhouxiaoka/autoclip",
-      "Alishahryar1/free-claude-code",
       "andrewyng/openworker",
+      "BitterSecurity/Decepticon",
       "unslothai/unsloth",
       "WhiteTowerAI/ohmygame",
       "coreyhaines31/marketingskills",
-      "BitterSecurity/Decepticon",
-      "jundot/omlx"
+      "jundot/omlx",
+      "PurpleDoubleD/locally-uncensored"
     ],
     "开发工具链": [
       "Niko1221/Strata",
       "mvanhorn/last30days-skill",
-      "Alishahryar1/free-claude-code",
-      "ayghri/i-have-adhd",
       "magnitudedev/magnitude",
+      "ayghri/i-have-adhd",
       "ChromeDevTools/chrome-devtools-mcp",
-      "cursor/plugins",
-      "trycua/cua",
       "jesdga95/basalt",
+      "cursor/plugins",
+      "ethanplusai/sellbird",
+      "trycua/cua",
       "localsend/localsend"
     ],
     "数据与评测": [
       "VoltAgent/awesome-design-md",
       "anthropics/formal-math",
       "open-webui/open-webui",
-      "aimeoa/hanshuang-codex",
-      "GokuMohandas/Made-With-ML",
+      "anthropics/claude-cookbooks",
       "NVIDIA-NeMo/Nemotron",
+      "aimeoa/hanshuang-codex",
       "HandsOnLLM/Hands-On-Large-Language-Models",
-      "DataTalksClub/llm-zoomcamp",
+      "ageron/handson-mlp",
       "Difegue/LANraragi",
       "OpenKore/openkore"
     ]

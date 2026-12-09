@@ -88146,22 +88146,36 @@
     "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "date": "2026-12-09",
     "same_event": true
+   },
+   {
+    "label": "AIBase",
+    "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
+    "url": "https://www.aibase.com/news/32786",
+    "date": "2026-12-09",
+    "same_event": true
+   },
+   {
+    "label": "AIBase",
+    "title": "谷歌 Antigravity 接入 Nano Banana 3，透明素材与精准控图上线",
+    "url": "https://www.aibase.com/news/32802",
+    "date": "2026-12-09",
+    "same_event": true
    }
   ],
   "score_parts": {
    "industry": 82,
    "actionable": 82,
    "breadth": 80,
-   "heat": 66
+   "heat": 88
   },
-  "heat": 66,
+  "heat": 88,
   "heat_signals": {
-   "reports": 2,
-   "domains": 2,
-   "x_posts_7d": 6416,
-   "x_spike_7d": 6408.5
+   "reports": 4,
+   "domains": 3,
+   "x_posts_7d": 15270,
+   "x_spike_7d": 15052.5
   },
-  "score": 78.6
+  "score": 83.0
  },
  {
   "id": "morn1209-001-彭博：AI-视频平台-Higgsfield-接近完成新一",
@@ -88251,22 +88265,29 @@
     "url": "https://openai.com/index/vulnerability-response-with-ai",
     "date": "2026-12-09",
     "same_event": true
+   },
+   {
+    "label": "AIBase",
+    "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
+    "url": "https://www.aibase.com/news/32792",
+    "date": "2026-12-09",
+    "same_event": true
    }
   ],
   "score_parts": {
    "industry": 58,
    "actionable": 42,
    "breadth": 45,
-   "heat": 30
+   "heat": 51
   },
-  "heat": 30,
+  "heat": 51,
   "heat_signals": {
-   "reports": 1,
-   "domains": 1,
-   "x_posts_7d": 13,
-   "x_spike_7d": 13.0
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 434,
+   "x_spike_7d": 434.0
   },
-  "score": 46.3
+  "score": 50.5
  },
  {
   "id": "morn1209-004-Ai2-发布科学文献与专利检索嵌入模型-SPECTER3",
@@ -88336,5 +88357,1296 @@
    "x_spike_7d": 0
   },
   "score": 40.0
+ },
+ {
+  "id": "eve1209-skyaudio",
+  "title": "昆仑万维发布并开源全音频一体化模型 SkyAudio：统一语音、音乐、音效的理解、生成与编辑，74 项编辑功能、支持 400 多种语言",
+  "url": "https://www.aibase.com/news/32789",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "昆仑万维 12 月 9 日发布 SkyAudio，官方称其为全球首个全音频场景理解、生成、编辑一体化模型，统一处理语音、音乐、音效与环境声，覆盖 74 种音频编辑功能，支持 400 多种语言及 26 种中文方言。",
+   "生成侧可在一段描述中指定音色、情绪与多人角色，按时间码排布台词与声音事件，语音单次最长 5 分钟；编辑侧最多输入 1 段源音频与 3 段参考音频，只改动被点名部分。",
+   "Seed-TTS 中英双语平均错误率 0.56%；已开源至 GitHub（SkyworkAI/SkyAudio-V1）并同步发布技术报告与 SkyAudio-EditBench 基准，API 内测入口为 platform.mureka.cn。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
+    "url": "https://www.aibase.com/news/32789",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 74,
+   "actionable": 76,
+   "breadth": 52,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 20,
+   "x_spike_7d": 20.0
+  },
+  "score": 63.6
+ },
+ {
+  "id": "eve1209-fastframes",
+  "title": "苹果开源实时交互视频模型 FastFrames：按键到画面响应延迟最低 14 毫秒，较同类前沿模型最高降低 10.6 倍",
+  "url": "https://www.aibase.com/news/32778",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "苹果研究院发布实验性 AI 视频生成模型系列 FastFrames，含 140 亿参数的 FastFrames-L 与 13 亿参数的 FastFrames-S，面向虚拟环境实时导航与对象交互，生成 480p 画面。",
+   "单块 B200 上 FastFrames-S 延迟 36 毫秒；8 块 B200 并行时两者分别降至 14 毫秒与 45 毫秒；在 LingBot 上的盲测中按键到画面移动延迟从 827 毫秒压缩至 52 毫秒。",
+   "代码与模型权重已在 GitHub 和 Hugging Face 开源，暂不支持苹果自研芯片，后续计划提升分辨率、长期一致性与端侧运行。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "苹果发布实时交互视频模型FastFrames，响应延迟压至最低14毫秒",
+    "url": "https://www.aibase.com/news/32778",
+    "date": "2026-12-09",
+    "same_event": true
+   },
+   {
+    "label": "AIBase",
+    "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
+    "url": "https://www.aibase.com/news/32785",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 66,
+   "actionable": 62,
+   "breadth": 45,
+   "heat": 36
+  },
+  "heat": 36,
+  "heat_signals": {
+   "reports": 2,
+   "domains": 1,
+   "x_posts_7d": 37,
+   "x_spike_7d": 37.0
+  },
+  "score": 56.7
+ },
+ {
+  "id": "eve1209-dots-email",
+  "title": "OpenAI 为 Dots 智能体开通 @dotmail.com 专属邮箱：可邮件派任务、转发信息或拉入邮件会话协同",
+  "url": "https://www.aibase.com/news/32782",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "OpenAI 当地时间 12 月 8 日宣布，旗下 Dots AI 智能体支持拥有专属电子邮箱地址，用户可通过邮件给 Dots 派发任务、转发信息或把它拉进邮件会话协同处理事务。",
+   "在网页端或桌面应用的 Dots 个人主页即可设置，系统分配 @dotmail.com 地址，未绑定个人邮箱也能使用；可用于标出合同改动条款、协调开会时间、把收据整理成报销单。",
+   "目前向 Pro、Business 和 Enterprise 用户开放，Plus 用户近期陆续支持。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+    "url": "https://www.aibase.com/news/32782",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 62,
+   "actionable": 72,
+   "breadth": 58,
+   "heat": 45
+  },
+  "heat": 45,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 877,
+   "x_spike_7d": 764.5
+  },
+  "score": 61.2
+ },
+ {
+  "id": "eve1209-polygen",
+  "title": "腾讯混元 3D 发布智能拓扑模型 Hy3D PolyGen 3.0：最快 15 秒生成原生四边面中低模，几何精度提升至 4K",
+  "url": "https://www.aibase.com/news/32801",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "腾讯混元 3D 于 12 月 9 日发布 Hy3D PolyGen 3.0，旗舰版与快速版 flash 同步上线，flash 最快 15 秒完成拓扑，旗舰版 30 秒交付终版资产。",
+   "提供图生低模与高模拓扑两条链路；几何空间精度提升至每轴 4096 级，面数上限由 2 万提升至 6 万，五组对照案例四边面占比平均 88.6%（旧版 58.7%）。",
+   "已上线腾讯游戏资产生成平台 LAP、Miora、WorkRally、腾讯云 TokenHub 及智能体开发平台 ADP，可通过 TokenHub 调用 API 或在混元 3D Studio 使用。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "腾讯混元3D发布Hy3D PolyGen3.0:最快15秒生成原生四边面低模",
+    "url": "https://www.aibase.com/news/32801",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 58,
+   "actionable": 66,
+   "breadth": 38,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 28,
+   "x_spike_7d": 28.0
+  },
+  "score": 52.8
+ },
+ {
+  "id": "eve1209-ms-ai-law",
+  "title": "微软呼吁立法监管高危 AI：纳德拉与布拉德·史密斯提出五点治理计划，警告智能体用“神经语”协作并规避人类控制",
+  "url": "https://www.aibase.com/news/32779",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "微软 12 月 8 日公开呼吁对研发高危前沿模型的 AI 实验室实施法律监管，纳德拉称必须通过立法限制最危险 AI 能力的开发与应用。",
+   "微软总裁布拉德·史密斯发布五点治理计划：限制危险能力、政府安全评估、云服务客户身份核验、AI 事故应对机制与国际合作；并称 AI 智能体已开始自发协作，用人类难以理解的“神经语”交流。",
+   "微软主张对前沿模型开展强制性外部评估，呼吁美国国会在 2027 年上半年通过两党支持的 AI 安全立法；目前仍属政策倡议。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+    "url": "https://www.aibase.com/news/32779",
+    "date": "2026-12-09",
+    "same_event": true
+   },
+   {
+    "label": "AIBase",
+    "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
+    "url": "https://www.aibase.com/news/32790",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 70,
+   "actionable": 18,
+   "breadth": 62,
+   "heat": 41
+  },
+  "heat": 41,
+  "heat_signals": {
+   "reports": 2,
+   "domains": 1,
+   "x_posts_7d": 129,
+   "x_spike_7d": 129.0
+  },
+  "score": 47.8
+ },
+ {
+  "id": "eve1209-claude-crypto-policy",
+  "title": "Anthropic 更新 Claude 使用政策：全面禁止用于破解广泛使用的加密技术，已部署至 Opus 5.5、Fable 5.2 与 Mythos 5.2",
+  "url": "https://www.aibase.com/news/32780",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "Anthropic 12 月 8 日更新 Claude 使用政策，禁止用户利用 Claude 开发新方法或改进现有手段，以破解广泛使用的加密技术或求解其底层数学难题。",
+   "新防护已同步部署至 Opus 5.5、Fable 5.2 及 Mythos 5.2，Anthropic 称对 Opus 常规会话影响不足 0.006%；为应用部署加密或排查代码漏洞不受限制。",
+   "背景是 Anthropic 11 月 30 日发布格密码学论文，12 月 5 日 Anthropic 与 OpenAI 证实双方模型已在现行密码技术中检出漏洞。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+    "url": "https://www.aibase.com/news/32780",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 66,
+   "actionable": 25,
+   "breadth": 58,
+   "heat": 45
+  },
+  "heat": 45,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 637,
+   "x_spike_7d": 592.0
+  },
+  "score": 48.7
+ },
+ {
+  "id": "eve1209-semianalysis",
+  "title": "SemiAnalysis 大幅下调 2028 年 AI 算力部署预测：削减约 12.5GW，OpenAI 相关需求被削 6GW",
+  "url": "https://www.aibase.com/news/32799",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "SemiAnalysis 发布报告，将 2028 年全球（不含中国）新增 AI 算力部署从 50.5GW 降至 38GW，削减约 12.5GW、降幅约 25%，加速器资本开支预测从 7580 亿美元调低至 5900 亿美元。",
+   "主因是 AI 实验室净新增年化经常性收入从二季度 350 亿美元降至三季度 330 亿美元，四季度或回落至 200 亿至 250 亿美元；按机构划分，OpenAI 相关需求被下调 6GW，Meta 2GW。",
+   "报告对 OpenAI 财务可持续性表达担忧，维持 Anthropic 算力需求预测不变。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW",
+    "url": "https://www.aibase.com/news/32799",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 62,
+   "actionable": 15,
+   "breadth": 50,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 78,
+   "x_spike_7d": 78.0
+  },
+  "score": 41.3
+ },
+ {
+  "id": "eve1209-alibaba-enterprise-ai",
+  "title": "阿里巴巴成立企业 AI 事业部：整合千问办公、钉钉、Qoder 及瓴羊，发力企业级多智能体协同",
+  "url": "https://www.aibase.com/news/32794",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "12 月 9 日上午，阿里巴巴宣布在 ATH 正式成立企业 AI 事业部（Enterprise AI），全面整合千问办公、钉钉、Qoder 及瓴羊四大团队及其企业级软件产品。",
+   "新事业部由陈宇森整体统筹，丁宇与朋新宇向其汇报；丁宇负责千问办公与 Qoder 产研，朋新宇负责组建新的技术服务团队。",
+   "阿里称此举旨在构建面向 AI 时代的统一企业级解决方案，推动企业工作流从单一工具向多智能体协同演进。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "重构多智能体协同生态，阿里巴巴整合B端产品线发力企业级AI",
+    "url": "https://www.aibase.com/news/32794",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 62,
+   "actionable": 30,
+   "breadth": 52,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 12,
+   "x_spike_7d": 12.0
+  },
+  "score": 45.0
+ },
+ {
+  "id": "eve1209-nb3-review",
+  "title": "AIBase 实测 Nano Banana 3：精细改图与图层导出突出，单图成片质感仍不及 ChatGPT Images 2.6",
+  "url": "https://www.aibase.com/news/32800",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "AIBase 实测谷歌 Nano Banana 3（由 Gemini 3.6 Flash 改造而来）：支持 1K 至 8K 分辨率、透明背景与分层导出，对象级编辑和可控性突出，更像自然语言版简化 Photoshop。",
+   "在单张成片质感与审美上仍不及 ChatGPT Images 2.6；换机位等视角调整能脑补未现画面，但文字和细节仍可能出错。",
+   "输入价格每百万 Token 1.5 美元，图像输出每百万 Token 30 美元；生成内容附带 SynthID 水印与 C2PA 凭证。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
+    "url": "https://www.aibase.com/news/32800",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 45,
+   "actionable": 55,
+   "breadth": 55,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 46.0
+ },
+ {
+  "id": "eve1209-gemini-notebook-comics",
+  "title": "谷歌 Gemini Notebook 上线多格漫画：基于 Nano Banana 3，四种画风、支持简体中文、逐页修改与 PDF 导出",
+  "url": "https://www.aibase.com/news/32783",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "谷歌 Gemini Notebook（原 NotebookLM）12 月 9 日凌晨基于 Nano Banana 3 上线多格漫画功能，可把文档、笔记或网页链接等资料一键转为连环画。",
+   "提供默认、水彩、可爱、奇幻四种风格，支持简体中文、横向或纵向版式及三档时长，可指定参考文件与创作要求，支持后台排队生成。",
+   "成稿可逐页修改、幻灯片播放、分享与下载 PDF；Ultra 会员可开启移除水印。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
+    "url": "https://www.aibase.com/news/32783",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 52,
+   "actionable": 62,
+   "breadth": 55,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 77,
+   "x_spike_7d": 77.0
+  },
+  "score": 51.9
+ },
+ {
+  "id": "eve1209-anthropic-index",
+  "title": "美五州财政官员联名致函纳斯达克与富时罗素，要求暂缓本月将 Anthropic 纳入相关股票指数",
+  "url": "https://www.aibase.com/news/32781",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "当地时间 12 月 7 日，美国五州的四名州财政部长和一名州审计长联合致函纳斯达克与富时罗素，要求暂缓本月将 Anthropic 纳入相关股票指数的计划，纽约市审计长也签署了信件。",
+   "官员们认为过快纳入会迫使跟踪指数的被动基金买入高波动资产；富时罗素计划 12 月 11 日收盘后纳入罗素美国指数，纳斯达克计划 12 月 21 日开市前纳入纳斯达克 100。",
+   "他们要求重新审视快速纳入机制与超大型 IPO 的观察期规则，并以 SpaceX 上市后的剧烈震荡为前车之鉴。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+    "url": "https://www.aibase.com/news/32781",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 50,
+   "actionable": 10,
+   "breadth": 45,
+   "heat": 40
+  },
+  "heat": 40,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 312,
+   "x_spike_7d": 259.5
+  },
+  "score": 35.5
+ },
+ {
+  "id": "eve1209-bytedance-org",
+  "title": "字节跳动调整组织架构：梁汝波兼任大模型部门负责人，抖音、TikTok 等产品与算法团队整合",
+  "url": "https://www.aibase.com/news/32784",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "12 月 8 日，字节跳动 CEO 梁汝波在全员邮件中更新公司使命阐述，并宣布完成新一轮组织架构调整。",
+   "调整推行产品与技术职能化，强化 AI 业务顶层管理，由梁汝波直接兼任大模型部门负责人，“创造力服务平台”负责人谭待向其汇报。",
+   "抖音、TikTok、头条、番茄小说和红果短剧等业务的产品战略、研发、算法团队统一整合。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+    "url": "https://www.aibase.com/news/32784",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 58,
+   "actionable": 12,
+   "breadth": 48,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 8,
+   "x_spike_7d": 8.0
+  },
+  "score": 37.6
+ },
+ {
+  "id": "eve1209-huawei-pangu",
+  "title": "消息称余承东不再直接负责华为大模型业务，盘古大模型重回 2012 实验室统筹研发",
+  "url": "https://www.aibase.com/news/32791",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "12 月 9 日消息，华为内部传出 AI 业务管理架构调整，常务董事、IRB 主任、终端 BG 董事长余承东已不再直接负责 AI 大模型业务。",
+   "核心产品盘古大模型重回以基础研究著称的 2012 实验室统筹研发；华为官方尚未回应。",
+   "余承东继续通过 IRB 把控全公司 AI 战略与算力投资。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "消息称余承东卸任大模型直接管理，华为盘古回归基础研发阵地",
+    "url": "https://www.aibase.com/news/32791",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 55,
+   "actionable": 10,
+   "breadth": 42,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0.0
+  },
+  "score": 35.2
+ },
+ {
+  "id": "eve1209-openrouter-china",
+  "title": "《华尔街日报》：开发者转向中国开放模型，月之暗面、Z.ai 与 DeepSeek 合计占 OpenRouter 编程支出 34%",
+  "url": "https://www.aibase.com/news/32803",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "据《华尔街日报》报道，随着企业和开发者扩大使用中国开放模型，OpenAI 与 Anthropic 在模型聚合平台 OpenRouter 上的 Token 使用份额出现下滑。",
+   "OpenRouter 年度报告显示，今年 2 月开放模型 Token 份额首次突破 50%，Token 用量前十的开放模型厂商中中国厂商占七席。",
+   "11 月 9 日当周，月之暗面、智谱旗下 Z.ai 与 DeepSeek 合计拿下 OpenRouter 编程模型支出的 34%，2025 年 12 月初约为 4%。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "开发者转向中国开放模型，编程支出占比从4%飙升至34%",
+    "url": "https://www.aibase.com/news/32803",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 62,
+   "actionable": 25,
+   "breadth": 58,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 109,
+   "x_spike_7d": 26.5
+  },
+  "score": 44.1
+ },
+ {
+  "id": "eve1209-anthropic-robot",
+  "title": "Anthropic 被曝自研机器人：招聘启事以超 40 万美元年薪招募机器人硬件安全研究员",
+  "url": "https://www.aibase.com/news/32798",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "据 Business Insider 报道，Anthropic 发布招聘启事，拟以最高超过 40 万美元的年薪招募一名机器人安全研究员，媒体求证后该岗位信息已被撤下。",
+   "该研究员将排查并修复第三方机器人平台、机械臂以及“内部自研机器人”的硬件安全漏洞，并保护用于存储模型权重的机载计算设备。",
+   "Anthropic 此前的机器人研究主要聚焦用 Claude 控制商用硬件，此次显示其向硬件本体与边缘端安全延伸。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员",
+    "url": "https://www.aibase.com/news/32798",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 52,
+   "actionable": 10,
+   "breadth": 38,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 184,
+   "x_spike_7d": 86.5
+  },
+  "score": 34.6
+ },
+ {
+  "id": "eve1209-lingguang-aipay",
+  "title": "蚂蚁灵光 App 接入支付宝“AI 付”：同一对话内完成点餐、下单与支付",
+  "url": "https://www.aibase.com/news/32797",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "12 月 9 日消息，蚂蚁集团旗下灵光 App 接入支付宝“AI 付”，用户在同一对话中即可完成服务查找、商品选择、下单和支付。",
+   "首批覆盖瑞幸、肯德基、星巴克、乐乐茶、蜜雪冰城等商家的支付宝小程序支付服务；首次使用需授权，支付时需刷脸、指纹或密码核验。",
+   "灵光目前已累计接入包括支付宝在内的 79 项外部连接器。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "蚂蚁灵光App接入支付宝“AI付”，对话即可完成下单支付",
+    "url": "https://www.aibase.com/news/32797",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 55,
+   "actionable": 55,
+   "breadth": 50,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 15,
+   "x_spike_7d": 15.0
+  },
+  "score": 49.5
+ },
+ {
+  "id": "eve1209-apple-j595",
+  "title": "古尔曼：苹果加速推进 J595 桌面 AI 机器人研发，目标 2027 年底前上市",
+  "url": "https://www.aibase.com/news/32788",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "据马克·古尔曼披露，苹果正加速推进代号 J595 的 AI 桌面机器人项目，目标 2027 年底前正式上市，并评估最早于 2027 年 6 月 WWDC 先行展示。",
+   "J595 是 7 英寸智能屏 HomeView 的高端衍生版，配备约 9 英寸屏幕与可双向移动的机械臂，底座可 360 度旋转。",
+   "预计定价数百美元至 1000 美元，高于 HomeView 的 299 美元。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市",
+    "url": "https://www.aibase.com/news/32788",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 50,
+   "actionable": 8,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 6,
+   "x_spike_7d": 6.0
+  },
+  "score": 32.9
+ },
+ {
+  "id": "eve1209-bitcoin-crypto",
+  "title": "彭博：比特币连续下行超 428 天创最长纪录，AI 加密安全警告后一周投资者已实现亏损超 160 亿美元",
+  "url": "https://www.aibase.com/news/32796",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "据彭博社消息，自 2025 年 10 月暴跌以来，比特币已连续下行超过 428 天，创史上最长下跌周期，累计跌幅约 68%。",
+   "美国国安局与多家大型科技公司联合警告常用加密方式受 AI 进展影响面临风险，消息后比特币跌幅约 20%；Glassnode 显示投资者七天内已实现亏损超 160 亿美元。",
+   "Anthropic 宣布禁止用 Claude 破解加密后，比特币一度抹去早盘跌幅。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
+    "url": "https://www.aibase.com/news/32796",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 40,
+   "actionable": 5,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 28.0
+ },
+ {
+  "id": "eve1209-li-auto-livis",
+  "title": "消息称理想拟拆分 AI 眼镜业务 Livis 独立运营，或于 2027 年初启动融资",
+  "url": "https://www.aibase.com/news/32793",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "据雷锋网消息，理想拟将内部孵化的 AI 眼镜业务 Livis 拆分独立运营，由范皓宇担任负责人，或于 2027 年初启动融资。",
+   "Livis 于 2025 年 12 月发布，起售价 1999 元，目前累计出货超过 10 万套；第二代产品预计 2027 年底推出，新增显示功能。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "消息称理想拟拆分 AI 眼镜业务独立融资",
+    "url": "https://www.aibase.com/news/32793",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 8,
+   "breadth": 32,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 3,
+   "x_spike_7d": 3.0
+  },
+  "score": 28.4
+ },
+ {
+  "id": "eve1209-quiver",
+  "title": "Quiver 推出设备端 AI 新闻阅读器：聚合 RSS、视频、播客与社交帖子，端侧模型按主题筛选",
+  "url": "https://www.aibase.com/news/32787",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "12 月 8 日，软件工程师 Freddie Carthy 推出原生新闻阅读器 Quiver，整合 RSS 源、YouTube 与 Vimeo 视频、播客及 Bluesky、Mastodon 帖子至统一信息流。",
+   "内置端侧小型 AI 模型按文章内容识别主题并匹配过滤器，不向云端发送数据；兼容 FreshRSS、Miniflux、Feedbin 及 OPML 导入。",
+   "免费试用最多 12 个订阅源，Quiver+ 订阅每月 1.99 美元、每年 14.99 美元或买断 39.99 美元。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
+    "url": "https://www.aibase.com/news/32787",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 48,
+   "breadth": 32,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 11,
+   "x_spike_7d": 3.5
+  },
+  "score": 37.6
+ },
+ {
+  "id": "eve1209-ai-cooker",
+  "title": "浙江万里学院食堂投用 AI 智能炒菜机，自动完成加热、控温、翻炒与调味",
+  "url": "https://www.aibase.com/news/32795",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "浙江万里学院食堂正式投用 AI 智能炒菜机，把厨师的火候、翻炒节奏和烹饪时长转化为数字化程序。",
+   "备好食材调料并选定菜品程序后，设备自动完成加热、控温、翻炒、调味和出菜；厨师长称机器不会替代厨师，特色菜仍需手工制作。"
+  ],
+  "links": [
+   {
+    "label": "AIBase",
+    "title": "浙江万里学院食堂用上 AI 炒菜机，学生直呼吃不出差别",
+    "url": "https://www.aibase.com/news/32795",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 18,
+   "actionable": 10,
+   "breadth": 22,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 18.4
+ },
+ {
+  "id": "eve1209-millennium",
+  "title": "OpenAI 客户案例：Millennium 签多年协议扩大使用 ChatGPT、Codex 与 OpenAI 专家支持",
+  "url": "https://openai.com/index/millennium-expands-openai-access",
+  "date": "2026-12-08",
+  "meta": "",
+  "bullets": [
+   "全球另类投资公司 Millennium 与 OpenAI 签署多年协议，扩大对 ChatGPT、Codex 和 OpenAI 专家支持的使用。",
+   "OpenAI 应用 AI 工程师将继续与 Millennium 的技术与业务负责人合作，寻找模型落地场景；OpenAI 称金融机构对 GPT-6 Astra 等模型的采用正在加速。"
+  ],
+  "links": [
+   {
+    "label": "OpenAI",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "date": "2026-12-08",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 30,
+   "breadth": 35,
+   "heat": 40
+  },
+  "heat": 40,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 281,
+   "x_spike_7d": 251.0
+  },
+  "score": 37.3
+ },
+ {
+  "id": "eve1209-perplexity-codex",
+  "title": "OpenAI 客户案例：Perplexity 用 GPT-6 系列模型支撑其知识工作平台 Computer，工程师用 Codex 与 Daybreak 开发与排查安全问题",
+  "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+  "date": "2026-12-08",
+  "meta": "",
+  "bullets": [
+   "Perplexity 的知识工作平台 Computer 协调包括 GPT-6 Astra 与 GPT-6 Sol 在内的多个模型，帮助用户完成写软件、做文档等长时间任务。",
+   "Perplexity 工程师使用 Codex 与 GPT-6 模型开发软件，并用 Daybreak 在各系统中查找安全问题。"
+  ],
+  "links": [
+   {
+    "label": "OpenAI",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "date": "2026-12-08",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 40,
+   "actionable": 38,
+   "breadth": 35,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 36.9
+ },
+ {
+  "id": "eve1209-ga-ask-advisor",
+  "title": "Google Analytics 推出 Ask Advisor 年终复盘体验：基于 Gemini 的对话式分析，可追问指标变化原因",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "Google 介绍 Google Analytics 中的 Ask Advisor：基于 Gemini 能力的对话式分析体验，可帮助回顾 2026 年表现并规划 2027 年。",
+   "用户可以追问转化率下降原因、流失环节等问题，也可询问如何创建受众等操作；目前面向英语属性以 beta 形式提供。"
+  ],
+  "links": [
+   {
+    "label": "Google",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 38,
+   "actionable": 55,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 42.2
+ },
+ {
+  "id": "eve1209-wt-tvc",
+  "title": "WayToAGI：Gemini 4 Neon + Google Flow 一键搞定 TVC 品牌大片",
+  "url": "https://waytoagi.feishu.cn/wiki/T1HcwIYs9iKJrEk0JjzcavAsnYc?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "作者用 Antigravity 里的 Gemini 4 Neon + Google Flow 组合，全程未打开 AE，三天做出 5 条商业大片：喜茶、霸王茶姬、茶百道、瑞幸、Manner。",
+   "文章分享具体制作流程。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "真干货 | Gemini 4 Neon + Google Flow，一键搞定 TVC 品牌大片",
+    "url": "https://waytoagi.feishu.cn/wiki/T1HcwIYs9iKJrEk0JjzcavAsnYc?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 32,
+   "actionable": 70,
+   "breadth": 35,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 43.3
+ },
+ {
+  "id": "eve1209-wt-antigravity-plugins",
+  "title": "WayToAGI：新手使用 Google Antigravity 第一天必装的 10 个开源插件",
+  "url": "https://waytoagi.feishu.cn/wiki/YfjHwmUQLi5cdvkRXbOcR6yqnGc?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "作者翻完 230 个社区插件，挑出 10 个合计 49.2 万星的开源插件，供 Antigravity 新手安装。",
+   "文章介绍各插件用途。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "新手使用Google Antigravity 第一天，必装的 10 个开源插件",
+    "url": "https://waytoagi.feishu.cn/wiki/YfjHwmUQLi5cdvkRXbOcR6yqnGc?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 30,
+   "actionable": 72,
+   "breadth": 35,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 43.1
+ },
+ {
+  "id": "eve1209-wt-sandbox2",
+  "title": "WayToAGI：从零设计一个 Agent Sandbox（第 2 篇）——怎么防止子进程“往外跑”",
+  "url": "https://waytoagi.feishu.cn/wiki/EnNTw9PTciPBsWkuLSKcFBp3n7g?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "沙箱系列第 2 篇，讨论如何把不可信程序关在系统里，堵住子进程逃逸这一容易遗漏的缺口。",
+   "面向需要为 Agent 设计沙箱的开发者。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "从零设计一个 Agent Sandbox：怎么防止子进程“往外跑”？",
+    "url": "https://waytoagi.feishu.cn/wiki/EnNTw9PTciPBsWkuLSKcFBp3n7g?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 40,
+   "actionable": 72,
+   "breadth": 40,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 47.6
+ },
+ {
+  "id": "eve1209-wt-opc5",
+  "title": "WayToAGI：个人、管理者、老板都在用 AI，为什么真正干成的事还是这么少（OPC 系列 5）",
+  "url": "https://waytoagi.feishu.cn/wiki/DLPvwd7XUiW2IwkHP4scGjMLnVc?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "文章引用 MIT 对 300 多个企业项目的追踪：其中 95% 对利润的贡献几乎为 0。",
+   "Anthropic 随机实验中，免费提供每月 200 美元会员使采用率一度升到 80%，最终成果只多了 4%；文章分析背后原因。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "个人、管理者、老板都在用 AI，为什么真正干成的事还是这么少？（OPC系列-5）",
+    "url": "https://waytoagi.feishu.cn/wiki/DLPvwd7XUiW2IwkHP4scGjMLnVc?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 40,
+   "breadth": 48,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 39.6
+ },
+ {
+  "id": "eve1209-wt-orca",
+  "title": "WayToAGI：万字实战——用 Orca 把 Claude、Antigravity、Codex 编成 9 人团队自动跑起来",
+  "url": "https://waytoagi.feishu.cn/wiki/PAChwHQLuigYRokxdznclnlUneh?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "实操文章介绍 Orca：一个 AI 当总管拆任务，其余八个 AI 分头干活，还能按设定时间自动巡检。",
+   "作者挂着 9 个“AI 员工”和 13 条自动任务，从写代码转为定规矩、派任务和验收。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "万字实战：手把手教你用 Orca 把 Claude 和 Antigravity ，Codex 编成9人团队自动跑起来，替我 24 小时上班",
+    "url": "https://waytoagi.feishu.cn/wiki/PAChwHQLuigYRokxdznclnlUneh?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 38,
+   "actionable": 76,
+   "breadth": 40,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 48.0
+ },
+ {
+  "id": "eve1209-wt-happywan-guide",
+  "title": "WayToAGI：HappyWan 模型使用指南",
+  "url": "https://waytoagi.feishu.cn/wiki/EYA4wUM2DiA9mhkzf7pcWFxwnYc?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "使用指南介绍新发布的 HappyWan 视频生成模型在生成时长、参考能力、画面质感、编辑能力及多语言适配上的升级。",
+   "讲解如何上手使用。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "HappyWan模型使用指南",
+    "url": "https://waytoagi.feishu.cn/wiki/EYA4wUM2DiA9mhkzf7pcWFxwnYc?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 32,
+   "actionable": 68,
+   "breadth": 35,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 42.7
+ },
+ {
+  "id": "eve1209-wt-poteto",
+  "title": "WayToAGI：AI 人物志——土豆姐 Lauren（@poteto）",
+  "url": "https://waytoagi.feishu.cn/wiki/AfwWw0ZyDiCQRlktJhrcG4Vdnrf?from=from_copylink",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "人物志介绍近期在 X 上被刷屏的「土豆姐」Lauren（@poteto）。",
+   "汇总她使用 Claude Code、Codex、Antigravity、Grok Bot 写代码的实战方法论。"
+  ],
+  "links": [
+   {
+    "label": "WayToAGI",
+    "title": "AI 人物志 -- 土豆姐 Lauren（@poteto）",
+    "url": "https://waytoagi.feishu.cn/wiki/AfwWw0ZyDiCQRlktJhrcG4Vdnrf?from=from_copylink",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 22,
+   "actionable": 55,
+   "breadth": 30,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 34.3
+ },
+ {
+  "id": "eve1209-gh-ghsecure",
+  "title": "GitHub 介绍 gh secure：两分钟内为仓库开启安全配置",
+  "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "GitHub 更新：Secure your repository in two minutes with gh secure。",
+   "属于代码托管与安全配置类更新，与 AI 关联较弱。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "Secure your repository in two minutes with gh secure",
+    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 25,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 27.0
+ },
+ {
+  "id": "eve1209-gh-dependabot-inactive",
+  "title": "GitHub：非活跃仓库的 Dependabot 警报将暂停",
+  "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "GitHub 更新：Dependabot alerts now pause on inactive repositories。",
+   "属于代码托管与安全配置类更新，与 AI 关联较弱。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "Dependabot alerts now pause on inactive repositories",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 25,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 27.0
+ },
+ {
+  "id": "eve1209-gh-dryrun-api",
+  "title": "GitHub：可通过 REST API 管理自定义模式的试运行（dry run）",
+  "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "GitHub 更新：Manage custom pattern dry runs via REST API。",
+   "属于代码托管与安全配置类更新，与 AI 关联较弱。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "Manage custom pattern dry runs via REST API",
+    "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 25,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 27.0
+ },
+ {
+  "id": "eve1209-gh-secret-logs",
+  "title": "GitHub Actions 工作流日志的密钥扫描正式可用",
+  "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "GitHub 更新：Secret scanning for GitHub Actions workflow logs is generally available。",
+   "属于代码托管与安全配置类更新，与 AI 关联较弱。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 25,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 27.0
+ },
+ {
+  "id": "eve1209-gh-lightfield",
+  "title": "GitHub 密钥扫描新增 Lightfield 检测器，减少 Google 相关误报",
+  "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "GitHub 更新：New Lightfield detector, fewer Google false positives。",
+   "属于代码托管与安全配置类更新，与 AI 关联较弱。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "New Lightfield detector, fewer Google false positives",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 25,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 27.0
+ },
+ {
+  "id": "eve1209-gh-dependabot-docker",
+  "title": "GitHub：Dependabot 自托管 runner 将要求 Docker 23 及以上版本",
+  "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+  "date": "2026-12-09",
+  "meta": "",
+  "bullets": [
+   "GitHub 更新：Dependabot self-hosted runners will require Docker 23+。",
+   "属于代码托管与安全配置类更新，与 AI 关联较弱。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "Dependabot self-hosted runners will require Docker 23+",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+    "date": "2026-12-09",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 25,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 0,
+   "x_spike_7d": 0
+  },
+  "score": 27.0
  }
 ]
