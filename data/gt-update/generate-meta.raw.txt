@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -12,7 +12,7 @@
   },
   "pool": 489,
   "news": 10,
-  "news_window": "近 7 天（2026-12-03 ~ 2026-12-09）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 215 · 资讯束",
+  "news_window": "近 7 天（2026-12-04 ~ 2026-12-10）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 187 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,13 +79,13 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-08 19:13 ~ 12-09 19:13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 41 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-09 06:07 ~ 12-10 06:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 38 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "score": 83.0,
-      "newest": "2026-12-09T16:11:00+08:00",
+      "newest": "2026-12-09T20:52:40.569779+08:00",
       "bullets": [
         "Google 发布新一代图像模型 Nano Banana 3，主打精准创作控制：可通过点击、涂抹或文字描述定位单个对象并单独编辑，其余画面保持不变；还能把平面图拆成背景、物体和文字图层，并补全被遮挡部分。",
         "支持按十六进制色值重新上色、按字体名调整文字样式、生成透明背景的贴纸和图标，API 与 Google Flow 可输出可编辑的 SVG；多轮编辑中角色与产品一致性更好，支持 1K/2K 原生输出并最高放大到 8K。",
@@ -133,7 +133,7 @@
       "title": "腾讯混元 3D 发布智能拓扑模型 Hy3D PolyGen 3.0：最快 15 秒生成原生四边面中低模，几何精度提升至 4K",
       "url": "https://www.aibase.com/news/32801",
       "score": 52.8,
-      "newest": "2026-12-09T16:11:00+08:00",
+      "newest": "2026-12-09T20:52:40.569779+08:00",
       "bullets": [
         "腾讯混元 3D 于 12 月 9 日发布 Hy3D PolyGen 3.0，旗舰版与快速版 flash 同步上线，flash 最快 15 秒完成拓扑，旗舰版 30 秒交付终版资产。",
         "提供图生低模与高模拓扑两条链路；几何空间精度提升至每轴 4096 级，面数上限由 2 万提升至 6 万，五组对照案例四边面占比平均 88.6%（旧版 58.7%）。",
@@ -190,14 +190,13 @@
       "sources": 1
     },
     {
-      "title": "Ai2 发布科学文献与专利检索嵌入模型 SPECTER3：4 款模型（270M–4B 参数）及评测集 SPECTER-Bench",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "score": 48.5,
-      "newest": "2026-12-09T04:06:21+08:00",
+      "title": "WayToAGI：万字实战——用 Orca 把 Claude、Antigravity、Codex 编成 9 人团队自动跑起来",
+      "url": "https://waytoagi.feishu.cn/wiki/PAChwHQLuigYRokxdznclnlUneh?from=from_copylink",
+      "score": 48.0,
+      "newest": "2026-12-09T06:24:21.315752+08:00",
       "bullets": [
-        "Allen Institute for AI（Ai2）发布 SPECTER3 系列嵌入模型，面向科学论文与专利检索，共 4 款，参数量从 2.7 亿到 40 亿，同时公开训练数据集和评测代码。",
-        "SPECTER3 把基于大语言模型的嵌入方法和训练方式适配到科研人员及科研 Agent 常用的检索任务；前代 SPECTER2 在 Hugging Face 下载量超过 1200 万次。",
-        "同步发布 SPECTER-Bench，用于训练和评估科学检索与专利检索系统，官方建议原先使用 SciRepEval 的用户改用 SPECTER-Bench。"
+        "实操文章介绍 Orca：一个 AI 当总管拆任务，其余八个 AI 分头干活，还能按设定时间自动巡检。",
+        "作者挂着 9 个“AI 员工”和 13 条自动任务，从写代码转为定规矩、派任务和验收。"
       ],
       "sources": 1
     }
@@ -963,12 +962,12 @@
       "mvanhorn/last30days-skill",
       "magnitudedev/magnitude",
       "ayghri/i-have-adhd",
-      "ChromeDevTools/chrome-devtools-mcp",
       "jesdga95/basalt",
       "cursor/plugins",
       "ethanplusai/sellbird",
       "trycua/cua",
-      "localsend/localsend"
+      "localsend/localsend",
+      "jackwener/OpenCLI"
     ],
     "数据与评测": [
       "VoltAgent/awesome-design-md",
