@@ -92920,5 +92920,248 @@
       "x_spike_7d": 0
     },
     "score": 15.0
+  },
+  {
+    "id": "morn1212-gpt-6-3-astra",
+    "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "date": "2026-12-12",
+    "meta": "",
+    "bullets": [
+      "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
+      "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
+      "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "date": "2026-12-12",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 95,
+      "actionable": 90,
+      "breadth": 92,
+      "heat": 60
+    },
+    "heat": 60,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 19054,
+      "x_spike_7d": 19054.0
+    },
+    "score": 86.2
+  },
+  {
+    "id": "morn1212-canos-grid",
+    "title": "Google DeepMind 发布 CANOS-PST 与 CANOS-Switch：用物理约束机器学习在毫秒级找到缓解电网阻塞的路由方案，仿真中线路过载分别减少 31% 和 21%",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "date": "2026-12-11",
+    "meta": "",
+    "bullets": [
+      "DeepMind 12 月 11 日发布两个机器学习模型 CANOS-PST 和 CANOS-Switch，通过调节移相变压器或变电站开关改变电力走向，帮助电网运营方在毫秒级找到缓解阻塞的方案。",
+      "在模拟真实美国输电网络的合成数据上，CANOS-PST 将线路过载总量减少 31%，与传统优化器相当但快 2–3 个数量级；CANOS-Switch 减少 21%，高于快速近似求解器的 10%。",
+      "DeepMind 表示模型仍需专家离线测试才能进入实际调度室，并计划扩展到同时协调多种电网控制设备。"
+    ],
+    "links": [
+      {
+        "label": "Google DeepMind",
+        "title": "Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+        "date": "2026-12-11",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 45,
+      "actionable": 30,
+      "breadth": 35,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 111,
+      "x_spike_7d": 111.0
+    },
+    "score": 37.5
+  },
+  {
+    "id": "morn1212-hf-s3ream",
+    "title": "Hugging Face 推出开源工具 hf-s3ream：在 HF Jobs 上并行把 PB 级数据从 Amazon S3 复制到 Hugging Face Storage Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "date": "2026-12-11",
+    "meta": "",
+    "bullets": [
+      "Hugging Face 发布开源工具 hf-s3ream，可将 AWS S3 存储桶中的数据复制到 Hugging Face Storage Bucket，支持命令行或网页启动。",
+      "复制任务在 HF Jobs 上按分钟计费并行运行，数据不经过本地电脑或网络，面向数 TB、数十万文件规模的大型数据集。",
+      "可作为 hf CLI（2.4 及以上）扩展安装：hf extensions install glutamatt/hf-s3ream。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "date": "2026-12-11",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 22,
+      "actionable": 55,
+      "breadth": 25,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 18,
+      "x_spike_7d": 18.0
+    },
+    "score": 33.8
+  },
+  {
+    "id": "morn1212-hf-training-swarms-2",
+    "title": "Hugging Face 发布 Agent Swarms 训练系列第二篇：在相同 token 预算下比较单个智能体、独立投票与可通信团队，探讨何时值得让智能体互相交流",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "date": "2026-12-11",
+    "meta": "",
+    "bullets": [
+      "Hugging Face「从零构建 Agent Swarms」系列第二篇，讨论多智能体之间共享信息是否值得花费额外 token。",
+      "文章在相同生成预算下比较三种方案：单个智能体独享预算、四个智能体独立作答后多数投票、以及加入留言板后再投票的可通信团队。",
+      "作者指出节省的时间必须超过协调成本，并给出在相同 token 预算和相同求解率下衡量通信收益与速度的比较方法。"
+    ],
+    "links": [
+      {
+        "label": "Hugging Face",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "date": "2026-12-11",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 25,
+      "actionable": 50,
+      "breadth": 28,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0.0
+    },
+    "score": 33.8
+  },
+  {
+    "id": "morn1212-mozilla-gpt6-cyber",
+    "title": "OpenAI 客户案例：Mozilla 围绕 GPT-6 Cyber 搭建智能体工作流，约三周在 Firefox 中发现 146 个漏洞，其中 17 个为高危",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "date": "2026-12-11",
+    "meta": "",
+    "bullets": [
+      "Mozilla 围绕 GPT-6 Cyber 搭建智能体工作流，在约三周的实测中发现 146 个 Firefox 漏洞，其中 17 个为高危。",
+      "每个目标交给独立虚拟机中的智能体分析，并用 Mozilla 的模糊测试工具验证；第二个智能体复核结果并评估严重程度，确认后的问题进入工程师评审和修复流程。",
+      "流程基于 Codex SDK 的轻量 Python 封装编排，输出建议补丁和复现用例，最终由浏览器工程师确认并经他人复核后合入。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "date": "2026-12-11",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 30,
+      "actionable": 35,
+      "breadth": 30,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 21,
+      "x_spike_7d": 21.0
+    },
+    "score": 31.5
+  },
+  {
+    "id": "morn1212-nano-banana-trends-2026",
+    "title": "谷歌回顾 2026 年最流行的 14 种 Nano Banana 玩法：电影感调色、微缩世界、气球字母等，并介绍 Nano Banana 3 的精细编辑能力",
+    "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+    "date": "2026-12-12",
+    "meta": "",
+    "bullets": [
+      "Google 官方博客回顾 2026 年 Gemini 中最受欢迎的 14 种 Nano Banana 创作玩法，包括电影感调色、趣味品牌海报、微缩世界、气球字母和复古照片等。",
+      "文章介绍本周发布的 Nano Banana 3 支持单独编辑物体或文字、拆分图层、透明背景以及跨编辑保持角色一致。"
+    ],
+    "links": [
+      {
+        "label": "Google",
+        "title": "14 of the top Nano Banana trends of 2026",
+        "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+        "date": "2026-12-12",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 18,
+      "actionable": 40,
+      "breadth": 35,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2,
+      "x_spike_7d": 2.0
+    },
+    "score": 28.7
+  },
+  {
+    "id": "morn1212-google-health-ai-decade",
+    "title": "谷歌回顾十年健康 AI 研究：从糖尿病视网膜病变检测 JAMA 论文出发，强调建立安全的技术测试方式",
+    "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+    "date": "2026-12-12",
+    "meta": "",
+    "bullets": [
+      "Google 在糖尿病视网膜病变检测 JAMA 论文发表十年之际，回顾过去十年经同行评审的健康 AI 研究。",
+      "文章认为未来十年建立安全的技术测试方式比以往更加重要。"
+    ],
+    "links": [
+      {
+        "label": "Google",
+        "title": "10 years of showing our work in health and AI",
+        "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+        "date": "2026-12-12",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 15,
+      "actionable": 10,
+      "breadth": 25,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": 5.0
+    },
+    "score": 17.5
   }
 ]
