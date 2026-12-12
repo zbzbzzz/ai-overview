@@ -93194,8 +93194,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 117,
-      "x_spike_7d": 117.0
+      "x_posts_7d": 184,
+      "x_spike_7d": 184.0
     },
     "score": 53.5
   },
@@ -93230,8 +93230,315 @@
       "reports": 1,
       "domains": 1,
       "x_posts_7d": 15,
-      "x_spike_7d": -15.0
+      "x_spike_7d": 7.5
     },
     "score": 30.0
+  },
+  {
+    "id": "morn1213-copilot-decision-models",
+    "title": "GitHub Copilot 公开预览决策模型：Copilot SDK 与全部客户端可编程调用，单次回答判断题、选择题和评分题并给出各答案概率",
+    "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "GitHub 宣布决策模型在 Copilot SDK 和所有客户端进入公开预览，可程序化调用；决策模型用于快速分类或路由，例如判断 issue 是否需要升级、选择工具或工作流、给输出打分。",
+      "决策模型一次处理即可回答结构化的是/否、多选和评分问题，并给出每个答案的概率；Copilot SDK 通过 decisions.ask RPC 在一次请求中基于共享上下文提问最多 32 个结构化问题，可用 models.list 查看可用决策模型（包括 gpt-6-luna-decisions 和 microsoft-decision-1-1）。",
+      "任意 Copilot 客户端或工作流都可通过 copilot -p 配合 --decision 选项无界面调用，以管道标准输入作为共享上下文，返回简洁文本或 JSONL；面向所有 GitHub Copilot 套餐，不会出现在交互式模型选择器中。"
+    ],
+    "links": [
+      {
+        "label": "GitHub Changelog",
+        "title": "Decision models in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 45,
+      "actionable": 70,
+      "breadth": 42,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 36,
+      "x_spike_7d": 36.0
+    },
+    "score": 49.2
+  },
+  {
+    "id": "morn1213-wt-sdf-3dgs-pixel-game",
+    "title": "WayToAGI：零网格 3D 像素游戏——用 SDF 与 3D Gaussian Splatting 建模、渲染，代码全平台开源",
+    "url": "https://waytoagi.feishu.cn/wiki/EQ5Sw4EDOi5X7XkPYVGcbO5tnLc?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "社区文章介绍不画多边形模型也能做 3D 像素游戏的做法：用公式（SDF）定义物体形状，再用大量细小的点呈现表面细节。",
+      "作者把画面收进一套 32 色主色板，做出统一的像素质感，并演示角色在游戏里像蜡一样融化的效果；文章讲解建模、渲染管线及数学原理，所有代码全平台开源。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "零网格 3D 像素游戏：SDF 与 3D Gaussian Splatting 建模、渲染管线及数学原理，所有代码全平台开源。",
+        "url": "https://waytoagi.feishu.cn/wiki/EQ5Sw4EDOi5X7XkPYVGcbO5tnLc?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 22,
+      "actionable": 55,
+      "breadth": 22,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 18,
+      "x_spike_7d": 18.0
+    },
+    "score": 33.5
+  },
+  {
+    "id": "morn1213-wt-desktop-pet-moss-live",
+    "title": "WayToAGI：老金开源桌宠接入限免的 MOSS-Live 实时语音对讲，实测边聊边改需求、开摄像头聊穿搭、共享屏幕梳理工作",
+    "url": "https://waytoagi.feishu.cn/wiki/OI29w0AaXixCDEkvo3FcHzhfnqg?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "老金用开源桌宠接入实时语音助手 MOSS-Live 1.1，测试了三个场景：边聊边改晚餐要求、开摄像头聊穿搭、共享屏幕梳理工作。",
+      "文章介绍它如何把聊天和查资料分开，让两件事同时进行，适合想做语音助手或桌面机器人的读者参考。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "老金开源个桌宠，配合限免的MOSS-Live实时对讲，夯爆了！贾维斯·雏形诞生了！",
+        "url": "https://waytoagi.feishu.cn/wiki/OI29w0AaXixCDEkvo3FcHzhfnqg?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 25,
+      "actionable": 55,
+      "breadth": 28,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 35,
+      "x_spike_7d": 35.0
+    },
+    "score": 35.3
+  },
+  {
+    "id": "morn1213-wt-ai-pixel-game-style",
+    "title": "WayToAGI：如何用 AI 做好真正的像素风游戏——用改造前后对比拆解 8 条像素风规则",
+    "url": "https://waytoagi.feishu.cn/wiki/SEmQwI4CSiVenPkLNQfcEz7lnVJ?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "文章针对 AI 生成的角色单看像像素画、放进游戏却边缘发糊、与背景画风不统一的问题，用改造前后的对比图拆解 8 条像素风规则。",
+      "适合第一次用 AI 做像素游戏、想让画面更统一的读者参考，属于社区教程。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "如何用 AI 做好真正的像素风游戏",
+        "url": "https://waytoagi.feishu.cn/wiki/SEmQwI4CSiVenPkLNQfcEz7lnVJ?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 18,
+      "actionable": 55,
+      "breadth": 20,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 187,
+      "x_spike_7d": 179.5
+    },
+    "score": 32.7
+  },
+  {
+    "id": "morn1213-wt-alien-science-video-tutorial",
+    "title": "WayToAGI：外星人科普视频带货实操教程——用豆包写对话拆分镜、LibTV 固定角色和声音、剪映拼接加字幕",
+    "url": "https://waytoagi.feishu.cn/wiki/WuNAwojIXimJHqkcSWscAP8Sndf?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "作者拆解剧情科普/带货短视频的制作流程：用豆包写对话、拆分镜，把脚本切成 15 秒片段，再用 LibTV 固定角色和声音，最后在剪映里拼接、加字幕。",
+      "文中提供可复用的提示词，并讲解如何避免换镜头就换脸、换声音，属于社区教程。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "外星人科普视频带货实操教程：一个外星人陪你唠科普，唠着唠着把牙膏卖了",
+        "url": "https://waytoagi.feishu.cn/wiki/WuNAwojIXimJHqkcSWscAP8Sndf?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 18,
+      "actionable": 60,
+      "breadth": 25,
+      "heat": 40
+    },
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 306,
+      "x_spike_7d": 306.0
+    },
+    "score": 35.7
+  },
+  {
+    "id": "morn1213-wt-midjourney-v9-aesthetics",
+    "title": "WayToAGI：Midjourney 的牌桌上没啥对手，因为审美无法被考核——评 Midjourney v9 坚持审美路线的取舍",
+    "url": "https://waytoagi.feishu.cn/wiki/AltVw55hXilyJikGblFcBatxnFb?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "汗青的评论文章讨论 Midjourney v9：认为它选择持续深耕审美，牺牲一部分细节精度，走出独特路线。",
+      "文章借此分析不同图像模型的取舍逻辑，以及审美在 AI 产品中的稀缺价值；属于社区评论，不是 Midjourney 的新公告。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "Midjourney的牌桌上没啥对手，因为审美无法被考核。",
+        "url": "https://waytoagi.feishu.cn/wiki/AltVw55hXilyJikGblFcBatxnFb?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 35,
+      "actionable": 25,
+      "breadth": 40,
+      "heat": 55
+    },
+    "heat": 55,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3369,
+      "x_spike_7d": 3369.0
+    },
+    "score": 36.5
+  },
+  {
+    "id": "morn1213-wt-gpt-6-3-astra-roundup",
+    "title": "WayToAGI：GPT-6.3 Astra 发布、参数、价格与 X 实测整理（2026-12-12）",
+    "url": "https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "WayToAGI 社区整理 OpenAI 于 2026 年 12 月 11 日发布的 GPT-6.3 Astra，汇总新能力、价格和社区在 X 上的实测案例。",
+      "面向考虑用它做开发或内容创作的读者；属于社区整理汇总，不是 OpenAI 的新公告。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "GPT-6.3 Astra：发布、参数、价格与 X 实测（2026-12-12 整理）",
+        "url": "https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 55,
+      "actionable": 45,
+      "breadth": 60,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 47.5
+  },
+  {
+    "id": "morn1213-wt-agent-context-engineering",
+    "title": "WayToAGI：Agent Context Engineering——长任务中哪些信息要随手可见、哪些按需查回，删得勤反而可能增加成本",
+    "url": "https://waytoagi.feishu.cn/wiki/VsSuwtkUSiR5krkPjZ6cy76Kngg?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "文章讨论 AI Agent 做长任务时反复翻文件、忘记查过什么的问题，结合实测案例解释为什么删得勤反而可能增加成本。",
+      "建议先区分哪些信息要随手可见、哪些按需查回，再决定如何压缩上下文。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "Agent Context Engineering",
+        "url": "https://waytoagi.feishu.cn/wiki/VsSuwtkUSiR5krkPjZ6cy76Kngg?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 32,
+      "actionable": 60,
+      "breadth": 35,
+      "heat": 40
+    },
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 357,
+      "x_spike_7d": 334.5
+    },
+    "score": 42.3
+  },
+  {
+    "id": "morn1213-wt-ai-tool-site-cold-start",
+    "title": "WayToAGI：AI 工具站上线冷启动——给几百个免费外链目录提交，怎么省时间又不踩坑",
+    "url": "https://waytoagi.feishu.cn/wiki/GMQHwSqXpi6ibOkTYgZcha9HnDb?from=from_copylink",
+    "date": "2026-12-13",
+    "meta": "",
+    "bullets": [
+      "文章讨论 AI 工具站上线后向大量免费外链目录提交以获得首批用户的做法，涉及筛选目录、重复填表和提交后逐个检查等环节。",
+      "作者对比了手动提交、外包和用通用 AI 代填各自的坑，适合刚把产品推向海外的独立开发者参考。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "AI 工具站上线冷启动：给几百个免费外链目录提交，怎么省时间又不踩坑？",
+        "url": "https://waytoagi.feishu.cn/wiki/GMQHwSqXpi6ibOkTYgZcha9HnDb?from=from_copylink",
+        "date": "2026-12-13",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 15,
+      "actionable": 50,
+      "breadth": 18,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 10,
+      "x_spike_7d": 10.0
+    },
+    "score": 28.8
   }
 ]

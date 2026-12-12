@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 507,
+  "pool": 516,
   "news": 10,
-  "news_window": "近 7 天（2026-12-06 ~ 2026-12-12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 236 · 资讯束",
+  "news_window": "近 7 天（2026-12-07 ~ 2026-12-13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 241 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,21 +78,9 @@
       "sources": 8
     }
   ],
-  "news_24h": 7,
-  "news_window_24h": "近 24 小时（12-11 19:15 ~ 12-12 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 7 束 · 资讯束",
+  "news_24h": 10,
+  "news_window_24h": "近 24 小时（12-12 06:06 ~ 12-13 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 11 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "score": 86.2,
-      "newest": "2026-12-12T02:57:48+08:00",
-      "bullets": [
-        "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
-        "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
-        "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
-      ],
-      "sources": 1
-    },
     {
       "title": "GPT-6.3 Astra 在 GitHub Copilot 正式可用：面向 Pro+、Max、Business、Enterprise 用户，覆盖 VS Code、Copilot CLI、coding agent 等，按模型厂商定价计费",
       "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
@@ -106,26 +94,91 @@
       "sources": 1
     },
     {
-      "title": "报道：英伟达拟对部分区域云服务商改为 AI 服务器只租不卖，保留设备所有权并通过现场检查与 Fleet Intelligence 追踪流向",
-      "url": "https://www.aibase.com/news/32859",
-      "score": 38.0,
-      "newest": "2026-12-11T20:01:53.842037+08:00",
+      "title": "GitHub Copilot 公开预览决策模型：Copilot SDK 与全部客户端可编程调用，单次回答判断题、选择题和评分题并给出各答案概率",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "score": 49.2,
+      "newest": "2026-12-13T04:14:56+08:00",
       "bullets": [
-        "英伟达 CEO 黄仁勋近日提出调整 AI 硬件业务模式，计划对部分区域云服务商从直接销售改为设备租赁，由英伟达保留所有权；美国大型科技公司暂不受影响。",
-        "租赁模式下云服务商未经许可不得转售设备；英伟达将通过定期现场检查、要求披露最终用户以及 Fleet Intelligence 追踪软件掌握设备位置与实际使用方，采用 Vera Rubin 架构的系统将立即适用。",
-        "改为租赁后，英伟达需更长期持有资产并承担折旧等成本，收入确认方式随之调整，具体转换规模尚未披露。"
+        "GitHub 宣布决策模型在 Copilot SDK 和所有客户端进入公开预览，可程序化调用；决策模型用于快速分类或路由，例如判断 issue 是否需要升级、选择工具或工作流、给输出打分。",
+        "决策模型一次处理即可回答结构化的是/否、多选和评分问题，并给出每个答案的概率；Copilot SDK 通过 decisions.ask RPC 在一次请求中基于共享上下文提问最多 32 个结构化问题，可用 models.list 查看可用决策模型（包括 gpt-6-luna-decisions 和 microsoft-decision-1-1）。",
+        "任意 Copilot 客户端或工作流都可通过 copilot -p 配合 --decision 选项无界面调用，以管道标准输入作为共享上下文，返回简洁文本或 JSONL；面向所有 GitHub Copilot 套餐，不会出现在交互式模型选择器中。"
       ],
       "sources": 1
     },
     {
-      "title": "Google DeepMind 发布 CANOS-PST 与 CANOS-Switch：用物理约束机器学习在毫秒级找到缓解电网阻塞的路由方案，仿真中线路过载分别减少 31% 和 21%",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "score": 37.5,
-      "newest": "2026-12-11T22:59:34+08:00",
+      "title": "WayToAGI：GPT-6.3 Astra 发布、参数、价格与 X 实测整理（2026-12-12）",
+      "url": "https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink",
+      "score": 47.5,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
       "bullets": [
-        "DeepMind 12 月 11 日发布两个机器学习模型 CANOS-PST 和 CANOS-Switch，通过调节移相变压器或变电站开关改变电力走向，帮助电网运营方在毫秒级找到缓解阻塞的方案。",
-        "在模拟真实美国输电网络的合成数据上，CANOS-PST 将线路过载总量减少 31%，与传统优化器相当但快 2–3 个数量级；CANOS-Switch 减少 21%，高于快速近似求解器的 10%。",
-        "DeepMind 表示模型仍需专家离线测试才能进入实际调度室，并计划扩展到同时协调多种电网控制设备。"
+        "WayToAGI 社区整理 OpenAI 于 2026 年 12 月 11 日发布的 GPT-6.3 Astra，汇总新能力、价格和社区在 X 上的实测案例。",
+        "面向考虑用它做开发或内容创作的读者；属于社区整理汇总，不是 OpenAI 的新公告。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：Agent Context Engineering——长任务中哪些信息要随手可见、哪些按需查回，删得勤反而可能增加成本",
+      "url": "https://waytoagi.feishu.cn/wiki/VsSuwtkUSiR5krkPjZ6cy76Kngg?from=from_copylink",
+      "score": 42.3,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
+      "bullets": [
+        "文章讨论 AI Agent 做长任务时反复翻文件、忘记查过什么的问题，结合实测案例解释为什么删得勤反而可能增加成本。",
+        "建议先区分哪些信息要随手可见、哪些按需查回，再决定如何压缩上下文。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：Midjourney 的牌桌上没啥对手，因为审美无法被考核——评 Midjourney v9 坚持审美路线的取舍",
+      "url": "https://waytoagi.feishu.cn/wiki/AltVw55hXilyJikGblFcBatxnFb?from=from_copylink",
+      "score": 36.5,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
+      "bullets": [
+        "汗青的评论文章讨论 Midjourney v9：认为它选择持续深耕审美，牺牲一部分细节精度，走出独特路线。",
+        "文章借此分析不同图像模型的取舍逻辑，以及审美在 AI 产品中的稀缺价值；属于社区评论，不是 Midjourney 的新公告。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：外星人科普视频带货实操教程——用豆包写对话拆分镜、LibTV 固定角色和声音、剪映拼接加字幕",
+      "url": "https://waytoagi.feishu.cn/wiki/WuNAwojIXimJHqkcSWscAP8Sndf?from=from_copylink",
+      "score": 35.7,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
+      "bullets": [
+        "作者拆解剧情科普/带货短视频的制作流程：用豆包写对话、拆分镜，把脚本切成 15 秒片段，再用 LibTV 固定角色和声音，最后在剪映里拼接、加字幕。",
+        "文中提供可复用的提示词，并讲解如何避免换镜头就换脸、换声音，属于社区教程。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：老金开源桌宠接入限免的 MOSS-Live 实时语音对讲，实测边聊边改需求、开摄像头聊穿搭、共享屏幕梳理工作",
+      "url": "https://waytoagi.feishu.cn/wiki/OI29w0AaXixCDEkvo3FcHzhfnqg?from=from_copylink",
+      "score": 35.3,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
+      "bullets": [
+        "老金用开源桌宠接入实时语音助手 MOSS-Live 1.1，测试了三个场景：边聊边改晚餐要求、开摄像头聊穿搭、共享屏幕梳理工作。",
+        "文章介绍它如何把聊天和查资料分开，让两件事同时进行，适合想做语音助手或桌面机器人的读者参考。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：零网格 3D 像素游戏——用 SDF 与 3D Gaussian Splatting 建模、渲染，代码全平台开源",
+      "url": "https://waytoagi.feishu.cn/wiki/EQ5Sw4EDOi5X7XkPYVGcbO5tnLc?from=from_copylink",
+      "score": 33.5,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
+      "bullets": [
+        "社区文章介绍不画多边形模型也能做 3D 像素游戏的做法：用公式（SDF）定义物体形状，再用大量细小的点呈现表面细节。",
+        "作者把画面收进一套 32 色主色板，做出统一的像素质感，并演示角色在游戏里像蜡一样融化的效果；文章讲解建模、渲染管线及数学原理，所有代码全平台开源。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI：如何用 AI 做好真正的像素风游戏——用改造前后对比拆解 8 条像素风规则",
+      "url": "https://waytoagi.feishu.cn/wiki/SEmQwI4CSiVenPkLNQfcEz7lnVJ?from=from_copylink",
+      "score": 32.7,
+      "newest": "2026-12-13T00:53:07.750094+08:00",
+      "bullets": [
+        "文章针对 AI 生成的角色单看像像素画、放进游戏却边缘发糊、与背景画风不统一的问题，用改造前后的对比图拆解 8 条像素风规则。",
+        "适合第一次用 AI 做像素游戏、想让画面更统一的读者参考，属于社区教程。"
       ],
       "sources": 1
     },
@@ -140,49 +193,9 @@
         "计费不受影响，历史日期数据不回改；GitHub 还表示 1 月将更新用量指标中的 AI 采用阶段定义。"
       ],
       "sources": 1
-    },
-    {
-      "title": "谷歌回顾 2026 年最流行的 14 种 Nano Banana 玩法：电影感调色、微缩世界、气球字母等，并介绍 Nano Banana 3 的精细编辑能力",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-      "score": 28.7,
-      "newest": "2026-12-12T01:00:00+08:00",
-      "bullets": [
-        "Google 官方博客回顾 2026 年 Gemini 中最受欢迎的 14 种 Nano Banana 创作玩法，包括电影感调色、趣味品牌海报、微缩世界、气球字母和复古照片等。",
-        "文章介绍本周发布的 Nano Banana 3 支持单独编辑物体或文字、拆分图层、透明背景以及跨编辑保持角色一致。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "谷歌回顾十年健康 AI 研究：从糖尿病视网膜病变检测 JAMA 论文出发，强调建立安全的技术测试方式",
-      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
-      "score": 17.5,
-      "newest": "2026-12-12T01:00:00+08:00",
-      "bullets": [
-        "Google 在糖尿病视网膜病变检测 JAMA 论文发表十年之际，回顾过去十年经同行评审的健康 AI 研究。",
-        "文章认为未来十年建立安全的技术测试方式比以往更加重要。"
-      ],
-      "sources": 1
     }
   ],
   "focus_24h": [
-    {
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "score": 86.2,
-      "bullets": [
-        "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
-        "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
-        "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
-      ],
-      "links": [
-        {
-          "label": "OpenAI",
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "date": "2026-12-12"
-        }
-      ]
-    },
     {
       "title": "GPT-6.3 Astra 在 GitHub Copilot 正式可用：面向 Pro+、Max、Business、Enterprise 用户，覆盖 VS Code、Copilot CLI、coding agent 等，按模型厂商定价计费",
       "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
@@ -202,20 +215,37 @@
       ]
     },
     {
-      "title": "报道：英伟达拟对部分区域云服务商改为 AI 服务器只租不卖，保留设备所有权并通过现场检查与 Fleet Intelligence 追踪流向",
-      "url": "https://www.aibase.com/news/32859",
-      "score": 38.0,
+      "title": "GitHub Copilot 公开预览决策模型：Copilot SDK 与全部客户端可编程调用，单次回答判断题、选择题和评分题并给出各答案概率",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "score": 49.2,
       "bullets": [
-        "英伟达 CEO 黄仁勋近日提出调整 AI 硬件业务模式，计划对部分区域云服务商从直接销售改为设备租赁，由英伟达保留所有权；美国大型科技公司暂不受影响。",
-        "租赁模式下云服务商未经许可不得转售设备；英伟达将通过定期现场检查、要求披露最终用户以及 Fleet Intelligence 追踪软件掌握设备位置与实际使用方，采用 Vera Rubin 架构的系统将立即适用。",
-        "改为租赁后，英伟达需更长期持有资产并承担折旧等成本，收入确认方式随之调整，具体转换规模尚未披露。"
+        "GitHub 宣布决策模型在 Copilot SDK 和所有客户端进入公开预览，可程序化调用；决策模型用于快速分类或路由，例如判断 issue 是否需要升级、选择工具或工作流、给输出打分。",
+        "决策模型一次处理即可回答结构化的是/否、多选和评分问题，并给出每个答案的概率；Copilot SDK 通过 decisions.ask RPC 在一次请求中基于共享上下文提问最多 32 个结构化问题，可用 models.list 查看可用决策模型（包括 gpt-6-luna-decisions 和 microsoft-decision-1-1）。",
+        "任意 Copilot 客户端或工作流都可通过 copilot -p 配合 --decision 选项无界面调用，以管道标准输入作为共享上下文，返回简洁文本或 JSONL；面向所有 GitHub Copilot 套餐，不会出现在交互式模型选择器中。"
       ],
       "links": [
         {
-          "label": "AIbase",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "url": "https://www.aibase.com/news/32859",
-          "date": "2026-12-11"
+          "label": "GitHub Changelog",
+          "title": "Decision models in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "title": "WayToAGI：GPT-6.3 Astra 发布、参数、价格与 X 实测整理（2026-12-12）",
+      "url": "https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink",
+      "score": 47.5,
+      "bullets": [
+        "WayToAGI 社区整理 OpenAI 于 2026 年 12 月 11 日发布的 GPT-6.3 Astra，汇总新能力、价格和社区在 X 上的实测案例。",
+        "面向考虑用它做开发或内容创作的读者；属于社区整理汇总，不是 OpenAI 的新公告。"
+      ],
+      "links": [
+        {
+          "label": "WayToAGI",
+          "title": "GPT-6.3 Astra：发布、参数、价格与 X 实测（2026-12-12 整理）",
+          "url": "https://waytoagi.feishu.cn/wiki/ISwlwy8I3izQesk9mz3cPCKSnac?from=from_copylink",
+          "date": "2026-12-13"
         }
       ]
     }
@@ -920,11 +950,11 @@
       "open-webui/open-webui",
       "anthropics/claude-cookbooks",
       "NVIDIA-NeMo/Nemotron",
+      "aimeoa/hanshuang-codex",
       "facebookresearch/sam2",
       "Unstructured-IO/unstructured",
       "ageron/handson-mlp",
-      "OpenKore/openkore",
-      "anthropics/formal-math"
+      "Difegue/LANraragi"
     ]
   }
 }
