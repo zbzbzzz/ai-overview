@@ -92951,8 +92951,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 19054,
-      "x_spike_7d": 19054.0
+      "x_posts_7d": 40986,
+      "x_spike_7d": 38458.5
     },
     "score": 86.2
   },
@@ -93163,5 +93163,75 @@
       "x_spike_7d": 5.0
     },
     "score": 17.5
+  },
+  {
+    "id": "eve1212-copilot-gpt-6-3-astra",
+    "title": "GPT-6.3 Astra 在 GitHub Copilot 正式可用：面向 Pro+、Max、Business、Enterprise 用户，覆盖 VS Code、Copilot CLI、coding agent 等，按模型厂商定价计费",
+    "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+    "date": "2026-12-12",
+    "meta": "",
+    "bullets": [
+      "GitHub 宣布 OpenAI 最新 Astra 模型 GPT-6.3 Astra 在 GitHub Copilot 正式可用，面向智能体编程、长时间运行任务和终端操作。",
+      "GitHub 称早期测试中 GPT-6.3 Astra 解决终端任务的水平不低于 GPT-6.2 Astra，且 token 和步骤明显更少；代码审查中发现的真实问题接近 GPT-6.1 Sol 的两倍。",
+      "面向 Copilot Pro+、Max、Business、Enterprise 用户，可在 VS Code、Visual Studio、Copilot CLI、coding agent、Copilot 应用、github.com、移动端及 JetBrains、Xcode、Eclipse 中选择；逐步推送，按厂商定价用量计费，Business/Enterprise 管理员可通过模型策略管理。"
+    ],
+    "links": [
+      {
+        "label": "GitHub Changelog",
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+        "date": "2026-12-12",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 55,
+      "actionable": 65,
+      "breadth": 50,
+      "heat": 35
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 117,
+      "x_spike_7d": 117.0
+    },
+    "score": 53.5
+  },
+  {
+    "id": "eve1212-copilot-usage-reporting",
+    "title": "GitHub Copilot 用量报告修正统计口径：代码审查不再计入云端智能体活动，每次代码审查只计为一个会话，12 月 10 日起生效且不影响计费",
+    "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+    "date": "2026-12-12",
+    "meta": "",
+    "bullets": [
+      "GitHub 修复了把 Copilot 代码审查计入 Copilot 云端智能体活动的问题，云端智能体活跃用户数及 used_copilot_cloud_agent 等字段现在只统计云端智能体使用。",
+      "代码审查的会话统计改为每次审查只计一次；自 12 月 10 日报告起，云端智能体和代码审查会话计数可能下降，实际使用量并未变化。",
+      "计费不受影响，历史日期数据不回改；GitHub 还表示 1 月将更新用量指标中的 AI 采用阶段定义。"
+    ],
+    "links": [
+      {
+        "label": "GitHub Changelog",
+        "title": "Improvements to GitHub Copilot usage reporting",
+        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "date": "2026-12-12",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 20,
+      "actionable": 45,
+      "breadth": 25,
+      "heat": 30
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 15,
+      "x_spike_7d": -15.0
+    },
+    "score": 30.0
   }
 ]
