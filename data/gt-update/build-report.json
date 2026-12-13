@@ -1,55 +1,225 @@
 {
- "run": "2026-12-13 morning",
- "n_new": 9,
+ "run": "2026-12-13 evening",
+ "n_new": 0,
  "n_bundles": 2434,
- "new_titles": [
-  {
-   "title": "GitHub Copilot 公开预览决策模型：Copilot SDK 与全部客户端可编程调用，单次回答判断题、选择题和评分题并给出各答案概率",
-   "score": 49.2,
-   "heat": 30
-  },
-  {
-   "title": "WayToAGI：零网格 3D 像素游戏——用 SDF 与 3D Gaussian Splatting 建模、渲染，代码全平台开源",
-   "score": 33.5,
-   "heat": 30
-  },
-  {
-   "title": "WayToAGI：老金开源桌宠接入限免的 MOSS-Live 实时语音对讲，实测边聊边改需求、开摄像头聊穿搭、共享屏幕梳理工作",
-   "score": 35.3,
-   "heat": 30
-  },
-  {
-   "title": "WayToAGI：如何用 AI 做好真正的像素风游戏——用改造前后对比拆解 8 条像素风规则",
-   "score": 32.7,
-   "heat": 35
-  },
-  {
-   "title": "WayToAGI：外星人科普视频带货实操教程——用豆包写对话拆分镜、LibTV 固定角色和声音、剪映拼接加字幕",
-   "score": 35.7,
-   "heat": 40
-  },
-  {
-   "title": "WayToAGI：Midjourney 的牌桌上没啥对手，因为审美无法被考核——评 Midjourney v9 坚持审美路线的取舍",
-   "score": 36.5,
-   "heat": 55
-  },
-  {
-   "title": "WayToAGI：GPT-6.3 Astra 发布、参数、价格与 X 实测整理（2026-12-12）",
-   "score": 47.5,
-   "heat": 30
-  },
-  {
-   "title": "WayToAGI：Agent Context Engineering——长任务中哪些信息要随手可见、哪些按需查回，删得勤反而可能增加成本",
-   "score": 42.3,
-   "heat": 40
-  },
-  {
-   "title": "WayToAGI：AI 工具站上线冷启动——给几百个免费外链目录提交，怎么省时间又不踩坑",
-   "score": 28.8,
-   "heat": 30
-  }
- ],
+ "new_titles": [],
  "updated": [
+  {
+   "id": "morn1213-copilot-decision-models",
+   "title": "GitHub Copilot 公开预览决策模型：Copilot SDK 与全部客户端可编程调用，单次回答判断题、选择题和评分题并给出各答案概率",
+   "before": [
+    30,
+    49.2,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 36,
+     "x_spike_7d": 36.0
+    }
+   ],
+   "after": [
+    35,
+    50.2,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 121,
+     "x_spike_7d": 91.0
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-sdf-3dgs-pixel-game",
+   "title": "WayToAGI：零网格 3D 像素游戏——用 SDF 与 3D Gaussian Splatting 建模、渲染，代码全平台开源",
+   "before": [
+    30,
+    33.5,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 18,
+     "x_spike_7d": 18.0
+    }
+   ],
+   "after": [
+    30,
+    33.5,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 17,
+     "x_spike_7d": 2.0
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-desktop-pet-moss-live",
+   "title": "WayToAGI：老金开源桌宠接入限免的 MOSS-Live 实时语音对讲，实测边聊边改需求、开摄像头聊穿搭、共享屏幕梳理工作",
+   "before": [
+    30,
+    35.3,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 35,
+     "x_spike_7d": 35.0
+    }
+   ],
+   "after": [
+    30,
+    35.3,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 41,
+     "x_spike_7d": 41.0
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-ai-pixel-game-style",
+   "title": "WayToAGI：如何用 AI 做好真正的像素风游戏——用改造前后对比拆解 8 条像素风规则",
+   "before": [
+    35,
+    32.7,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 187,
+     "x_spike_7d": 179.5
+    }
+   ],
+   "after": [
+    35,
+    32.7,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 190,
+     "x_spike_7d": 85.0
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-alien-science-video-tutorial",
+   "title": "WayToAGI：外星人科普视频带货实操教程——用豆包写对话拆分镜、LibTV 固定角色和声音、剪映拼接加字幕",
+   "before": [
+    40,
+    35.7,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 306,
+     "x_spike_7d": 306.0
+    }
+   ],
+   "after": [
+    40,
+    35.7,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 311,
+     "x_spike_7d": 228.5
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-midjourney-v9-aesthetics",
+   "title": "WayToAGI：Midjourney 的牌桌上没啥对手，因为审美无法被考核——评 Midjourney v9 坚持审美路线的取舍",
+   "before": [
+    55,
+    36.5,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 3369,
+     "x_spike_7d": 3369.0
+    }
+   ],
+   "after": [
+    55,
+    36.5,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 3632,
+     "x_spike_7d": 3617.0
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-agent-context-engineering",
+   "title": "WayToAGI：Agent Context Engineering——长任务中哪些信息要随手可见、哪些按需查回，删得勤反而可能增加成本",
+   "before": [
+    40,
+    42.3,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 357,
+     "x_spike_7d": 334.5
+    }
+   ],
+   "after": [
+    35,
+    41.3,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 345,
+     "x_spike_7d": 90.0
+    }
+   ]
+  },
+  {
+   "id": "morn1213-wt-ai-tool-site-cold-start",
+   "title": "WayToAGI：AI 工具站上线冷启动——给几百个免费外链目录提交，怎么省时间又不踩坑",
+   "before": [
+    30,
+    28.8,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 10,
+     "x_spike_7d": 10.0
+    }
+   ],
+   "after": [
+    30,
+    28.8,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 10,
+     "x_spike_7d": 10.0
+    }
+   ]
+  },
+  {
+   "id": "morn1212-gpt-6-3-astra",
+   "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
+   "before": [
+    60,
+    86.2,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 40986,
+     "x_spike_7d": 38458.5
+    }
+   ],
+   "after": [
+    60,
+    86.2,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 67405,
+     "x_spike_7d": 62807.5
+    }
+   ]
+  },
   {
    "id": "eve1212-copilot-gpt-6-3-astra",
    "title": "GPT-6.3 Astra 在 GitHub Copilot 正式可用：面向 Pro+、Max、Business、Enterprise 用户，覆盖 VS Code、Copilot CLI、coding agent 等，按模型厂商定价计费",
@@ -59,18 +229,18 @@
     {
      "reports": 1,
      "domains": 1,
-     "x_posts_7d": 117,
-     "x_spike_7d": 117.0
+     "x_posts_7d": 184,
+     "x_spike_7d": 184.0
     }
    ],
    "after": [
-    35,
-    53.5,
+    40,
+    54.5,
     {
      "reports": 1,
      "domains": 1,
-     "x_posts_7d": 184,
-     "x_spike_7d": 184.0
+     "x_posts_7d": 247,
+     "x_spike_7d": 247.0
     }
    ]
   },
@@ -84,7 +254,7 @@
      "reports": 1,
      "domains": 1,
      "x_posts_7d": 15,
-     "x_spike_7d": -15.0
+     "x_spike_7d": 7.5
     }
    ],
    "after": [
@@ -93,11 +263,83 @@
     {
      "reports": 1,
      "domains": 1,
-     "x_posts_7d": 15,
-     "x_spike_7d": 7.5
+     "x_posts_7d": 12,
+     "x_spike_7d": -3.0
+    }
+   ]
+  },
+  {
+   "id": "morn1209-000-Google-发布图像模型-Nano-Banana-3：",
+   "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini 应用、AI Studio 及 Adobe、Figma 上线",
+   "before": [
+    88,
+    83.0,
+    {
+     "reports": 4,
+     "domains": 3,
+     "x_posts_7d": 15270,
+     "x_spike_7d": 15052.5
+    }
+   ],
+   "after": [
+    88,
+    83.0,
+    {
+     "reports": 4,
+     "domains": 3,
+     "x_posts_7d": 38821,
+     "x_spike_7d": 38791.0
+    }
+   ]
+  },
+  {
+   "id": "eve1208-000-阿里发布视频生成模型-HappyWan：单次直出-45-",
+   "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
+   "before": [
+    66,
+    78.6,
+    {
+     "reports": 2,
+     "domains": 1,
+     "x_posts_7d": 9526,
+     "x_spike_7d": 9481.0
+    }
+   ],
+   "after": [
+    66,
+    78.6,
+    {
+     "reports": 2,
+     "domains": 1,
+     "x_posts_7d": 33624,
+     "x_spike_7d": 33009.0
+    }
+   ]
+  },
+  {
+   "id": "eve1211-claude-duet-ga",
+   "title": "Anthropic 主动式工作智能体 Claude Duet 结束研究预览、取消等候名单：面向 150 多个国家和地区的 Pro/Max/Ultra/Team 用户开放，可主动处理邮件、日历与 Slack 任务",
+   "before": [
+    55,
+    73.0,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 8074,
+     "x_spike_7d": 6259.0
+    }
+   ],
+   "after": [
+    60,
+    74.0,
+    {
+     "reports": 1,
+     "domains": 1,
+     "x_posts_7d": 12388,
+     "x_spike_7d": 10693.0
     }
    ]
   }
  ],
- "x_queries": 10
+ "x_queries": 14
 }
