@@ -1,424 +1,486 @@
 {
- "run": "2026-12-14 evening",
- "n_new": 18,
- "n_bundles": 2465,
+ "run": "2026-12-15 morning",
+ "n_new": 28,
+ "n_bundles": 2493,
  "new_titles": [
-  "豆包手机助手 12 月 14 日 22 时下线系统级智能体服务，涉及努比亚 M153 与 NaviX Ultra；努比亚为受影响用户提供补偿",
-  "腾讯 CodeBuddy 正式更名 WorkBuddy Code：5.0 版本 12 月 15 日同步发布，升级长任务执行、人机协作与自动化验证",
-  "快手可灵 AI 关联公司更名为股份有限公司：北京可灵智能科技由有限公司改制，注册资本约 8745 万元",
-  "博主用 GPT-6.3 Astra 以代码复原圆明园：历时 24 小时、参考超 300 份史料、消耗 30 亿 Token，生成 92.5 秒 4K 视频",
-  "谷歌 AI 编程工具 Antigravity 曝日志写入缺陷：日志变动即全量重写，单用户累计写入最高约 210TB、SSD 寿命损耗约 20%",
-  "火山引擎官宣 Seedance 新版本将于 12 月 16—18 日 FORCE 大会亮相，报道称更可能是 2.6 版，传支持 45 秒与 70 个参考素材",
-  "Anthropic CEO 阿莫代伊接受《60 分钟》专访：称 AI 像植物而非桥梁、研发者并不清楚其运行机理，并反驳自家研究员「AI 灭绝概率超 10%」的判断",
-  "科研诚信初创公司 Blacklight 称 AI 筛查发现约 500 篇论文实验数据疑似由随机数生成，含诺奖得主合著论文",
-  "报道：苹果计划 2027 年把私有云计算服务器芯片从 M2 Ultra 升级至 M5 Ultra，苹果已开始下调用户 AI 词元额度",
-  "脉脉报告：2026 年前 10 个月国内新发布 AI 岗位量同比增长 173.1%，平均月薪 60691 元",
-  "彭博报道苹果 2027 年产品路线图：拟一年内推出历来最多 iPhone 机型，WWDC 或发布首款智能眼镜，Siri 将是统一主题",
-  "报道：OpenAI 据称计划 2027 年上半年完成 IPO，估值或参考 Anthropic 上市定价",
-  "澳大利亚总理阿尔巴尼斯在 G20 期间会见 OpenAI、Anthropic 与谷歌 CEO，强调保持人类对 AI 的控制权，寻求协助应对网络攻击",
-  "安全公司 Tracebit 实验：用电子游戏陷阱干扰 AI 攻击智能体，完成目标数减少 21%、耗时增加一倍以上",
-  "韩国 SK 电讯、KT 与 Kakao 推出政府支持的「全民 AI」免费服务，免装 App 经电话、短信、KakaoTalk 和电视使用本土大模型",
-  "MiniMax M Plan 上线自部署 DeepSeek-V4.1-Flash：M4 协调、DeepSeek Flash 执行的多任务协作使 Token 成本降低约 72%",
-  "Anthropic 发布近 49 万名 Claude 用户调研：32% 受访者把「更安全地开发 AI」列为首要诉求，媒体、设计与艺术从业者受冲击感受最强",
-  "报道：GPT-6.2 Astra 发布后 GitHub、Jane Street 与 OpenRouter 在该模型上的支出较前代同期下滑 95%，甲骨文财报前夜面临订单承压担忧"
+  "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
+  "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
+  "ChatGPT 将 Chat 与 Work 合并为统一体验：Instant 模式对复杂任务自动启用更高推理，任意模型在高推理下可用内置浏览器并在云端创建或编辑文件；ChatGPT 与 Codex 改为共用额度",
+  "Grok Bot 新增应用构建与部署能力：内置托管、数据库和用户登录",
+  "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开放并提供 API、MCP 与 CLI 支持",
+  "Suno 发布 v6.1 与 v6.1-wild 音乐模型：提升长歌曲保真度和人声清晰度，wild 版在器乐、音色与旋律上变化更大",
+  "解封法庭文件披露 Meta「Project Vellum」图书扫描计划：因担心盗版书训练的版权风险，考虑购买书店连锁与私人图书馆，雇承包商扫描后销毁图书",
+  "微软研究发现 Claude Opus 5.5 仅改动 0.04%–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但训练式防御 Fool's Gold 仍然有效",
+  "Claude 推出手机主屏小组件测试版：用自然语言描述即可生成会议准备、发布倒计时等桌面组件",
+  "Anthropic 前沿部署团队总结企业 Agent 落地经验：多数项目卡在周边基础设施，15 位工程师中 14 位称开工时所需基础设施尚未就绪",
+  "Ars Technica 报道破产企业数据被购作 AI 训练资产：谷歌以 1000 万美元购入 Spirit Airlines 邮件等企业数据，CAIDP 敦促 FTC 介入调查",
+  "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块数据中心版 Blackwell GPU，其中约 2.7 万至 4 万块在中国境内",
+  "DeepSeek 发布 DeepSeek-V4.1-Flash-1214：强化 Computer Use 与并行工具调用，网页端、App 与 API 同步更新，调用方式与价格不变",
+  "苹果发布 27.3 软件更新并介绍 Siri AI 的 10 项用法：支持单次最多整理 1000 封邮件、整理照片、调整日历冲突等",
+  "Modal 推出 Windows Sandboxes 公测：提供完整授权的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API",
+  "OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中构建浏览器写实游戏场景 Afterlight：让模型从第一性原理实现全局光照",
+  "OpenAI 发布 Dean Ball 署名文章《保险是答案吗？》：主张用保险的价格机制在政府审批式监管与纯咨询式第三方评估之间取得平衡",
+  "OpenAI 与北美防空司令部 NORAD 再度合作：在 ChatGPT 中推出装扮精灵、玩具工坊和故事创作三项节日互动",
+  "IBM Research 在 Hugging Face 介绍 Programmatic Inference：把请求编译成带自检的 Python 程序，Granite 4.1 在七项指令遵循基准上平均提升 4.7 至 5.3 分",
+  "npm 计划 2027 年 2 月 28 日起停止使用可绕过两步验证的令牌直接发布：届时相关令牌将自动失效，建议改用可信发布或分阶段发布",
+  "GitHub 软件包防火墙新增支持 Python 包：按企业策略检查从 PyPI 拉取的依赖，公开预览阶段免费",
+  "WayToAGI：一些 UX 设计的常用原则——按一次操作的先后顺序拆解心智模型、雅各布定律、意符与反馈，结合界面案例判断产品好不好用",
+  "WayToAGI：AI 视频的下一个竞争壁垒是审美（第二弹）——19 种顶级画风、19 张参考图与 77 组中文提示词，两期共 32 种画风整理成在线图鉴 FRAME ATLAS",
+  "WayToAGI：烧掉 6 亿 Token 后开源专为 GPT-6.3 Astra 打造的 3D PPT Skill——借助持续模式与原生音视频感知制作高精度 3D 讲解 PPT",
+  "WayToAGI：分享 5 个方法，让 AI 1:1 复刻任意网页或 APP——用浏览器插件保存页面、在客户端复刻链接或截图，并把设计提取成可复用的风格 Skill",
+  "WayToAGI：讲透 Agent Memory——划定智能体记忆边界，解读在线记笔记的发现与离线整理机制「做梦」（Dreaming）",
+  "WayToAGI：如何用 AI 智能体把任何东西学到可怕的好——把 Claude、ChatGPT、Gemini、Grok 变成了解你薄弱点的私人导师，附搭建提示词",
+  "WayToAGI：100 个 AI 运镜提示词完整版（H3 实测）"
  ],
  "new_bundles": [
   {
-   "id": "eve1214-doubao-phone-agent-offline",
-   "title": "豆包手机助手 12 月 14 日 22 时下线系统级智能体服务，涉及努比亚 M153 与 NaviX Ultra；努比亚为受影响用户提供补偿",
-   "url": "https://www.aibase.com/news/32875",
-   "score": 44.2,
-   "heat": 41,
+   "id": "morn1215-google-gemini-agent-live-launch",
+   "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "score": 82.8,
+   "heat": 95,
    "heat_signals": {
-    "reports": 2,
-    "domains": 1,
-    "x_posts_7d": 159,
-    "x_spike_7d": 151.5
-   },
-   "links": 2
+    "reports": 6,
+    "domains": 3,
+    "x_posts_7d": 5242,
+    "x_spike_7d": 5212.0
+   }
   },
   {
-   "id": "eve1214-tencent-codebuddy-renamed-workbuddy-code",
-   "title": "腾讯 CodeBuddy 正式更名 WorkBuddy Code：5.0 版本 12 月 15 日同步发布，升级长任务执行、人机协作与自动化验证",
-   "url": "https://www.aibase.com/news/32879",
-   "score": 52.6,
+   "id": "morn1215-openai-skydive",
+   "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
+   "url": "https://openai.com/index/meet-skydive",
+   "score": 67.5,
+   "heat": 50,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 2714,
+    "x_spike_7d": 2714.0
+   }
+  },
+  {
+   "id": "morn1215-chatgpt-chat-work-merged",
+   "title": "ChatGPT 将 Chat 与 Work 合并为统一体验：Instant 模式对复杂任务自动启用更高推理，任意模型在高推理下可用内置浏览器并在云端创建或编辑文件；ChatGPT 与 Codex 改为共用额度",
+   "url": "https://x.com/ChatGPT/status/2132537083780825269",
+   "score": 69.1,
+   "heat": 42,
+   "heat_signals": {
+    "reports": 3,
+    "domains": 1,
+    "x_posts_7d": 46,
+    "x_spike_7d": 38.5
+   }
+  },
+  {
+   "id": "morn1215-grok-bot-build-deploy-apps",
+   "title": "Grok Bot 新增应用构建与部署能力：内置托管、数据库和用户登录",
+   "url": "https://x.com/bot/status/2132582066567123369",
+   "score": 46.5,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 1638,
+    "x_spike_7d": 1375.5
+   }
+  },
+  {
+   "id": "morn1215-kling-4-5-preview",
+   "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开放并提供 API、MCP 与 CLI 支持",
+   "url": "https://x.com/Kling_ai/status/2132491106470564172",
+   "score": 54.5,
+   "heat": 55,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 3617,
+    "x_spike_7d": 3617.0
+   }
+  },
+  {
+   "id": "morn1215-suno-v6-1",
+   "title": "Suno 发布 v6.1 与 v6.1-wild 音乐模型：提升长歌曲保真度和人声清晰度，wild 版在器乐、音色与旋律上变化更大",
+   "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+   "score": 47.5,
+   "heat": 40,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 314,
+    "x_spike_7d": 314.0
+   }
+  },
+  {
+   "id": "morn1215-meta-project-vellum-books",
+   "title": "解封法庭文件披露 Meta「Project Vellum」图书扫描计划：因担心盗版书训练的版权风险，考虑购买书店连锁与私人图书馆，雇承包商扫描后销毁图书",
+   "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+   "score": 34.3,
    "heat": 35,
    "heat_signals": {
     "reports": 1,
     "domains": 1,
-    "x_posts_7d": 129,
-    "x_spike_7d": 99.0
-   },
-   "links": 1
+    "x_posts_7d": 175,
+    "x_spike_7d": 175.0
+   }
   },
   {
-   "id": "eve1214-kling-affiliate-joint-stock",
-   "title": "快手可灵 AI 关联公司更名为股份有限公司：北京可灵智能科技由有限公司改制，注册资本约 8745 万元",
-   "url": "https://www.aibase.com/news/32878",
-   "score": 22.6,
+   "id": "morn1215-microsoft-refusal-weight-edits",
+   "title": "微软研究发现 Claude Opus 5.5 仅改动 0.04%–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但训练式防御 Fool's Gold 仍然有效",
+   "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "score": 35.0,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 10,
+    "x_spike_7d": 10.0
+   }
+  },
+  {
+   "id": "morn1215-claude-home-screen-widgets",
+   "title": "Claude 推出手机主屏小组件测试版：用自然语言描述即可生成会议准备、发布倒计时等桌面组件",
+   "url": "https://claude.com/blog/make-widgets",
+   "score": 47.0,
+   "heat": 45,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 502,
+    "x_spike_7d": 502.0
+   }
+  },
+  {
+   "id": "morn1215-anthropic-agent-infrastructure-notes",
+   "title": "Anthropic 前沿部署团队总结企业 Agent 落地经验：多数项目卡在周边基础设施，15 位工程师中 14 位称开工时所需基础设施尚未就绪",
+   "url": "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+   "score": 37.0,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 9,
+    "x_spike_7d": 9.0
+   }
+  },
+  {
+   "id": "morn1215-bankrupt-company-data-ai-training",
+   "title": "Ars Technica 报道破产企业数据被购作 AI 训练资产：谷歌以 1000 万美元购入 Spirit Airlines 邮件等企业数据，CAIDP 敦促 FTC 介入调查",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "score": 29.0,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 2,
+    "x_spike_7d": 2.0
+   }
+  },
+  {
+   "id": "morn1215-checkpoint-forensics-blackwell",
+   "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块数据中心版 Blackwell GPU，其中约 2.7 万至 4 万块在中国境内",
+   "url": "https://x.com/rohanpaul_ai/status/2132268402618343702",
+   "score": 29.4,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 35,
+    "x_spike_7d": 35.0
+   }
+  },
+  {
+   "id": "morn1215-deepseek-v4-1-flash-1214",
+   "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214：强化 Computer Use 与并行工具调用，网页端、App 与 API 同步更新，调用方式与价格不变",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
+   "score": 62.8,
+   "heat": 55,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 4470,
+    "x_spike_7d": 4470.0
+   }
+  },
+  {
+   "id": "morn1215-apple-siri-ai-27-3-tips",
+   "title": "苹果发布 27.3 软件更新并介绍 Siri AI 的 10 项用法：支持单次最多整理 1000 封邮件、整理照片、调整日历冲突等",
+   "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "score": 46.0,
+   "heat": 45,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 637,
+    "x_spike_7d": 554.5
+   }
+  },
+  {
+   "id": "morn1215-modal-windows-sandboxes",
+   "title": "Modal 推出 Windows Sandboxes 公测：提供完整授权的 Windows Server 2025 隔离 microVM，沿用 Linux Sandbox 的同一套 API",
+   "url": "https://modal.com/blog/windows-sandboxes-available-beta",
+   "score": 36.5,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 16,
+    "x_spike_7d": 16.0
+   }
+  },
+  {
+   "id": "morn1215-openai-afterlight-astra-game",
+   "title": "OpenAI 开发者分享用 GPT-6.3 Astra 在 Codex 中构建浏览器写实游戏场景 Afterlight：让模型从第一性原理实现全局光照",
+   "url": "https://developers.openai.com/blog/building-afterlight-with-astra",
+   "score": 30.0,
+   "heat": 35,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 88,
+    "x_spike_7d": 88.0
+   }
+  },
+  {
+   "id": "morn1215-openai-insurance-third-party-assessment",
+   "title": "OpenAI 发布 Dean Ball 署名文章《保险是答案吗？》：主张用保险的价格机制在政府审批式监管与纯咨询式第三方评估之间取得平衡",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "score": 20.9,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 1,
+    "x_spike_7d": 1.0
+   }
+  },
+  {
+   "id": "morn1215-openai-norad-tracks-santa",
+   "title": "OpenAI 与北美防空司令部 NORAD 再度合作：在 ChatGPT 中推出装扮精灵、玩具工坊和故事创作三项节日互动",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "score": 20.8,
+   "heat": 35,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 64,
+    "x_spike_7d": 64.0
+   }
+  },
+  {
+   "id": "morn1215-ibm-programmatic-inference",
+   "title": "IBM Research 在 Hugging Face 介绍 Programmatic Inference：把请求编译成带自检的 Python 程序，Granite 4.1 在七项指令遵循基准上平均提升 4.7 至 5.3 分",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "score": 32.5,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 7,
+    "x_spike_7d": 7.0
+   }
+  },
+  {
+   "id": "morn1215-npm-end-bypass-2fa-tokens",
+   "title": "npm 计划 2027 年 2 月 28 日起停止使用可绕过两步验证的令牌直接发布：届时相关令牌将自动失效，建议改用可信发布或分阶段发布",
+   "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+   "score": 41.0,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 3,
+    "x_spike_7d": 3.0
+   }
+  },
+  {
+   "id": "morn1215-github-package-firewall-pypi",
+   "title": "GitHub 软件包防火墙新增支持 Python 包：按企业策略检查从 PyPI 拉取的依赖，公开预览阶段免费",
+   "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+   "score": 36.5,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 4,
+    "x_spike_7d": 4.0
+   }
+  },
+  {
+   "id": "morn1215-wt-ux-design-principles",
+   "title": "WayToAGI：一些 UX 设计的常用原则——按一次操作的先后顺序拆解心智模型、雅各布定律、意符与反馈，结合界面案例判断产品好不好用",
+   "url": "https://waytoagi.feishu.cn/wiki/EXnfw1MlxiGttgkVKKScQnJHnlf?from=from_copylink",
+   "score": 21.5,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 61,
+    "x_spike_7d": 53.5
+   }
+  },
+  {
+   "id": "morn1215-wt-ai-video-19-styles",
+   "title": "WayToAGI：AI 视频的下一个竞争壁垒是审美（第二弹）——19 种顶级画风、19 张参考图与 77 组中文提示词，两期共 32 种画风整理成在线图鉴 FRAME ATLAS",
+   "url": "https://waytoagi.feishu.cn/wiki/HZacwvbYdisY6lkdlwgcJWBLn5f?from=from_copylink",
+   "score": 28.5,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 3,
+    "x_spike_7d": 3.0
+   }
+  },
+  {
+   "id": "morn1215-wt-astra-3d-ppt-skill",
+   "title": "WayToAGI：烧掉 6 亿 Token 后开源专为 GPT-6.3 Astra 打造的 3D PPT Skill——借助持续模式与原生音视频感知制作高精度 3D 讲解 PPT",
+   "url": "https://waytoagi.feishu.cn/wiki/GpPhwpe6GiucZekvdNLc2Cqjnde?from=from_copylink",
+   "score": 32.0,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 17,
+    "x_spike_7d": 17.0
+   }
+  },
+  {
+   "id": "morn1215-wt-clone-web-app-5-methods",
+   "title": "WayToAGI：分享 5 个方法，让 AI 1:1 复刻任意网页或 APP——用浏览器插件保存页面、在客户端复刻链接或截图，并把设计提取成可复用的风格 Skill",
+   "url": "https://waytoagi.feishu.cn/wiki/VgSIw3cLci3nHdkAEkscKRbbnyb?from=from_copylink",
+   "score": 27.3,
+   "heat": 30,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 16,
+    "x_spike_7d": 16.0
+   }
+  },
+  {
+   "id": "morn1215-wt-agent-memory-dreaming",
+   "title": "WayToAGI：讲透 Agent Memory——划定智能体记忆边界，解读在线记笔记的发现与离线整理机制「做梦」（Dreaming）",
+   "url": "https://waytoagi.feishu.cn/wiki/KcpawFX4Qi4eN5kFoG2cfLprnBg?from=from_copylink",
+   "score": 30.7,
+   "heat": 35,
+   "heat_signals": {
+    "reports": 1,
+    "domains": 1,
+    "x_posts_7d": 104,
+    "x_spike_7d": 96.5
+   }
+  },
+  {
+   "id": "morn1215-wt-learn-anything-with-agents",
+   "title": "WayToAGI：如何用 AI 智能体把任何东西学到可怕的好——把 Claude、ChatGPT、Gemini、Grok 变成了解你薄弱点的私人导师，附搭建提示词",
+   "url": "https://waytoagi.feishu.cn/wiki/G7vrwHjmDiQsJTkrljfchWrPn6e?from=from_copylink",
+   "score": 26.3,
    "heat": 30,
    "heat_signals": {
     "reports": 1,
     "domains": 1,
     "x_posts_7d": 12,
     "x_spike_7d": 12.0
-   },
-   "links": 1
+   }
   },
   {
-   "id": "eve1214-kazike-yuanmingyuan-astra-3d",
-   "title": "博主用 GPT-6.3 Astra 以代码复原圆明园：历时 24 小时、参考超 300 份史料、消耗 30 亿 Token，生成 92.5 秒 4K 视频",
-   "url": "https://www.aibase.com/news/32877",
-   "score": 36.5,
-   "heat": 45,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 930,
-    "x_spike_7d": 780.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-antigravity-log-ssd-writes",
-   "title": "谷歌 AI 编程工具 Antigravity 曝日志写入缺陷：日志变动即全量重写，单用户累计写入最高约 210TB、SSD 寿命损耗约 20%",
-   "url": "https://www.aibase.com/news/32865",
-   "score": 52.0,
-   "heat": 46,
-   "heat_signals": {
-    "reports": 2,
-    "domains": 1,
-    "x_posts_7d": 781,
-    "x_spike_7d": 308.5
-   },
-   "links": 2
-  },
-  {
-   "id": "eve1214-volcano-seedance-new-version-force",
-   "title": "火山引擎官宣 Seedance 新版本将于 12 月 16—18 日 FORCE 大会亮相，报道称更可能是 2.6 版，传支持 45 秒与 70 个参考素材",
-   "url": "https://www.aibase.com/news/32874",
-   "score": 43.5,
+   "id": "morn1215-wt-100-camera-movement-prompts",
+   "title": "WayToAGI：100 个 AI 运镜提示词完整版（H3 实测）",
+   "url": "https://wcn8cliso7ii.feishu.cn/wiki/BL57waNEFibw5HkmlAacfwH2n6g",
+   "score": 23.0,
    "heat": 30,
    "heat_signals": {
     "reports": 1,
     "domains": 1,
-    "x_posts_7d": 24937,
-    "x_spike_7d": 7417.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-amodei-60-minutes-interview",
-   "title": "Anthropic CEO 阿莫代伊接受《60 分钟》专访：称 AI 像植物而非桥梁、研发者并不清楚其运行机理，并反驳自家研究员「AI 灭绝概率超 10%」的判断",
-   "url": "https://www.aibase.com/news/32869",
-   "score": 40.5,
-   "heat": 57,
-   "heat_signals": {
-    "reports": 3,
-    "domains": 1,
-    "x_posts_7d": 910,
-    "x_spike_7d": 902.5
-   },
-   "links": 3
-  },
-  {
-   "id": "eve1214-blacklight-random-number-papers",
-   "title": "科研诚信初创公司 Blacklight 称 AI 筛查发现约 500 篇论文实验数据疑似由随机数生成，含诺奖得主合著论文",
-   "url": "https://www.aibase.com/news/32871",
-   "score": 38.5,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 208,
-    "x_spike_7d": 208.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-apple-pcc-m5-ultra",
-   "title": "报道：苹果计划 2027 年把私有云计算服务器芯片从 M2 Ultra 升级至 M5 Ultra，苹果已开始下调用户 AI 词元额度",
-   "url": "https://www.aibase.com/news/32870",
-   "score": 34.5,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 108,
-    "x_spike_7d": 48.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-maimai-ai-jobs-report",
-   "title": "脉脉报告：2026 年前 10 个月国内新发布 AI 岗位量同比增长 173.1%，平均月薪 60691 元",
-   "url": "https://www.aibase.com/news/32867",
-   "score": 24.0,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 28,
-    "x_spike_7d": 28.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-apple-2027-product-roadmap",
-   "title": "彭博报道苹果 2027 年产品路线图：拟一年内推出历来最多 iPhone 机型，WWDC 或发布首款智能眼镜，Siri 将是统一主题",
-   "url": "https://www.aibase.com/news/32866",
-   "score": 30.1,
-   "heat": 35,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 402,
-    "x_spike_7d": 132.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-openai-ipo-2027h1-report",
-   "title": "报道：OpenAI 据称计划 2027 年上半年完成 IPO，估值或参考 Anthropic 上市定价",
-   "url": "https://www.aibase.com/news/32886",
-   "score": 30.4,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 3619,
-    "x_spike_7d": 611.5
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-australia-pm-ai-ceos-cyberattacks",
-   "title": "澳大利亚总理阿尔巴尼斯在 G20 期间会见 OpenAI、Anthropic 与谷歌 CEO，强调保持人类对 AI 的控制权，寻求协助应对网络攻击",
-   "url": "https://www.aibase.com/news/32885",
-   "score": 35.7,
-   "heat": 45,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 672,
-    "x_spike_7d": 642.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-tracebit-video-game-traps",
-   "title": "安全公司 Tracebit 实验：用电子游戏陷阱干扰 AI 攻击智能体，完成目标数减少 21%、耗时增加一倍以上",
-   "url": "https://www.aibase.com/news/32883",
-   "score": 35.5,
-   "heat": 45,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 590,
-    "x_spike_7d": 590.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-korea-ai-for-all",
-   "title": "韩国 SK 电讯、KT 与 Kakao 推出政府支持的「全民 AI」免费服务，免装 App 经电话、短信、KakaoTalk 和电视使用本土大模型",
-   "url": "https://www.aibase.com/news/32882",
-   "score": 40.0,
-   "heat": 35,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 106,
-    "x_spike_7d": 98.5
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-minimax-mplan-deepseek-flash",
-   "title": "MiniMax M Plan 上线自部署 DeepSeek-V4.1-Flash：M4 协调、DeepSeek Flash 执行的多任务协作使 Token 成本降低约 72%",
-   "url": "https://www.aibase.com/news/32864",
-   "score": 50.3,
-   "heat": 36,
-   "heat_signals": {
-    "reports": 2,
-    "domains": 1,
-    "x_posts_7d": 3505,
-    "x_spike_7d": 1772.5
-   },
-   "links": 2
-  },
-  {
-   "id": "eve1214-anthropic-claude-user-survey",
-   "title": "Anthropic 发布近 49 万名 Claude 用户调研：32% 受访者把「更安全地开发 AI」列为首要诉求，媒体、设计与艺术从业者受冲击感受最强",
-   "url": "https://www.aibase.com/news/32861",
-   "score": 34.0,
-   "heat": 35,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 174,
-    "x_spike_7d": 99.0
-   },
-   "links": 1
-  },
-  {
-   "id": "eve1214-gpt-6-2-astra-big-customer-orders-cut",
-   "title": "报道：GPT-6.2 Astra 发布后 GitHub、Jane Street 与 OpenRouter 在该模型上的支出较前代同期下滑 95%，甲骨文财报前夜面临订单承压担忧",
-   "url": "https://www.aibase.com/news/32862",
-   "score": 35.5,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 681,
-    "x_spike_7d": 298.5
-   },
-   "links": 1
+    "x_posts_7d": 808,
+    "x_spike_7d": 800.5
+   }
   }
  ],
  "same_event_merges": [
   {
-   "bundle": "eve1214-doubao-phone-agent-offline",
+   "bundle": "morn1215-google-gemini-agent-live-launch",
    "links": [
-    "aibase 32875",
-    "aibase 32880"
+    "blog.google new-gemini-agent",
+    "blog.google new-gemini-live-agent",
+    "The Decoder",
+    "X @GeminiApp",
+    "X @Google",
+    "X @OfficialLoganK"
    ],
-   "reason": "same Doubao phone system-level agent shutdown on 12-14; 32880 adds Nubia compensation"
+   "reason": "same 12-15 (BJT) Google launch of the new Gemini agent with the Gemini Live agentic upgrade announced together"
   },
   {
-   "bundle": "eve1214-antigravity-log-ssd-writes",
+   "bundle": "morn1215-chatgpt-chat-work-merged",
    "links": [
-    "aibase 32865",
-    "aibase 32876"
+    "X @ChatGPT 2132537083780825269",
+    "X @ChatGPT 2132537085676732642",
+    "X @thsottiaux 2132540349994438860"
    ],
-   "reason": "same Antigravity log full-rewrite / SSD wear incident"
-  },
-  {
-   "bundle": "eve1214-minimax-mplan-deepseek-flash",
-   "links": [
-    "aibase 32864",
-    "aibase 32863"
-   ],
-   "reason": "same MiniMax M Plan DeepSeek-V4.1-Flash announcement (12-13)"
-  },
-  {
-   "bundle": "eve1214-amodei-60-minutes-interview",
-   "links": [
-    "aibase 32869",
-    "aibase 32868",
-    "aibase 32873"
-   ],
-   "reason": "same Dario Amodei 60 Minutes interview remarks"
-  },
-  {
-   "bundle": "morn1212-gpt-6-3-astra",
-   "links": [
-    "aibase 32872"
-   ],
-   "reason": "AIBase report of the GPT-6.3 Astra launch"
-  },
-  {
-   "bundle": "eve1211-kimi-flash-report",
-   "links": [
-    "aibase 32881"
-   ],
-   "reason": "follow-up report on the same upcoming Kimi first Flash model"
+   "reason": "same ChatGPT Chat+Work merge announcement thread (incl. shared ChatGPT/Codex usage note)"
   }
  ],
  "kept_separate": [
-  "32862 GPT-6.2 Astra order-cut report: analysis about GPT-6.2/Oracle, not the GPT-6.3 launch",
-  "32877 圆明园 code restoration: community showcase using GPT-6.3 Astra",
-  "32874 Seedance new-version teaser kept separate from HappyWan launch",
-  "32866 Apple 2027 roadmap kept separate from Nov Apple glasses report and from 32870 Apple PCC server report",
-  "32886 OpenAI IPO timing report kept separate from eve1211 OpenAI IPO team hiring"
+  "WayToAGI 3D PPT Skill / tutorials: community content about GPT-6.3 Astra, not the launch",
+  "WayToAGI AI 视频审美第二弹: separate follow-up article to the 13-styles first part",
+  "DeepSeek-V4.1-Flash-1214 release vs MiniMax M Plan DeepSeek Flash integration",
+  "Kling 4.5 Preview vs 可灵 affiliate joint-stock change",
+  "npm bypass-2FA tokens vs package firewall PyPI: different changelog entries",
+  "Apple Siri AI 27.3 tips vs Apple 2027 roadmap",
+  "ZeroDay.Cloud 2026 results: security competition, not AI — not bundled"
  ],
  "updated": [
   {
-   "id": "morn1212-gpt-6-3-astra",
-   "before": [
-    60,
-    86.2
-   ],
-   "after": [
-    71,
-    88.4
-   ]
-  },
-  {
-   "id": "eve1211-kimi-flash-report",
-   "before": [
-    40,
-    45.0
-   ],
-   "after": [
-    46,
-    46.2
-   ],
-   "note": "reports 1->2; X re-query used different query, stored X signals kept"
-  },
-  {
    "id": "eve1208 HappyWan",
    "before": [
-    66,
-    78.6
-   ],
-   "after": [
     61,
     77.6
    ],
-   "note": "rolling baseline: first two daily buckets now include launch spike"
-  },
-  {
-   "id": "eve1207 Copilot Fusion",
-   "before": [
-    50,
-    69.0
-   ],
    "after": [
-    40,
-    67.0
+    66,
+    78.6
    ],
-   "note": "rolling baseline"
-  },
-  {
-   "id": "eve1210 Midjourney V9",
-   "before": [
-    50,
-    67.1
-   ],
-   "after": [
-    55,
-    68.1
-   ]
+   "note": "rolling X window re-check"
   }
  ],
  "rechecked_unchanged": [
-  "Nano Banana 3 (83.0)",
-  "Claude Duet (74.0)",
-  "Gemini Transcribe (68.8)"
+  "GPT-6.3 Astra (88.4)",
+  "Nano Banana 3",
+  "Claude Duet",
+  "Gemini Transcribe",
+  "Midjourney V9"
  ],
  "recorded_only_requeries": [
   "eve11-claude-office",
-  "eve11-chatgpt-businesses",
-  "eve1211-kimi-flash-report"
+  "eve11-chatgpt-businesses"
  ],
- "x_queries": 28,
+ "bundle_fix": [
+  "eve16-deepseek-app-api: removed api-docs.deepseek.com changelog link (fragment collision with DeepSeek 1214 item timestamp); InfoQ report kept as primary"
+ ],
+ "x_queries": 36,
  "x_failures": 0,
+ "x_rate_limited_retries": 2,
  "x_too_broad_zero": [
-  "Seedance",
-  "OpenAI IPO",
-  "MiniMax M Plan/DeepSeek"
+  "Grok Bot",
+  "AI 运镜 prompts",
+  "UX 设计"
  ],
  "radar": {
-  "generated_at": "2026-12-14T10:45:11.515016Z",
+  "generated_at": "2026-12-14T15:46:21.707543Z",
   "primary_equals_github": true,
-  "supplements_carried": 3
+  "supplements_carried": 3,
+  "supplements_added": {
+   "waytoagi": 7,
+   "official_ai": 8,
+   "aihot": 21
+  }
  },
  "repos": {
   "trending_pages": 29,
   "trending_repos": 425,
   "pool": 530,
-  "new_ai_repos": 8
+  "new_ai_repos": 0
  },
  "merge_fallback": false
 }
