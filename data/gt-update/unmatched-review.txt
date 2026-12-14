@@ -1,10 +1,19 @@
-2026-12-14 morning refresh
-Excluded (not primarily AI): carried from prior runs — dmtrKovalenko/fframes, croffasia/itsaplan, ToolJet/ToolJet, relaticle/relaticle, unslothai/notebooks, michael-denyer/pstack-claude, p-e-w/heretic, duixcom/Duix-Avatar, Infisical/infisical, kestra-io/kestra, medusajs/medusa, openai/tart, The-Art-of-Hacking/h4cker, monicahq/monica, ubicloud/ubicloud, huggingface/blog, glpi-project/glpi-agent, ie3-institute/simona, netdata/netdata, datawhalechina/Agent-Learning-Hub, lbjlaq/Antigravity-Manager, koala73/worldmonitor (geopolitics/OSINT dashboard; MCP is incidental), NirDiamant/agents-towards-production (tutorial collection), datawhalechina/llm-cookbook (course material); low-star borderline not added — comet-ml/opik, evidentlyai/evidently, openai/CLIP; newly reviewed — LUC4N3X/Levyra-deepsound (music player, not AI), bol-van/zapret2 (anti-DPI networking tool, not AI).
-Added: none (no new AI repos on this week's trending).
-Weekly stars: refreshed from today's trending snapshot (29 pages, 422 repos); total star counts re-parsed correctly (the 2026-12-13 evening snapshot had concatenated SVG path data into "stars"). Pool repos absent from today's trending keep their stored weekly stars.
-pool=522
+2026-12-14 evening refresh
+Excluded (not primarily AI): carried from prior runs — dmtrKovalenko/fframes, croffasia/itsaplan, ToolJet/ToolJet, relaticle/relaticle, unslothai/notebooks, michael-denyer/pstack-claude, p-e-w/heretic, duixcom/Duix-Avatar, Infisical/infisical, kestra-io/kestra, medusajs/medusa, openai/tart, The-Art-of-Hacking/h4cker, monicahq/monica, ubicloud/ubicloud, huggingface/blog, glpi-project/glpi-agent, ie3-institute/simona, netdata/netdata, datawhalechina/Agent-Learning-Hub, lbjlaq/Antigravity-Manager, koala73/worldmonitor (geopolitics/OSINT dashboard; MCP is incidental), NirDiamant/agents-towards-production (tutorial collection), datawhalechina/llm-cookbook (course material), comet-ml/opik, evidentlyai/evidently, openai/CLIP, LUC4N3X/Levyra-deepsound (music player, not AI), bol-van/zapret2 (anti-DPI networking tool, not AI).
+Newly reviewed, not AI (not added): kunkundi/crossdesk, abhinavxd/libredesk, Genymobile/scrcpy, termux/termux-app, Tianyu199509/DeskBox, godotengine/godot, tiann/KernelSU, ClickHouse/ClickHouse, halo-dev/halo, slint-ui/slint, sundowndev/phoneinfoga, fleetdm/fleet, postalserver/postal and other general software/media repos new on this week's trending.
+Added (8 new AI repos on this week's trending, model-typed, written to data/repo-type-cache.json and /tmp/gt-update/repo-type-cache.json):
+- AlexsJones/llmfit — find which LLMs run on your hardware (gguf/mlx/local inference) → 模型与推理, 开发工具链
+- weave-os/router — model router / AI gateway for agentic systems → 模型与推理, 开发工具链
+- future-agi/future-agi — evals, tracing, simulations, guardrails for LLM/agent apps → 数据与评测, Agent
+- actionbook/rust-skills — Claude Code plugin / AI skills for Rust development → Skill, 开发工具链
+- addyosmani/web-quality-skills — Agent Skills for web quality → Skill
+- kvcache-ai/Mooncake — LLM serving platform for Kimi → 模型与推理
+- handy-computer/transcribe.cpp — ggml speech-to-text inference → 模型与推理
+- microsoft/wiqd — agentic dev tools for M365 Copilot plugins/declarative agents (51 stars, 0 weekly) → Skill, Agent, 开发工具链
+Weekly stars: refreshed from today's evening trending snapshot (29 pages, 425 repos); star counts parsed correctly (no SVG path data). Pool repos absent from today's trending keep their stored weekly stars.
+pool=530
 
-News: radar archive generated 2026-12-13 19:56 UTC / 2026-12-14 03:56 Asia/Shanghai; primary and GitHub copies identical. Carried earlier supplements (AIBase 32858 daily brief, two Google blog posts from morn1212). Official RSS (OpenAI, GitHub Changelog, Google AI, DeepMind, HF) and Anthropic news had no items missing from the radar; AIBase listing tops out at 32859 (32860+ return 404). AI HOT failed at the radar (567).
-Candidates in window: 219; 13 unmatched, all new WayToAGI community posts.
-Bundles: 13 new standalone bundles. No same-event merges.
-X heat: 23 queries this run (12 new bundles + 11 re-checks of leading 7-day bundles), no failures. Too broad -> X pts 0: AI味, Opus 5.5, Dan Koe, Lauren Tan/土豆姐, Fable 5.2 + Astra. Weekly papers roundup: no query. Changes: Midjourney V9 66.1 -> 67.1; Gemini Transcribe 67.8 -> 68.8.
+News: radar archive generated 2026-12-14 10:45 UTC / 18:45 Asia/Shanghai; primary and GitHub copies identical. Carried the 3 earlier supplements (AIBase 32858 daily brief, two Google blog posts). Radar is fresh, so no extra RSS/AIBase supplementation was needed.
+Candidates in window: 244; matched 219; unmatched 25, all AIBase (32861–32886, excluding 32884).
+Bundles: 18 new standalone bundles from 23 items (same-event merges within new items: 32875+32880 Doubao phone agent shutdown; 32865+32876 Antigravity log/SSD writes; 32863+32864 MiniMax M Plan DeepSeek Flash; 32868+32869+32873 Amodei 60 Minutes interview). 2 items merged into existing bundles: 32872 → GPT-6.3 Astra launch (morn1212-gpt-6-3-astra); 32881 → Kimi Flash report (eve1211-kimi-flash-report).
+Kept separate: 32862 GPT-6.2 order-cut report (commentary on GPT-6.2, not the GPT-6.3 launch); 32877 圆明园 demo (community showcase); 32874 Seedance teaser vs HappyWan; 32866 Apple 2027 roadmap vs November Apple glasses report; 32886 OpenAI IPO timing vs OpenAI IPO team hiring; 32870 Apple PCC servers vs 32866 roadmap.

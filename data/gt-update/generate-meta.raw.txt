@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 522,
+  "pool": 530,
   "news": 10,
-  "news_window": "近 7 天（2026-12-08 ~ 2026-12-14）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 219 · 资讯束",
+  "news_window": "近 7 天（2026-12-08 ~ 2026-12-14）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 244 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,8 +79,92 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-13 06:13 ~ 12-14 06:13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 13 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-13 19:21 ~ 12-14 19:21）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 33 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "score": 88.4,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "bullets": [
+        "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
+        "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
+        "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "腾讯 CodeBuddy 正式更名 WorkBuddy Code：5.0 版本 12 月 15 日同步发布，升级长任务执行、人机协作与自动化验证",
+      "url": "https://www.aibase.com/news/32879",
+      "score": 52.6,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "bullets": [
+        "腾讯 12 月 14 日宣布腾讯云 AI 代码助手 CodeBuddy 更名为 WorkBuddy Code，更名与 5.0 版本将于 12 月 15 日同步落地，当晚 19 时「腾讯AI发布间」直播实测。",
+        "5.0 版本主打更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证，以及全新升级的 AI 研发工作台。",
+        "官网文档与定价页已启用 WorkBuddy Code 名称，并显示与 WorkBuddy 共享同一账号积分，指向腾讯 AI 产品线的品牌整合。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "谷歌 AI 编程工具 Antigravity 曝日志写入缺陷：日志变动即全量重写，单用户累计写入最高约 210TB、SSD 寿命损耗约 20%",
+      "url": "https://www.aibase.com/news/32865",
+      "score": 52.0,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "bullets": [
+        "多名开发者反映谷歌智能体编程平台 Antigravity 存在磁盘过度写入：记录后台任务输出时，日志每次变动都会重写整个文件而非追加，日志变大后即使新增极少字节也会引发海量写入。",
+        "谷歌 AI 开发者论坛的报告显示，一段 10 分钟监测中 macOS 写入量达 1.01TB（约每秒 1.69GB），累计写入约 210TB；Linux 命令行下也能复现。",
+        "目前谷歌尚未公开确认修复方案，报道建议用户留意 SSD 健康状态、避免长时间无人值守运行后台任务。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "MiniMax M Plan 上线自部署 DeepSeek-V4.1-Flash：M4 协调、DeepSeek Flash 执行的多任务协作使 Token 成本降低约 72%",
+      "url": "https://www.aibase.com/news/32864",
+      "score": 50.3,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "bullets": [
+        "MiniMax 12 月 13 日宣布 M Plan 订阅套餐除自有模型外支持自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及各类 Agent 工具中直接使用，面向全档位开放。",
+        "可拆解的多任务流可由 M4 担任协调者、DeepSeek Flash 担任执行者；官方称常见基础研发任务上该组合效果接近 M4 独立执行，Token 成本降低 72%，可完成任务量扩大约 3 倍。",
+        "推理侧基于 DeepSeek 开源引擎 DeepInfer 优化，相同卡型与负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%；API 价格与 DeepSeek 官方刊例价一致。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "报道：月之暗面即将推出 Kimi 首款 Flash 轻量模型，激活参数大幅缩减，针对平头哥等国产芯片与老款 H 系列芯片适配",
+      "url": "https://www.aibase.com/news/32844",
+      "score": 46.2,
+      "newest": "2026-12-14T18:45:11.515016+08:00",
+      "bullets": [
+        "据晚点 AI 报道，月之暗面即将推出 Kimi 首款 Flash 轻量模型，正式加入大模型轻量化赛道，以应对高昂的推理成本。",
+        "该模型激活参数大幅缩减，专门针对平头哥等国产芯片以及老款 H 系列芯片做了适配，有助于降低对英伟达高端芯片的依赖和单次推理成本。",
+        "报道称此举也是为了把 B 系列高端算力释放出来，集中投入下一代旗舰模型研发。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "豆包手机助手 12 月 14 日 22 时下线系统级智能体服务，涉及努比亚 M153 与 NaviX Ultra；努比亚为受影响用户提供补偿",
+      "url": "https://www.aibase.com/news/32875",
+      "score": 44.2,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "bullets": [
+        "豆包手机助手团队公告，因功能调整，12 月 14 日 22 时起下线系统级智能体服务（含图形界面智能体），涉及努比亚 M153 与 NaviX Ultra 两款机型；两款机型上的豆包 APP、语音助手等基础功能不受影响。",
+        "努比亚客服称，M153 用户可二选一申领价值 559 元的中兴 U30 Pro 随身 WiFi 或豆包标准版一年会员；NaviX Ultra 用户可三选一申领努比亚 M153 手机、努比亚平板 Pro 或豆包会员加强版一年。",
+        "补偿需向客服提交购机渠道、订单号、串号等信息，通常 3 个工作日审核，通过后约 15 个工作日发货。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "火山引擎官宣 Seedance 新版本将于 12 月 16—18 日 FORCE 大会亮相，报道称更可能是 2.6 版，传支持 45 秒与 70 个参考素材",
+      "url": "https://www.aibase.com/news/32874",
+      "score": 43.5,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "bullets": [
+        "火山引擎 12 月 14 日官宣，Seedance 全新版本将在 12 月 16 日至 18 日于上海世博中心举行的 2026 火山引擎 FORCE 原动力大会亮相，官方未透露版本号。",
+        "据蓝鲸科技等报道，此次更可能是小版本升级 Seedance 2.6；第三方平台爆料称其支持 45 秒长镜头、单次可参考 70 个素材，对标阿里 12 月 8 日上线的 HappyWan。",
+        "同期快手可灵 AI 4.5 preview 已启动超前内测，内测创作者反馈其也可支持 45 秒画面直出。"
+      ],
+      "sources": 1
+    },
     {
       "title": "WayToAGI：藏师傅的 6.3 Astra 玩法和提示词大全——7 个 GPT-6.3 Astra 创作玩法，先给参考图再让 AI 反复截图对照打磨",
       "url": "https://waytoagi.feishu.cn/wiki/WrxvwSFINiu5fcks0sNcKpppnAg?from=from_copylink",
@@ -104,143 +188,81 @@
       "sources": 1
     },
     {
-      "title": "WayToAGI：为 AI 智能体做有效的上下文工程——Anthropic 文章解读，AI 注意力有限，关键在决定每一步让 AI 看到什么",
-      "url": "https://waytoagi.feishu.cn/wiki/B11kwpU2rimUlhklx4DckzolnCd?from=from_copylink",
-      "score": 40.3,
-      "newest": "2026-12-14T03:56:03.610828+08:00",
+      "title": "Anthropic CEO 阿莫代伊接受《60 分钟》专访：称 AI 像植物而非桥梁、研发者并不清楚其运行机理，并反驳自家研究员「AI 灭绝概率超 10%」的判断",
+      "url": "https://www.aibase.com/news/32869",
+      "score": 40.5,
+      "newest": "2026-12-14T15:03:00.979015+08:00",
       "bullets": [
-        "WayToAGI 介绍 Anthropic 关于 AI 智能体上下文工程的文章：AI 和人一样注意力有限，资料越多、对话越长，反而越容易忽略关键信息。",
-        "除了写好提示词，更重要的是决定每一步该让 AI 看到什么；属于社区对 Anthropic 文章的解读分享。"
+        "阿莫代伊在《60 分钟》专访中表示，AI 行业研发模型时输入海量数据让其自主学习，研发者并不清楚内部运行机理，培育 AI 更像栽种植物而非设计桥梁，这种不可知性带来安全隐患。",
+        "对于 Anthropic 对齐科学团队负责人埃文·胡宾格提出的未来十年 AI 导致人类灭绝概率超过 10%，阿莫代伊表示不认同、认为实际概率低得多，并质疑用单一概率数字衡量此类风险。",
+        "他称公司尚未发现危险到无法发布的模型；支持设立「安全断路器」和适度减速，例如此前将下一代模型训练推迟六周以留出安全评估时间。"
       ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：GPT-6.3 Astra——留两段提示词，一段干活，一段查旧规则，给 AI 工作环境做体检",
-      "url": "https://waytoagi.feishu.cn/wiki/NfX1wybvmirTO6kFRZdccY3onGb?from=from_copylink",
-      "score": 38.4,
-      "newest": "2026-12-13T23:57:21.969913+08:00",
-      "bullets": [
-        "老金实测一天 GPT-6.3 Astra，讨论模型变强后过去为纠错累积的旧规则是否会反过来限制 AI 发挥。",
-        "留下两段可直接复用的提示词：一段用于干活，一段用于检查旧规则，方便借模型升级给自己的 AI 工作环境做体检。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：搞懂什么叫 AI 味——拆解中文互联网 11 种常见 AI 写作套路，从底层逻辑到一键去 AI 味，附完整提示词 Skill",
-      "url": "https://waytoagi.feishu.cn/wiki/CIdywcBjgizNyfkYt4ccQR9Onzh?from=from_copylink",
-      "score": 38.3,
-      "newest": "2026-12-14T03:56:03.610828+08:00",
-      "bullets": [
-        "作者拆解中文互联网最常见的 11 种 AI 写作套路，包括生硬的句式结构、刻意制造的情绪转折、看似有理却经不起推敲的逻辑，每种都附真实案例和成因分析。",
-        "解释为什么删掉高频 AI 词汇后文章仍有 AI 味，并提供可直接使用的去 AI 味提示词 Skill。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：AI 视频的下一个竞争壁垒是审美——拆解 13 种高辨识度画风，附 13 张样片和 39 组提示词",
-      "url": "https://waytoagi.feishu.cn/wiki/Jp8Gwc2jkiMMOEkBJDSc7hpvnyc?from=from_copylink",
-      "score": 37.7,
-      "newest": "2026-12-13T23:57:21.969913+08:00",
-      "bullets": [
-        "作者拆解自己私藏的 13 种高辨识度画风，从羊毛毡定格、复古手绘动画到超现实电影摄影，帮助 AI 视频创作者摆脱只会说「高级一点」「更有电影感」的困境。",
-        "附 13 张原创样片和 39 组提示词，可直接套用。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：完全小白靠蒸馏土豆姐走捷径成为 Vibe Coding 大师——把 Lauren Tan 的 AI 编程经验拆成 8 个做法",
-      "url": "https://waytoagi.feishu.cn/wiki/DBo5w2zUpi9Sc3k9C0BccGJGnsf?from=from_copylink",
-      "score": 34.8,
-      "newest": "2026-12-13T23:57:21.969913+08:00",
-      "bullets": [
-        "作者把 Lauren Tan（土豆姐）的 AI 编程经验拆成 8 个做法，并附可直接复用的指令，面向 Vibe Coding 新手。",
-        "针对让 AI 写代码时一上来就动手、做偏了还说「测试全通过」的常见问题。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：卡尔公开 1 个用 GPT 6.3 Astra 跑高精度 3D 的新技巧",
-      "url": "https://waytoagi.feishu.cn/wiki/HNCywRlIViB91wkUl1Jcgl3Antd?from=from_copylink",
-      "score": 34.0,
-      "newest": "2026-12-13T23:57:21.969913+08:00",
-      "bullets": [
-        "卡尔分享一个用 GPT-6.3 Astra 生成高精度 3D 内容的新技巧。",
-        "面向想用 Astra 做 3D 创作的读者；属于社区技巧分享。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：GPT-6.3 的 3D 很强，但剪视频还得 Opus 5.5——同提示词对比 GPT-6.3 Astra、Opus 5.5 与 Gemini 的视频创作表现",
-      "url": "https://waytoagi.feishu.cn/wiki/BVPLwRad2iH0SmkxivHc3YQanCh?from=from_copylink",
-      "score": 33.9,
-      "newest": "2026-12-14T03:56:03.610828+08:00",
-      "bullets": [
-        "成峰用两天时间、相同提示词对比 GPT-6.3 Astra、Opus 5.5 和 Gemini 在视频创作中的实际表现。",
-        "实测 GPT-6.3 更擅长制作素材、识别声音情绪，甚至能发现视频里一闪而过的错误；Opus 和 Gemini 更懂得让画面跟随口播节奏变化。",
-        "文中提供同屏对比，方便做 AI 视频的人选择模型组合；属于社区实测。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "WayToAGI：GPT-6.3 Astra 变得更强——对比 GPT-6.3 Astra、Fable 5.2 与 Gemini 4 Carbon 的视觉创作能力",
-      "url": "https://waytoagi.feishu.cn/wiki/O6yFwPdwii2LWQkIA5bcXYsUneb?from=from_copylink",
-      "score": 33.9,
-      "newest": "2026-12-13T23:57:21.969913+08:00",
-      "bullets": [
-        "阿真实测 GPT-6.3 Astra、Fable 5.2 和 Gemini 4 Carbon 在不给参考图、仅靠 AI 写代码时的视觉作品水平。",
-        "案例包括还原 1851 年伦敦水晶宫、制作 3D 游戏、动态 PPT 和商业广告，部分案例提供同题对比。"
-      ],
-      "sources": 1
+      "sources": 3
     }
   ],
   "focus_24h": [
     {
-      "title": "WayToAGI：藏师傅的 6.3 Astra 玩法和提示词大全——7 个 GPT-6.3 Astra 创作玩法，先给参考图再让 AI 反复截图对照打磨",
-      "url": "https://waytoagi.feishu.cn/wiki/WrxvwSFINiu5fcks0sNcKpppnAg?from=from_copylink",
-      "score": 42.0,
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "score": 88.4,
       "bullets": [
-        "歸藏分享 7 个 GPT-6.3 Astra 玩法，涵盖中式 3D 交互网页、像素风游戏、科普动画、播客音频处理、音乐修音等场景，并附对应提示词和制作流程。",
-        "实测经验：先给 AI 一张符合自己审美的参考图，再让它反复截图对照、打磨细节，比只靠文字描述更有质感。"
+        "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
+        "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
+        "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
       ],
       "links": [
         {
-          "label": "WayToAGI",
-          "title": "藏师傅的 6.3 Astra 玩法和提示词大全",
-          "url": "https://waytoagi.feishu.cn/wiki/WrxvwSFINiu5fcks0sNcKpppnAg?from=from_copylink",
+          "label": "OpenAI",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "date": "2026-12-12"
+        },
+        {
+          "label": "AIBase",
+          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "url": "https://www.aibase.com/news/32872",
           "date": "2026-12-14"
         }
       ]
     },
     {
-      "title": "WayToAGI：Claude Code 防失忆完整指南——关掉 400K 提前压缩、清退假连接 MCP 的保姆级教程",
-      "url": "https://waytoagi.feishu.cn/wiki/JHFXweupciNc0bkf1UAcVVyynph?from=from_copylink",
-      "score": 41.7,
+      "title": "腾讯 CodeBuddy 正式更名 WorkBuddy Code：5.0 版本 12 月 15 日同步发布，升级长任务执行、人机协作与自动化验证",
+      "url": "https://www.aibase.com/news/32879",
+      "score": 52.6,
       "bullets": [
-        "作者通过本机实测排查 Claude Code 写着写着忘记最初需求、闲置后「失忆」的原因：提前压缩对话、长时间闲置后自动生成摘要、常驻插件占用过多上下文。",
-        "给出关掉 400K 提前压缩、清理无效连接的 MCP 等处理方法，属于保姆级教程。"
+        "腾讯 12 月 14 日宣布腾讯云 AI 代码助手 CodeBuddy 更名为 WorkBuddy Code，更名与 5.0 版本将于 12 月 15 日同步落地，当晚 19 时「腾讯AI发布间」直播实测。",
+        "5.0 版本主打更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证，以及全新升级的 AI 研发工作台。",
+        "官网文档与定价页已启用 WorkBuddy Code 名称，并显示与 WorkBuddy 共享同一账号积分，指向腾讯 AI 产品线的品牌整合。"
       ],
       "links": [
         {
-          "label": "WayToAGI",
-          "title": "Claude Code 防失忆完整指南：关掉 400K 偷压缩 + 清退假连接 MCP（保姆级教程）",
-          "url": "https://waytoagi.feishu.cn/wiki/JHFXweupciNc0bkf1UAcVVyynph?from=from_copylink",
-          "date": "2026-12-13"
+          "label": "AIBase",
+          "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
+          "url": "https://www.aibase.com/news/32879",
+          "date": "2026-12-14"
         }
       ]
     },
     {
-      "title": "WayToAGI：为 AI 智能体做有效的上下文工程——Anthropic 文章解读，AI 注意力有限，关键在决定每一步让 AI 看到什么",
-      "url": "https://waytoagi.feishu.cn/wiki/B11kwpU2rimUlhklx4DckzolnCd?from=from_copylink",
-      "score": 40.3,
+      "title": "谷歌 AI 编程工具 Antigravity 曝日志写入缺陷：日志变动即全量重写，单用户累计写入最高约 210TB、SSD 寿命损耗约 20%",
+      "url": "https://www.aibase.com/news/32865",
+      "score": 52.0,
       "bullets": [
-        "WayToAGI 介绍 Anthropic 关于 AI 智能体上下文工程的文章：AI 和人一样注意力有限，资料越多、对话越长，反而越容易忽略关键信息。",
-        "除了写好提示词，更重要的是决定每一步该让 AI 看到什么；属于社区对 Anthropic 文章的解读分享。"
+        "多名开发者反映谷歌智能体编程平台 Antigravity 存在磁盘过度写入：记录后台任务输出时，日志每次变动都会重写整个文件而非追加，日志变大后即使新增极少字节也会引发海量写入。",
+        "谷歌 AI 开发者论坛的报告显示，一段 10 分钟监测中 macOS 写入量达 1.01TB（约每秒 1.69GB），累计写入约 210TB；Linux 命令行下也能复现。",
+        "目前谷歌尚未公开确认修复方案，报道建议用户留意 SSD 健康状态、避免长时间无人值守运行后台任务。"
       ],
       "links": [
         {
-          "label": "WayToAGI",
-          "title": "为 AI 智能体做有效的上下文工程",
-          "url": "https://waytoagi.feishu.cn/wiki/B11kwpU2rimUlhklx4DckzolnCd?from=from_copylink",
+          "label": "AIBase",
+          "title": "谷歌AI编程工具Antigravity曝出日志写入缺陷，单用户最高录得210TB硬盘损耗",
+          "url": "https://www.aibase.com/news/32865",
+          "date": "2026-12-14"
+        },
+        {
+          "label": "AIBase",
+          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "url": "https://www.aibase.com/news/32876",
           "date": "2026-12-14"
         }
       ]
@@ -860,12 +882,12 @@
     "Niko1221/Strata",
     "magnitudedev/magnitude",
     "hindsightai/hindsight",
-    "RinDig/icm-architect",
     "DietrichGebert/ponytail",
+    "heygen-com/hyperframes",
     "VoltAgent/awesome-design-md",
     "mattpocock/skills",
-    "thesysdev/openui",
-    "tt-a1i/archify"
+    "tt-a1i/archify",
+    "RinDig/icm-architect"
   ],
   "tab_repos": {
     "总榜": [
@@ -873,43 +895,43 @@
       "Niko1221/Strata",
       "magnitudedev/magnitude",
       "hindsightai/hindsight",
-      "RinDig/icm-architect",
       "DietrichGebert/ponytail",
+      "heygen-com/hyperframes",
       "VoltAgent/awesome-design-md",
       "mattpocock/skills",
-      "thesysdev/openui",
-      "tt-a1i/archify"
+      "tt-a1i/archify",
+      "RinDig/icm-architect"
     ],
     "Skill": [
-      "RinDig/icm-architect",
       "DietrichGebert/ponytail",
       "mattpocock/skills",
       "tt-a1i/archify",
+      "RinDig/icm-architect",
       "affaan-m/ECC",
       "obra/superpowers",
+      "mksglu/context-mode",
       "mvanhorn/last30days-skill",
       "cathrynlavery/diagram-design",
-      "lemomo-ai/lemo-opuscar",
-      "Nutlope/hallmark"
+      "lemomo-ai/lemo-opuscar"
     ],
     "Agent": [
       "stablyai/orca",
       "hindsightai/hindsight",
-      "RinDig/icm-architect",
       "DietrichGebert/ponytail",
+      "heygen-com/hyperframes",
       "VoltAgent/awesome-design-md",
-      "thesysdev/openui",
       "tt-a1i/archify",
+      "RinDig/icm-architect",
       "affaan-m/ECC",
-      "obra/superpowers",
-      "langbot-app/LangBot"
+      "langbot-app/LangBot",
+      "thesysdev/openui"
     ],
     "模型与推理": [
       "Niko1221/Strata",
       "magnitudedev/magnitude",
-      "thesysdev/openui",
       "affaan-m/ECC",
       "langbot-app/LangBot",
+      "thesysdev/openui",
       "jesdga95/basalt",
       "PurpleDoubleD/locally-uncensored",
       "NousResearch/hermes-agent",
@@ -918,15 +940,15 @@
     ],
     "应用与产品": [
       "Niko1221/Strata",
-      "thesysdev/openui",
+      "heygen-com/hyperframes",
       "langbot-app/LangBot",
+      "thesysdev/openui",
       "BitterSecurity/Decepticon",
       "XiaomingX/ai-money-maker-handbook",
       "PurpleDoubleD/locally-uncensored",
       "NousResearch/hermes-agent",
       "unslothai/unsloth",
-      "andrewyng/openworker",
-      "coreyhaines31/marketingskills"
+      "andrewyng/openworker"
     ],
     "开发工具链": [
       "Niko1221/Strata",
@@ -945,12 +967,12 @@
       "ruvnet/ruflo",
       "open-webui/open-webui",
       "anthropics/claude-cookbooks",
+      "anthropics/prompt-eng-interactive-tutorial",
+      "future-agi/future-agi",
+      "karpathy/nn-zero-to-hero",
+      "openai/openai-cookbook",
       "microsoft/ML-For-Beginners",
-      "NVIDIA-NeMo/Nemotron",
-      "aimeoa/hanshuang-codex",
-      "DataTalksClub/llm-zoomcamp",
-      "facebookresearch/sam2",
-      "ageron/handson-mlp"
+      "NVIDIA-NeMo/Nemotron"
     ]
   }
 }
