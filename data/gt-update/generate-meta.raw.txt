@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 530,
+  "pool": 541,
   "news": 10,
-  "news_window": "近 7 天（2026-12-09 ~ 2026-12-15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 236 · 资讯束",
+  "news_window": "近 7 天（2026-12-09 ~ 2026-12-15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 266 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,36 +79,36 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-14 06:15 ~ 12-15 06:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 45 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-14 19:18 ~ 12-15 19:18）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 46 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "score": 88.4,
-      "newest": "2026-12-14T15:03:00.979015+08:00",
-      "bullets": [
-        "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
-        "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
-        "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
-      ],
-      "sources": 2
-    },
     {
       "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "score": 82.8,
-      "newest": "2026-12-15T02:52:49+08:00",
+      "score": 83.8,
+      "newest": "2026-12-15T16:39:40.377069+08:00",
       "bullets": [
         "谷歌 12 月 15 日（北京时间凌晨）推出新版 Gemini 智能体，在 Gemini 应用新增「Agent」标签页，把日常问答、计划和后台代办放进一个持续对话；每天早上给出结合收件箱和日历的简报，白天在出现未付账单、日程冲突、紧急邮件时主动提醒。",
         "智能体可跨 Gmail、日历、云端硬盘等应用起草回复、在网上比价，经用户允许后通过 Google 密码管理器登录网站、用 Google Pay 结账，也可代用户致电商家；发送消息、完成购买等重要操作需用户语音或一键确认，后台网页操作在 Google Cloud 硬件隔离的虚拟机中运行。目前先在美国、加拿大、澳大利亚和韩国的移动端、网页、macOS 与 Windows 免费开放。",
         "同日 Gemini Live 升级：可在用户说话时并行处理多项任务，支持共享摄像头或屏幕并把内容整理进 Google Docs、Sheets，挂断或锁屏后继续跨应用完成任务并在完成后通知；即日起在 Android 和 iOS 上面向 70 多种语言免费推出。"
       ],
-      "sources": 6
+      "sources": 7
+    },
+    {
+      "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
+      "url": "https://openai.com/index/meet-skydive",
+      "score": 73.9,
+      "newest": "2026-12-15T16:39:40.377069+08:00",
+      "bullets": [
+        "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
+        "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
+        "即日起向欧洲经济区、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户推出，Windows 版稍后跟进；用量计入 ChatGPT 与 Codex 额度，Pro 500 用户可选更快的 Fastest 档。"
+      ],
+      "sources": 3
     },
     {
       "title": "ChatGPT 将 Chat 与 Work 合并为统一体验：Instant 模式对复杂任务自动启用更高推理，任意模型在高推理下可用内置浏览器并在云端创建或编辑文件；ChatGPT 与 Codex 改为共用额度",
       "url": "https://x.com/ChatGPT/status/2132537083780825269",
-      "score": 69.1,
+      "score": 70.1,
       "newest": "2026-12-15T02:16:54+08:00",
       "bullets": [
         "ChatGPT 官方 12 月 15 日（北京时间凌晨 2 时）宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问过渡到建站、做幻灯片或完成网页任务；GPT-6.3 Astra 随合并进入 Chat。",
@@ -118,69 +118,68 @@
       "sources": 3
     },
     {
-      "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
-      "url": "https://openai.com/index/meet-skydive",
-      "score": 67.5,
-      "newest": "2026-12-15T02:00:00+08:00",
+      "title": "Apple 智能 12 月 15 日在中国正式上线：接入阿里巴巴千问，用户可在 Siri、写作工具和视觉智能中调用千问，覆盖符合条件的 iPhone、iPad 与 Mac",
+      "url": "https://www.aibase.com/news/32893",
+      "score": 68.0,
+      "newest": "2026-12-15T16:39:40.377069+08:00",
       "bullets": [
-        "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
-        "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
-        "即日起向欧洲经济区、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户推出，Windows 版稍后跟进；用量计入 ChatGPT 与 Codex 额度，Pro 500 用户可选更快的 Fastest 档。"
+        "12 月 15 日，Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，并接入阿里巴巴千问；用户更新系统后可在系统设置中自行启用千问，用已有千问账户登录或选择「通过 Apple 登录」。",
+        "系统在向千问发送问题、照片或文档前会先征得用户同意，千问的回答直接显示在 Siri 中；需要继续追问或补充材料时，点击回答中的千问图标可跳转千问 App 延续对话。",
+        "Siri 可调用千问回答涉及广博世界知识的问题，也可借助视觉智能解答眼前事物的疑问；写作工具的创作功能支持起草文字与生成图片，例如输入活动安排生成邀请函初稿或由千问生成配图。"
       ],
-      "sources": 1
+      "sources": 2
+    },
+    {
+      "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214：强化 Computer Use 与并行工具调用，网页端、App 与 API 同步更新，调用方式与价格不变",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
+      "score": 65.0,
+      "newest": "2026-12-15T16:39:40.377069+08:00",
+      "bullets": [
+        "DeepSeek 发布 DeepSeek-V4.1-Flash-1214 更新，强化 Computer Use 与并行工具调用能力。",
+        "网页端、APP 与 API 已同步更新；API 调用方式与价格不变，仍通过 deepseek-flash 访问。"
+      ],
+      "sources": 2
     },
     {
       "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开放并提供 API、MCP 与 CLI 支持",
       "url": "https://x.com/Kling_ai/status/2132491106470564172",
-      "score": 54.5,
-      "newest": "2026-12-14T23:01:14+08:00",
+      "score": 57.9,
+      "newest": "2026-12-15T16:39:40.377069+08:00",
       "bullets": [
         "可灵 12 月 14 日（北京时间 23 时）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。",
         "模型单次可生成最长 45 秒视频，提示词最多支持 1.6 万 token。",
         "新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。"
       ],
-      "sources": 1
+      "sources": 3
     },
     {
-      "title": "腾讯 CodeBuddy 正式更名 WorkBuddy Code：5.0 版本 12 月 15 日同步发布，升级长任务执行、人机协作与自动化验证",
-      "url": "https://www.aibase.com/news/32879",
-      "score": 52.6,
-      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "title": "爱诗科技发布视频生成模型 PixVerse V7：首次开放最高 60 秒连续音视频生成 Beta，支持 0.1 秒级时间戳控制",
+      "url": "https://www.aibase.com/news/32899",
+      "score": 49.6,
+      "newest": "2026-12-15T16:39:40.377069+08:00",
       "bullets": [
-        "腾讯 12 月 14 日宣布腾讯云 AI 代码助手 CodeBuddy 更名为 WorkBuddy Code，更名与 5.0 版本将于 12 月 15 日同步落地，当晚 19 时「腾讯AI发布间」直播实测。",
-        "5.0 版本主打更稳定的长任务执行、更灵活的人机协作、更完善的自动化验证，以及全新升级的 AI 研发工作台。",
-        "官网文档与定价页已启用 WorkBuddy Code 名称，并显示与 WorkBuddy 共享同一账号积分，指向腾讯 AI 产品线的品牌整合。"
+        "爱诗科技发布新一代旗舰视频生成模型 PixVerse V7，基于自研统一全模态架构 PixVerse OmniCore 及双重稀疏机制；首次开放最高 60 秒连续音视频生成 Beta 模式，并支持 0.1 秒（100 毫秒）级时间戳控制。",
+        "官方称可在约百秒内生成 30 秒 480P 视频，耗时约为同类顶尖模型的五分之一，价格降低约 75%；发布时在 Artificial Analysis 文生视频与图生视频榜单中均位列全球第一。",
+        "V7 强化复杂指令遵循、多模态参考编辑与商品级还原能力，已应用于电商营销及 AI 剧《济公全传》首季预告片等场景，并在 API 开放平台上线、接入主流 AI 视频创作平台。"
       ],
       "sources": 1
     },
     {
-      "title": "谷歌 AI 编程工具 Antigravity 曝日志写入缺陷：日志变动即全量重写，单用户累计写入最高约 210TB、SSD 寿命损耗约 20%",
-      "url": "https://www.aibase.com/news/32865",
-      "score": 52.0,
-      "newest": "2026-12-14T15:03:00.979015+08:00",
+      "title": "阿里发布实时视频生成世界模型 HappyOyster 1.5：支持 720p、3 分钟以上持续生成，新增实时文本指令控制，指令到画面响应快至 1 秒",
+      "url": "https://www.aibase.com/zh/news/32912",
+      "score": 49.5,
+      "newest": "2026-12-15T16:38:00+08:00",
       "bullets": [
-        "多名开发者反映谷歌智能体编程平台 Antigravity 存在磁盘过度写入：记录后台任务输出时，日志每次变动都会重写整个文件而非追加，日志变大后即使新增极少字节也会引发海量写入。",
-        "谷歌 AI 开发者论坛的报告显示，一段 10 分钟监测中 macOS 写入量达 1.01TB（约每秒 1.69GB），累计写入约 210TB；Linux 命令行下也能复现。",
-        "目前谷歌尚未公开确认修复方案，报道建议用户留意 SSD 健康状态、避免长时间无人值守运行后台任务。"
+        "阿里巴巴 ATH 12 月 15 日推出新一代实时视频生成世界模型 HappyOyster 1.5，官方称其为「全球首个主动式实时交互的开放式世界模型」，目前已在官网开放体验；该系列 1.0 版本于今年 4 月发布。",
+        "新版针对长程生成中的画面闪烁与纹理漂移做了优化，分辨率提升至 720p，持续生成时长可达 3 分钟以上；写实场景的光影、材质与运动更自然，风格化视频也能更稳定地延续首帧画风。",
+        "新增实时文本指令控制，除移动与视角控制外，可通过文本引导角色行动、编辑场景，从指令输入到画面响应快至 1 秒；并引入「3D 增强型时空记忆」，镜头折返或主体重新入镜时更稳定地保持场景布局与主体身份。"
       ],
-      "sources": 2
-    },
-    {
-      "title": "MiniMax M Plan 上线自部署 DeepSeek-V4.1-Flash：M4 协调、DeepSeek Flash 执行的多任务协作使 Token 成本降低约 72%",
-      "url": "https://www.aibase.com/news/32864",
-      "score": 50.3,
-      "newest": "2026-12-14T15:03:00.979015+08:00",
-      "bullets": [
-        "MiniMax 12 月 13 日宣布 M Plan 订阅套餐除自有模型外支持自部署的 DeepSeek-V4.1-Flash，可在 MiniMax Code 及各类 Agent 工具中直接使用，面向全档位开放。",
-        "可拆解的多任务流可由 M4 担任协调者、DeepSeek Flash 担任执行者；官方称常见基础研发任务上该组合效果接近 M4 独立执行，Token 成本降低 72%，可完成任务量扩大约 3 倍。",
-        "推理侧基于 DeepSeek 开源引擎 DeepInfer 优化，相同卡型与负载下 Prefill 吞吐提升 5%、Decode 吞吐提升 15%；API 价格与 DeepSeek 官方刊例价一致。"
-      ],
-      "sources": 2
+      "sources": 1
     },
     {
       "title": "Suno 发布 v6.1 与 v6.1-wild 音乐模型：提升长歌曲保真度和人声清晰度，wild 版在器乐、音色与旋律上变化更大",
       "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
-      "score": 47.5,
+      "score": 48.5,
       "newest": "2026-12-15T00:53:00+08:00",
       "bullets": [
         "Suno 向订阅用户推出 v6.1，并在其基础上提供探索空间更大的 v6.1-wild；两个模型都基于与 WMG、BMG 和 Believe 合作开发的 v6 构建。",
@@ -190,46 +189,23 @@
       "sources": 1
     },
     {
-      "title": "Claude 推出手机主屏小组件测试版：用自然语言描述即可生成会议准备、发布倒计时等桌面组件",
-      "url": "https://claude.com/blog/make-widgets",
-      "score": 47.0,
-      "newest": "2026-12-14T08:00:00+08:00",
+      "title": "Sakana AI 发布开源编码智能体 Sakana Code 与新一代编排模型 Fugu Max v2：核心引擎与 CLI 以 Apache 2.0 开源，默认搭配使用",
+      "url": "https://sakana.ai/sakana-code-release/",
+      "score": 48.5,
+      "newest": "2026-12-14T23:00:00+08:00",
       "bullets": [
-        "Claude 推出 beta 版主屏小组件功能，用户用自然语言描述想看的内容和样式即可生成小组件，例如下次会议要点与加入按钮、发布倒计时、店铺订单或复古记分牌。",
-        "每个小组件可连接一个已授权的应用或经批准的网站，也可调用 Claude 提炼信息；关闭 Claude 应用后仍会更新，通常每 15 至 60 分钟刷新一次。"
+        "Sakana AI 发布开源编码智能体 Sakana Code 和新一代编排模型 Fugu Max v2，二者默认搭配使用；Sakana Code 的核心引擎与 CLI 以 Apache 2.0 协议在 GitHub 开源，提供 macOS 桌面应用以及 macOS、Linux 命令行版本。",
+        "Sakana Code 可分析代码和参考文件并预览拟修改内容，经用户许可后执行命令；也能把文档、数据集或表格整理成带引用、分析和图表的报告，支持只选取 Google Drive 中的个别文件作为上下文；控制循环、工具集、中间件和界面均可作为插件替换，也可用 WebAssembly 编写中间件。",
+        "Fugu Max v2 通过 API 提供，价格为每百万输入、输出、缓存 token 1.0、4.5、0.1 美元；采用多阶段训练并支持在故障时中途改道其他模型，官方称其在所测编码与智能体基准上更强、更快、更便宜。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra：Terminal-Bench 4.1 超过 Gemini 4 Neon 与 Claude Fable 5.2，首次可直接理解声音与动态画面，Codex 与 API 新增可持续工作数小时的 persistent mode",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "score": 88.4,
-      "bullets": [
-        "OpenAI 发布新旗舰模型 GPT-6.3 Astra，称其在编程、视觉设计和专业工作上达到新高度；Terminal-Bench 4.1 得分 67.3%，高于 Gemini 4 Neon（61.2%）和 Claude Fable 5.2（65.8%），单任务成本约为 Fable 的十分之一。",
-        "Astra 首次能直接感知声音和动态画面，可捕捉语气变化、背景声以及静态帧难以发现的细微动作；Codex 与 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。",
-        "即日起在 ChatGPT 和 Codex 面向 Plus、Pro、Business、Edu、Enterprise 用户推送，API 模型名为 gpt-6.3-astra，价格与 GPT-6.2 Astra 相同（每百万 token 输入 $8、缓存输入 $0.40、输出 $40）；Plus/Pro/Business 用量提升至 3 倍，API 标准与快速模式速度提升 25%。"
-      ],
-      "links": [
-        {
-          "label": "OpenAI",
-          "title": "Introducing GPT‑6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "date": "2026-12-12"
-        },
-        {
-          "label": "AIBase",
-          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-          "url": "https://www.aibase.com/news/32872",
-          "date": "2026-12-14"
-        }
-      ]
-    },
-    {
       "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "score": 82.8,
+      "score": 83.8,
       "bullets": [
         "谷歌 12 月 15 日（北京时间凌晨）推出新版 Gemini 智能体，在 Gemini 应用新增「Agent」标签页，把日常问答、计划和后台代办放进一个持续对话；每天早上给出结合收件箱和日历的简报，白天在出现未付账单、日程冲突、紧急邮件时主动提醒。",
         "智能体可跨 Gmail、日历、云端硬盘等应用起草回复、在网上比价，经用户允许后通过 Google 密码管理器登录网站、用 Google Pay 结账，也可代用户致电商家；发送消息、完成购买等重要操作需用户语音或一键确认，后台网页操作在 Google Cloud 硬件隔离的虚拟机中运行。目前先在美国、加拿大、澳大利亚和韩国的移动端、网页、macOS 与 Windows 免费开放。",
@@ -271,13 +247,49 @@
           "title": "Gemini 应用上线 Agent 优先的新体验",
           "url": "https://x.com/OfficialLoganK/status/2132529795909259707",
           "date": "2026-12-15"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
+          "url": "https://www.aibase.com/news/32901",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
+      "url": "https://openai.com/index/meet-skydive",
+      "score": 73.9,
+      "bullets": [
+        "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
+        "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
+        "即日起向欧洲经济区、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户推出，Windows 版稍后跟进；用量计入 ChatGPT 与 Codex 额度，Pro 500 用户可选更快的 Fastest 档。"
+      ],
+      "links": [
+        {
+          "label": "OpenAI",
+          "title": "Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "AIbase",
+          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+          "url": "https://www.aibase.com/news/32906",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "Latent Space",
+          "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+          "date": "2026-12-15"
         }
       ]
     },
     {
       "title": "ChatGPT 将 Chat 与 Work 合并为统一体验：Instant 模式对复杂任务自动启用更高推理，任意模型在高推理下可用内置浏览器并在云端创建或编辑文件；ChatGPT 与 Codex 改为共用额度",
       "url": "https://x.com/ChatGPT/status/2132537083780825269",
-      "score": 69.1,
+      "score": 70.1,
       "bullets": [
         "ChatGPT 官方 12 月 15 日（北京时间凌晨 2 时）宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问过渡到建站、做幻灯片或完成网页任务；GPT-6.3 Astra 随合并进入 Chat。",
         "Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
@@ -916,62 +928,62 @@
   ],
   "repo_names_overall": [
     "stablyai/orca",
-    "Niko1221/Strata",
     "magnitudedev/magnitude",
     "hindsightai/hindsight",
+    "Niko1221/Strata",
+    "BaaRai/ARTEX",
     "DietrichGebert/ponytail",
     "heygen-com/hyperframes",
     "VoltAgent/awesome-design-md",
     "mattpocock/skills",
-    "tt-a1i/archify",
-    "RinDig/icm-architect"
+    "tt-a1i/archify"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
-      "Niko1221/Strata",
       "magnitudedev/magnitude",
       "hindsightai/hindsight",
+      "Niko1221/Strata",
+      "BaaRai/ARTEX",
       "DietrichGebert/ponytail",
       "heygen-com/hyperframes",
       "VoltAgent/awesome-design-md",
       "mattpocock/skills",
-      "tt-a1i/archify",
-      "RinDig/icm-architect"
+      "tt-a1i/archify"
     ],
     "Skill": [
       "DietrichGebert/ponytail",
       "mattpocock/skills",
       "tt-a1i/archify",
-      "RinDig/icm-architect",
-      "affaan-m/ECC",
-      "obra/superpowers",
       "mksglu/context-mode",
+      "affaan-m/ECC",
+      "cloudflare/security-audit-skill",
+      "obra/superpowers",
+      "RinDig/icm-architect",
       "mvanhorn/last30days-skill",
-      "cathrynlavery/diagram-design",
-      "lemomo-ai/lemo-opuscar"
+      "cathrynlavery/diagram-design"
     ],
     "Agent": [
       "stablyai/orca",
       "hindsightai/hindsight",
+      "BaaRai/ARTEX",
       "DietrichGebert/ponytail",
       "heygen-com/hyperframes",
       "VoltAgent/awesome-design-md",
       "tt-a1i/archify",
-      "RinDig/icm-architect",
-      "affaan-m/ECC",
       "langbot-app/LangBot",
-      "thesysdev/openui"
+      "mksglu/context-mode",
+      "BitterSecurity/Decepticon"
     ],
     "模型与推理": [
-      "Niko1221/Strata",
       "magnitudedev/magnitude",
-      "affaan-m/ECC",
+      "Niko1221/Strata",
       "langbot-app/LangBot",
-      "thesysdev/openui",
-      "jesdga95/basalt",
+      "affaan-m/ECC",
       "PurpleDoubleD/locally-uncensored",
+      "thesysdev/openui",
       "NousResearch/hermes-agent",
+      "jesdga95/basalt",
       "unslothai/unsloth",
       "ggml-org/llama.cpp"
     ],
@@ -979,37 +991,37 @@
       "Niko1221/Strata",
       "heygen-com/hyperframes",
       "langbot-app/LangBot",
-      "thesysdev/openui",
       "BitterSecurity/Decepticon",
       "XiaomingX/ai-money-maker-handbook",
       "PurpleDoubleD/locally-uncensored",
+      "thesysdev/openui",
       "NousResearch/hermes-agent",
       "unslothai/unsloth",
       "andrewyng/openworker"
     ],
     "开发工具链": [
-      "Niko1221/Strata",
       "magnitudedev/magnitude",
+      "Niko1221/Strata",
       "DietrichGebert/ponytail",
       "langbot-app/LangBot",
       "mvanhorn/last30days-skill",
       "jesdga95/basalt",
-      "ethanplusai/sellbird",
       "cursor/plugins",
+      "ethanplusai/sellbird",
       "ayghri/i-have-adhd",
       "jackwener/OpenCLI"
     ],
     "数据与评测": [
       "VoltAgent/awesome-design-md",
+      "cloudflare/security-audit-skill",
       "ruvnet/ruflo",
       "open-webui/open-webui",
       "anthropics/claude-cookbooks",
+      "openai/openai-cookbook",
       "anthropics/prompt-eng-interactive-tutorial",
       "future-agi/future-agi",
       "karpathy/nn-zero-to-hero",
-      "openai/openai-cookbook",
-      "microsoft/ML-For-Beginners",
-      "NVIDIA-NeMo/Nemotron"
+      "HelixDB/helix-foundry"
     ]
   }
 }
