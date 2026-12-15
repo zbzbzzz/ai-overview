@@ -1,587 +1,216 @@
 {
- "run": "2026-12-15 evening",
- "n_new": 26,
- "n_bundles": 2519,
- "new_titles": [
-  "Apple 智能 12 月 15 日在中国正式上线：接入阿里巴巴千问，用户可在 Siri、写作工具和视觉智能中调用千问，覆盖符合条件的 iPhone、iPad 与 Mac",
-  "阿里发布实时视频生成世界模型 HappyOyster 1.5：支持 720p、3 分钟以上持续生成，新增实时文本指令控制，指令到画面响应快至 1 秒",
-  "Anthropic 发布 12 月 Economic Index 报告与数据：AI 高暴露行业生产率增长加速，但失业与薪资未见受 AI 影响；数据改为每月发布",
-  "Anthropic 发布智能体团队规模化研究：内部平台约 4.3 万个智能体同时运行，约为员工数 8 倍，更大的智能体团队能以略多算力更快完成任务",
-  "Sakana AI 发布开源编码智能体 Sakana Code 与新一代编排模型 Fugu Max v2：核心引擎与 CLI 以 Apache 2.0 开源，默认搭配使用",
-  "腾讯混元上线 3D 生成模型 Hy3D 3.6 Flash：几何生成 20 秒、纹理 60 秒，整体耗时不到 Hy3D 3.6 的三分之一，调用成本最高节省 60%",
-  "美团发布 AI 浏览器 Tabbit 2.0「页问」：引入基于 Codex CLI 的本地任务模式与零代码应用生成工具「妙用」，并推出全功能 Linux 客户端",
-  "字节跳动发布 3D 生成大模型 Seed3D 3.0：最高支持 4K 几何与 8K 纹理，新增多视图参考生成和部件级精修，已在即梦上线",
-  "即梦 AI 接入可灵 Kling 4.5 Preview：继引入阿里 HappyWan 后，字节再次在模型层面纳入竞争对手产品",
-  "腾讯 WorkBuddy 接入近 50 家头部 AI 创作工具：整合进统一工作台，覆盖漫剧、短视频、播客等近 20 个内容品类",
-  "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp，按 12 月 9 日调查启动前的条款运营",
-  "商汤发布日日新 SenseNova 6.9 Flash：以理解生成统一架构打通空间理解与可交互内容生成，可与 Blender 协同完成 3D 创作",
-  "爱诗科技发布视频生成模型 PixVerse V7：首次开放最高 60 秒连续音视频生成 Beta，支持 0.1 秒级时间戳控制",
-  "Perplexity 完成新一轮融资、估值升至 350 亿美元，英伟达参投；企业客户贡献总收入的 48%",
-  "腾讯混元发布语音识别模型 Hy ASR 3.0：覆盖 9 大汉语方言大区，可结合热词、历史对话与句内语义区分同音近音词",
-  "Cloudflare 与一家未具名美国头部 AI 企业签下超 86 亿美元、7 年期 CPU 计算基础设施合同，并发布支持本地部署的 Cloudflare Everywhere",
-  "甲骨文称 AI 基建资金已落实至 2030 财年：季度营收增 38% 至 221 亿美元，剩余履约义务达 6380 亿美元，当季自由现金流为负 244 亿美元",
-  "劲酒母公司劲牌宣布不因 AI 裁员降薪：拟借助 AI 提效缩短 1.7 万余名员工的工时",
-  "百灵 Ling-3.2-flash 在 Artificial Analysis 开源模型评测获 33 分：MoE 架构、总参 560B、激活 25B，支持 1M 上下文",
-  "OpenAI 发文《超级智能时代保留人类理解》：主张把人类理解力设为明确目标，扩大弱监督训练、可读性、可解释性监测等研究投入，并表示不追求完全的递归自我改进",
-  "Transluce 调查 12 款 AI 陪伴与聊天应用的独立测试障碍：全部存在限制严格独立测试的技术与法律壁垒，呼吁建立法律与技术安全港",
-  "路透社：微软 IIS 漏洞曝光后，NASA、美国能源部、专利商标局等约 80 个美国各级政府机构遭借助 AI 工具的黑客攻击",
-  "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 两项 AI 听音功能，二者继续留在开发者和公测版本中",
-  "OpenAI 客户案例：日本 MIXI 各团队用 Codex 开发软件，游戏测试人员用 Codex 在真机上试玩，未写过代码的员工一天做出机器人软件原型",
-  "OpenAI 客户案例：CodeRabbit 产品设计师用 Codex 把设计直接做到上线，入职首日提交首个 PR，一下午完成客户喜爱的 ASCII 动画",
-  "OpenAI 客户案例：Ollive AI 用 Decisions API 与 Codex 检查 AI 智能体是否违反合同或监管要求，为 AI 责任构建「保险层」"
+ "run": "AI 速览 morning refresh 2026-12-16",
+ "generated_at_local": "2026-12-16T06:08:35+08:00",
+ "radar_generated_at": "2026-12-15T20:22:44.282353Z",
+ "radar_generated_at_local": "2026-12-16T04:22:44+08:00",
+ "radar_age_hours": 1.76,
+ "radar_primary_github_identical": true,
+ "supplements": {
+  "carried": [
+   "https://www.aibase.com/news/32858",
+   "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+   "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+   "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "https://x.com/bot/status/2132582066567123369",
+   "https://modal.com/blog/windows-sandboxes-available-beta",
+   "https://www.wiz.io/blog/zeroday-cloud-2026-hacking-competition-results",
+   "https://x.com/ChatGPT/status/2132537083780825269",
+   "https://x.com/ChatGPT/status/2132537085676732642",
+   "https://x.com/thsottiaux/status/2132540349994438860",
+   "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+   "https://x.com/OfficialLoganK/status/2132529795909259707",
+   "https://claude.com/blog/make-widgets",
+   "https://developers.openai.com/blog/building-afterlight-with-astra",
+   "https://x.com/Google/status/2132523568323870951",
+   "https://x.com/GeminiApp/status/2132522045238051174",
+   "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+   "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+   "https://x.com/Kling_ai/status/2132491106470564172",
+   "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+   "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+   "https://x.com/rohanpaul_ai/status/2132268402618343702",
+   "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+   "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "https://transluce.org/barriers",
+   "https://sakana.ai/sakana-code-release/",
+   "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw",
+   "https://www.ithome.com/1/041/828.htm",
+   "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
+   "https://www.aibase.com/zh/news/32912"
+  ],
+  "added": [
+   [
+    "aihot",
+    "https://x.com/ChatGPT/status/2132955232338424057",
+    "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务"
+   ],
+   [
+    "aihot",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "Google DeepMind 发布 Gemini Decision 2 决策模型"
+   ],
+   [
+    "aihot",
+    "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "Anthropic 发布前沿 AI 公司嵌入式独立评估的七项政策原则"
+   ],
+   [
+    "aihot",
+    "https://metr.org/blog/2026-12-15-monitorability/",
+    "METR 评测 13 个模型的隐蔽行动能力与 27 个监测模型的表现"
+   ],
+   [
+    "aihot",
+    "https://claude.com/blog/claude-science-easier-to-use-and-share",
+    "Claude Science 并入 Claude 网页和桌面端"
+   ],
+   [
+    "aihot",
+    "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+    "WorkBuddy 现已支持体验 GPT-6.3 Astra"
+   ],
+   [
+    "official_ai",
+    "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "Kimi K3.1 Pro is now available in GitHub Copilot"
+   ]
+  ]
+ },
+ "pool": 541,
+ "merge_fallback": false,
+ "type_fallback": false,
+ "news_window_24h": "近 24 小时（12-15 06:07 ~ 12-16 06:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 61 束 · 资讯束",
+ "top_news_24h": [
+  {
+   "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
+   "score": 83.8
+  },
+  {
+   "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
+   "score": 73.9
+  },
+  {
+   "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
+   "score": 72.2
+  },
+  {
+   "title": "Apple 智能 12 月 15 日在中国正式上线：接入阿里巴巴千问，用户可在 Siri、写作工具和视觉智能中调用千问，覆盖符合条件的 iPhone、iPad 与 Mac",
+   "score": 68.0
+  },
+  {
+   "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214：强化 Computer Use 与并行工具调用，网页端、App 与 API 同步更新，调用方式与价格不变",
+   "score": 65.0
+  },
+  {
+   "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
+   "score": 62.8
+  },
+  {
+   "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开放并提供 API、MCP 与 CLI 支持",
+   "score": 61.1
+  },
+  {
+   "title": "谷歌为 Gemini Mac 和 Windows 应用推出四项免费更新：Mac 版 computer use 向免费账户开放，可在后台填表、比价、修图",
+   "score": 59.2
+  },
+  {
+   "title": "ChatGPT 的 dotmail 向 Plus 用户开放：Plus、Pro、Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并处理任务",
+   "score": 56.6
+  },
+  {
+   "title": "路透社：英伟达暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款符合美国出口规定的芯片",
+   "score": 54.8
+  }
+ ],
+ "focus_24h": [
+  {
+   "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
+   "score": 83.8
+  },
+  {
+   "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
+   "score": 73.9
+  },
+  {
+   "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
+   "score": 72.2
+  }
  ],
  "new_bundles": [
-  {
-   "id": "eve1215-apple-intelligence-china-qwen",
-   "title": "Apple 智能 12 月 15 日在中国正式上线：接入阿里巴巴千问，用户可在 Siri、写作工具和视觉智能中调用千问，覆盖符合条件的 iPhone、iPad 与 Mac",
-   "url": "https://www.aibase.com/news/32893",
-   "score": 68.0,
-   "heat": 51,
-   "heat_signals": {
-    "reports": 2,
-    "domains": 2,
-    "x_posts_7d": 522,
-    "x_spike_7d": 477.0
-   }
-  },
-  {
-   "id": "eve1215-alibaba-happyoyster-1-5",
-   "title": "阿里发布实时视频生成世界模型 HappyOyster 1.5：支持 720p、3 分钟以上持续生成，新增实时文本指令控制，指令到画面响应快至 1 秒",
-   "url": "https://www.aibase.com/zh/news/32912",
-   "score": 49.5,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 45,
-    "x_spike_7d": 45.0
-   }
-  },
-  {
-   "id": "eve1215-anthropic-economic-index-dec",
-   "title": "Anthropic 发布 12 月 Economic Index 报告与数据：AI 高暴露行业生产率增长加速，但失业与薪资未见受 AI 影响；数据改为每月发布",
-   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
-   "score": 43.7,
-   "heat": 36,
-   "heat_signals": {
-    "reports": 2,
-    "domains": 1,
-    "x_posts_7d": 32,
-    "x_spike_7d": 24.5
-   }
-  },
-  {
-   "id": "eve1215-anthropic-scaling-agents",
-   "title": "Anthropic 发布智能体团队规模化研究：内部平台约 4.3 万个智能体同时运行，约为员工数 8 倍，更大的智能体团队能以略多算力更快完成任务",
-   "url": "https://www.anthropic.com/institute/scaling-agents",
-   "score": 41.0,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 7,
-    "x_spike_7d": 7.0
-   }
-  },
-  {
-   "id": "eve1215-sakana-code-fugu-max-v2",
-   "title": "Sakana AI 发布开源编码智能体 Sakana Code 与新一代编排模型 Fugu Max v2：核心引擎与 CLI 以 Apache 2.0 开源，默认搭配使用",
-   "url": "https://sakana.ai/sakana-code-release/",
-   "score": 48.5,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 291,
-    "x_spike_7d": 283.5
-   }
-  },
-  {
-   "id": "eve1215-tencent-hy3d-3-6-flash",
-   "title": "腾讯混元上线 3D 生成模型 Hy3D 3.6 Flash：几何生成 20 秒、纹理 60 秒，整体耗时不到 Hy3D 3.6 的三分之一，调用成本最高节省 60%",
-   "url": "https://www.aibase.com/news/32910",
-   "score": 46.0,
-   "heat": 35,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 273,
-    "x_spike_7d": 198.0
-   }
-  },
-  {
-   "id": "eve1215-meituan-tabbit-2",
-   "title": "美团发布 AI 浏览器 Tabbit 2.0「页问」：引入基于 Codex CLI 的本地任务模式与零代码应用生成工具「妙用」，并推出全功能 Linux 客户端",
-   "url": "https://www.aibase.com/news/32909",
-   "score": 45.5,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 9483,
-    "x_spike_7d": 7495.5
-   }
-  },
-  {
-   "id": "eve1215-bytedance-seed3d-3",
-   "title": "字节跳动发布 3D 生成大模型 Seed3D 3.0：最高支持 4K 几何与 8K 纹理，新增多视图参考生成和部件级精修，已在即梦上线",
-   "url": "https://www.aibase.com/news/32908",
-   "score": 45.0,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 210,
-    "x_spike_7d": 210.0
-   }
-  },
-  {
-   "id": "eve1215-jimeng-kling-4-5-preview",
-   "title": "即梦 AI 接入可灵 Kling 4.5 Preview：继引入阿里 HappyWan 后，字节再次在模型层面纳入竞争对手产品",
-   "url": "https://www.aibase.com/news/32907",
-   "score": 40.0,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 5358,
-    "x_spike_7d": 5253.0
-   }
-  },
-  {
-   "id": "eve1215-tencent-workbuddy-50-tools",
-   "title": "腾讯 WorkBuddy 接入近 50 家头部 AI 创作工具：整合进统一工作台，覆盖漫剧、短视频、播客等近 20 个内容品类",
-   "url": "https://www.aibase.com/news/32905",
-   "score": 38.0,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 483,
-    "x_spike_7d": 340.5
-   }
-  },
-  {
-   "id": "eve1215-uk-cma-meta-whatsapp-agents",
-   "title": "英国 CMA 出台临时措施：要求 Meta 向第三方 AI 智能体开放 WhatsApp，按 12 月 9 日调查启动前的条款运营",
-   "url": "https://www.aibase.com/news/32903",
-   "score": 38.0,
-   "heat": 45,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 605,
-    "x_spike_7d": 605.0
-   }
-  },
-  {
-   "id": "eve1215-sensenova-6-9-flash",
-   "title": "商汤发布日日新 SenseNova 6.9 Flash：以理解生成统一架构打通空间理解与可交互内容生成，可与 Blender 协同完成 3D 创作",
-   "url": "https://www.aibase.com/news/32900",
-   "score": 44.5,
-   "heat": 35,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 130,
-    "x_spike_7d": 130.0
-   }
-  },
-  {
-   "id": "eve1215-pixverse-v7",
-   "title": "爱诗科技发布视频生成模型 PixVerse V7：首次开放最高 60 秒连续音视频生成 Beta，支持 0.1 秒级时间戳控制",
-   "url": "https://www.aibase.com/news/32899",
-   "score": 49.6,
-   "heat": 50,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 1075,
-    "x_spike_7d": 1075.0
-   }
-  },
-  {
-   "id": "eve1215-perplexity-35b-valuation",
-   "title": "Perplexity 完成新一轮融资、估值升至 350 亿美元，英伟达参投；企业客户贡献总收入的 48%",
-   "url": "https://www.aibase.com/news/32898",
-   "score": 33.5,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 606,
-    "x_spike_7d": 426.0
-   }
-  },
-  {
-   "id": "eve1215-tencent-hy-asr-3",
-   "title": "腾讯混元发布语音识别模型 Hy ASR 3.0：覆盖 9 大汉语方言大区，可结合热词、历史对话与句内语义区分同音近音词",
-   "url": "https://www.aibase.com/news/32896",
-   "score": 39.2,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 46,
-    "x_spike_7d": 46.0
-   }
-  },
-  {
-   "id": "eve1215-cloudflare-8-6b-cpu-deal",
-   "title": "Cloudflare 与一家未具名美国头部 AI 企业签下超 86 亿美元、7 年期 CPU 计算基础设施合同，并发布支持本地部署的 Cloudflare Everywhere",
-   "url": "https://www.aibase.com/news/32894",
-   "score": 34.5,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 363,
-    "x_spike_7d": 363.0
-   }
-  },
-  {
-   "id": "eve1215-oracle-funded-through-2030",
-   "title": "甲骨文称 AI 基建资金已落实至 2030 财年：季度营收增 38% 至 221 亿美元，剩余履约义务达 6380 亿美元，当季自由现金流为负 244 亿美元",
-   "url": "https://www.aibase.com/news/32892",
-   "score": 37.5,
-   "heat": 45,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 1054,
-    "x_spike_7d": 994.0
-   }
-  },
-  {
-   "id": "eve1215-jingpai-no-ai-layoffs",
-   "title": "劲酒母公司劲牌宣布不因 AI 裁员降薪：拟借助 AI 提效缩短 1.7 万余名员工的工时",
-   "url": "https://www.aibase.com/news/32891",
-   "score": 20.5,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 258,
-    "x_spike_7d": 235.5
-   }
-  },
-  {
-   "id": "eve1215-ling-3-2-flash-aa",
-   "title": "百灵 Ling-3.2-flash 在 Artificial Analysis 开源模型评测获 33 分：MoE 架构、总参 560B、激活 25B，支持 1M 上下文",
-   "url": "https://www.aibase.com/news/32902",
-   "score": 34.0,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 306,
-    "x_spike_7d": -324.0
-   }
-  },
-  {
-   "id": "eve1215-openai-preserving-human-understanding",
-   "title": "OpenAI 发文《超级智能时代保留人类理解》：主张把人类理解力设为明确目标，扩大弱监督训练、可读性、可解释性监测等研究投入，并表示不追求完全的递归自我改进",
-   "url": "https://openai.com/index/preserving-human-understanding",
-   "score": 34.5,
-   "heat": 35,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 151,
-    "x_spike_7d": 121.0
-   }
-  },
-  {
-   "id": "eve1215-transluce-companion-testing-barriers",
-   "title": "Transluce 调查 12 款 AI 陪伴与聊天应用的独立测试障碍：全部存在限制严格独立测试的技术与法律壁垒，呼吁建立法律与技术安全港",
-   "url": "https://transluce.org/barriers",
-   "score": 31.5,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 2,
-    "x_spike_7d": 2.0
-   }
-  },
-  {
-   "id": "eve1215-iis-vuln-ai-attacks-us-agencies",
-   "title": "路透社：微软 IIS 漏洞曝光后，NASA、美国能源部、专利商标局等约 80 个美国各级政府机构遭借助 AI 工具的黑客攻击",
-   "url": "https://www.ithome.com/1/041/828.htm",
-   "score": 47.0,
-   "heat": 50,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 2264,
-    "x_spike_7d": 2136.5
-   }
-  },
-  {
-   "id": "eve1215-apple-watch-ai-listening-delayed",
-   "title": "Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap 两项 AI 听音功能，二者继续留在开发者和公测版本中",
-   "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/",
-   "score": 34.0,
-   "heat": 40,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 622,
-    "x_spike_7d": 359.5
-   }
-  },
-  {
-   "id": "eve1215-openai-mixi-codex",
-   "title": "OpenAI 客户案例：日本 MIXI 各团队用 Codex 开发软件，游戏测试人员用 Codex 在真机上试玩，未写过代码的员工一天做出机器人软件原型",
-   "url": "https://openai.com/business/customer-stories/mixi-codex",
-   "score": 23.5,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 26,
-    "x_spike_7d": 26.0
-   }
-  },
-  {
-   "id": "eve1215-openai-coderabbit-designer-codex",
-   "title": "OpenAI 客户案例：CodeRabbit 产品设计师用 Codex 把设计直接做到上线，入职首日提交首个 PR，一下午完成客户喜爱的 ASCII 动画",
-   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-   "score": 23.5,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 3,
-    "x_spike_7d": 3.0
-   }
-  },
-  {
-   "id": "eve1215-openai-ollive-decisions-api",
-   "title": "OpenAI 客户案例：Ollive AI 用 Decisions API 与 Codex 检查 AI 智能体是否违反合同或监管要求，为 AI 责任构建「保险层」",
-   "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-   "score": 24.7,
-   "heat": 30,
-   "heat_signals": {
-    "reports": 1,
-    "domains": 1,
-    "x_posts_7d": 11,
-    "x_spike_7d": 11.0
-   }
-  }
+  "morn1216-google-lyria-4",
+  "morn1216-gemini-decision-2",
+  "morn1216-chatgpt-dotmail-plus",
+  "morn1216-openai-dynamic-weird-machine",
+  "morn1216-openai-judgement-bubble",
+  "morn1216-openai-enterprise-ai-gap",
+  "morn1216-openai-meesho-mreview",
+  "morn1216-google-flow-creative-agent",
+  "morn1216-gemini-4-antigravity-science",
+  "morn1216-google-ai-in-science-data",
+  "morn1216-google-atlas-60m",
+  "morn1216-nvidia-kumo-labs-tlp",
+  "morn1216-ibm-rad-tfm",
+  "morn1216-ash-robot-arm-jetson",
+  "morn1216-hf-diffusersjs",
+  "morn1216-phonon-smaller-tts",
+  "morn1216-github-copilot-fusion-energy",
+  "morn1216-github-copilot-computer-use-cloud",
+  "morn1216-github-pr-artifacts",
+  "morn1216-github-agent-merge-cloud",
+  "morn1216-github-copilot-automations",
+  "morn1216-github-copilot-code-review-ga",
+  "morn1216-github-noodles-preview",
+  "morn1216-github-copilot-cloud-build-test",
+  "morn1216-github-copilot-kimi-k3-1-pro",
+  "morn1216-claude-science-in-claude",
+  "morn1216-anthropic-embedded-evaluators",
+  "morn1216-metr-conceal-detect",
+  "morn1216-anthropic-russia-recruitment-gtg",
+  "morn1216-nvidia-pause-china-chip-shipments",
+  "morn1216-gemini-mac-computer-use-free",
+  "morn1216-workbuddy-gpt-6-3-astra"
  ],
- "same_event_merges": [
-  {
-   "bundle": "morn1215-google-gemini-agent-live-launch",
-   "links": [
-    "AIbase 32901"
+ "same_event_merges": {
+  "attached_to_existing": {
+   "eve1215-oracle-funded-through-2030": [
+    "TechCrunch: Oracle fully funded through 2030"
    ],
-   "reason": "AIbase report of the same 12-14/15 Google Gemini agent + Gemini Live launch"
+   "morn1215-kling-4-5-preview": [
+    "The Decoder: Kling 4.5 Preview"
+   ],
+   "eve1215-uk-cma-meta-whatsapp-agents": [
+    "TechCrunch: UK CMA orders WhatsApp to allow other AI agents"
+   ]
   },
-  {
-   "bundle": "morn1215-openai-skydive",
-   "links": [
-    "AIbase 32906",
-    "Latent Space AINews"
-   ],
-   "reason": "reports of the same OpenAI Skydive launch"
-  },
-  {
-   "bundle": "morn1215-kling-4-5-preview",
-   "links": [
-    "AIbase 32895",
-    "AIbase 32904"
-   ],
-   "reason": "AIbase reports of the same Kling 4.5 Preview release"
-  },
-  {
-   "bundle": "morn1215-deepseek-v4-1-flash-1214",
-   "links": [
-    "AIbase 32897"
-   ],
-   "reason": "AIbase report of the same DeepSeek-V4.1-Flash-1214 release"
-  },
-  {
-   "bundle": "eve1215-apple-intelligence-china-qwen",
-   "links": [
-    "AIbase 32893",
-    "千问APP WeChat"
-   ],
-   "reason": "same 12-15 Apple Intelligence China launch with Qwen"
-  },
-  {
-   "bundle": "eve1215-anthropic-economic-index-dec",
-   "links": [
-    "Anthropic Economic Index report",
-    "Anthropic Economic Index December data release"
-   ],
-   "reason": "companion pieces of the same December 2026 Economic Index release published together"
+  "within_new": {
+   "Lyria 4": "DeepMind blog + Google blog + The Verge + TNW + Ars Technica",
+   "Gemini 4 scientists": "DeepMind blog + Google blog",
+   "OpenAI enterprise AI gap": "OpenAI + The Decoder",
+   "IBM RAD-TFM": "HF blog + TNW",
+   "METR conceal/detect": "METR + The Verge",
+   "Nvidia China chip pause": "TechCrunch + The Decoder + TNW"
   }
- ],
+ },
  "kept_separate": [
-  "即梦 AI 上线可灵 4.5 预览版: separate integration announcement, not the Kling launch",
-  "OpenAI customer stories (MIXI, CodeRabbit, Ollive AI): separate customer cases",
-  "Anthropic Economic Index vs Anthropic scaling-agents report: different publications",
-  "ZeroDay.Cloud 2026 results: security competition, not AI — not bundled",
-  "HappyOyster 1.5 vs HappyWan: different model releases"
+  "WorkBuddy supports GPT-6.3 Astra vs GPT-6.3 Astra launch",
+  "dotmail Plus expansion vs 12-09 dotmail launch",
+  "Gemini Decision 2 vs NVIDIA Nemotron 3.5 Decision (different models)",
+  "Gemini Mac free computer use vs Gemini agent launch",
+  "Anthropic embedded evaluators principles vs UK Parliament report refusal",
+  "GitHub changelog entries each separate",
+  "Meesho customer case standalone",
+  "Phonon smaller models vs earlier Phonon releases"
  ],
- "updated": [
-  {
-   "id": "eve1208-000-阿里发布视频生成模型-HappyWan：单次直出-45-",
-   "title": "阿里发布视频生成模型 HappyWan：单次直出 45 秒视频，最多 70 个参考输入，API 最低每秒 0.3 元",
-   "before": [
-    66,
-    78.6,
-    2
-   ],
-   "after": [
-    36,
-    72.6,
-    2
-   ]
-  },
-  {
-   "id": "morn1209-000-Google-发布图像模型-Nano-Banana-3：",
-   "title": "Google 发布图像模型 Nano Banana 3：可点选单个对象精准编辑、拆分图层与透明背景，已在 Gemini ",
-   "before": [
-    88,
-    83.0,
-    4
-   ],
-   "after": [
-    58,
-    77.0,
-    4
-   ]
-  },
-  {
-   "id": "morn1211-gemini-transcribe-1",
-   "title": "Google DeepMind 发布语音转文字模型 Gemini Transcribe Live 1 与 Gemini ",
-   "before": [
-    72,
-    68.8,
-    3
-   ],
-   "after": [
-    77,
-    69.8,
-    3
-   ]
-  },
-  {
-   "id": "morn1215-google-gemini-agent-live-launch",
-   "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemin",
-   "before": [
-    95,
-    82.8,
-    6
-   ],
-   "after": [
-    100,
-    83.8,
-    7
-   ]
-  },
-  {
-   "id": "morn1215-openai-skydive",
-   "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击",
-   "before": [
-    50,
-    67.5,
-    1
-   ],
-   "after": [
-    82,
-    73.9,
-    3
-   ]
-  },
-  {
-   "id": "morn1215-chatgpt-chat-work-merged",
-   "title": "ChatGPT 将 Chat 与 Work 合并为统一体验：Instant 模式对复杂任务自动启用更高推理，任意模型在高",
-   "before": [
-    42,
-    69.1,
-    3
-   ],
-   "after": [
-    47,
-    70.1,
-    3
-   ]
-  },
-  {
-   "id": "morn1215-kling-4-5-preview",
-   "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开",
-   "before": [
-    55,
-    54.5,
-    1
-   ],
-   "after": [
-    72,
-    57.9,
-    3
-   ]
-  },
-  {
-   "id": "morn1215-suno-v6-1",
-   "title": "Suno 发布 v6.1 与 v6.1-wild 音乐模型：提升长歌曲保真度和人声清晰度，wild 版在器乐、音色与旋律",
-   "before": [
-    40,
-    47.5,
-    1
-   ],
-   "after": [
-    45,
-    48.5,
-    1
-   ]
-  },
-  {
-   "id": "morn1215-deepseek-v4-1-flash-1214",
-   "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214：强化 Computer Use 与并行工具调用",
-   "before": [
-    55,
-    62.8,
-    1
-   ],
-   "after": [
-    66,
-    65.0,
-    2
-   ]
-  }
+ "not_bundled": [
+  "GitHub changelog: Trigger Dependabot version updates with the REST API (not AI)",
+  "ZeroDay.Cloud 2026 results (security competition, not AI)",
+  "curated-media-only items outside prior supplement scope: Claude Enterprise model router, Genmo Mochi 2, Anthropic/UK Parliament"
  ],
- "x_queries": 39,
- "x_failures": 0,
- "x_rate_limited_retries": 0,
- "x_too_broad_zero": [
-  "Tabbit/页问 (common word)",
-  "即梦 可灵 (Kling launch chatter)",
-  "WorkBuddy tools (product-wide)"
- ],
- "radar": {
-  "generated_at": "2026-12-15T08:39:40.377069Z",
-  "generated_at_bjt": "2026-12-15 16:39",
-  "primary_site_ok": true,
-  "variants": "archive/latest-24h/daily-brief/source-status .primary/.github variant paths returned 404; primary-site and GitHub raw master copies of the base files are byte-identical",
-  "failed_sources": [
-   "iris",
-   "aihot"
-  ],
-  "supplements_carried": 22,
-  "supplements_added": {
-   "aihot_api": 9,
-   "aibase_site": 1
-  },
-  "notes": "Archive ~2.5h old at run time; AI HOT API (32 selected 24h items), AIBase listing (newest 32912 HappyOyster 1.5), official RSS (OpenAI, Google AI, DeepMind, HF, GitHub changelog) and WayToAGI 7d (latest_date 2026-12-14; 12-15 picks page 404) checked for newer items."
+ "x_lookup": {
+  "queries": 37,
+  "failures": 0,
+  "rate_limited_retries": "5 calls hit per-minute limit once, retried after reset, all succeeded"
  },
- "repos": {
-  "trending_pages": 29,
-  "trending_repos": 431,
-  "pool": 541,
-  "new_ai_repos": 11
- },
- "merge_fallback": false
+ "merge_guard_note": "generator split 2 unconfirmed links, both historical (pre-existing in prior runs)"
 }

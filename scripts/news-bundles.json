@@ -94724,8 +94724,8 @@
   "heat_signals": {
    "reports": 7,
    "domains": 4,
-   "x_posts_7d": 7306,
-   "x_spike_7d": 6841.0
+   "x_posts_7d": 8476,
+   "x_spike_7d": 8446.0
   },
   "score": 83.8
  },
@@ -94773,8 +94773,8 @@
   "heat_signals": {
    "reports": 3,
    "domains": 3,
-   "x_posts_7d": 8892,
-   "x_spike_7d": 8892.0
+   "x_posts_7d": 12559,
+   "x_spike_7d": 12559.0
   },
   "score": 73.9
  },
@@ -94893,22 +94893,29 @@
     "url": "https://www.aibase.com/news/32904",
     "date": "2026-12-15",
     "same_event": true
+   },
+   {
+    "label": "The Decoder",
+    "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+    "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+    "date": "2026-12-16",
+    "same_event": true
    }
   ],
   "score_parts": {
    "industry": 55,
    "actionable": 55,
    "breadth": 50,
-   "heat": 72
+   "heat": 88
   },
-  "heat": 72,
+  "heat": 88,
   "heat_signals": {
-   "reports": 3,
-   "domains": 2,
-   "x_posts_7d": 7090,
-   "x_spike_7d": 7090.0
+   "reports": 4,
+   "domains": 3,
+   "x_posts_7d": 10447,
+   "x_spike_7d": 10447.0
   },
-  "score": 57.9
+  "score": 61.1
  },
  {
   "id": "morn1215-suno-v6-1",
@@ -96092,22 +96099,29 @@
     "url": "https://www.aibase.com/news/32903",
     "date": "2026-12-15",
     "same_event": true
+   },
+   {
+    "label": "TechCrunch",
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "date": "2026-12-15",
+    "same_event": true
    }
   ],
   "score_parts": {
    "industry": 50,
    "actionable": 15,
    "breadth": 45,
-   "heat": 45
+   "heat": 56
   },
-  "heat": 45,
+  "heat": 56,
   "heat_signals": {
-   "reports": 1,
-   "domains": 1,
-   "x_posts_7d": 605,
-   "x_spike_7d": 605.0
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 760,
+   "x_spike_7d": 760.0
   },
-  "score": 38.0
+  "score": 40.2
  },
  {
   "id": "eve1215-sensenova-6-9-flash",
@@ -96302,22 +96316,29 @@
     "url": "https://www.aibase.com/news/32892",
     "date": "2026-12-15",
     "same_event": true
+   },
+   {
+    "label": "TechCrunch",
+    "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "date": "2026-12-15",
+    "same_event": true
    }
   ],
   "score_parts": {
    "industry": 50,
    "actionable": 10,
    "breadth": 55,
-   "heat": 45
+   "heat": 61
   },
-  "heat": 45,
+  "heat": 61,
   "heat_signals": {
-   "reports": 1,
-   "domains": 1,
-   "x_posts_7d": 1054,
-   "x_spike_7d": 994.0
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 1274,
+   "x_spike_7d": 1266.5
   },
-  "score": 37.5
+  "score": 40.7
  },
  {
   "id": "eve1215-jingpai-no-ai-layoffs",
@@ -96632,5 +96653,1193 @@
    "x_spike_7d": 11.0
   },
   "score": 24.7
+ },
+ {
+  "id": "morn1216-google-lyria-4",
+  "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
+  "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
+   "Lyria 4 在生成前先规划歌曲：分析音频时把曲目拆成带时间戳的段落，识别各段乐器、过渡、速度（BPM）、风格与歌词，并据此规划从前奏到尾奏的结构，支持 45 秒到 5 分钟的曲目；生成后仍可通过对话修改特定段落、乐器或歌词。",
+   "即日起在 Google Flow Music、Gemini API、Google AI Studio 上线，符合条件的 Google AI Ultra 订阅用户可在 Gemini 应用中使用，并通过 API 在 Gemini for business 中私测。"
+  ],
+  "links": [
+   {
+    "label": "Google DeepMind",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+    "date": "2026-12-16",
+    "same_event": true
+   },
+   {
+    "label": "Google",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "date": "2026-12-16",
+    "same_event": true
+   },
+   {
+    "label": "The Verge",
+    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "date": "2026-12-16",
+    "same_event": true
+   },
+   {
+    "label": "TNW",
+    "title": "Google’s Lyria 4 lets musicians edit one section of an AI song",
+    "url": "https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid",
+    "date": "2026-12-16",
+    "same_event": true
+   },
+   {
+    "label": "Ars Technica",
+    "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+    "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 68,
+   "actionable": 70,
+   "breadth": 72,
+   "heat": 84
+  },
+  "heat": 84,
+  "heat_signals": {
+   "reports": 5,
+   "domains": 5,
+   "x_posts_7d": 961,
+   "x_spike_7d": 961.0
+  },
+  "score": 72.2
+ },
+ {
+  "id": "morn1216-gemini-decision-2",
+  "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
+  "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
+   "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
+   "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
+  ],
+  "links": [
+   {
+    "label": "Google DeepMind",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 66,
+   "actionable": 78,
+   "breadth": 60,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 194,
+   "x_spike_7d": 194.0
+  },
+  "score": 62.8
+ },
+ {
+  "id": "morn1216-chatgpt-dotmail-plus",
+  "title": "ChatGPT 的 dotmail 向 Plus 用户开放：Plus、Pro、Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并处理任务",
+  "url": "https://x.com/ChatGPT/status/2132955232338424057",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "ChatGPT 官方 12 月 16 日宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。",
+   "dot 收到他人邮件时，只在获得用户许可或按事先指示行动；它会始终自我介绍，并默认把用户留在抄送中，除非用户另行设置。"
+  ],
+  "links": [
+   {
+    "label": "X · ChatGPT",
+    "title": "ChatGPT dotmail 向 Plus 用户开放，dot 可收发邮件代你处理任务",
+    "url": "https://x.com/ChatGPT/status/2132955232338424057",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 52,
+   "actionable": 72,
+   "breadth": 62,
+   "heat": 40
+  },
+  "heat": 40,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 1525,
+   "x_spike_7d": 220.0
+  },
+  "score": 56.6
+ },
+ {
+  "id": "morn1216-openai-dynamic-weird-machine",
+  "title": "OpenAI 提出动态怪机编程（dynamic weird machine programming）：让推理模型在运行中根据目标实时状态定制利用载荷，GPT-6 Cyber 在 NGINX HTTP/2 漏洞测试中每次都实现代码执行",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "OpenAI 12 月 15 日发布安全研究，提出「动态怪机编程」：模型在利用过程中根据实时目标状态动态定制载荷和利用手法，例如根据泄露的堆内存内容采取不同动作。",
+   "在针对 NGINX HTTP/2 漏洞的测试中，GPT-6 Cyber 在传统利用程序持续失败的条件下每次试验都实现了代码执行；该漏洞由日本安全研究公司 Ikotas Labs 用 Codex 发现并提供了可用的远程代码执行利用程序。",
+   "OpenAI 提醒防御方，一些过去被认为难以利用的漏洞如今可能被 AI 稳定利用，建议在漏洞分级中纳入 AI 辅助测试，并在证据表明可利用性更高时修订 CVSS 评分。"
+  ],
+  "links": [
+   {
+    "label": "OpenAI",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 62,
+   "actionable": 60,
+   "breadth": 55,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 42,
+   "x_spike_7d": 42.0
+  },
+  "score": 54.3
+ },
+ {
+  "id": "morn1216-openai-judgement-bubble",
+  "title": "OpenAI 研究人员发表系列文章第三篇《The judgement bubble》：论述即便面对超级智能，建议也存在沟通成本，部分判断仍需留给本人",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "OpenAI 研究人员 Hemanth Asirvatham 与 Elliott Mokski 12 月 15 日发表「下一个经济」系列第三篇文章，讨论超级智能无法替我们完成的事；作者注明文章代表个人观点。",
+   "文章指出，即便 AI 成为无所不知的「超级顾问」，听取建议也有沟通成本：越细碎的指导越占用时间和心智带宽，当更细的指导成本超过收益时，把裁量权留给本人更经济。",
+   "作者把这一受保护的空间称为「判断气泡」（judgement bubble），即「被建议」与「被操纵的木偶」之间的差别，认为这构成决策外包的经济边界。"
+  ],
+  "links": [
+   {
+    "label": "OpenAI",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 38,
+   "actionable": 25,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 3,
+   "x_spike_7d": 3.0
+  },
+  "score": 33.2
+ },
+ {
+  "id": "morn1216-openai-enterprise-ai-gap",
+  "title": "OpenAI 企业 AI 报告：2026 年典型企业用量翻倍以上，但前沿企业（前 10%）与典型企业的人均用量差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍",
+  "url": "https://openai.com/index/enterprise-ai-in-2027",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "OpenAI 12 月 15 日发布企业 AI 使用报告：2026 年企业 AI 用量快速增长，接近中位数的典型企业过去一年用量翻倍以上，但前沿企业与典型企业的差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。",
+   "截至 11 月底，来自智能体产品（ChatGPT Work、Codex、Dots）的 token 占比翻倍，达到企业输出 token 的 76%，六个月前为 38%，一年前仅 3%；11 月各行业中智能体产品均占输出 token 一半以上。",
+   "前沿企业使用 AI 智能体浏览网站、操作软件的频率是典型企业的 7 倍；企业客户现在可通过「Sign in with ChatGPT」查看本组织与前沿企业在多项基准上的差距。"
+  ],
+  "links": [
+   {
+    "label": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "date": "2026-12-15",
+    "same_event": true
+   },
+   {
+    "label": "The Decoder",
+    "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+    "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 55,
+   "actionable": 50,
+   "breadth": 62,
+   "heat": 51
+  },
+  "heat": 51,
+  "heat_signals": {
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 344,
+   "x_spike_7d": 329.0
+  },
+  "score": 53.4
+ },
+ {
+  "id": "morn1216-openai-meesho-mreview",
+  "title": "OpenAI 客户案例：印度电商 Meesho 用 GPT-6.1 Sol 与 Codex SDK 构建代码审查系统 mReview，自动放行低风险 PR，高风险变更留给人工审查",
+  "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Meesho 基于 GPT-6.1 Sol 和 Codex SDK 构建了代码审查系统 mReview，在开发者仍在修改时发现变更对依赖服务的影响；公司跟踪 mReview 独立发现的 bug 比例及开发者处理其评论的比例。",
+   "mReview 的多个智能体分别检查逻辑错误、安全问题和性能问题，再由单独的智能体核实每项发现，无法指出支持代码的发现不会写入 PR 评论，最终只发布阻断级和警告级问题。",
+   "mReview 还会评估每个 PR 的风险，只有被评为低风险且所有评论都已解决时才自动批准，让审查者把时间留给可能影响其他服务的变更。"
+  ],
+  "links": [
+   {
+    "label": "OpenAI",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 20,
+   "actionable": 35,
+   "breadth": 28,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 8,
+   "x_spike_7d": 8.0
+  },
+  "score": 27.3
+ },
+ {
+  "id": "morn1216-google-flow-creative-agent",
+  "title": "谷歌重新设计 Google Flow 智能体：可在单个对话中规划、生成、配乐并剪辑最长 60 秒的多镜头视频，先向桌面网页端符合条件的 Google AI Ultra 订阅用户开放抢先体验",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Google Labs 12 月 15 日推出重新设计的 Google Flow 智能体，可处理更长的多步骤制作任务，帮助规划并生成画面、配音和音乐，同时把每个创作决定留给用户。",
+   "Flow 提供 Standard 和 Deep Thinking 两种模式，可在一个对话线程中完成从创意到成品的 60 秒多镜头视频：规划分镜、生成画面、添加旁白、让配乐与每个剪辑点同步，并可针对单个画面或配音时间做局部修改而不必重做。",
+   "抢先体验即日起向桌面网页端 flow.google.com 上符合条件的 Google AI Ultra 订阅用户开放。"
+  ],
+  "links": [
+   {
+    "label": "Google",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 55,
+   "actionable": 62,
+   "breadth": 55,
+   "heat": 40
+  },
+  "heat": 40,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 274,
+   "x_spike_7d": 259.0
+  },
+  "score": 54.1
+ },
+ {
+  "id": "morn1216-gemini-4-antigravity-science",
+  "title": "谷歌分享科学家用 Antigravity 中的 Gemini 4 加速研究的案例：涵盖形式化验证的量子证明、更快的开源模拟器、复杂蛋白质结构与湿实验酶设计",
+  "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Google DeepMind 12 月 15 日分享新案例，展示科学家如何在 Google Antigravity 中使用 Gemini 模型，覆盖量子计算、开源模拟软件以及蛋白质结构预测、工程与设计。",
+   "案例包括形式化验证的量子证明、更快的开源模拟器、复杂蛋白质结构和湿实验酶设计；谷歌称这些工具帮助实验室把大规模计算机模拟从数周缩短到数天。",
+   "全球已有超过 1 万名研究人员参与谷歌的免费使用试点，研究人员可申请加入候补名单，或在 Antigravity 中探索科学工作流。"
+  ],
+  "links": [
+   {
+    "label": "Google DeepMind",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "date": "2026-12-16",
+    "same_event": true
+   },
+   {
+    "label": "Google",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 50,
+   "actionable": 45,
+   "breadth": 45,
+   "heat": 41
+  },
+  "heat": 41,
+  "heat_signals": {
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 33,
+   "x_spike_7d": 33.0
+  },
+  "score": 46.2
+ },
+ {
+  "id": "morn1216-google-ai-in-science-data",
+  "title": "谷歌、Google DeepMind 与 MIT FutureTech 发布「AI in Science」研究：近八成使用 AI 的科学家表示每周平均节省 8 小时，三分之二称能研究此前认为不切实际的问题",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "谷歌 12 月 15 日发布与 Google DeepMind、MIT FutureTech 合作的实证研究《AI in Science: Early Insights》，基于超过 100 万次去标识化的 Gemini 科学交互、18.5 万个 Antigravity 科研智能体工作流、2.2 万余个专用 AI 科研工具，并调查了全球 1600 多名在职科学家。",
+   "近八成使用 AI 的科学家表示因此节省时间，平均每周 8 小时，并把大部分时间重新投入研究；三分之二表示现在能研究此前认为不切实际或不可能的问题。",
+   "科学家同时使用聊天机器人、智能体和专用工具：前者用于提出假设、编程、分析和写作，后者负责蛋白质结构、天气预报等专业预测。"
+  ],
+  "links": [
+   {
+    "label": "Google",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 45,
+   "actionable": 35,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 14,
+   "x_spike_7d": 14.0
+  },
+  "score": 39.0
+ },
+ {
+  "id": "morn1216-google-atlas-60m",
+  "title": "谷歌发布 AI 与经济 ATLAS 2.0 报告：分析 151 个国家的 6000 万次 AI 交互，年轻人采用率是年长者两倍，九成对话围绕日常活动",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "谷歌 12 月 15 日发布《Useful, ubiquitous, uneven: Findings from Google's AI & Economy ATLAS 2.0》，分析 151 个国家的 6000 万次去标识化 AI 交互。",
+   "年轻人采用 AI 的速度是年长者的两倍，互联网接入是全球普及的关键；覆盖全球 90% 就业的各类职业从业者都在用 AI 写作、分析数据和规划。",
+   "九成对话围绕日常活动，包括家务、本地工作和自主学习；报告同时指出 AI 的扩散并不均衡。"
+  ],
+  "links": [
+   {
+    "label": "Google",
+    "title": "3 things we learned from 60 million AI interactions",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 28,
+   "breadth": 60,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 22,
+   "x_spike_7d": 22.0
+  },
+  "score": 37.2
+ },
+ {
+  "id": "morn1216-nvidia-kumo-labs-tlp",
+  "title": "NVIDIA 在 Hugging Face 发布 Kumo-Labs 表格语言预测模型（TLP）：用表格基础模型编码器让 LLM 对表格数据做预测，仅用合成数据预训练并以 OpenMDW-1.1 许可开放",
+  "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "NVIDIA 12 月 15 日发布研究模型 Kumo-Labs Tabular Language Prediction（TLP），这是一个多模态大语言模型，借助表格基础模型编码器 NVIDIA Kumo Tabular 对表格数据做预测。",
+   "模型接收一张表以及描述其列、内容和预测任务的文本，结合 LLM 预训练知识辅助预测；评估显示，提供相关描述可减少准确预测所需的示例行数。",
+   "TLP 仅用合成数据预训练，通过开源库以允许商用的 OpenMDW-1.1 许可提供，权重已在 Hugging Face 公开。"
+  ],
+  "links": [
+   {
+    "label": "Hugging Face",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 60,
+   "breadth": 42,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 7,
+   "x_spike_7d": 7.0
+  },
+  "score": 45.0
+ },
+ {
+  "id": "morn1216-ibm-rad-tfm",
+  "title": "IBM Research 提出 RAD-TFM 框架：用自适应合成数据发现并修复表格基础模型的盲点，将 NVIDIA Kumo 对缺失数据模式的理解短板转为相对优势",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "IBM Research 12 月 15 日介绍 NeurIPS 2026 工作 RAD-TFM：根据模型能力和真实应用特征自适应调整合成训练数据分布，以发现并修复表格基础模型的系统性弱点。",
+   "在不到原预训练数据量 0.1% 的情况下，该方法在归一化 AUC 上最多领先主流预测模型 10.8 个百分点，并把前沿模型在原本困难任务上的胜率从 12% 提升到 92%。",
+   "将方法用于 NVIDIA 的表格基础模型 Kumo 时，发现其对缺失数据模式所编码信息的理解存在短板，经定向合成数据训练后转为相对优势，且不影响通用性能。"
+  ],
+  "links": [
+   {
+    "label": "Hugging Face",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "date": "2026-12-15",
+    "same_event": true
+   },
+   {
+    "label": "TNW",
+    "title": "IBM says it fixed a blind spot in Nvidia’s AI model for spreadsheets",
+    "url": "https://thenextweb.com/news/ibm-research-nvidia-kumo-missing-data-rad-tfm",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 50,
+   "breadth": 35,
+   "heat": 41
+  },
+  "heat": 41,
+  "heat_signals": {
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 8,
+   "x_spike_7d": 8.0
+  },
+  "score": 40.7
+ },
+ {
+  "id": "morn1216-ash-robot-arm-jetson",
+  "title": "Multiverse Computing 展示 Ash-Droid 在 8 GB Jetson Orin Nano Super 上驱动真实机械臂：技能完全在仿真中学习，无需真机遥操作示范",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Multiverse Computing 12 月 15 日展示其端侧机器人模型 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上驱动真实的低成本开源机械臂 SO-101，完成把笔放进杯子、把零食棒递给人手两项任务。",
+   "两项任务来自定制 MuJoCo 仿真、脚本专家和视频模型，团队没有在真实机械臂上录制任何示范；模型在板上本地运行，只接收前置摄像头、腕部摄像头图像和文字指令。",
+   "原始 π0.5 有 36.2 亿参数，无法装入该开发板内存；Ash-Droid 为 15.1 亿参数，少 58%，用 TensorRT 每次决策耗时 230 ms，整板功耗约 21 W。"
+  ],
+  "links": [
+   {
+    "label": "Hugging Face",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 38,
+   "actionable": 55,
+   "breadth": 35,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 16,
+   "x_spike_7d": 16.0
+  },
+  "score": 41.2
+ },
+ {
+  "id": "morn1216-hf-diffusersjs",
+  "title": "Hugging Face 发布 Diffusers.js：基于 WebGPU 在浏览器本地运行扩散模型，可生成、编辑、放大图像，制作短视频和作曲，提示词与生成结果不离开设备",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Hugging Face 发布开源 JavaScript 库 Diffusers.js，利用自定义 WebGPU 内核在浏览器本地运行扩散模型，无需服务器和 API key，提示词和生成内容都不会离开设备。",
+   "支持八个模型系列：图像方面有 Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6、DreamLite、Bonsai Image 和 Kandinsky ImageSR 2.0，视频为 Wan 2.1，音乐为 ACE-Step 1.5。",
+   "提供与 Python 版 Diffusers 类似的 API，模型无需转换即可直接从 Hugging Face Hub 加载 safetensors、GGUF、MLX 乃至 bitsandbytes NF4 格式。"
+  ],
+  "links": [
+   {
+    "label": "Hugging Face",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 68,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 29,
+   "x_spike_7d": 29.0
+  },
+  "score": 47.7
+ },
+ {
+  "id": "morn1216-phonon-smaller-tts",
+  "title": "Gradium 开源三款更小的 Phonon 端侧英语语音合成模型：参数量 450 万至 1300 万，最小下载 11.5 MB，比 10 月的 3100 万参数版本小 5 倍以上",
+  "url": "https://huggingface.co/blog/phonon-small",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Gradium 12 月 15 日开源三款更小的英语 Phonon 文本转语音模型：Phonon 4.5M 内置 9 种声音，Phonon 6.8M 和 13M 支持自定义克隆或生成的声音。",
+   "编解码器从 10 月版本的 1030 万参数缩小到 270 万，含编解码器的 Phonon 4.5M 最小下载为 11.5 MB；用户可在 Gradium Studio 用文字描述设计声音或用短录音克隆声音。",
+   "在数字、日期、货币、人名等难句上，Phonon 13M 的词错误率为 1.83%，低于 10 月 Phonon 31M 的 2.08%；盲听测试 152 组对比中有 89 组听众更偏好 13M。"
+  ],
+  "links": [
+   {
+    "label": "Hugging Face",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 62,
+   "breadth": 38,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 122,
+   "x_spike_7d": 122.0
+  },
+  "score": 43.4
+ },
+ {
+  "id": "morn1216-github-copilot-fusion-energy",
+  "title": "GitHub 与微软 AI for Good Lab 分析：Copilot Fusion Max 在 Terminal-Bench 4.1 上每次尝试成本低 58%、估计能耗低 41%，成功率 71.2%",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 16 日发布与微软 AI for Good Lab 合作的分析：Copilot Fusion 通过编排调用哪些模型以及何时调用，例如让高效模型先起草、再由第二个模型检查并决定是否交给更强模型。",
+   "在 Terminal-Bench 4.1 的 66 个任务各跑 5 次的评估中，Copilot Fusion Max 成功 235 次（71.2%），平均每次尝试 6.02 美元、估计耗能 471 Wh。",
+   "分析时的第二名为使用 Opus 5.5 Max 的 Claude Code，成功 217 次（65.8%），每次尝试 14.30 美元、估计 800 Wh。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Blog",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 42,
+   "actionable": 50,
+   "breadth": 45,
+   "heat": 45
+  },
+  "heat": 45,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 778,
+   "x_spike_7d": 545.5
+  },
+  "score": 45.3
+ },
+ {
+  "id": "morn1216-github-copilot-computer-use-cloud",
+  "title": "GitHub Copilot 云端会话支持 computer use：可在云端沙箱中运行、测试和调试应用，操作桌面应用和预装浏览器，并分享截图与视频",
+  "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日宣布，Copilot 云端会话支持 computer use，用户可让 Copilot 在云端运行、测试和调试应用，无需在本机搭建环境。",
+   "Copilot 可直接操作云端沙箱中的桌面应用和预装浏览器，并分享这些交互的截图和视频，便于查看改动的外观与行为。",
+   "该能力适用于支持云端会话的 Copilot 入口，包括 GitHub Copilot 应用、Visual Studio Code、github.com 和 GitHub Mobile。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "GitHub Copilot now supports computer use in cloud sessions",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 50,
+   "actionable": 72,
+   "breadth": 55,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 130,
+   "x_spike_7d": 130.0
+  },
+  "score": 54.1
+ },
+ {
+  "id": "morn1216-github-pr-artifacts",
+  "title": "GitHub 拉取请求新增 Artifacts 标签页（公开预览）：人或智能体可附加 Markdown 或交互式 HTML 形式的分析、演示等证据，并可绑定到具体提交",
+  "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日宣布拉取请求 Artifacts 进入公开预览，为人员、应用和智能体提供专门位置，附加关于某项改动的分析、演示和其他交互式证据。",
+   "Artifacts 是附在 PR 上的 Markdown 或 HTML 附件，Markdown 可包含图片和视频，HTML 可实现丰富交互，每个 artifact 可绑定到具体提交。",
+   "智能体和工作流可生成前后界面对比、性能分析、架构图、代码导览等，智能体也可读取 artifacts 来排查回归或确认修复。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "Pull request artifacts are now in public preview",
+    "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 55,
+   "breadth": 48,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 7,
+   "x_spike_7d": 7.0
+  },
+  "score": 41.3
+ },
+ {
+  "id": "morn1216-github-agent-merge-cloud",
+  "title": "GitHub Copilot 云端 Agent Merge 新增自动处理评审意见和代码扫描告警，并可在组织内跨仓库自动启用",
+  "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日更新 Agent Merge：Copilot 会持续关注 PR，自动修复阻碍合并的问题；该功能可在云端使用，也可在 GitHub Copilot 应用和 VS Code 中本地使用。",
+   "云端 Agent Merge 现在可自动处理 PR 上的评审反馈和代码扫描告警。",
+   "组织可在所有仓库中自动启用 Agent Merge，开发者无需逐个 PR 手动开启。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+    "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 58,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 41,
+   "x_spike_7d": 41.0
+  },
+  "score": 41.9
+ },
+ {
+  "id": "morn1216-github-copilot-automations",
+  "title": "GitHub Copilot Automations 支持跨仓库复制和通过链接分享，并可读写 issue 与 PR 的 artifacts、切换分支",
+  "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日更新 Copilot Automations：可把自动化复制到有写权限的其他仓库，或通过链接分享给他人导入，两种方式都会保留触发器、工具和提示词。",
+   "Automations 现在可以读取、创建和管理 issue 与 PR 的 artifacts，让 Copilot 把输出和发现直接附到 issue 和 PR 上，并可在分支之间切换。",
+   "例如可配置自动化：当有人新建带 bug 标签的 issue 时尝试复现并附上复现步骤和证据，或在 PR 标记为可评审时在浏览器中测试改动并附上视频。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "Copilot Automations: easier sharing and new tools",
+    "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 60,
+   "breadth": 45,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 3,
+   "x_spike_7d": 3.0
+  },
+  "score": 42.5
+ },
+ {
+  "id": "morn1216-github-copilot-code-review-ga",
+  "title": "GitHub Copilot 代码审查的 Max、Adaptive 力度与安全扫描正式可用：Adaptive 按 PR 复杂度自动选择力度，12 月 31 日前 Adaptive 自动审查享 7 折",
+  "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日宣布 Copilot Code Review 的 Adaptive 审查力度、Max 审查力度等功能正式可用；12 月 15 日至 31 日（太平洋时间）派发的 Adaptive 自动代码审查费用降低 30%。",
+   "Adaptive 会根据 PR 的复杂度和风险评估，为其选择 Lite、Balanced 或 Max 力度；2027 年 1 月 14 日起，GitHub 内置默认审查力度将从 Balanced 改为 Adaptive。",
+   "Max 是最彻底的审查，会让不同厂商的模型独立审查并汇总结果；平均每次审查消耗的 AI credits 约为 Lite 0.25 美元、Balanced 1.50 美元、Max 10 美元。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+    "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 40,
+   "actionable": 62,
+   "breadth": 50,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 30,
+   "x_spike_7d": 30.0
+  },
+  "score": 45.6
+ },
+ {
+  "id": "morn1216-github-noodles-preview",
+  "title": "GitHub 推出 Noodles 技术预览（邀请制）：面向人和编码智能体协作的工作空间，集中存放笔记、原型、白板、决策与清单，本地智能体可通过含 MCP 服务器的插件接入",
+  "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日推出 GitHub Noodles 邀请制技术预览：noodle 是建在 GitHub 上、供人和编码智能体共同工作的工作空间，笔记、原型、白板、决策和清单与代码仓库放在一起。",
+   "Noodles 把决策作为一等对象，每项决策带有负责人、截止时间和理由；还支持可点击的 HTML 原型、共享 Markdown 页面、清单与 GitHub issue，以及涂鸦白板。",
+   "用户可在浏览器中用 Copilot 起草和修改页面；本地编码智能体可通过 Noodles 插件接入，插件包含 MCP 服务器、工具和技能，可读取工作空间、领取任务并回报进度。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "GitHub Noodles is in technical preview",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 45,
+   "actionable": 50,
+   "breadth": 48,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 12,
+   "x_spike_7d": 12.0
+  },
+  "score": 43.8
+ },
+ {
+  "id": "morn1216-github-copilot-cloud-build-test",
+  "title": "GitHub Copilot 云端智能体会话正式开放文件系统、终端、端口转发和 Tailscale 连接：可浏览、上传、下载文件并直接在沙箱中运行命令",
+  "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 15 日宣布，用户可更直接地操作运行在云端沙箱中的 Copilot 智能体会话，相关能力正式可用。",
+   "用户可完整访问 Copilot 云端沙箱的文件系统，用文件浏览器查看文件、上传供 Copilot 使用的文件，并把 Copilot 产出的文件下载到本地。",
+   "用户还可直接在沙箱中打开终端运行命令、测试改动和排查问题；终端可在 github.com 的 agent 会话工作台和 GitHub Mobile 中打开。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "New ways to build and test with Copilot in the cloud",
+    "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 35,
+   "actionable": 62,
+   "breadth": 48,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 4,
+   "x_spike_7d": 4.0
+  },
+  "score": 43.4
+ },
+ {
+  "id": "morn1216-github-copilot-kimi-k3-1-pro",
+  "title": "月之暗面开源权重模型 Kimi K3.1 Pro 正式上线 GitHub Copilot：由 Fireworks AI 托管，按 Moonshot AI 每 token 标价计入 AI Credits",
+  "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "GitHub 12 月 16 日宣布，月之暗面面向多步编码任务的开源权重模型 Kimi K3.1 Pro 已在 GitHub Copilot 正式可用，由 GitHub 托管在 Fireworks AI 上。",
+   "该模型面向采用按用量计费的 Copilot Pro、Pro+、Max、Business 和 Enterprise 套餐推出，仍使用 premium requests 的年付订阅不包含此模型。",
+   "Copilot Business 和 Enterprise 默认关闭该模型，需管理员在 Copilot 策略设置中启用；GitHub 建议启用前按组织的安全、合规和数据治理要求评估。"
+  ],
+  "links": [
+   {
+    "label": "GitHub Changelog",
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 45,
+   "actionable": 68,
+   "breadth": 55,
+   "heat": 35
+  },
+  "heat": 35,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 52,
+   "x_spike_7d": 52.0
+  },
+  "score": 50.9
+ },
+ {
+  "id": "morn1216-claude-science-in-claude",
+  "title": "Anthropic 将 Claude Science 从独立应用并入 Claude 网页和桌面端：可检索科学数据库、在自有集群运行长时间分析和 GPU 任务，独立应用 12 月 16 日起陆续停用",
+  "url": "https://claude.com/blog/claude-science-easier-to-use-and-share",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Anthropic 宣布 Claude Science 从独立应用并入 Claude 网页和桌面端，核心功能一并迁移：检索科学数据库、在用户自己的计算集群上运行持续数小时的分析和 GPU 任务，并生成附带代码的可复现图表。",
+   "Team 和 Enterprise 套餐现在可以分享工作，同事可接着处理；无需安装单独软件，长时间运行的分析也可从其他电脑或 Claude 手机应用查看进度。",
+   "独立 Claude Science 应用在 Pro、Max、Ultra 和 Team 套餐上可用至 2026 年 12 月 16 日，Enterprise 套餐可用至 2027 年 1 月 8 日；应用中的工作保存在安装它的电脑或服务器上，不会被删除。"
+  ],
+  "links": [
+   {
+    "label": "Claude",
+    "title": "Claude Science 并入 Claude 网页和桌面端",
+    "url": "https://claude.com/blog/claude-science-easier-to-use-and-share",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 52,
+   "actionable": 62,
+   "breadth": 45,
+   "heat": 40
+  },
+  "heat": 40,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 247,
+   "x_spike_7d": 247.0
+  },
+  "score": 51.9
+ },
+ {
+  "id": "morn1216-anthropic-embedded-evaluators",
+  "title": "Anthropic 提出前沿 AI 公司嵌入式独立评估立法的七项原则，呼吁政策制定者在 2027 年通过相关法律",
+  "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Anthropic 发布政策文章，提出嵌入式独立评估应遵循的七项原则，认为应在全行业强制推行，并呼吁政策制定者在 2027 年立法。",
+   "Anthropic 已在公司内部嵌入一支 METR 团队，并扩大与其他独立评估机构的合作；文章建议法律至少要求独立验证机构（IVO）评估开发者模型的风险及其安全措施的有效性，并授权政府在评估显示存在灾难性风险的有力证据时介入。",
+   "文章认为，嵌入式评估法律应适用于 AI 收入或 AI 开发支出超过设定门槛的前沿开发者。"
+  ],
+  "links": [
+   {
+    "label": "Anthropic",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 52,
+   "actionable": 30,
+   "breadth": 40,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 84,
+   "x_spike_7d": -6.0
+  },
+  "score": 39.8
+ },
+ {
+  "id": "morn1216-metr-conceal-detect",
+  "title": "METR 发布研究，评测 13 个模型作为智能体隐藏偏离任务行为的能力与 27 个模型作为监测器的检测能力：两年间双方能力均有提升",
+  "url": "https://metr.org/blog/2026-12-15-monitorability/",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "METR 12 月 15 日发布研究，给智能体一个主任务和一个副任务，只告知监测器主任务并要求其发现偏离任务的行为，以此衡量 AI 隐藏行为和监测器发现行为的能力。",
+   "研究评测了 13 个模型作为智能体、27 个模型作为监测器，覆盖 SHUSHCAST 和 LinuxArena 的 491 组任务，约 36.7 万种组合、164 万条观测。",
+   "METR 发现，2024 年 8 月到 2026 年 7 月间，智能体隐藏被提示的副任务的能力提升，监测器发现它们的能力也在提升；较新的智能体似乎会采用更复杂的策略。"
+  ],
+  "links": [
+   {
+    "label": "METR",
+    "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/",
+    "date": "2026-12-15",
+    "same_event": true
+   },
+   {
+    "label": "The Verge",
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 52,
+   "actionable": 35,
+   "breadth": 42,
+   "heat": 41
+  },
+  "heat": 41,
+  "heat_signals": {
+   "reports": 2,
+   "domains": 2,
+   "x_posts_7d": 41,
+   "x_spike_7d": 41.0
+  },
+  "score": 43.7
+ },
+ {
+  "id": "morn1216-anthropic-russia-recruitment-gtg",
+  "title": "Anthropic 联合 OpenAI 与 Meta 披露并打击一场利用 Claude 等服务欺骗性招募外国人支援俄罗斯对乌战争的行动（GTG-23003）",
+  "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "Anthropic、OpenAI 和 Meta 联合披露，三家各自在其服务上发现并打击了一场欺骗性招募外国人支援俄罗斯对乌战争的行动，并公开细节以帮助其他平台识别类似活动。",
+   "2026 年 9 月，Anthropic 的自动系统封禁了一个违规账号，调查发现它是至少 12 个相关账号之一；该行动由一家在莫斯科注册的软件公司运营，团队至少 52 人，目标是津巴布韦、刚果（金）、厄瓜多尔等低收入国家经济困难的求职者。",
+   "行动方以司机、管道工、技术员等非战斗岗位招募，承诺约 1.5 万美元一次性付款和约 2500 美元月薪，但据 Anthropic 查阅的记录，他们从未打算全额支付这笔一次性付款。"
+  ],
+  "links": [
+   {
+    "label": "Anthropic",
+    "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 55,
+   "actionable": 30,
+   "breadth": 42,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 32,
+   "x_spike_7d": 32.0
+  },
+  "score": 41.2
+ },
+ {
+  "id": "morn1216-nvidia-pause-china-chip-shipments",
+  "title": "路透社：英伟达暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款符合美国出口规定的芯片",
+  "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "据路透社援引匿名消息人士报道，英伟达暂停向中国出口部分 AI 芯片，尽管按现行美国出口管制规定销售这些芯片在技术上是允许的。",
+   "英伟达将暂停销售包括 L20、RTX Pro 5000 和 RTX Pro 6000D 在内的四款芯片，并取消了 12 月少量出货新款 RTX Pro 5500 的计划。",
+   "报道认为，这一决定可能与针对其 CEO 黄仁勋的一系列调查有关；两周前黄仁勋还在为公司的中国市场策略辩护。"
+  ],
+  "links": [
+   {
+    "label": "TechCrunch",
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "date": "2026-12-15",
+    "same_event": true
+   },
+   {
+    "label": "The Decoder",
+    "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+    "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+    "date": "2026-12-15",
+    "same_event": true
+   },
+   {
+    "label": "TNW",
+    "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
+    "url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments",
+    "date": "2026-12-15",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 68,
+   "actionable": 30,
+   "breadth": 62,
+   "heat": 62
+  },
+  "heat": 62,
+  "heat_signals": {
+   "reports": 3,
+   "domains": 3,
+   "x_posts_7d": 332,
+   "x_spike_7d": 332.0
+  },
+  "score": 54.8
+ },
+ {
+  "id": "morn1216-gemini-mac-computer-use-free",
+  "title": "谷歌为 Gemini Mac 和 Windows 应用推出四项免费更新：Mac 版 computer use 向免费账户开放，可在后台填表、比价、修图",
+  "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "The Decoder 报道，谷歌宣布为 Mac 和 Windows 上的 Gemini 应用推出四项免费更新；Mac 版 computer use 现在也向免费账户开放，AI 可在后台填网页表单、比较运费报价或编辑照片，不占用屏幕和鼠标。",
+   "Gemini 还可直接连接 Apple 邮件、备忘录、提醒事项、日历和信息，Mac 应用能把笔记、CSV 文件或文件夹转换成文档、演示文稿和网页应用。",
+   "Windows 版新增按 Alt+G 打开的迷你对话，以及共享已打开窗口和在安全沙箱中访问本地文件夹的选项；computer use 以英语在美国、印度、日本和韩国推出。"
+  ],
+  "links": [
+   {
+    "label": "The Decoder",
+    "title": "Google opens background Computer Use to free Gemini Mac users",
+    "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 58,
+   "actionable": 70,
+   "breadth": 70,
+   "heat": 40
+  },
+  "heat": 40,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 228,
+   "x_spike_7d": 228.0
+  },
+  "score": 59.2
+ },
+ {
+  "id": "morn1216-workbuddy-gpt-6-3-astra",
+  "title": "腾讯 WorkBuddy 宣布已支持体验 GPT-6.3 Astra，建议用户从一直停在「快完成」状态的项目开始试用",
+  "url": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+  "date": "2026-12-16",
+  "meta": "",
+  "bullets": [
+   "WorkBuddy 官方 12 月 16 日宣布，用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra。",
+   "官方建议从一直卡在「快完成」状态的项目开始试用；其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面达到前沿水平。"
+  ],
+  "links": [
+   {
+    "label": "X · WorkBuddy",
+    "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
+    "url": "https://x.com/WorkBuddy_AI/status/2132880959481803040",
+    "date": "2026-12-16",
+    "same_event": true
+   }
+  ],
+  "score_parts": {
+   "industry": 32,
+   "actionable": 55,
+   "breadth": 42,
+   "heat": 30
+  },
+  "heat": 30,
+  "heat_signals": {
+   "reports": 1,
+   "domains": 1,
+   "x_posts_7d": 49,
+   "x_spike_7d": 49.0
+  },
+  "score": 39.5
  }
 ]
