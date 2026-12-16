@@ -1,12 +1,20 @@
-2026-12-16 evening refresh
-Excluded (not primarily AI): carried from prior runs — dmtrKovalenko/fframes, croffasia/itsaplan, ToolJet/ToolJet, relaticle/relaticle, unslothai/notebooks, michael-denyer/pstack-claude, p-e-w/heretic, duixcom/Duix-Avatar, Infisical/infisical, kestra-io/kestra, medusajs/medusa, openai/tart, The-Art-of-Hacking/h4cker, monicahq/monica, ubicloud/ubicloud, huggingface/blog, glpi-project/glpi-agent, ie3-institute/simona, netdata/netdata, datawhalechina/Agent-Learning-Hub, lbjlaq/Antigravity-Manager, koala73/worldmonitor (geopolitics/OSINT dashboard; MCP is incidental), NirDiamant/agents-towards-production (tutorial collection), datawhalechina/llm-cookbook (course material), comet-ml/opik, evidentlyai/evidently, openai/CLIP, LUC4N3X/Levyra-deepsound, bol-van/zapret2, Shubhamsaboo/awesome-llm-apps (removed from pool 2026-10-29), memstechtips/Winhance, plus general software repos reviewed before.
-Newly reviewed: none — this evening's weekly trending snapshot (29 pages, 432 repos) contains exactly the same repo set as this morning's.
-Added: none (no new AI repos).
-Weekly stars: refreshed from this evening's trending snapshot. Pool repos absent from trending keep their stored weekly stars.
-pool=541
+2026-12-17 morning refresh
+Trending: 29 weekly pages, 441 repos. Pool 548 (was 541).
+Added new AI repos (executor judgment from repo description/README/topics, recorded in cache as executor-morning-model):
+- openai/skills [Skill] — Agent Skills catalog for Codex (deprecated in favor of openai/plugins)
+- openai/plugins [Skill, 开发工具链] — curated Codex plugin examples (skills/, .mcp.json, agents/, commands/)
+- netease-youdao/LobsterAI [Agent, 应用与产品, Skill] — local-first desktop AI agent, multi-agent, MCP
+- 0xNyk/council-of-high-intelligence [Skill, Agent] — multi-persona deliberation skill/plugin for Claude Code, Codex, Gemini CLI, OpenCode
+- simular-ai/Agent-S [Agent] — open-source computer-use agents
+- vllm-project/semantic-router [模型与推理, 开发工具链] — LLM router / AI gateway / mixture-of-models
+- Google-Health/medgemma [模型与推理] — Gemma 3 variants for medical text and image comprehension
+Reviewed and not added (not primarily AI): bex-co/bex (PaaS, "AI-native" marketing), rustdesk/rustdesk, codecrafters-io/build-your-own-x, Zaneris/passenger, and other general software repos newly on trending.
+Excluded (not primarily AI), carried from prior runs: koala73/worldmonitor, Shubhamsaboo/awesome-llm-apps, datawhalechina/Agent-Learning-Hub, monicahq/monica, NirDiamant/agents-towards-production, evidentlyai/evidently, glpi-project/glpi-agent, etc.
+Weekly stars: refreshed from this morning's trending snapshot. Pool repos absent from trending keep their stored weekly stars.
 
-News: radar archive generated 2026-12-16 08:04 UTC / 16:04 Asia/Shanghai; primary and GitHub copies identical; latest-24h has no items missing from the archive. Carried 36 earlier supplements (2 of the morning's supplements are now in the radar itself). Radar aihot source still failing (HTTP 567), so supplemented from the AI HOT API (5 items not in radar). AIBase: 32938–32941 published after the radar snapshot (32942 returns 404), added. WayToAGI latest day still 2026-12-15. Official RSS feeds had nothing newer than the radar within scope (OpenAI Deutsche Telekom customer story left out, curated-media customer case).
-Candidates in window: 298; matched 250; unmatched 48.
-Bundles: 30 new standalone bundles. Attached same-event reports to existing bundles: AIbase Lyria 4 -> morn1216-google-lyria-4; AIbase Gemini Decision 2 x2 -> morn1216-gemini-decision-2; AIbase Gemini Mac/Windows updates -> morn1216-gemini-mac-computer-use-free; AIbase Gemini 4 science -> morn1216-gemini-4-antigravity-science; AIbase Claude widgets -> morn1215-claude-home-screen-widgets; AIbase Seed3D 3.0 -> eve1215-bytedance-seed3d-3; WayToAGI Skydive launch post -> morn1215-openai-skydive.
-Kept separate: dotmail proactive-outreach upgrade (AIbase) vs dotmail Plus expansion; Skydive/WeChat logout incident and Skydive hands-on review vs Skydive launch; GPT-6.3 Astra tutorials/showcases; 梁汝波 FORCE remarks vs Seedance 2.6 launch; AIbase daily roundup.
-Not bundled: GitHub changelog entries not about AI/Copilot models (secret scanning detectors, secret scanning in VS Code Chat, Enterprise Cloud data residency, GHES 3.23, Dependabot REST API); iOS 27.4 beta (minor AI hints); Wiz NemesIIS write-up (security research); ZeroDay.Cloud results (not AI).
+News: radar archive generated 2026-12-16T15:58:31.836373Z (2026-12-16 23:58 Asia/Shanghai); primary and GitHub copies identical; latest-24h has no items missing from the archive. Carried 45 earlier supplements (0 now in radar). Radar aihot source still failing, so supplemented from the AI HOT API. AIBase: no articles after 32941 (32942–32975 return 404); zh 32938–32941 carried. WayToAGI latest day still 2026-12-15. Official RSS: added Anthropic Model Hardware Standard with Arm, DeepMind Gemini Live 1/Duplex 1, Google blog Gemini Titanium, GitHub MCP Apps in Copilot app, GitHub agentic autofix via REST API. Left out: OpenAI Brex customer story, GitHub enterprise teams size / GEI IP ranges (not AI).
+Excluded supplement: aihot Gemini API changelog #12-16-2026 (Gemini Live 1/Duplex 1) — differs only by fragment from the 11-18 changelog link inside m119-gemini4-neon; the generator ignores URL fragments when matching link timestamps, so keeping it pulled the old Gemini 4 Neon bundle into the 24h window. The Gemini Live launch is covered by DeepMind + Google blog links.
+Candidates in window: 269; matched 236; unmatched 33.
+Bundles: 21 new standalone bundles. Same-event merges within new bundles: Gemini Live (DeepMind + Google blog); Gemini Titanium (DeepMind + Google blog).
+Kept separate: Skydive hands-on X post vs Skydive launch and earlier WeChat hands-on; GPT-6.3 Astra ARC-AGI-3 result vs GPT-6.3 launch; Requesty benchmark vs DeepSeek V4.1 Flash 1214 release; Meta Muse Video/Image 2 vs Muse Windows client; Gemini Live 1/Duplex 1 models vs Gemini agent/Live app upgrade (12-15); Claude for M365 update vs Claude office bundle; Claude account bans explanation; state AG lawsuit.
+Not bundled: GitHub changelog entries not about AI (none new besides those bundled); HF tokenizers v1.0.0 (library release, not AI news event) — left as unmatched; Deutsche Telekom customer story.

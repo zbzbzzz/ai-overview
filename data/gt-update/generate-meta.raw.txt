@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 541,
+  "pool": 548,
   "news": 10,
-  "news_window": "近 7 天（2026-12-10 ~ 2026-12-16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 298 · 资讯束",
+  "news_window": "近 7 天（2026-12-11 ~ 2026-12-17）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 269 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,7 +79,7 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-15 19:12 ~ 12-16 19:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 67 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-16 06:15 ~ 12-17 06:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 59 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
@@ -96,7 +96,7 @@
     {
       "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "score": 74.4,
+      "score": 75.4,
       "newest": "2026-12-16T16:04:29.701895+08:00",
       "bullets": [
         "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
@@ -104,6 +104,18 @@
         "即日起在 Google Flow Music、Gemini API、Google AI Studio 上线，符合条件的 Google AI Ultra 订阅用户可在 Gemini 应用中使用，并通过 API 在 Gemini for business 中私测。"
       ],
       "sources": 6
+    },
+    {
+      "title": "Google DeepMind 发布实时语音对话模型 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：Duplex 1 可同时看、听、说，在 Artificial Analysis 语音对话指数首秀即列第一；两款模型已上线 AI Studio，Live 1 已进入 Gemini 移动端应用",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "score": 70.8,
+      "newest": "2026-12-17T04:03:38+08:00",
+      "bullets": [
+        "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者基于升级后的 Gemini 4 Live 底座，声音更自然、更有表现力，并支持实时视频与屏幕理解。",
+        "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说，用户可以边想边说、中途插话或给出简短回应而不打断它，主要针对英语优化；Gemini Live 1 面向全球规模的语音智能体，覆盖 70 多种语言、2000 多种声音，多语言任务完成能力和多步工具调用更强。",
+        "Gemini Live Duplex 1 在 Artificial Analysis 语音对话指数首秀即排名第一，Gemini Live 1 升至第三；两款均已上线 Google AI Studio 并可通过 Live Interactions API 调用，Gemini Live 1 已在 Gemini 移动端应用的 Gemini Live 中推出，两款模型支持隐式上下文缓存，缓存输入 token 优惠 95%。"
+      ],
+      "sources": 2
     },
     {
       "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
@@ -132,7 +144,7 @@
     {
       "title": "谷歌为 Gemini Mac 和 Windows 应用推出四项免费更新：Mac 版 computer use 向免费账户开放，可在后台填表、比价、修图",
       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "score": 61.4,
+      "score": 62.4,
       "newest": "2026-12-16T13:01:28.865751+08:00",
       "bullets": [
         "The Decoder 报道，谷歌宣布为 Mac 和 Windows 上的 Gemini 应用推出四项免费更新；Mac 版 computer use 现在也向免费账户开放，AI 可在后台填网页表单、比较运费报价或编辑照片，不占用屏幕和鼠标。",
@@ -142,16 +154,16 @@
       "sources": 2
     },
     {
-      "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开放并提供 API、MCP 与 CLI 支持",
-      "url": "https://x.com/Kling_ai/status/2132491106470564172",
-      "score": 61.1,
-      "newest": "2026-12-16T01:31:38+08:00",
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium：面向网络防御，在 Chrome 测试中发现的已验证漏洞是同类模型的 5 倍，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "score": 62.2,
+      "newest": "2026-12-17T00:00:35+08:00",
       "bullets": [
-        "可灵 12 月 14 日（北京时间 23 时）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。",
-        "模型单次可生成最长 45 秒视频，提示词最多支持 1.6 万 token。",
-        "新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。"
+        "Google DeepMind 12 月 17 日（北京时间）发布前沿网络安全模型 Gemini Titanium，主打网络防御；通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供，该层级需要额外审核并采用最严格的安全控制。",
+        "Chrome 安全团队借助 CodeMender 测试，Titanium 发现的已验证漏洞是同类竞品模型的 5 倍，包括 140 个此前未知的漏洞，补丁质量在 97% 以上的案例中优于其他领先模型；Wiz 在其 Red Agent 渗透测试中用它在 15 分钟内完成此前 370 多个智能体小时都未发现的绕过。",
+        "Mandiant 的模拟演练中，Titanium 在不到两小时内找到全部已知提权路径；Google Security Operations 的真实告警基准准确率 85.2%，速度比此前最高分模型快 2.3 倍以上。"
       ],
-      "sources": 4
+      "sources": 2
     },
     {
       "title": "英伟达发布首款开放权重决策模型 Nemotron 3.5 Decision（80 亿参数）：可在 Hugging Face 免费获取并用自有数据后训练，切入 TypeSafe AI 的 Jev 决策模型赛道",
@@ -166,39 +178,28 @@
       "sources": 1
     },
     {
-      "title": "路透社：英伟达暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款符合美国出口规定的芯片",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "score": 54.8,
-      "newest": "2026-12-15T23:11:14+08:00",
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "score": 58.4,
+      "newest": "2026-12-16T15:00:00+08:00",
       "bullets": [
-        "据路透社援引匿名消息人士报道，英伟达暂停向中国出口部分 AI 芯片，尽管按现行美国出口管制规定销售这些芯片在技术上是允许的。",
-        "英伟达将暂停销售包括 L20、RTX Pro 5000 和 RTX Pro 6000D 在内的四款芯片，并取消了 12 月少量出货新款 RTX Pro 5500 的计划。",
-        "报道认为，这一决定可能与针对其 CEO 黄仁勋的一系列调查有关；两周前黄仁勋还在为公司的中国市场策略辩护。"
-      ],
-      "sources": 3
-    },
-    {
-      "title": "ChatGPT 的 dotmail 向 Plus 用户开放：Plus、Pro、Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并处理任务",
-      "url": "https://x.com/ChatGPT/status/2132955232338424057",
-      "score": 54.6,
-      "newest": "2026-12-16T05:45:30+08:00",
-      "bullets": [
-        "ChatGPT 官方 12 月 16 日宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。",
-        "dot 收到他人邮件时，只在获得用户许可或按事先指示行动；它会始终自我介绍，并默认把用户留在抄送中，除非用户另行设置。"
+        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
+        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
+        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
       ],
       "sources": 1
     },
     {
-      "title": "OpenAI 提出动态怪机编程（dynamic weird machine programming）：让推理模型在运行中根据目标实时状态定制利用载荷，GPT-6 Cyber 在 NGINX HTTP/2 漏洞测试中每次都实现代码执行",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "score": 54.3,
-      "newest": "2026-12-16T02:00:00+08:00",
+      "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端：可从微软商店下载，兼容 x64 与 ARM64，用户可选择是否授予电脑操作权限",
+      "url": "https://www.aibase.com/news/32923",
+      "score": 53.5,
+      "newest": "2026-12-16T13:01:28.865751+08:00",
       "bullets": [
-        "OpenAI 12 月 15 日发布安全研究，提出「动态怪机编程」：模型在利用过程中根据实时目标状态动态定制载荷和利用手法，例如根据泄露的堆内存内容采取不同动作。",
-        "在针对 NGINX HTTP/2 漏洞的测试中，GPT-6 Cyber 在传统利用程序持续失败的条件下每次试验都实现了代码执行；该漏洞由日本安全研究公司 Ikotas Labs 用 Codex 发现并提供了可用的远程代码执行利用程序。",
-        "OpenAI 提醒防御方，一些过去被认为难以利用的漏洞如今可能被 AI 稳定利用，建议在漏洞分级中纳入 AI 辅助测试，并在证据表明可利用性更高时修订 CVSS 评分。"
+        "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，用户现可通过微软商店下载；这兑现了 Meta 今年 10 月的承诺，延续 9 月发布 Mac 版的跨平台节奏。",
+        "客户端是完整的 Windows 原生应用而非渐进式网页应用，兼容 x64 与 ARM64 设备；用户可按需选择是否授予它操作电脑的权限。",
+        "Meta 曾在 10 月披露已有超过 1000 万人创建了 Muse 智能体。"
       ],
-      "sources": 1
+      "sources": 2
     }
   ],
   "focus_24h": [
@@ -241,7 +242,7 @@
     {
       "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "score": 74.4,
+      "score": 75.4,
       "bullets": [
         "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
         "Lyria 4 在生成前先规划歌曲：分析音频时把曲目拆成带时间戳的段落，识别各段乐器、过渡、速度（BPM）、风格与歌词，并据此规划从前奏到尾奏的结构，支持 45 秒到 5 分钟的曲目；生成后仍可通过对话修改特定段落、乐器或歌词。",
@@ -287,32 +288,26 @@
       ]
     },
     {
-      "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 69.2,
+      "title": "Google DeepMind 发布实时语音对话模型 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：Duplex 1 可同时看、听、说，在 Artificial Analysis 语音对话指数首秀即列第一；两款模型已上线 AI Studio，Live 1 已进入 Gemini 移动端应用",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "score": 70.8,
       "bullets": [
-        "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
-        "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
-        "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
+        "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者基于升级后的 Gemini 4 Live 底座，声音更自然、更有表现力，并支持实时视频与屏幕理解。",
+        "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说，用户可以边想边说、中途插话或给出简短回应而不打断它，主要针对英语优化；Gemini Live 1 面向全球规模的语音智能体，覆盖 70 多种语言、2000 多种声音，多语言任务完成能力和多步工具调用更强。",
+        "Gemini Live Duplex 1 在 Artificial Analysis 语音对话指数首秀即排名第一，Gemini Live 1 升至第三；两款均已上线 Google AI Studio 并可通过 Live Interactions API 调用，Gemini Live 1 已在 Gemini 移动端应用的 Gemini Live 中推出，两款模型支持隐式上下文缓存，缓存输入 token 优惠 95%。"
       ],
       "links": [
         {
           "label": "Google DeepMind",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "date": "2026-12-15"
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "date": "2026-12-17"
         },
         {
-          "label": "AIbase",
-          "title": "端到端延迟低至 120 毫秒，谷歌发布 Gemini Decision 2 前沿决策模型",
-          "url": "https://www.aibase.com/news/32918",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "AIbase",
-          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-          "url": "https://www.aibase.com/news/32925",
-          "date": "2026-12-16"
+          "label": "Google Blog",
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "date": "2026-12-17"
         }
       ]
     }
@@ -1015,13 +1010,13 @@
       "VoltAgent/awesome-design-md",
       "cloudflare/security-audit-skill",
       "ruvnet/ruflo",
+      "ruvnet/RuView",
       "open-webui/open-webui",
       "openai/openai-cookbook",
       "future-agi/future-agi",
       "anthropics/claude-cookbooks",
       "anthropics/prompt-eng-interactive-tutorial",
-      "karpathy/nn-zero-to-hero",
-      "HelixDB/helix-foundry"
+      "karpathy/nn-zero-to-hero"
     ]
   }
 }
