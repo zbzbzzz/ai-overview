@@ -12,7 +12,7 @@
   },
   "pool": 541,
   "news": 10,
-  "news_window": "近 7 天（2026-12-10 ~ 2026-12-16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 252 · 资讯束",
+  "news_window": "近 7 天（2026-12-10 ~ 2026-12-16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 298 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,78 +79,67 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-15 06:07 ~ 12-16 06:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 61 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-15 19:12 ~ 12-16 19:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 67 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "score": 83.8,
-      "newest": "2026-12-15T16:39:40.377069+08:00",
-      "bullets": [
-        "谷歌 12 月 15 日（北京时间凌晨）推出新版 Gemini 智能体，在 Gemini 应用新增「Agent」标签页，把日常问答、计划和后台代办放进一个持续对话；每天早上给出结合收件箱和日历的简报，白天在出现未付账单、日程冲突、紧急邮件时主动提醒。",
-        "智能体可跨 Gmail、日历、云端硬盘等应用起草回复、在网上比价，经用户允许后通过 Google 密码管理器登录网站、用 Google Pay 结账，也可代用户致电商家；发送消息、完成购买等重要操作需用户语音或一键确认，后台网页操作在 Google Cloud 硬件隔离的虚拟机中运行。目前先在美国、加拿大、澳大利亚和韩国的移动端、网页、macOS 与 Windows 免费开放。",
-        "同日 Gemini Live 升级：可在用户说话时并行处理多项任务，支持共享摄像头或屏幕并把内容整理进 Google Docs、Sheets，挂断或锁屏后继续跨应用完成任务并在完成后通知；即日起在 Android 和 iOS 上面向 70 多种语言免费推出。"
-      ],
-      "sources": 7
-    },
     {
       "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
       "url": "https://openai.com/index/meet-skydive",
-      "score": 73.9,
-      "newest": "2026-12-15T16:39:40.377069+08:00",
+      "score": 76.1,
+      "newest": "2026-12-16T13:01:28.865751+08:00",
       "bullets": [
         "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
         "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
         "即日起向欧洲经济区、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户推出，Windows 版稍后跟进；用量计入 ChatGPT 与 Codex 额度，Pro 500 用户可选更快的 Fastest 档。"
       ],
-      "sources": 3
+      "sources": 4
     },
     {
       "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "score": 72.2,
-      "newest": "2026-12-16T02:36:08+08:00",
+      "score": 74.4,
+      "newest": "2026-12-16T16:04:29.701895+08:00",
       "bullets": [
         "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
         "Lyria 4 在生成前先规划歌曲：分析音频时把曲目拆成带时间戳的段落，识别各段乐器、过渡、速度（BPM）、风格与歌词，并据此规划从前奏到尾奏的结构，支持 45 秒到 5 分钟的曲目；生成后仍可通过对话修改特定段落、乐器或歌词。",
         "即日起在 Google Flow Music、Gemini API、Google AI Studio 上线，符合条件的 Google AI Ultra 订阅用户可在 Gemini 应用中使用，并通过 API 在 Gemini for business 中私测。"
       ],
-      "sources": 5
-    },
-    {
-      "title": "Apple 智能 12 月 15 日在中国正式上线：接入阿里巴巴千问，用户可在 Siri、写作工具和视觉智能中调用千问，覆盖符合条件的 iPhone、iPad 与 Mac",
-      "url": "https://www.aibase.com/news/32893",
-      "score": 68.0,
-      "newest": "2026-12-15T16:39:40.377069+08:00",
-      "bullets": [
-        "12 月 15 日，Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，并接入阿里巴巴千问；用户更新系统后可在系统设置中自行启用千问，用已有千问账户登录或选择「通过 Apple 登录」。",
-        "系统在向千问发送问题、照片或文档前会先征得用户同意，千问的回答直接显示在 Siri 中；需要继续追问或补充材料时，点击回答中的千问图标可跳转千问 App 延续对话。",
-        "Siri 可调用千问回答涉及广博世界知识的问题，也可借助视觉智能解答眼前事物的疑问；写作工具的创作功能支持起草文字与生成图片，例如输入活动安排生成邀请函初稿或由千问生成配图。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214：强化 Computer Use 与并行工具调用，网页端、App 与 API 同步更新，调用方式与价格不变",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新",
-      "score": 65.0,
-      "newest": "2026-12-15T16:39:40.377069+08:00",
-      "bullets": [
-        "DeepSeek 发布 DeepSeek-V4.1-Flash-1214 更新，强化 Computer Use 与并行工具调用能力。",
-        "网页端、APP 与 API 已同步更新；API 调用方式与价格不变，仍通过 deepseek-flash 访问。"
-      ],
-      "sources": 2
+      "sources": 6
     },
     {
       "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 62.8,
-      "newest": "2026-12-15T17:55:26+08:00",
+      "score": 69.2,
+      "newest": "2026-12-16T13:01:28.865751+08:00",
       "bullets": [
         "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
         "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
         "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
       ],
+      "sources": 3
+    },
+    {
+      "title": "火山引擎 FORCE 大会发布 Seedance 2.6 视频生成模型，并推出豆包大模型 Seed2.2 Turbo 与豆包世界模型 Seed-World 1.0 Preview；Seedance 2.6 旗舰版与 Flash 版本周上线",
+      "url": "https://www.aibase.com/news/32934",
+      "score": 64.2,
+      "newest": "2026-12-16T16:04:29.701895+08:00",
+      "bullets": [
+        "火山引擎 12 月 16 日在上海 FORCE 原动力大会上集中发布新一代视频生成模型 Seedance 2.6、豆包大模型 Seed2.2 Turbo 与豆包世界模型 Seed-World 1.0 Preview。",
+        "Seedance 2.6 在高动态画面、画面美感与长镜头一致性上较 2.5 提升，提示词遵循能力更强，并强化创意、素材理解、视频编辑与延长；火山引擎总裁谭待称将提供旗舰版与 Flash 版、本周上线，下一代 Seedance 3.0 已在路上。",
+        "Seed-World 1.0 Preview 可把单张平面图像还原为可探索场景，支持自然语言触发事件与机位调整，并具备记忆能力；Seed2.2 Turbo 新增音频输入，面向游戏开发、3D 建模等多模态 Agent 任务。谭待公布豆包日均 Token 调用量达 400 万亿、同比增长 6 倍，截至 11 月底字节大模型业务 ARR 突破 500 亿元人民币。"
+      ],
       "sources": 1
+    },
+    {
+      "title": "谷歌为 Gemini Mac 和 Windows 应用推出四项免费更新：Mac 版 computer use 向免费账户开放，可在后台填表、比价、修图",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "score": 61.4,
+      "newest": "2026-12-16T13:01:28.865751+08:00",
+      "bullets": [
+        "The Decoder 报道，谷歌宣布为 Mac 和 Windows 上的 Gemini 应用推出四项免费更新；Mac 版 computer use 现在也向免费账户开放，AI 可在后台填网页表单、比较运费报价或编辑照片，不占用屏幕和鼠标。",
+        "Gemini 还可直接连接 Apple 邮件、备忘录、提醒事项、日历和信息，Mac 应用能把笔记、CSV 文件或文件夹转换成文档、演示文稿和网页应用。",
+        "Windows 版新增按 Alt+G 打开的迷你对话，以及共享已打开窗口和在安全沙箱中访问本地文件夹的选项；computer use 以英语在美国、印度、日本和韩国推出。"
+      ],
+      "sources": 2
     },
     {
       "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频，提示词最多 1.6 万 token，向订阅者开放并提供 API、MCP 与 CLI 支持",
@@ -165,25 +154,14 @@
       "sources": 4
     },
     {
-      "title": "谷歌为 Gemini Mac 和 Windows 应用推出四项免费更新：Mac 版 computer use 向免费账户开放，可在后台填表、比价、修图",
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "score": 59.2,
-      "newest": "2026-12-16T03:20:13+08:00",
+      "title": "英伟达发布首款开放权重决策模型 Nemotron 3.5 Decision（80 亿参数）：可在 Hugging Face 免费获取并用自有数据后训练，切入 TypeSafe AI 的 Jev 决策模型赛道",
+      "url": "https://www.aibase.com/news/32913",
+      "score": 60.3,
+      "newest": "2026-12-16T13:01:28.865751+08:00",
       "bullets": [
-        "The Decoder 报道，谷歌宣布为 Mac 和 Windows 上的 Gemini 应用推出四项免费更新；Mac 版 computer use 现在也向免费账户开放，AI 可在后台填网页表单、比较运费报价或编辑照片，不占用屏幕和鼠标。",
-        "Gemini 还可直接连接 Apple 邮件、备忘录、提醒事项、日历和信息，Mac 应用能把笔记、CSV 文件或文件夹转换成文档、演示文稿和网页应用。",
-        "Windows 版新增按 Alt+G 打开的迷你对话，以及共享已打开窗口和在安全沙箱中访问本地文件夹的选项；computer use 以英语在美国、印度、日本和韩国推出。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "ChatGPT 的 dotmail 向 Plus 用户开放：Plus、Pro、Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并处理任务",
-      "url": "https://x.com/ChatGPT/status/2132955232338424057",
-      "score": 56.6,
-      "newest": "2026-12-16T05:45:30+08:00",
-      "bullets": [
-        "ChatGPT 官方 12 月 16 日宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。",
-        "dot 收到他人邮件时，只在获得用户许可或按事先指示行动；它会始终自我介绍，并默认把用户留在抄送中，除非用户另行设置。"
+        "英伟达 12 月 15 日发布首款开放权重、可定制的 80 亿参数决策模型 Nemotron 3.5 Decision，与前 OpenAI 研究员创立的 TypeSafe AI 及其 9 月推出的 Jev 模型竞争。",
+        "决策模型速度快、成本低，面向评估决策概率等简单、可重复的任务，常配合 AI 智能体运行；据 Vercel AI 网关截至 11 月的数据，决策模型已占该服务全部模型请求的四分之一。",
+        "该模型可在 Hugging Face 免费获取，支持用自有数据后训练，可用于操作前安全检查、把低概率决策转给更大模型或人工；CrowdStrike、Docusign、SAP、ServiceNow 等企业已采用。"
       ],
       "sources": 1
     },
@@ -198,67 +176,36 @@
         "报道认为，这一决定可能与针对其 CEO 黄仁勋的一系列调查有关；两周前黄仁勋还在为公司的中国市场策略辩护。"
       ],
       "sources": 3
+    },
+    {
+      "title": "ChatGPT 的 dotmail 向 Plus 用户开放：Plus、Pro、Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并处理任务",
+      "url": "https://x.com/ChatGPT/status/2132955232338424057",
+      "score": 54.6,
+      "newest": "2026-12-16T05:45:30+08:00",
+      "bullets": [
+        "ChatGPT 官方 12 月 16 日宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。",
+        "dot 收到他人邮件时，只在获得用户许可或按事先指示行动；它会始终自我介绍，并默认把用户留在抄送中，除非用户另行设置。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 提出动态怪机编程（dynamic weird machine programming）：让推理模型在运行中根据目标实时状态定制利用载荷，GPT-6 Cyber 在 NGINX HTTP/2 漏洞测试中每次都实现代码执行",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "score": 54.3,
+      "newest": "2026-12-16T02:00:00+08:00",
+      "bullets": [
+        "OpenAI 12 月 15 日发布安全研究，提出「动态怪机编程」：模型在利用过程中根据实时目标状态动态定制载荷和利用手法，例如根据泄露的堆内存内容采取不同动作。",
+        "在针对 NGINX HTTP/2 漏洞的测试中，GPT-6 Cyber 在传统利用程序持续失败的条件下每次试验都实现了代码执行；该漏洞由日本安全研究公司 Ikotas Labs 用 Codex 发现并提供了可用的远程代码执行利用程序。",
+        "OpenAI 提醒防御方，一些过去被认为难以利用的漏洞如今可能被 AI 稳定利用，建议在漏洞分级中纳入 AI 辅助测试，并在证据表明可利用性更高时修订 CVSS 评分。"
+      ],
+      "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "谷歌推出新版 Gemini 智能体：在一个持续对话中主动整理日程、处理邮件与代办事务，先在美、加、澳、韩上线；Gemini Live 同步升级为可并行执行任务、挂断后继续完成的语音智能体",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "score": 83.8,
-      "bullets": [
-        "谷歌 12 月 15 日（北京时间凌晨）推出新版 Gemini 智能体，在 Gemini 应用新增「Agent」标签页，把日常问答、计划和后台代办放进一个持续对话；每天早上给出结合收件箱和日历的简报，白天在出现未付账单、日程冲突、紧急邮件时主动提醒。",
-        "智能体可跨 Gmail、日历、云端硬盘等应用起草回复、在网上比价，经用户允许后通过 Google 密码管理器登录网站、用 Google Pay 结账，也可代用户致电商家；发送消息、完成购买等重要操作需用户语音或一键确认，后台网页操作在 Google Cloud 硬件隔离的虚拟机中运行。目前先在美国、加拿大、澳大利亚和韩国的移动端、网页、macOS 与 Windows 免费开放。",
-        "同日 Gemini Live 升级：可在用户说话时并行处理多项任务，支持共享摄像头或屏幕并把内容整理进 Google Docs、Sheets，挂断或锁屏后继续跨应用完成任务并在完成后通知；即日起在 Android 和 iOS 上面向 70 多种语言免费推出。"
-      ],
-      "links": [
-        {
-          "label": "Google",
-          "title": "Meet the new Gemini agent, built to stay steps ahead",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "Google",
-          "title": "The biggest upgrade to Gemini Live yet",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "The Decoder",
-          "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
-          "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "X · Gemini",
-          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
-          "url": "https://x.com/GeminiApp/status/2132522045238051174",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "X · Google",
-          "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
-          "url": "https://x.com/Google/status/2132523568323870951",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "X · Logan Kilpatrick",
-          "title": "Gemini 应用上线 Agent 优先的新体验",
-          "url": "https://x.com/OfficialLoganK/status/2132529795909259707",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "AIbase",
-          "title": "谷歌发布新产品Gemini Agent对标Instinct与Muse，并升级Gemini Live",
-          "url": "https://www.aibase.com/news/32901",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
       "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
       "url": "https://openai.com/index/meet-skydive",
-      "score": 73.9,
+      "score": 76.1,
       "bullets": [
         "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
         "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
@@ -282,13 +229,19 @@
           "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
           "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
           "date": "2026-12-15"
+        },
+        {
+          "label": "WayToAGI",
+          "title": "OpenAI 发布 Skydive：语音直控电脑，比人快50倍",
+          "url": "https://waytoagi.feishu.cn/wiki/OM3XwgWx5io1P5k6c5jceGuJnCd?from=from_copylink",
+          "date": "2026-12-16"
         }
       ]
     },
     {
       "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "score": 72.2,
+      "score": 74.4,
       "bullets": [
         "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
         "Lyria 4 在生成前先规划歌曲：分析音频时把曲目拆成带时间戳的段落，识别各段乐器、过渡、速度（BPM）、风格与歌词，并据此规划从前奏到尾奏的结构，支持 45 秒到 5 分钟的曲目；生成后仍可通过对话修改特定段落、乐器或歌词。",
@@ -323,6 +276,42 @@
           "label": "Ars Technica",
           "title": "Google announces Lyria 4 music AI with more \"creative control\"",
           "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌DeepMind发布音乐模型Lyria4，支持生成5分钟歌曲及分轨编辑",
+          "url": "https://www.aibase.com/news/32936",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "score": 69.2,
+      "bullets": [
+        "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
+        "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
+        "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
+      ],
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "date": "2026-12-15"
+        },
+        {
+          "label": "AIbase",
+          "title": "端到端延迟低至 120 毫秒，谷歌发布 Gemini Decision 2 前沿决策模型",
+          "url": "https://www.aibase.com/news/32918",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
+          "url": "https://www.aibase.com/news/32925",
           "date": "2026-12-16"
         }
       ]
@@ -939,52 +928,52 @@
   ],
   "repo_names_overall": [
     "stablyai/orca",
-    "magnitudedev/magnitude",
-    "hindsightai/hindsight",
-    "Niko1221/Strata",
-    "BaaRai/ARTEX",
-    "DietrichGebert/ponytail",
     "heygen-com/hyperframes",
-    "VoltAgent/awesome-design-md",
-    "mattpocock/skills",
-    "tt-a1i/archify"
+    "hindsightai/hindsight",
+    "BaaRai/ARTEX",
+    "magnitudedev/magnitude",
+    "Niko1221/Strata",
+    "DietrichGebert/ponytail",
+    "mksglu/context-mode",
+    "BitterSecurity/Decepticon",
+    "mattpocock/skills"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
-      "magnitudedev/magnitude",
-      "hindsightai/hindsight",
-      "Niko1221/Strata",
-      "BaaRai/ARTEX",
-      "DietrichGebert/ponytail",
       "heygen-com/hyperframes",
-      "VoltAgent/awesome-design-md",
-      "mattpocock/skills",
-      "tt-a1i/archify"
+      "hindsightai/hindsight",
+      "BaaRai/ARTEX",
+      "magnitudedev/magnitude",
+      "Niko1221/Strata",
+      "DietrichGebert/ponytail",
+      "mksglu/context-mode",
+      "BitterSecurity/Decepticon",
+      "mattpocock/skills"
     ],
     "Skill": [
       "DietrichGebert/ponytail",
-      "mattpocock/skills",
-      "tt-a1i/archify",
       "mksglu/context-mode",
-      "affaan-m/ECC",
+      "mattpocock/skills",
       "cloudflare/security-audit-skill",
+      "tt-a1i/archify",
       "obra/superpowers",
-      "RinDig/icm-architect",
+      "affaan-m/ECC",
       "mvanhorn/last30days-skill",
-      "cathrynlavery/diagram-design"
+      "cathrynlavery/diagram-design",
+      "lemomo-ai/lemo-opuscar"
     ],
     "Agent": [
       "stablyai/orca",
+      "heygen-com/hyperframes",
       "hindsightai/hindsight",
       "BaaRai/ARTEX",
       "DietrichGebert/ponytail",
-      "heygen-com/hyperframes",
-      "VoltAgent/awesome-design-md",
-      "tt-a1i/archify",
-      "langbot-app/LangBot",
       "mksglu/context-mode",
-      "BitterSecurity/Decepticon"
+      "BitterSecurity/Decepticon",
+      "VoltAgent/awesome-design-md",
+      "langbot-app/LangBot",
+      "tt-a1i/archify"
     ],
     "模型与推理": [
       "magnitudedev/magnitude",
@@ -992,23 +981,23 @@
       "langbot-app/LangBot",
       "affaan-m/ECC",
       "PurpleDoubleD/locally-uncensored",
-      "thesysdev/openui",
       "NousResearch/hermes-agent",
       "jesdga95/basalt",
+      "thesysdev/openui",
       "unslothai/unsloth",
       "ggml-org/llama.cpp"
     ],
     "应用与产品": [
-      "Niko1221/Strata",
       "heygen-com/hyperframes",
-      "langbot-app/LangBot",
+      "Niko1221/Strata",
       "BitterSecurity/Decepticon",
-      "XiaomingX/ai-money-maker-handbook",
+      "langbot-app/LangBot",
       "PurpleDoubleD/locally-uncensored",
-      "thesysdev/openui",
+      "XiaomingX/ai-money-maker-handbook",
       "NousResearch/hermes-agent",
+      "thesysdev/openui",
       "unslothai/unsloth",
-      "andrewyng/openworker"
+      "KeygraphHQ/shannon"
     ],
     "开发工具链": [
       "magnitudedev/magnitude",
@@ -1019,18 +1008,18 @@
       "jesdga95/basalt",
       "cursor/plugins",
       "ethanplusai/sellbird",
-      "ayghri/i-have-adhd",
-      "jackwener/OpenCLI"
+      "AlexsJones/llmfit",
+      "garrytan/gstack"
     ],
     "数据与评测": [
       "VoltAgent/awesome-design-md",
       "cloudflare/security-audit-skill",
       "ruvnet/ruflo",
       "open-webui/open-webui",
-      "anthropics/claude-cookbooks",
       "openai/openai-cookbook",
-      "anthropics/prompt-eng-interactive-tutorial",
       "future-agi/future-agi",
+      "anthropics/claude-cookbooks",
+      "anthropics/prompt-eng-interactive-tutorial",
       "karpathy/nn-zero-to-hero",
       "HelixDB/helix-foundry"
     ]
