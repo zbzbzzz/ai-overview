@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 553,
+  "pool": 563,
   "news": 10,
-  "news_window": "近 7 天（2026-12-11 ~ 2026-12-17）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 311 · 资讯束",
+  "news_window": "近 7 天（2026-12-12 ~ 2026-12-18）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 221 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,24 +78,12 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-16 19:16 ~ 12-17 19:16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 55 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-17 06:06 ~ 12-18 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 50 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "Google DeepMind 发布实时语音对话模型 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：Duplex 1 可同时看、听、说，在 Artificial Analysis 语音对话指数首秀即列第一；两款模型已上线 AI Studio，Live 1 已进入 Gemini 移动端应用",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "score": 72.8,
-      "newest": "2026-12-17T04:07:25+08:00",
-      "bullets": [
-        "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者基于升级后的 Gemini 4 Live 底座，声音更自然、更有表现力，并支持实时视频与屏幕理解。",
-        "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说，用户可以边想边说、中途插话或给出简短回应而不打断它，主要针对英语优化；Gemini Live 1 面向全球规模的语音智能体，覆盖 70 多种语言、2000 多种声音，多语言任务完成能力和多步工具调用更强。",
-        "Gemini Live Duplex 1 在 Artificial Analysis 语音对话指数首秀即排名第一，Gemini Live 1 升至第三；两款均已上线 Google AI Studio 并可通过 Live Interactions API 调用，Gemini Live 1 已在 Gemini 移动端应用的 Gemini Live 中推出，两款模型支持隐式上下文缓存，缓存输入 token 优惠 95%。"
-      ],
-      "sources": 2
-    },
     {
       "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
       "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-      "score": 69.0,
+      "score": 70.0,
       "newest": "2026-12-17T15:21:39.484733+08:00",
       "bullets": [
         "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
@@ -103,18 +91,6 @@
         "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
       ],
       "sources": 4
-    },
-    {
-      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium：面向网络防御，在 Chrome 测试中发现的已验证漏洞是同类模型的 5 倍，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "score": 63.2,
-      "newest": "2026-12-17T00:00:35+08:00",
-      "bullets": [
-        "Google DeepMind 12 月 17 日（北京时间）发布前沿网络安全模型 Gemini Titanium，主打网络防御；通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供，该层级需要额外审核并采用最严格的安全控制。",
-        "Chrome 安全团队借助 CodeMender 测试，Titanium 发现的已验证漏洞是同类竞品模型的 5 倍，包括 140 个此前未知的漏洞，补丁质量在 97% 以上的案例中优于其他领先模型；Wiz 在其 Red Agent 渗透测试中用它在 15 分钟内完成此前 370 多个智能体小时都未发现的绕过。",
-        "Mandiant 的模拟演练中，Titanium 在不到两小时内找到全部已知提权路径；Google Security Operations 的真实告警基准准确率 85.2%，速度比此前最高分模型快 2.3 倍以上。"
-      ],
-      "sources": 2
     },
     {
       "title": "腾讯混元发布图像生成与编辑模型 Hy Image 3.5 正式版：综合能力较 preview 版提升超 30%，新增多轮一致性编辑、透明图、组图生成与视觉指代，2K 图 API 0.20 元/张",
@@ -129,24 +105,13 @@
       "sources": 2
     },
     {
-      "title": "Perplexity 开放 Hydra 1 Flash 模型权重与独立 harness，并发布论文；权重托管于 Hugging Face，代码位于 GitHub",
-      "url": "https://x.com/perplexity_ai/status/2133248617842622697",
-      "score": 52.9,
-      "newest": "2026-12-17T01:11:18+08:00",
+      "title": "Google 发布面向生物医学的 EmbeddingGemma：统一医学影像、临床文本与单细胞嵌入，33 项基准中 32 项领先",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "score": 50.4,
+      "newest": "2026-12-18T01:00:00+08:00",
       "bullets": [
-        "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，并发布论文 PDF。",
-        "权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Claude Code 推出 /ship 命令：自动提交、创建 PR 并审查，之后最长七天持续跟进，修复失败的检查、解决冲突并回复审阅者",
-      "url": "https://x.com/adocomplete/status/2133275980990914957",
-      "score": 51.5,
-      "newest": "2026-12-17T03:00:02+08:00",
-      "bullets": [
-        "Anthropic 开发者关系团队的 Ado Kukic 演示 Claude Code 新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。",
-        "之后最长七天内它会持续跟进，修复失败的检查、解决冲突并回复审阅者，用户只需按下合并。"
+        "EmbeddingGemma for Biomedicine 将医学影像、临床文本与单细胞数据统一到同一嵌入空间，在 33 项生物医学基准测试中拿下 32 项第一。",
+        "支持 Matryoshka 维数截断，可将 768 维嵌入压缩至 256 维，检索存储开销最多降低 3 倍。"
       ],
       "sources": 1
     },
@@ -162,24 +127,24 @@
       "sources": 1
     },
     {
-      "title": "火山引擎发布全托管 Agent 平台「火山 Managed Agents」并全量上线：以统一 Agent API 嵌入企业系统，公测已服务超 1 万家客户、累计运行超 1000 万个 Session",
-      "url": "https://www.aibase.com/news/32962",
-      "score": 48.5,
-      "newest": "2026-12-17T15:25:39+08:00",
+      "title": "GitHub Copilot 支持通过 dotfiles 仓库同步云端配置：个人 Skills、自定义 Agent 与指令跨客户端生效",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "score": 49.0,
+      "newest": "2026-12-18T01:45:23+08:00",
       "bullets": [
-        "火山引擎 12 月 17 日发布全托管 Agent 平台「火山 Managed Agents」，可通过火山方舟控制台接入；本地已跑通的 Agent Loop 无需重写即可迁移上云，并支持自托管模式连接本地与云端 Agent。",
-        "平台提供云沙箱弹性扩缩容、基于 OpenViking 的跨会话长期记忆和统一运行看板，公测至今已服务超 10000 家客户，累计运行超 1000 万个 Session。"
+        "开发者把个人 skills、custom agents 和 custom instructions 推送到 dotfiles 仓库后，Copilot 云端会话即可在任意客户端沿用同一套配置。",
+        "此前 ~/.copilot 中的本地配置仅限单机使用，新能力现已在 github.com 与 GitHub Enterprise Cloud 正式上线。"
       ],
       "sources": 1
     },
     {
-      "title": "四州总检察长起诉 Alphabet、Google、OpenAI、Anthropic、Meta、SpaceX 及阿里、DeepSeek、月之暗面、Z.ai 等公司，主张现有法律足以约束前沿 AI，请求法院在安全可独立验证前叫停高风险 AI 的开发与发布",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "score": 48.3,
-      "newest": "2026-12-17T04:48:54+08:00",
+      "title": "火山引擎发布全托管 Agent 平台「火山 Managed Agents」并全量上线：以统一 Agent API 嵌入企业系统，公测已服务超 1 万家客户、累计运行超 1000 万个 Session",
+      "url": "https://www.aibase.com/news/32962",
+      "score": 48.5,
+      "newest": "2026-12-17T19:40:44.546638+08:00",
       "bullets": [
-        "TechCrunch 报道，罗德岛、肯塔基、新墨西哥、新罕布什尔四州总检察长起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai。",
-        "起诉方主张现有法律已足以约束前沿 AI，请求联邦法官在安全性可被独立验证之前，叫停高风险 AI 系统的开发与发布。"
+        "火山引擎 12 月 17 日发布全托管 Agent 平台「火山 Managed Agents」，可通过火山方舟控制台接入；本地已跑通的 Agent Loop 无需重写即可迁移上云，并支持自托管模式连接本地与云端 Agent。",
+        "平台提供云沙箱弹性扩缩容、基于 OpenViking 的跨会话长期记忆和统一运行看板，公测至今已服务超 10000 家客户，累计运行超 1000 万个 Session。"
       ],
       "sources": 1
     },
@@ -193,37 +158,47 @@
         "Freefall 不绑定 Skydive 所用模型，可接入 Claude、Gemini、OpenRouter 等任意模型，也无需 ChatGPT Pro 订阅。"
       ],
       "sources": 2
+    },
+    {
+      "title": "Anthropic 推出「使用 Claude 登录」测试版：用户可用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件，覆盖全部套餐",
+      "url": "https://www.aibase.com/news/32963",
+      "score": 46.0,
+      "newest": "2026-12-17T19:40:44.546638+08:00",
+      "bullets": [
+        "Anthropic 12 月 17 日宣布推出「使用 Claude 登录」（Signing in with Claude），用户可直接用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件。",
+        "该功能仍处于测试阶段，覆盖 Free、Pro、Max、Ultra 和 Team 全部套餐，目前仅用于创建账户与登录。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Ai2 在 vLLM 中为视觉语言模型 Molmo 3 新增图像分割与无文本指向支持并开源插件",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "score": 44.8,
+      "newest": "2026-12-18T03:24:18+08:00",
+      "bullets": [
+        "Ai2 团队详细分享了将 Molmo 3 的注意力指向（pointing）和分割头移植到 vLLM 的工程实现，通过假 token（如 <|PATCH_591|>）与侧通道传递位置 ID。",
+        "同步开源 Molmo 3 的 vLLM 插件、模型与技术报告，方便开发者在高吞吐推理框架中直接调用视觉定位与分割能力。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Google Notebook 逐步推出沉浸式音频概览：支持配乐与音效、最多 10 位主持人并自定义角色，先向 Pro 和 Ultra 用户开放",
+      "url": "https://x.com/joshwoodward/status/2133262953063534669",
+      "score": 44.7,
+      "newest": "2026-12-17T15:21:39.484733+08:00",
+      "bullets": [
+        "Google Labs 的 Josh Woodward 宣布在 Notebook 中逐步推出沉浸式音频概览，称其为对原有播客格式的最大升级。",
+        "新功能支持添加音乐和音效、最多 10 位主持人，并可自定义其角色（如双主播、主持加嘉宾）。",
+        "目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内逐步覆盖免费用户。"
+      ],
+      "sources": 2
     }
   ],
   "focus_24h": [
     {
-      "title": "Google DeepMind 发布实时语音对话模型 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：Duplex 1 可同时看、听、说，在 Artificial Analysis 语音对话指数首秀即列第一；两款模型已上线 AI Studio，Live 1 已进入 Gemini 移动端应用",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "score": 72.8,
-      "bullets": [
-        "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者基于升级后的 Gemini 4 Live 底座，声音更自然、更有表现力，并支持实时视频与屏幕理解。",
-        "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说，用户可以边想边说、中途插话或给出简短回应而不打断它，主要针对英语优化；Gemini Live 1 面向全球规模的语音智能体，覆盖 70 多种语言、2000 多种声音，多语言任务完成能力和多步工具调用更强。",
-        "Gemini Live Duplex 1 在 Artificial Analysis 语音对话指数首秀即排名第一，Gemini Live 1 升至第三；两款均已上线 Google AI Studio 并可通过 Live Interactions API 调用，Gemini Live 1 已在 Gemini 移动端应用的 Gemini Live 中推出，两款模型支持隐式上下文缓存，缓存输入 token 优惠 95%。"
-      ],
-      "links": [
-        {
-          "label": "Google DeepMind",
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "date": "2026-12-17"
-        },
-        {
-          "label": "Google Blog",
-          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    {
       "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
       "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-      "score": 69.0,
+      "score": 70.0,
       "bullets": [
         "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
         "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
@@ -257,26 +232,43 @@
       ]
     },
     {
-      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium：面向网络防御，在 Chrome 测试中发现的已验证漏洞是同类模型的 5 倍，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "score": 63.2,
+      "title": "腾讯混元发布图像生成与编辑模型 Hy Image 3.5 正式版：综合能力较 preview 版提升超 30%，新增多轮一致性编辑、透明图、组图生成与视觉指代，2K 图 API 0.20 元/张",
+      "url": "https://www.aibase.com/news/32954",
+      "score": 55.3,
       "bullets": [
-        "Google DeepMind 12 月 17 日（北京时间）发布前沿网络安全模型 Gemini Titanium，主打网络防御；通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供，该层级需要额外审核并采用最严格的安全控制。",
-        "Chrome 安全团队借助 CodeMender 测试，Titanium 发现的已验证漏洞是同类竞品模型的 5 倍，包括 140 个此前未知的漏洞，补丁质量在 97% 以上的案例中优于其他领先模型；Wiz 在其 Red Agent 渗透测试中用它在 15 分钟内完成此前 370 多个智能体小时都未发现的绕过。",
-        "Mandiant 的模拟演练中，Titanium 在不到两小时内找到全部已知提权路径；Google Security Operations 的真实告警基准准确率 85.2%，速度比此前最高分模型快 2.3 倍以上。"
+        "腾讯混元 12 月 17 日发布混元图像 3.5（Hy Image 3.5）正式版，支持文生图与图生图，单次最多上传 5 张参考图，最高 2K 分辨率，可基于历史上下文连续编辑。",
+        "图生图强化多轮一致性，新增透明生成、组图生成、视觉指代三项能力；腾讯内部数百名设计师盲测显示正式版综合能力较 preview 版提升超 30%。",
+        "腾讯云 API 生成 2K 图像定价为中国 0.2 元/张；官方表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6 仍有差距。"
       ],
       "links": [
         {
-          "label": "Google DeepMind",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "label": "AIbase",
+          "title": "腾讯混元发布Hy Image3.5:综合能力较preview提升超30%，2K图0.20元/张",
+          "url": "https://www.aibase.com/news/32954",
           "date": "2026-12-17"
         },
         {
-          "label": "Google Blog",
-          "title": "Advancing frontier cyber defense with Gemini Titanium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "date": "2026-12-17"
+          "label": "腾讯混元",
+          "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+          "url": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "title": "Google 发布面向生物医学的 EmbeddingGemma：统一医学影像、临床文本与单细胞嵌入，33 项基准中 32 项领先",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "score": 50.4,
+      "bullets": [
+        "EmbeddingGemma for Biomedicine 将医学影像、临床文本与单细胞数据统一到同一嵌入空间，在 33 项生物医学基准测试中拿下 32 项第一。",
+        "支持 Matryoshka 维数截断，可将 768 维嵌入压缩至 256 维，检索存储开销最多降低 3 倍。"
+      ],
+      "links": [
+        {
+          "label": "Google AI Blog",
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "date": "2026-12-18"
         }
       ]
     }
@@ -923,9 +915,9 @@
       "tt-a1i/archify",
       "obra/superpowers",
       "affaan-m/ECC",
+      "koala73/worldmonitor",
       "mvanhorn/last30days-skill",
-      "cathrynlavery/diagram-design",
-      "lemomo-ai/lemo-opuscar"
+      "cathrynlavery/diagram-design"
     ],
     "Agent": [
       "stablyai/orca",

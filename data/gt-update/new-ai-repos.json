@@ -1,86 +1,146 @@
 [
- {
-  "full": "Leonxlnx/cinetic",
-  "name": "cinetic",
-  "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-  "lang": "TypeScript",
-  "stars": 2573,
-  "week": 829,
-  "topics": [],
-  "url": "https://github.com/Leonxlnx/cinetic",
-  "_sources": [
-   "typescript"
-  ],
-  "types": [
-   "Skill",
-   "应用与产品"
-  ]
- },
- {
-  "full": "monid-ai/monid",
-  "name": "monid",
-  "desc": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
-  "lang": "TypeScript",
-  "stars": 6144,
-  "week": 623,
-  "topics": [],
-  "url": "https://github.com/monid-ai/monid",
-  "_sources": [
-   "typescript"
-  ],
-  "types": [
-   "Agent",
-   "开发工具链"
-  ]
- },
- {
-  "full": "0xShug0/audio.cpp",
-  "name": "audio.cpp",
-  "desc": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
-  "lang": "C++",
-  "stars": 4863,
-  "week": 161,
-  "topics": [],
-  "url": "https://github.com/0xShug0/audio.cpp",
-  "_sources": [
-   "cpp"
-  ],
-  "types": [
-   "模型与推理"
-  ]
- },
- {
-  "full": "yuga-hashimoto/and-code",
-  "name": "and-code",
-  "desc": "Native Android GUI for running AI coding agents locally on-device. No terminal or PC required.",
-  "lang": "Kotlin",
-  "stars": 540,
-  "week": 73,
-  "topics": [],
-  "url": "https://github.com/yuga-hashimoto/and-code",
-  "_sources": [
-   "kotlin"
-  ],
-  "types": [
-   "Agent",
-   "应用与产品",
-   "Skill"
-  ]
- },
- {
-  "full": "modelcontextprotocol/registry",
-  "name": "registry",
-  "desc": "A community driven registry service for Model Context Protocol (MCP) servers.",
-  "lang": "Go",
-  "stars": 7577,
-  "week": 32,
-  "topics": [],
-  "url": "https://github.com/modelcontextprotocol/registry",
-  "_sources": [
-   "go"
-  ],
-  "types": [
-   "Skill"
-  ]
- }
+  {
+    "full": "koala73/worldmonitor",
+    "name": "worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 95398,
+    "week": 3507,
+    "topics": [],
+    "url": "https://github.com/koala73/worldmonitor",
+    "_sources": [
+      "all",
+      "typescript"
+    ]
+  },
+  {
+    "full": "Gamer92000/echo-dot-assist",
+    "name": "echo-dot-assist",
+    "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "lang": "C",
+    "stars": 2507,
+    "week": 568,
+    "topics": [],
+    "url": "https://github.com/Gamer92000/echo-dot-assist",
+    "_sources": [
+      "c"
+    ]
+  },
+  {
+    "full": "Wei-Shaw/sub2api",
+    "name": "sub2api",
+    "desc": "Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
+    "lang": "Go",
+    "stars": 47678,
+    "week": 481,
+    "topics": [],
+    "url": "https://github.com/Wei-Shaw/sub2api",
+    "_sources": [
+      "go"
+    ]
+  },
+  {
+    "full": "datawhalechina/Agent-Learning-Hub",
+    "name": "Agent-Learning-Hub",
+    "desc": "AI Agent 学习路线与资料库收集",
+    "lang": "HTML",
+    "stars": 10133,
+    "week": 177,
+    "topics": [],
+    "url": "https://github.com/datawhalechina/Agent-Learning-Hub",
+    "_sources": [
+      "html"
+    ]
+  },
+  {
+    "full": "monicahq/monica",
+    "name": "monica",
+    "desc": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+    "lang": "PHP",
+    "stars": 26091,
+    "week": 105,
+    "topics": [],
+    "url": "https://github.com/monicahq/monica",
+    "_sources": [
+      "php"
+    ]
+  },
+  {
+    "full": "NirDiamant/agents-towards-production",
+    "name": "agents-towards-production",
+    "desc": "End-to-end, code-first tutorials for building production-grade GenAI agents. From prototype to enterprise deployment.",
+    "lang": "Jupyter Notebook",
+    "stars": 22096,
+    "week": 69,
+    "topics": [],
+    "url": "https://github.com/NirDiamant/agents-towards-production",
+    "_sources": [
+      "jupyter-notebook"
+    ]
+  },
+  {
+    "full": "comet-ml/opik",
+    "name": "opik",
+    "desc": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
+    "lang": "Java",
+    "stars": 23655,
+    "week": 64,
+    "topics": [],
+    "url": "https://github.com/comet-ml/opik",
+    "_sources": [
+      "java"
+    ]
+  },
+  {
+    "full": "datawhalechina/self-llm",
+    "name": "self-llm",
+    "desc": "《开源大模型食用指南》针对中国宝宝量身打造的基于Linux环境快速微调（全参数/Lora）、部署国内外开源大模型（LLM）/多模态大模型（MLLM）教程",
+    "lang": "Jupyter Notebook",
+    "stars": 32996,
+    "week": 52,
+    "topics": [],
+    "url": "https://github.com/datawhalechina/self-llm",
+    "_sources": [
+      "jupyter-notebook"
+    ]
+  },
+  {
+    "full": "aldinokemal/go-whatsapp-web-multidevice",
+    "name": "go-whatsapp-web-multidevice",
+    "desc": "GOWA - WhatsApp REST API with support for UI, Voice Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+    "lang": "Go",
+    "stars": 5227,
+    "week": 48,
+    "topics": [],
+    "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+    "_sources": [
+      "go"
+    ]
+  },
+  {
+    "full": "pestphp/pest",
+    "name": "pest",
+    "desc": "The elegant testing framework for PHP developers and AI agents.",
+    "lang": "PHP",
+    "stars": 11805,
+    "week": 7,
+    "topics": [],
+    "url": "https://github.com/pestphp/pest",
+    "_sources": [
+      "php"
+    ]
+  },
+  {
+    "full": "wvlet/wvlet",
+    "name": "wvlet",
+    "desc": "Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read and edit.",
+    "lang": "Scala",
+    "stars": 165,
+    "week": 0,
+    "topics": [],
+    "url": "https://github.com/wvlet/wvlet",
+    "_sources": [
+      "scala"
+    ]
+  }
 ]
