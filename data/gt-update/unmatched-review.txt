@@ -1,20 +1,17 @@
-2026-12-17 morning refresh
-Trending: 29 weekly pages, 441 repos. Pool 548 (was 541).
-Added new AI repos (executor judgment from repo description/README/topics, recorded in cache as executor-morning-model):
-- openai/skills [Skill] — Agent Skills catalog for Codex (deprecated in favor of openai/plugins)
-- openai/plugins [Skill, 开发工具链] — curated Codex plugin examples (skills/, .mcp.json, agents/, commands/)
-- netease-youdao/LobsterAI [Agent, 应用与产品, Skill] — local-first desktop AI agent, multi-agent, MCP
-- 0xNyk/council-of-high-intelligence [Skill, Agent] — multi-persona deliberation skill/plugin for Claude Code, Codex, Gemini CLI, OpenCode
-- simular-ai/Agent-S [Agent] — open-source computer-use agents
-- vllm-project/semantic-router [模型与推理, 开发工具链] — LLM router / AI gateway / mixture-of-models
-- Google-Health/medgemma [模型与推理] — Gemma 3 variants for medical text and image comprehension
-Reviewed and not added (not primarily AI): bex-co/bex (PaaS, "AI-native" marketing), rustdesk/rustdesk, codecrafters-io/build-your-own-x, Zaneris/passenger, and other general software repos newly on trending.
-Excluded (not primarily AI), carried from prior runs: koala73/worldmonitor, Shubhamsaboo/awesome-llm-apps, datawhalechina/Agent-Learning-Hub, monicahq/monica, NirDiamant/agents-towards-production, evidentlyai/evidently, glpi-project/glpi-agent, etc.
-Weekly stars: refreshed from this morning's trending snapshot. Pool repos absent from trending keep their stored weekly stars.
+2026-12-17 evening refresh
+Trending: 29 weekly pages, 444 repos. Pool 553 (was 548).
+Added new AI repos (executor judgment from repo description/topics, recorded in data/repo-type-cache.json as executor-evening-model):
+- Leonxlnx/cinetic [Skill, 应用与产品] — cinematic launch films/motion design from code, directed by a coding agent (agent-skills, claude-skills)
+- monid-ai/monid [Agent, 开发工具链] — "OpenRouter for agent tools"
+- 0xShug0/audio.cpp [模型与推理] — C++ inference engine for audio models (TTS/STT/music generation)
+- yuga-hashimoto/and-code [Agent, 应用与产品, Skill] — Android GUI for running AI coding agents on-device (MCP)
+- modelcontextprotocol/registry [Skill] — MCP server registry (MCP -> Skill)
+Reviewed and not added (not primarily AI): horizon-rust/horizon, qbittorrent/qBittorrent, gofiber/fiber, juliangarnier/anime, mozilla-firefox/firefox, and other general software repos newly on trending.
+Not added (previously cached but never in pool): Wei-Shaw/sub2api (subscription relay/sharing service).
+Weekly stars: refreshed from this evening's trending snapshot. Pool repos absent from trending keep their stored weekly stars.
 
-News: radar archive generated 2026-12-16T15:58:31.836373Z (2026-12-16 23:58 Asia/Shanghai); primary and GitHub copies identical; latest-24h has no items missing from the archive. Carried 45 earlier supplements (0 now in radar). Radar aihot source still failing, so supplemented from the AI HOT API. AIBase: no articles after 32941 (32942–32975 return 404); zh 32938–32941 carried. WayToAGI latest day still 2026-12-15. Official RSS: added Anthropic Model Hardware Standard with Arm, DeepMind Gemini Live 1/Duplex 1, Google blog Gemini Titanium, GitHub MCP Apps in Copilot app, GitHub agentic autofix via REST API. Left out: OpenAI Brex customer story, GitHub enterprise teams size / GEI IP ranges (not AI).
-Excluded supplement: aihot Gemini API changelog #12-16-2026 (Gemini Live 1/Duplex 1) — differs only by fragment from the 11-18 changelog link inside m119-gemini4-neon; the generator ignores URL fragments when matching link timestamps, so keeping it pulled the old Gemini 4 Neon bundle into the 24h window. The Gemini Live launch is covered by DeepMind + Google blog links.
-Candidates in window: 269; matched 236; unmatched 33.
-Bundles: 21 new standalone bundles. Same-event merges within new bundles: Gemini Live (DeepMind + Google blog); Gemini Titanium (DeepMind + Google blog).
-Kept separate: Skydive hands-on X post vs Skydive launch and earlier WeChat hands-on; GPT-6.3 Astra ARC-AGI-3 result vs GPT-6.3 launch; Requesty benchmark vs DeepSeek V4.1 Flash 1214 release; Meta Muse Video/Image 2 vs Muse Windows client; Gemini Live 1/Duplex 1 models vs Gemini agent/Live app upgrade (12-15); Claude for M365 update vs Claude office bundle; Claude account bans explanation; state AG lawsuit.
-Not bundled: GitHub changelog entries not about AI (none new besides those bundled); HF tokenizers v1.0.0 (library release, not AI news event) — left as unmatched; Deutsche Telekom customer story.
+News: radar archive generated 2026-12-17T07:21:39.484733Z (2026-12-17 15:21 Asia/Shanghai); primary and GitHub copies identical; latest-24h has no items missing from the archive. Carried 56 earlier supplements (9 of the morning's supplements are now in the radar itself). AI HOT API moved to https://aihot.news/api/v1/items (compressed responses only); Anthropic RSS now 404, checked via community mirror and anthropic.com/news page (nothing new). AIBase: 32962-32964 published after the radar snapshot (32965 daily digest), added. WayToAGI latest day 2026-12-16 (7 community posts, tutorials/reviews -> standalone low-score bundles).
+Candidates in window: 311; unmatched vs morning bundles 57; still uncovered after bundling 15 (non-AI GitHub changelog entries, customer stories, HF tokenizers, iOS 27.4 beta, Wiz security write-ups — same as prior runs).
+Bundles: 35 new standalone bundles. Same-event merges: Hy Image 3.5 (AIbase + Tencent Hunyuan official); Skydive reverse-engineered Freefall (AIbase + IT之家); former researchers safety testimony (AIbase + TechCrunch); Meta employee token budget (AIbase x2).
+Attached same-event reports to existing bundles: AIbase + Meta Newsroom + Artificial Analysis Muse Video 2 reports -> morn1217-meta-muse-video-image-2; AIbase Gemini Notebook immersive audio -> morn1217-google-notebook-immersive-audio.
+Kept separate: Skydive reverse-engineering/Freefall vs Skydive launch and hands-on reviews; WayToAGI Skydive hands-on vs earlier hands-on posts; Seedance 2.6 review vs launch; Vercel AI Gateway availability of Gemini Live 1/Duplex 1 vs the model launch; GPT-6.3 Astra tutorials/tests; HappyWan 4K mode vs Alibaba MaaS ARR news; AIbase daily roundup; Meta Muse glasses beta vs Muse Video/Image 2 and Muse Windows client.

@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 548,
+  "pool": 553,
   "news": 10,
-  "news_window": "近 7 天（2026-12-11 ~ 2026-12-17）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 269 · 资讯束",
+  "news_window": "近 7 天（2026-12-11 ~ 2026-12-17）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 311 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,37 +78,13 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-16 06:15 ~ 12-17 06:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 59 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-16 19:16 ~ 12-17 19:16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 55 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
-      "url": "https://openai.com/index/meet-skydive",
-      "score": 76.1,
-      "newest": "2026-12-16T13:01:28.865751+08:00",
-      "bullets": [
-        "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
-        "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
-        "即日起向欧洲经济区、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户推出，Windows 版稍后跟进；用量计入 ChatGPT 与 Codex 额度，Pro 500 用户可选更快的 Fastest 档。"
-      ],
-      "sources": 4
-    },
-    {
-      "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "score": 75.4,
-      "newest": "2026-12-16T16:04:29.701895+08:00",
-      "bullets": [
-        "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
-        "Lyria 4 在生成前先规划歌曲：分析音频时把曲目拆成带时间戳的段落，识别各段乐器、过渡、速度（BPM）、风格与歌词，并据此规划从前奏到尾奏的结构，支持 45 秒到 5 分钟的曲目；生成后仍可通过对话修改特定段落、乐器或歌词。",
-        "即日起在 Google Flow Music、Gemini API、Google AI Studio 上线，符合条件的 Google AI Ultra 订阅用户可在 Gemini 应用中使用，并通过 API 在 Gemini for business 中私测。"
-      ],
-      "sources": 6
-    },
     {
       "title": "Google DeepMind 发布实时语音对话模型 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：Duplex 1 可同时看、听、说，在 Artificial Analysis 语音对话指数首秀即列第一；两款模型已上线 AI Studio，Live 1 已进入 Gemini 移动端应用",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "score": 70.8,
-      "newest": "2026-12-17T04:03:38+08:00",
+      "score": 72.8,
+      "newest": "2026-12-17T04:07:25+08:00",
       "bullets": [
         "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者基于升级后的 Gemini 4 Live 底座，声音更自然、更有表现力，并支持实时视频与屏幕理解。",
         "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说，用户可以边想边说、中途插话或给出简短回应而不打断它，主要针对英语优化；Gemini Live 1 面向全球规模的语音智能体，覆盖 70 多种语言、2000 多种声音，多语言任务完成能力和多步工具调用更强。",
@@ -117,45 +93,21 @@
       "sources": 2
     },
     {
-      "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 69.2,
-      "newest": "2026-12-16T13:01:28.865751+08:00",
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "score": 69.0,
+      "newest": "2026-12-17T15:21:39.484733+08:00",
       "bullets": [
-        "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
-        "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
-        "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
+        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
+        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
+        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
       ],
-      "sources": 3
-    },
-    {
-      "title": "火山引擎 FORCE 大会发布 Seedance 2.6 视频生成模型，并推出豆包大模型 Seed2.2 Turbo 与豆包世界模型 Seed-World 1.0 Preview；Seedance 2.6 旗舰版与 Flash 版本周上线",
-      "url": "https://www.aibase.com/news/32934",
-      "score": 64.2,
-      "newest": "2026-12-16T16:04:29.701895+08:00",
-      "bullets": [
-        "火山引擎 12 月 16 日在上海 FORCE 原动力大会上集中发布新一代视频生成模型 Seedance 2.6、豆包大模型 Seed2.2 Turbo 与豆包世界模型 Seed-World 1.0 Preview。",
-        "Seedance 2.6 在高动态画面、画面美感与长镜头一致性上较 2.5 提升，提示词遵循能力更强，并强化创意、素材理解、视频编辑与延长；火山引擎总裁谭待称将提供旗舰版与 Flash 版、本周上线，下一代 Seedance 3.0 已在路上。",
-        "Seed-World 1.0 Preview 可把单张平面图像还原为可探索场景，支持自然语言触发事件与机位调整，并具备记忆能力；Seed2.2 Turbo 新增音频输入，面向游戏开发、3D 建模等多模态 Agent 任务。谭待公布豆包日均 Token 调用量达 400 万亿、同比增长 6 倍，截至 11 月底字节大模型业务 ARR 突破 500 亿元人民币。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "谷歌为 Gemini Mac 和 Windows 应用推出四项免费更新：Mac 版 computer use 向免费账户开放，可在后台填表、比价、修图",
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "score": 62.4,
-      "newest": "2026-12-16T13:01:28.865751+08:00",
-      "bullets": [
-        "The Decoder 报道，谷歌宣布为 Mac 和 Windows 上的 Gemini 应用推出四项免费更新；Mac 版 computer use 现在也向免费账户开放，AI 可在后台填网页表单、比较运费报价或编辑照片，不占用屏幕和鼠标。",
-        "Gemini 还可直接连接 Apple 邮件、备忘录、提醒事项、日历和信息，Mac 应用能把笔记、CSV 文件或文件夹转换成文档、演示文稿和网页应用。",
-        "Windows 版新增按 Alt+G 打开的迷你对话，以及共享已打开窗口和在安全沙箱中访问本地文件夹的选项；computer use 以英语在美国、印度、日本和韩国推出。"
-      ],
-      "sources": 2
+      "sources": 4
     },
     {
       "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium：面向网络防御，在 Chrome 测试中发现的已验证漏洞是同类模型的 5 倍，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "score": 62.2,
+      "score": 63.2,
       "newest": "2026-12-17T00:00:35+08:00",
       "bullets": [
         "Google DeepMind 12 月 17 日（北京时间）发布前沿网络安全模型 Gemini Titanium，主打网络防御；通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供，该层级需要额外审核并采用最严格的安全控制。",
@@ -165,131 +117,89 @@
       "sources": 2
     },
     {
-      "title": "英伟达发布首款开放权重决策模型 Nemotron 3.5 Decision（80 亿参数）：可在 Hugging Face 免费获取并用自有数据后训练，切入 TypeSafe AI 的 Jev 决策模型赛道",
-      "url": "https://www.aibase.com/news/32913",
-      "score": 60.3,
-      "newest": "2026-12-16T13:01:28.865751+08:00",
+      "title": "腾讯混元发布图像生成与编辑模型 Hy Image 3.5 正式版：综合能力较 preview 版提升超 30%，新增多轮一致性编辑、透明图、组图生成与视觉指代，2K 图 API 0.20 元/张",
+      "url": "https://www.aibase.com/news/32954",
+      "score": 55.3,
+      "newest": "2026-12-17T11:15:01.204471+08:00",
       "bullets": [
-        "英伟达 12 月 15 日发布首款开放权重、可定制的 80 亿参数决策模型 Nemotron 3.5 Decision，与前 OpenAI 研究员创立的 TypeSafe AI 及其 9 月推出的 Jev 模型竞争。",
-        "决策模型速度快、成本低，面向评估决策概率等简单、可重复的任务，常配合 AI 智能体运行；据 Vercel AI 网关截至 11 月的数据，决策模型已占该服务全部模型请求的四分之一。",
-        "该模型可在 Hugging Face 免费获取，支持用自有数据后训练，可用于操作前安全检查、把低概率决策转给更大模型或人工；CrowdStrike、Docusign、SAP、ServiceNow 等企业已采用。"
+        "腾讯混元 12 月 17 日发布混元图像 3.5（Hy Image 3.5）正式版，支持文生图与图生图，单次最多上传 5 张参考图，最高 2K 分辨率，可基于历史上下文连续编辑。",
+        "图生图强化多轮一致性，新增透明生成、组图生成、视觉指代三项能力；腾讯内部数百名设计师盲测显示正式版综合能力较 preview 版提升超 30%。",
+        "腾讯云 API 生成 2K 图像定价为中国 0.2 元/张；官方表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6 仍有差距。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "Perplexity 开放 Hydra 1 Flash 模型权重与独立 harness，并发布论文；权重托管于 Hugging Face，代码位于 GitHub",
+      "url": "https://x.com/perplexity_ai/status/2133248617842622697",
+      "score": 52.9,
+      "newest": "2026-12-17T01:11:18+08:00",
+      "bullets": [
+        "Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，并发布论文 PDF。",
+        "权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。"
       ],
       "sources": 1
     },
     {
-      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
-      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-      "score": 58.4,
-      "newest": "2026-12-16T15:00:00+08:00",
+      "title": "Claude Code 推出 /ship 命令：自动提交、创建 PR 并审查，之后最长七天持续跟进，修复失败的检查、解决冲突并回复审阅者",
+      "url": "https://x.com/adocomplete/status/2133275980990914957",
+      "score": 51.5,
+      "newest": "2026-12-17T03:00:02+08:00",
       "bullets": [
-        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
-        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
-        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
+        "Anthropic 开发者关系团队的 Ado Kukic 演示 Claude Code 新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。",
+        "之后最长七天内它会持续跟进，修复失败的检查、解决冲突并回复审阅者，用户只需按下合并。"
       ],
       "sources": 1
     },
     {
-      "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端：可从微软商店下载，兼容 x64 与 ARM64，用户可选择是否授予电脑操作权限",
-      "url": "https://www.aibase.com/news/32923",
-      "score": 53.5,
-      "newest": "2026-12-16T13:01:28.865751+08:00",
+      "title": "Replit 收购开源 AI 编程智能体 Cline：交易规模约 1.1 亿美元，为 Replit 迄今最大一笔收购；Cline 以 VS Code 扩展发布，安装量约 625 万次",
+      "url": "https://www.aibase.com/news/32956",
+      "score": 49.2,
+      "newest": "2026-12-17T15:21:39.484733+08:00",
       "bullets": [
-        "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，用户现可通过微软商店下载；这兑现了 Meta 今年 10 月的承诺，延续 9 月发布 Mac 版的跨平台节奏。",
-        "客户端是完整的 Windows 原生应用而非渐进式网页应用，兼容 x64 与 ARM64 设备；用户可按需选择是否授予它操作电脑的权限。",
-        "Meta 曾在 10 月披露已有超过 1000 万人创建了 Muse 智能体。"
+        "据 The Information 报道，Replit 总裁 Michele Catasta 确认收购开源 AI 编程智能体 Cline，交易价值接近 Cline 最近一轮约 1.1 亿美元的估值，是 Replit 迄今规模最大的一笔交易。",
+        "Cline 采用 Apache 2.0 协议，在 VS Code 应用市场安装量约 625 万次，每天有超过 10 万名开发者使用，团队共 17 名工程师和研究人员。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "火山引擎发布全托管 Agent 平台「火山 Managed Agents」并全量上线：以统一 Agent API 嵌入企业系统，公测已服务超 1 万家客户、累计运行超 1000 万个 Session",
+      "url": "https://www.aibase.com/news/32962",
+      "score": 48.5,
+      "newest": "2026-12-17T15:25:39+08:00",
+      "bullets": [
+        "火山引擎 12 月 17 日发布全托管 Agent 平台「火山 Managed Agents」，可通过火山方舟控制台接入；本地已跑通的 Agent Loop 无需重写即可迁移上云，并支持自托管模式连接本地与云端 Agent。",
+        "平台提供云沙箱弹性扩缩容、基于 OpenViking 的跨会话长期记忆和统一运行看板，公测至今已服务超 10000 家客户，累计运行超 1000 万个 Session。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "四州总检察长起诉 Alphabet、Google、OpenAI、Anthropic、Meta、SpaceX 及阿里、DeepSeek、月之暗面、Z.ai 等公司，主张现有法律足以约束前沿 AI，请求法院在安全可独立验证前叫停高风险 AI 的开发与发布",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "score": 48.3,
+      "newest": "2026-12-17T04:48:54+08:00",
+      "bullets": [
+        "TechCrunch 报道，罗德岛、肯塔基、新墨西哥、新罕布什尔四州总检察长起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 以及阿里巴巴、DeepSeek、Moonshot AI、Z.ai。",
+        "起诉方主张现有法律已足以约束前沿 AI，请求联邦法官在安全性可被独立验证之前，叫停高风险 AI 系统的开发与发布。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 电脑操控智能体 Skydive 发布后被开发者逆向，30 分钟做出免费开源 macOS 替代方案 Freefall，社区还出现 Opensky 等平替",
+      "url": "https://www.aibase.com/news/32947",
+      "score": 48.2,
+      "newest": "2026-12-17T11:15:01.204471+08:00",
+      "bullets": [
+        "OpenAI 发布电脑操控智能体 Skydive 后不到 48 小时，开发者 @WalidBou07 借助 Skydive 本身逆向，30 分钟内做出免费开源的 macOS 替代方案 Freefall。",
+        "Freefall 不绑定 Skydive 所用模型，可接入 Claude、Gemini、OpenRouter 等任意模型，也无需 ChatGPT Pro 订阅。"
       ],
       "sources": 2
     }
   ],
   "focus_24h": [
     {
-      "title": "OpenAI 发布 Skydive：macOS 版 ChatGPT 桌面应用中的电脑操控界面，可用语音或文字实时指挥点击、输入和导航，操作速度比现有 computer use 快 10 倍以上",
-      "url": "https://openai.com/index/meet-skydive",
-      "score": 76.1,
-      "bullets": [
-        "OpenAI 12 月 15 日（北京时间凌晨 2 时）发布 Skydive，用户通过语音或文字告诉它要做什么，它会实时查看屏幕并点击、输入、在桌面应用间导航，用户可全程观看、随时反馈或接手；还能在屏幕上叠加图形说明操作。",
-        "Skydive 改为向模型持续发送整个桌面的实时视频流，而非反复截图；语音直接以音频 token 流输入模型。OpenAI 称默认档响应速度比同模型在现有 ChatGPT computer use 中快 17 倍，OSWorld 2.1 上准确率相近、每项任务约 2 分钟，此前约 11 分钟。",
-        "即日起向欧洲经济区、英国、瑞士以外的所有 Pro 用户和全球 Business Premium 用户推出，Windows 版稍后跟进；用量计入 ChatGPT 与 Codex 额度，Pro 500 用户可选更快的 Fastest 档。"
-      ],
-      "links": [
-        {
-          "label": "OpenAI",
-          "title": "Meet Skydive",
-          "url": "https://openai.com/index/meet-skydive",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "AIbase",
-          "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
-          "url": "https://www.aibase.com/news/32906",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "Latent Space",
-          "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "WayToAGI",
-          "title": "OpenAI 发布 Skydive：语音直控电脑，比人快50倍",
-          "url": "https://waytoagi.feishu.cn/wiki/OM3XwgWx5io1P5k6c5jceGuJnCd?from=from_copylink",
-          "date": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "title": "谷歌发布音乐生成模型 Lyria 4：先规划带时间戳的歌曲结构，可围绕用户录音创作、改写单个段落或替换乐器分轨，已上线 Flow Music、AI Studio、Gemini API 与 Gemini 应用",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "score": 75.4,
-      "bullets": [
-        "Google DeepMind 12 月 15 日发布音乐生成模型 Lyria 4，定位为录音室里的协作者：可围绕用户自己的录音构建歌曲、改写特定段落、替换乐器分轨，而不必从头生成。",
-        "Lyria 4 在生成前先规划歌曲：分析音频时把曲目拆成带时间戳的段落，识别各段乐器、过渡、速度（BPM）、风格与歌词，并据此规划从前奏到尾奏的结构，支持 45 秒到 5 分钟的曲目；生成后仍可通过对话修改特定段落、乐器或歌词。",
-        "即日起在 Google Flow Music、Gemini API、Google AI Studio 上线，符合条件的 Google AI Ultra 订阅用户可在 Gemini 应用中使用，并通过 API 在 Gemini for business 中私测。"
-      ],
-      "links": [
-        {
-          "label": "Google DeepMind",
-          "title": "Lyria 4: Evolving music generation into co-production",
-          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "Google",
-          "title": "Lyria 4: Evolving music generation into co-production",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "The Verge",
-          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "TNW",
-          "title": "Google’s Lyria 4 lets musicians edit one section of an AI song",
-          "url": "https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "Ars Technica",
-          "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-          "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "AIbase",
-          "title": "谷歌DeepMind发布音乐模型Lyria4，支持生成5分钟歌曲及分轨编辑",
-          "url": "https://www.aibase.com/news/32936",
-          "date": "2026-12-16"
-        }
-      ]
-    },
-    {
       "title": "Google DeepMind 发布实时语音对话模型 Gemini Live 1 与首个全双工模型 Gemini Live Duplex 1：Duplex 1 可同时看、听、说，在 Artificial Analysis 语音对话指数首秀即列第一；两款模型已上线 AI Studio，Live 1 已进入 Gemini 移动端应用",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "score": 70.8,
+      "score": 72.8,
       "bullets": [
         "Google DeepMind 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，两者基于升级后的 Gemini 4 Live 底座，声音更自然、更有表现力，并支持实时视频与屏幕理解。",
         "Gemini Live Duplex 1 是谷歌首个全双工模型，可同时看、听、说，用户可以边想边说、中途插话或给出简短回应而不打断它，主要针对英语优化；Gemini Live 1 面向全球规模的语音智能体，覆盖 70 多种语言、2000 多种声音，多语言任务完成能力和多步工具调用更强。",
@@ -306,6 +216,66 @@
           "label": "Google Blog",
           "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "score": 69.0,
+      "bullets": [
+        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
+        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
+        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
+      ],
+      "links": [
+        {
+          "label": "Meta AI",
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "AIbase",
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
+          "url": "https://www.aibase.com/news/32959",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Meta Newsroom",
+          "title": "Meta 发布 Muse Video 2 和 Muse Image 2 创作功能",
+          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+          "date": "2026-12-16"
+        },
+        {
+          "label": "X · Artificial Analysis",
+          "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+          "url": "https://x.com/ArtificialAnlys/status/2133359406905761985",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium：面向网络防御，在 Chrome 测试中发现的已验证漏洞是同类模型的 5 倍，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "score": 63.2,
+      "bullets": [
+        "Google DeepMind 12 月 17 日（北京时间）发布前沿网络安全模型 Gemini Titanium，主打网络防御；通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供，该层级需要额外审核并采用最严格的安全控制。",
+        "Chrome 安全团队借助 CodeMender 测试，Titanium 发现的已验证漏洞是同类竞品模型的 5 倍，包括 140 个此前未知的漏洞，补丁质量在 97% 以上的案例中优于其他领先模型；Wiz 在其 Red Agent 渗透测试中用它在 15 分钟内完成此前 370 多个智能体小时都未发现的绕过。",
+        "Mandiant 的模拟演练中，Titanium 在不到两小时内找到全部已知提权路径；Google Security Operations 的真实告警基准准确率 85.2%，速度比此前最高分模型快 2.3 倍以上。"
+      ],
+      "links": [
+        {
+          "label": "Google DeepMind",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "date": "2026-12-17"
+        },
+        {
+          "label": "Google Blog",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
           "date": "2026-12-17"
         }
       ]
@@ -923,26 +893,26 @@
   "repo_names_overall": [
     "stablyai/orca",
     "heygen-com/hyperframes",
-    "hindsightai/hindsight",
     "BaaRai/ARTEX",
-    "magnitudedev/magnitude",
-    "Niko1221/Strata",
-    "DietrichGebert/ponytail",
-    "mksglu/context-mode",
+    "hindsightai/hindsight",
     "BitterSecurity/Decepticon",
+    "DietrichGebert/ponytail",
+    "magnitudedev/magnitude",
+    "mksglu/context-mode",
+    "Niko1221/Strata",
     "mattpocock/skills"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "heygen-com/hyperframes",
-      "hindsightai/hindsight",
       "BaaRai/ARTEX",
-      "magnitudedev/magnitude",
-      "Niko1221/Strata",
-      "DietrichGebert/ponytail",
-      "mksglu/context-mode",
+      "hindsightai/hindsight",
       "BitterSecurity/Decepticon",
+      "DietrichGebert/ponytail",
+      "magnitudedev/magnitude",
+      "mksglu/context-mode",
+      "Niko1221/Strata",
       "mattpocock/skills"
     ],
     "Skill": [
@@ -960,11 +930,11 @@
     "Agent": [
       "stablyai/orca",
       "heygen-com/hyperframes",
-      "hindsightai/hindsight",
       "BaaRai/ARTEX",
+      "hindsightai/hindsight",
+      "BitterSecurity/Decepticon",
       "DietrichGebert/ponytail",
       "mksglu/context-mode",
-      "BitterSecurity/Decepticon",
       "VoltAgent/awesome-design-md",
       "langbot-app/LangBot",
       "tt-a1i/archify"
@@ -974,33 +944,33 @@
       "Niko1221/Strata",
       "langbot-app/LangBot",
       "affaan-m/ECC",
-      "PurpleDoubleD/locally-uncensored",
       "NousResearch/hermes-agent",
+      "PurpleDoubleD/locally-uncensored",
       "jesdga95/basalt",
       "thesysdev/openui",
-      "unslothai/unsloth",
-      "ggml-org/llama.cpp"
+      "ggml-org/llama.cpp",
+      "unslothai/unsloth"
     ],
     "应用与产品": [
       "heygen-com/hyperframes",
-      "Niko1221/Strata",
       "BitterSecurity/Decepticon",
+      "Niko1221/Strata",
       "langbot-app/LangBot",
+      "NousResearch/hermes-agent",
       "PurpleDoubleD/locally-uncensored",
       "XiaomingX/ai-money-maker-handbook",
-      "NousResearch/hermes-agent",
       "thesysdev/openui",
-      "unslothai/unsloth",
-      "KeygraphHQ/shannon"
+      "KeygraphHQ/shannon",
+      "unslothai/unsloth"
     ],
     "开发工具链": [
+      "DietrichGebert/ponytail",
       "magnitudedev/magnitude",
       "Niko1221/Strata",
-      "DietrichGebert/ponytail",
       "langbot-app/LangBot",
       "mvanhorn/last30days-skill",
-      "jesdga95/basalt",
       "cursor/plugins",
+      "jesdga95/basalt",
       "ethanplusai/sellbird",
       "AlexsJones/llmfit",
       "garrytan/gstack"
@@ -1011,11 +981,11 @@
       "ruvnet/ruflo",
       "ruvnet/RuView",
       "open-webui/open-webui",
-      "openai/openai-cookbook",
       "future-agi/future-agi",
+      "openai/openai-cookbook",
+      "microsoft/generative-ai-for-beginners",
       "anthropics/claude-cookbooks",
-      "anthropics/prompt-eng-interactive-tutorial",
-      "karpathy/nn-zero-to-hero"
+      "anthropics/prompt-eng-interactive-tutorial"
     ]
   }
 }
