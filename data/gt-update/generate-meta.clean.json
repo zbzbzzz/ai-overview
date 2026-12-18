@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 563,
+  "pool": 582,
   "news": 10,
-  "news_window": "近 7 天（2026-12-12 ~ 2026-12-18）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 221 · 资讯束",
+  "news_window": "近 7 天（2026-12-12 ~ 2026-12-18）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 243 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,31 +78,73 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-17 06:06 ~ 12-18 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 50 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-17 19:14 ~ 12-18 19:14）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 41 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
-      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-      "score": 70.0,
-      "newest": "2026-12-17T15:21:39.484733+08:00",
+      "title": "Mistral 发布开放权重模型 Mistral Nano 与 Flash5：与 NVIDIA 合作从零预训练，对标 DeepSeek V4.1 Flash",
+      "url": "https://www.aibase.com/news/32969",
+      "score": 64.8,
+      "newest": "2026-12-18T10:19:42.149685+08:00",
       "bullets": [
-        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
-        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
-        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
+        "Mistral 距上代 Flash4 发布仅四个月推出两款开放权重模型 Mistral Nano 与 Flash5，与 NVIDIA 合作从零预训练。",
+        "重点强化长序列注意力与自主任务能力，主打欧洲本土训练与可追溯性，直接对标 DeepSeek V4.1 Flash。"
       ],
-      "sources": 4
+      "sources": 1
     },
     {
-      "title": "腾讯混元发布图像生成与编辑模型 Hy Image 3.5 正式版：综合能力较 preview 版提升超 30%，新增多轮一致性编辑、透明图、组图生成与视觉指代，2K 图 API 0.20 元/张",
-      "url": "https://www.aibase.com/news/32954",
-      "score": 55.3,
-      "newest": "2026-12-17T11:15:01.204471+08:00",
+      "title": "Meta 发布实时语音模型 Muse Realtime Voice 并开放 API，支持低延迟语音对话与后台异步委派 Agent 任务",
+      "url": "https://www.aibase.com/news/32976",
+      "score": 64.2,
+      "newest": "2026-12-18T14:41:47.485460+08:00",
       "bullets": [
-        "腾讯混元 12 月 17 日发布混元图像 3.5（Hy Image 3.5）正式版，支持文生图与图生图，单次最多上传 5 张参考图，最高 2K 分辨率，可基于历史上下文连续编辑。",
-        "图生图强化多轮一致性，新增透明生成、组图生成、视觉指代三项能力；腾讯内部数百名设计师盲测显示正式版综合能力较 preview 版提升超 30%。",
-        "腾讯云 API 生成 2K 图像定价为中国 0.2 元/张；官方表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6 仍有差距。"
+        "Meta 通过 Meta Model API 向开发者开放端到端语音对话模型 Muse Realtime Voice，采用 speech-to-speech 架构主打低延迟与自然流畅交互。",
+        "支持在实时语音对话过程中，将复杂任务异步委派给文本模型或开发者自有 Agent 后台执行。"
       ],
-      "sources": 2
+      "sources": 1
+    },
+    {
+      "title": "Anthropic 桌面端 Claude 上线测试版 Quick Write：支持跨应用快捷键语音输入、60 种语言识别与划词改写",
+      "url": "https://www.aibase.com/news/32970",
+      "score": 61.8,
+      "newest": "2026-12-18T10:19:42.149685+08:00",
+      "bullets": [
+        "Claude 桌面端（Mac/Windows/Linux）推出测试版语音输入功能 Quick Write，按住快捷键即可在大多数应用或网页中语音听写并由 AI 自动润色，另支持快捷键起草回复或改写选中文本。",
+        "隐私边界明确：仅在按住快捷键期间触发，不截屏且支持 60 种语言识别。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 上线首款 Apple Watch 版 ChatGPT 应用，支持表盘直连 Dot 个人代理并扩展 Mac 菜单栏入口",
+      "url": "https://www.aibase.com/news/32978",
+      "score": 55.6,
+      "newest": "2026-12-18T14:41:47.485460+08:00",
+      "bullets": [
+        "OpenAI 发布首款 Apple Watch 版 ChatGPT（需 watchOS 26 及以上），支持通过表盘组件直连个人 AI 代理 Dot 查看消息、语音回复或直接通话。",
+        "同步扩展 Mac 菜单栏快捷入口与 iPhone 系统级控制，强化多端常驻语音交互体验。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "开源 AI 编程工具 OpenCode 2.6.0 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+      "url": "https://www.aibase.com/news/32980",
+      "score": 53.8,
+      "newest": "2026-12-18T14:41:47.485460+08:00",
+      "bullets": [
+        "OpenCode 宣布自 2.6.0 版本起放弃 Electron，改用团队自研 Rust 框架 Rune 重构桌面端（此前曾经历 Tauri 到 Electron 的迁移）。",
+        "新桌面端内存占用低至 40MB、性能最高提升 100 倍，显著改善本地 AI 编程客户端的资源开销。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "NVIDIA 分享微调 Nemotron 3.5 Decision 实现 Agent 模型交接：面向多模型路由与任务切分",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "score": 53.6,
+      "newest": "2026-12-18T06:51:03+08:00",
+      "bullets": [
+        "NVIDIA 在 Hugging Face 博客详解如何微调 Nemotron 3.5 Decision，专门用于判断 Agent 执行过程中何时将任务交接给其他模型。",
+        "为多模型协作与成本/能力动态路由提供了可复现的微调思路与实践参考。"
+      ],
+      "sources": 1
     },
     {
       "title": "Google 发布面向生物医学的 EmbeddingGemma：统一医学影像、临床文本与单细胞嵌入，33 项基准中 32 项领先",
@@ -116,13 +158,13 @@
       "sources": 1
     },
     {
-      "title": "Replit 收购开源 AI 编程智能体 Cline：交易规模约 1.1 亿美元，为 Replit 迄今最大一笔收购；Cline 以 VS Code 扩展发布，安装量约 625 万次",
-      "url": "https://www.aibase.com/news/32956",
-      "score": 49.2,
-      "newest": "2026-12-17T15:21:39.484733+08:00",
+      "title": "Suno 推出免提示混音功能 Spin：底层搭载 v6 模型并登陆双端，支持调情绪、增减乐器与改词",
+      "url": "https://www.aibase.com/news/32968",
+      "score": 49.4,
+      "newest": "2026-12-18T10:19:42.149685+08:00",
       "bullets": [
-        "据 The Information 报道，Replit 总裁 Michele Catasta 确认收购开源 AI 编程智能体 Cline，交易价值接近 Cline 最近一轮约 1.1 亿美元的估值，是 Replit 迄今规模最大的一笔交易。",
-        "Cline 采用 Apache 2.0 协议，在 VS Code 应用市场安装量约 625 万次，每天有超过 10 万名开发者使用，团队共 17 名工程师和研究人员。"
+        "Suno 推出无需文本提示词的混音功能 Spin，用户可直接预设情绪、增减乐器、调节节奏与修改歌词，对现有曲目或自有作品重新编曲。",
+        "底层由 Suno v6 模型驱动，调参即可触发生成并同步登陆双端。"
       ],
       "sources": 1
     },
@@ -147,127 +189,56 @@
         "平台提供云沙箱弹性扩缩容、基于 OpenViking 的跨会话长期记忆和统一运行看板，公测至今已服务超 10000 家客户，累计运行超 1000 万个 Session。"
       ],
       "sources": 1
-    },
-    {
-      "title": "OpenAI 电脑操控智能体 Skydive 发布后被开发者逆向，30 分钟做出免费开源 macOS 替代方案 Freefall，社区还出现 Opensky 等平替",
-      "url": "https://www.aibase.com/news/32947",
-      "score": 48.2,
-      "newest": "2026-12-17T11:15:01.204471+08:00",
-      "bullets": [
-        "OpenAI 发布电脑操控智能体 Skydive 后不到 48 小时，开发者 @WalidBou07 借助 Skydive 本身逆向，30 分钟内做出免费开源的 macOS 替代方案 Freefall。",
-        "Freefall 不绑定 Skydive 所用模型，可接入 Claude、Gemini、OpenRouter 等任意模型，也无需 ChatGPT Pro 订阅。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "Anthropic 推出「使用 Claude 登录」测试版：用户可用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件，覆盖全部套餐",
-      "url": "https://www.aibase.com/news/32963",
-      "score": 46.0,
-      "newest": "2026-12-17T19:40:44.546638+08:00",
-      "bullets": [
-        "Anthropic 12 月 17 日宣布推出「使用 Claude 登录」（Signing in with Claude），用户可直接用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件。",
-        "该功能仍处于测试阶段，覆盖 Free、Pro、Max、Ultra 和 Team 全部套餐，目前仅用于创建账户与登录。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Ai2 在 vLLM 中为视觉语言模型 Molmo 3 新增图像分割与无文本指向支持并开源插件",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "score": 44.8,
-      "newest": "2026-12-18T03:24:18+08:00",
-      "bullets": [
-        "Ai2 团队详细分享了将 Molmo 3 的注意力指向（pointing）和分割头移植到 vLLM 的工程实现，通过假 token（如 <|PATCH_591|>）与侧通道传递位置 ID。",
-        "同步开源 Molmo 3 的 vLLM 插件、模型与技术报告，方便开发者在高吞吐推理框架中直接调用视觉定位与分割能力。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Google Notebook 逐步推出沉浸式音频概览：支持配乐与音效、最多 10 位主持人并自定义角色，先向 Pro 和 Ultra 用户开放",
-      "url": "https://x.com/joshwoodward/status/2133262953063534669",
-      "score": 44.7,
-      "newest": "2026-12-17T15:21:39.484733+08:00",
-      "bullets": [
-        "Google Labs 的 Josh Woodward 宣布在 Notebook 中逐步推出沉浸式音频概览，称其为对原有播客格式的最大升级。",
-        "新功能支持添加音乐和音效、最多 10 位主持人，并可自定义其角色（如双主播、主持加嘉宾）。",
-        "目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内逐步覆盖免费用户。"
-      ],
-      "sources": 2
     }
   ],
   "focus_24h": [
     {
-      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
-      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-      "score": 70.0,
+      "title": "Mistral 发布开放权重模型 Mistral Nano 与 Flash5：与 NVIDIA 合作从零预训练，对标 DeepSeek V4.1 Flash",
+      "url": "https://www.aibase.com/news/32969",
+      "score": 64.8,
       "bullets": [
-        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
-        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
-        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
+        "Mistral 距上代 Flash4 发布仅四个月推出两款开放权重模型 Mistral Nano 与 Flash5，与 NVIDIA 合作从零预训练。",
+        "重点强化长序列注意力与自主任务能力，主打欧洲本土训练与可追溯性，直接对标 DeepSeek V4.1 Flash。"
       ],
       "links": [
         {
-          "label": "Meta AI",
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
-          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "AIbase",
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-          "url": "https://www.aibase.com/news/32959",
-          "date": "2026-12-17"
-        },
-        {
-          "label": "Meta Newsroom",
-          "title": "Meta 发布 Muse Video 2 和 Muse Image 2 创作功能",
-          "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "X · Artificial Analysis",
-          "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
-          "url": "https://x.com/ArtificialAnlys/status/2133359406905761985",
-          "date": "2026-12-17"
+          "label": "AIBase",
+          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+          "url": "https://www.aibase.com/news/32969",
+          "date": "2026-12-18"
         }
       ]
     },
     {
-      "title": "腾讯混元发布图像生成与编辑模型 Hy Image 3.5 正式版：综合能力较 preview 版提升超 30%，新增多轮一致性编辑、透明图、组图生成与视觉指代，2K 图 API 0.20 元/张",
-      "url": "https://www.aibase.com/news/32954",
-      "score": 55.3,
+      "title": "Meta 发布实时语音模型 Muse Realtime Voice 并开放 API，支持低延迟语音对话与后台异步委派 Agent 任务",
+      "url": "https://www.aibase.com/news/32976",
+      "score": 64.2,
       "bullets": [
-        "腾讯混元 12 月 17 日发布混元图像 3.5（Hy Image 3.5）正式版，支持文生图与图生图，单次最多上传 5 张参考图，最高 2K 分辨率，可基于历史上下文连续编辑。",
-        "图生图强化多轮一致性，新增透明生成、组图生成、视觉指代三项能力；腾讯内部数百名设计师盲测显示正式版综合能力较 preview 版提升超 30%。",
-        "腾讯云 API 生成 2K 图像定价为中国 0.2 元/张；官方表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6 仍有差距。"
+        "Meta 通过 Meta Model API 向开发者开放端到端语音对话模型 Muse Realtime Voice，采用 speech-to-speech 架构主打低延迟与自然流畅交互。",
+        "支持在实时语音对话过程中，将复杂任务异步委派给文本模型或开发者自有 Agent 后台执行。"
       ],
       "links": [
         {
-          "label": "AIbase",
-          "title": "腾讯混元发布Hy Image3.5:综合能力较preview提升超30%，2K图0.20元/张",
-          "url": "https://www.aibase.com/news/32954",
-          "date": "2026-12-17"
-        },
-        {
-          "label": "腾讯混元",
-          "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
-          "url": "https://hunyuan.tencent.com/research/100154?langVersion=zh",
-          "date": "2026-12-16"
+          "label": "AIBase",
+          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "url": "https://www.aibase.com/news/32976",
+          "date": "2026-12-18"
         }
       ]
     },
     {
-      "title": "Google 发布面向生物医学的 EmbeddingGemma：统一医学影像、临床文本与单细胞嵌入，33 项基准中 32 项领先",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "score": 50.4,
+      "title": "Anthropic 桌面端 Claude 上线测试版 Quick Write：支持跨应用快捷键语音输入、60 种语言识别与划词改写",
+      "url": "https://www.aibase.com/news/32970",
+      "score": 61.8,
       "bullets": [
-        "EmbeddingGemma for Biomedicine 将医学影像、临床文本与单细胞数据统一到同一嵌入空间，在 33 项生物医学基准测试中拿下 32 项第一。",
-        "支持 Matryoshka 维数截断，可将 768 维嵌入压缩至 256 维，检索存储开销最多降低 3 倍。"
+        "Claude 桌面端（Mac/Windows/Linux）推出测试版语音输入功能 Quick Write，按住快捷键即可在大多数应用或网页中语音听写并由 AI 自动润色，另支持快捷键起草回复或改写选中文本。",
+        "隐私边界明确：仅在按住快捷键期间触发，不截屏且支持 60 种语言识别。"
       ],
       "links": [
         {
-          "label": "Google AI Blog",
-          "title": "Introducing EmbeddingGemma for Biomedicine",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "label": "AIBase",
+          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
+          "url": "https://www.aibase.com/news/32970",
           "date": "2026-12-18"
         }
       ]
@@ -886,62 +857,62 @@
     "stablyai/orca",
     "heygen-com/hyperframes",
     "BaaRai/ARTEX",
-    "hindsightai/hindsight",
     "BitterSecurity/Decepticon",
     "DietrichGebert/ponytail",
-    "magnitudedev/magnitude",
+    "mattpocock/skills",
     "mksglu/context-mode",
-    "Niko1221/Strata",
-    "mattpocock/skills"
+    "hindsightai/hindsight",
+    "magnitudedev/magnitude",
+    "Niko1221/Strata"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "heygen-com/hyperframes",
       "BaaRai/ARTEX",
-      "hindsightai/hindsight",
       "BitterSecurity/Decepticon",
       "DietrichGebert/ponytail",
-      "magnitudedev/magnitude",
+      "mattpocock/skills",
       "mksglu/context-mode",
-      "Niko1221/Strata",
-      "mattpocock/skills"
+      "hindsightai/hindsight",
+      "magnitudedev/magnitude",
+      "Niko1221/Strata"
     ],
     "Skill": [
       "DietrichGebert/ponytail",
-      "mksglu/context-mode",
       "mattpocock/skills",
-      "cloudflare/security-audit-skill",
+      "mksglu/context-mode",
       "tt-a1i/archify",
-      "obra/superpowers",
-      "affaan-m/ECC",
+      "cloudflare/security-audit-skill",
       "koala73/worldmonitor",
-      "mvanhorn/last30days-skill",
-      "cathrynlavery/diagram-design"
+      "msitarzewski/agency-agents",
+      "RinDig/icm-architect",
+      "shanraisshan/claude-code-best-practice",
+      "openai/plugins"
     ],
     "Agent": [
       "stablyai/orca",
       "heygen-com/hyperframes",
       "BaaRai/ARTEX",
-      "hindsightai/hindsight",
       "BitterSecurity/Decepticon",
       "DietrichGebert/ponytail",
       "mksglu/context-mode",
-      "VoltAgent/awesome-design-md",
+      "hindsightai/hindsight",
+      "tt-a1i/archify",
       "langbot-app/LangBot",
-      "tt-a1i/archify"
+      "NousResearch/hermes-agent"
     ],
     "模型与推理": [
       "magnitudedev/magnitude",
       "Niko1221/Strata",
       "langbot-app/LangBot",
-      "affaan-m/ECC",
       "NousResearch/hermes-agent",
       "PurpleDoubleD/locally-uncensored",
       "jesdga95/basalt",
-      "thesysdev/openui",
-      "ggml-org/llama.cpp",
-      "unslothai/unsloth"
+      "AlexsJones/llmfit",
+      "Zagitta/gpu-unlock",
+      "unslothai/unsloth",
+      "shiyu-coder/Kronos"
     ],
     "应用与产品": [
       "heygen-com/hyperframes",
@@ -951,33 +922,33 @@
       "NousResearch/hermes-agent",
       "PurpleDoubleD/locally-uncensored",
       "XiaomingX/ai-money-maker-handbook",
-      "thesysdev/openui",
       "KeygraphHQ/shannon",
-      "unslothai/unsloth"
+      "unslothai/unsloth",
+      "Leonxlnx/cinetic"
     ],
     "开发工具链": [
       "DietrichGebert/ponytail",
       "magnitudedev/magnitude",
       "Niko1221/Strata",
       "langbot-app/LangBot",
-      "mvanhorn/last30days-skill",
-      "cursor/plugins",
       "jesdga95/basalt",
-      "ethanplusai/sellbird",
+      "shanraisshan/claude-code-best-practice",
+      "openai/plugins",
       "AlexsJones/llmfit",
-      "garrytan/gstack"
+      "localsend/localsend",
+      "Zagitta/gpu-unlock"
     ],
     "数据与评测": [
-      "VoltAgent/awesome-design-md",
       "cloudflare/security-audit-skill",
-      "ruvnet/ruflo",
-      "ruvnet/RuView",
       "open-webui/open-webui",
       "future-agi/future-agi",
       "openai/openai-cookbook",
-      "microsoft/generative-ai-for-beginners",
+      "anthropics/prompt-eng-interactive-tutorial",
       "anthropics/claude-cookbooks",
-      "anthropics/prompt-eng-interactive-tutorial"
+      "HelixDB/helix-foundry",
+      "karpathy/nn-zero-to-hero",
+      "microsoft/ML-For-Beginners",
+      "unitycatalog/unitycatalog"
     ]
   }
 }

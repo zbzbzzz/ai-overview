@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-17T21:15:53.115443Z",
+  "generated_at": "2026-12-18T06:41:47.485460Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_d02eeb275abe",
-      "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "primary_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "story_id": "story_d7fd1369124f",
+      "title": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-          "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_zh": "vLLM 新增分割和无文本指向功能，支持 Molmo 3",
-          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "summary": "A Blog post by Ai2 on Hugging Face\nA Blog post by Ai2 on Hugging Face\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I ",
-          "recommend_reason_zh": "这篇博文详述作者把 Molmo 3 的 attention-based pointing 和 segmentation heads 移植进 vLLM 的 hack：用 <|PATCH_591|> 等假 token 与 side channels 传递 location ID，并反思代码基础设施如何影响模型设计。",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_zh": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要",
+          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nIf the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?\nFor Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement.\nOn one Arabic recording, ",
+          "recommend_reason_zh": "NVIDIA 在 6,189 条 SADA 测试集发现，Nemotron 3.5 Transcribe 用阿拉伯语指令 WER 降低 19.9%，英语提示曾输出 Tamil 文字。",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T19:24:18Z",
+          "published_at": "2026-12-18T05:00:13Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Porting Molmo 3's attention-based pointing and segmentation heads into vLLM required fake tokens like <|PATCH_591|> and side channels to carry location IDs, and reflects on how code infrastructure shapes model design."
+            "reason": "On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe cut word error rate by 19.9% with an Arabic instruction versus English, and its English prompt once produced Tamil script, showing why instruction language and wording matter."
           }
         }
       ],
@@ -39,38 +39,38 @@
       ],
       "items": [
         {
-          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-          "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_zh": "vLLM 新增分割和无文本指向功能，支持 Molmo 3",
-          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-          "summary": "A Blog post by Ai2 on Hugging Face\nA Blog post by Ai2 on Hugging Face\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I ",
-          "recommend_reason_zh": "这篇博文详述作者把 Molmo 3 的 attention-based pointing 和 segmentation heads 移植进 vLLM 的 hack：用 <|PATCH_591|> 等假 token 与 side channels 传递 location ID，并反思代码基础设施如何影响模型设计。",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_zh": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要",
+          "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nIf the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?\nFor Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement.\nOn one Arabic recording, ",
+          "recommend_reason_zh": "NVIDIA 在 6,189 条 SADA 测试集发现，Nemotron 3.5 Transcribe 用阿拉伯语指令 WER 降低 19.9%，英语提示曾输出 Tamil 文字。",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T19:24:18Z",
+          "published_at": "2026-12-18T05:00:13Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Porting Molmo 3's attention-based pointing and segmentation heads into vLLM required fake tokens like <|PATCH_591|> and side channels to carry location IDs, and reflects on how code infrastructure shapes model design."
+            "reason": "On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe cut word error rate by 19.9% with an Arabic instruction versus English, and its English prompt once produced Tamil script, showing why instruction language and wording matter."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8632,
-      "importance": 0.8632,
-      "importance_score": 0.8632,
+      "score": 0.8637,
+      "importance": 0.8637,
+      "importance_score": 0.8637,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.99,
-        "recency": 0.9735,
+        "recency": 0.9758,
         "story_heat": 0.0
       },
       "category": "official",
@@ -79,61 +79,61 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T19:24:18Z",
-      "latest_at": "2026-12-17T19:24:18Z",
+      "earliest_at": "2026-12-18T05:00:13Z",
+      "latest_at": "2026-12-18T05:00:13Z",
       "primary_item": {
-        "id": "4e21c1ad1852e206acfaa27180febb6982728158",
-        "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "title_zh": "vLLM 新增分割和无文本指向功能，支持 Molmo 3",
-        "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "summary": "A Blog post by Ai2 on Hugging Face\nA Blog post by Ai2 on Hugging Face\n📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin\nA few weeks ago we released Molmo 3 , an update to the Molmo 2 vision-language model (VLM) that supports many new 3D and grounding tasks. Molmo 3 features a new architectural approach to grounding where the model uses attention-based pointing and segmentation heads to build points and masks.\nI will leave the details of Molmo 3 to the original post and the tech report . Here, I ",
-        "recommend_reason_zh": "这篇博文详述作者把 Molmo 3 的 attention-based pointing 和 segmentation heads 移植进 vLLM 的 hack：用 <|PATCH_591|> 等假 token 与 side channels 传递 location ID，并反思代码基础设施如何影响模型设计。",
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+        "title": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "title_zh": "用 NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语 ASR：提示词语言为何重要",
+        "title_en": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "title_original": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "summary": "A Blog post by NVIDIA on Hugging Face\nA Blog post by NVIDIA on Hugging Face\nIf the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic?\nFor Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement.\nOn one Arabic recording, ",
+        "recommend_reason_zh": "NVIDIA 在 6,189 条 SADA 测试集发现，Nemotron 3.5 Transcribe 用阿拉伯语指令 WER 降低 19.9%，英语提示曾输出 Tamil 文字。",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "Porting Molmo 3's attention-based pointing and segmentation heads into vLLM required fake tokens like <|PATCH_591|> and side channels to carry location IDs, and reflects on how code infrastructure shapes model design."
+          "reason": "On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe cut word error rate by 19.9% with an Arabic instruction versus English, and its English prompt once produced Tamil script, showing why instruction language and wording matter."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 72,
-      "persona_review": "跑 Molmo 3 做视觉指向/分割的，现在能直接走 vLLM 部署，别自己写后处理了。",
+      "persona_score": 70,
+      "persona_review": "做阿语转写的可直接抄提示词写法；其他语种也该顺手验证同款坑。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_214b1e9ba7cf",
-      "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "story_id": "story_7ae9faac1bb6",
+      "title": "Copilot 使用指标中修正后的 VS Code agent 数量 / Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "Copilot 使用指标中修正后的 VS Code agent 数量 / Corrected VS Code agent counts in Copilot usage metrics",
+          "title_zh": "Copilot 使用指标中修正后的 VS Code agent 数量",
+          "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
           "summary": null,
-          "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "recommend_reason_zh": "GitHub 修复 Copilot 用量指标重复计数 bug：此前 VS Code 每次 agent 编辑会在 agent_edit 与 chat_panel_agent_mode 下各计一次，部分还被计为 prompt；自 2026 年 12 月 11 日报告起仅计一次，实际用量未变。",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z",
+          "published_at": "2026-12-18T00:58:37Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
+            "reason": "GitHub fixed a Copilot usage metrics bug that double-counted VS Code agent activity, logging each agent edit under both agent_edit and chat_panel_agent_mode, with some also counted as prompts; reports from December 11, 2026 count it once, and actual usage is unchanged."
           }
         }
       ],
@@ -143,38 +143,38 @@
       ],
       "items": [
         {
-          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
-          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "Copilot 使用指标中修正后的 VS Code agent 数量 / Corrected VS Code agent counts in Copilot usage metrics",
+          "title_zh": "Copilot 使用指标中修正后的 VS Code agent 数量",
+          "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
+          "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
           "summary": null,
-          "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
-          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "recommend_reason_zh": "GitHub 修复 Copilot 用量指标重复计数 bug：此前 VS Code 每次 agent 编辑会在 agent_edit 与 chat_panel_agent_mode 下各计一次，部分还被计为 prompt；自 2026 年 12 月 11 日报告起仅计一次，实际用量未变。",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:45:23Z",
+          "published_at": "2026-12-18T00:58:37Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
+            "reason": "GitHub fixed a Copilot usage metrics bug that double-counted VS Code agent activity, logging each agent edit under both agent_edit and chat_panel_agent_mode, with some also counted as prompts; reports from December 11, 2026 count it once, and actual usage is unchanged."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8491,
-      "importance": 0.8491,
-      "importance_score": 0.8491,
+      "score": 0.8377,
+      "importance": 0.8377,
+      "importance_score": 0.8377,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.94,
-        "recency": 0.9506,
+        "ai_relevance": 0.91,
+        "recency": 0.9207,
         "story_heat": 0.0
       },
       "category": "official",
@@ -183,32 +183,136 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T17:45:23Z",
-      "latest_at": "2026-12-17T17:45:23Z",
+      "earliest_at": "2026-12-18T00:58:37Z",
+      "latest_at": "2026-12-18T00:58:37Z",
       "primary_item": {
-        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
-        "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
-        "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
-        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
-        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
+        "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+        "title": "Copilot 使用指标中修正后的 VS Code agent 数量 / Corrected VS Code agent counts in Copilot usage metrics",
+        "title_zh": "Copilot 使用指标中修正后的 VS Code agent 数量",
+        "title_en": "Corrected VS Code agent counts in Copilot usage metrics",
+        "title_original": "Corrected VS Code agent counts in Copilot usage metrics",
         "summary": null,
-        "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
-        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "recommend_reason_zh": "GitHub 修复 Copilot 用量指标重复计数 bug：此前 VS Code 每次 agent 编辑会在 agent_edit 与 chat_panel_agent_mode 下各计一次，部分还被计为 prompt；自 2026 年 12 月 11 日报告起仅计一次，实际用量未变。",
+        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
+          "reason": "GitHub fixed a Copilot usage metrics bug that double-counted VS Code agent activity, logging each agent edit under both agent_edit and chat_panel_agent_mode, with some also counted as prompts; reports from December 11, 2026 count it once, and actual usage is unchanged."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 80,
-      "persona_review": "配置一次即可跨云端同步，多机协作直接省掉重复设置。",
+      "persona_score": 48,
+      "persona_review": "Copilot 用量报表的历史数字被修正了，做过采用率汇报的得重拉一遍数据。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
+      }
+    },
+    {
+      "story_id": "story_649199d0a31d",
+      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "primary_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题",
+          "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "summary": null,
+          "recommend_reason_zh": "GitHub Copilot Day 问答聚焦 Copilot Fusion 如何选模型，并谈到代码评审微调、构建自动化和让 AI 成本可预测。",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T23:34:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Copilot Fusion's model selection, fine-tuning for code reviews, automation building and keeping AI costs predictable are the focus of answers to top questions from GitHub Copilot Day."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题",
+          "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "summary": null,
+          "recommend_reason_zh": "GitHub Copilot Day 问答聚焦 Copilot Fusion 如何选模型，并谈到代码评审微调、构建自动化和让 AI 成本可预测。",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T23:34:10Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Copilot Fusion's model selection, fine-tuning for code reviews, automation building and keeping AI costs predictable are the focus of answers to top questions from GitHub Copilot Day."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8344,
+      "importance": 0.8344,
+      "importance_score": 0.8344,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.9022,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T23:34:10Z",
+      "latest_at": "2026-12-17T23:34:10Z",
+      "primary_item": {
+        "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+        "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "title_zh": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 上的其他问题",
+        "title_en": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "title_original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "summary": null,
+        "recommend_reason_zh": "GitHub Copilot Day 问答聚焦 Copilot Fusion 如何选模型，并谈到代码评审微调、构建自动化和让 AI 成本可预测。",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "GitHub Copilot Fusion's model selection, fine-tuning for code reviews, automation building and keeping AI costs predictable are the focus of answers to top questions from GitHub Copilot Day."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 62,
+      "persona_review": "解释了自动选模型的逻辑，帮你判断何时手动切强模型；没新功能可上手。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
@@ -270,15 +374,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8412,
-      "importance": 0.8412,
-      "importance_score": 0.8412,
+      "score": 0.8197,
+      "importance": 0.8197,
+      "importance_score": 0.8197,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9403,
+        "recency": 0.8205,
         "story_heat": 0.0
       },
       "category": "official",
@@ -312,7 +416,7 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
@@ -374,15 +478,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
+      "score": 0.8117,
+      "importance": 0.8117,
+      "importance_score": 0.8117,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9403,
+        "recency": 0.8205,
         "story_heat": 0.0
       },
       "category": "official",
@@ -416,36 +520,36 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_d3933bba18d0",
-      "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "primary_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "story_id": "story_d02eeb275abe",
+      "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "primary_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
-          "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
-          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+          "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_zh": "vLLM 新增分割和无文本指向功能，支持 Molmo 3",
+          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "summary": null,
-          "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "recommend_reason_zh": "这篇博文详述作者把 Molmo 3 的 attention-based pointing 和 segmentation heads 移植进 vLLM 的 hack：用 <|PATCH_591|> 等假 token 与 side channels 传递 location ID，并反思代码基础设施如何影响模型设计。",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:52:43Z",
+          "published_at": "2026-12-17T19:24:18Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
+            "reason": "Porting Molmo 3's attention-based pointing and segmentation heads into vLLM required fake tokens like <|PATCH_591|> and side channels to carry location IDs, and reflects on how code infrastructure shapes model design."
           }
         }
       ],
@@ -455,38 +559,38 @@
       ],
       "items": [
         {
-          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
-          "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
-          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+          "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_zh": "vLLM 新增分割和无文本指向功能，支持 Molmo 3",
+          "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
           "summary": null,
-          "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
-          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "recommend_reason_zh": "这篇博文详述作者把 Molmo 3 的 attention-based pointing 和 segmentation heads 移植进 vLLM 的 hack：用 <|PATCH_591|> 等假 token 与 side channels 传递 location ID，并反思代码基础设施如何影响模型设计。",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T17:52:43Z",
+          "published_at": "2026-12-17T19:24:18Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
+            "reason": "Porting Molmo 3's attention-based pointing and segmentation heads into vLLM required fake tokens like <|PATCH_591|> and side channels to carry location IDs, and reflects on how code infrastructure shapes model design."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8514,
-      "importance": 0.8514,
-      "importance_score": 0.8514,
+      "score": 0.8409,
+      "importance": 0.8409,
+      "importance_score": 0.8409,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.9523,
+        "ai_relevance": 0.99,
+        "recency": 0.8495,
         "story_heat": 0.0
       },
       "category": "official",
@@ -495,61 +599,61 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T17:52:43Z",
-      "latest_at": "2026-12-17T17:52:43Z",
+      "earliest_at": "2026-12-17T19:24:18Z",
+      "latest_at": "2026-12-17T19:24:18Z",
       "primary_item": {
-        "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
-        "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
-        "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "id": "4e21c1ad1852e206acfaa27180febb6982728158",
+        "title": "vLLM 新增分割和无文本指向功能，支持 Molmo 3 / Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title_zh": "vLLM 新增分割和无文本指向功能，支持 Molmo 3",
+        "title_en": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "title_original": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
         "summary": null,
-        "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "recommend_reason_zh": "这篇博文详述作者把 Molmo 3 的 attention-based pointing 和 segmentation heads 移植进 vLLM 的 hack：用 <|PATCH_591|> 等假 token 与 side channels 传递 location ID，并反思代码基础设施如何影响模型设计。",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
+          "reason": "Porting Molmo 3's attention-based pointing and segmentation heads into vLLM required fake tokens like <|PATCH_591|> and side channels to carry location IDs, and reflects on how code infrastructure shapes model design."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 70,
-      "persona_review": "开源权重可直接拉，搭配前沿模型的增广方案，先跑个 demo 看增益再决定接不接。",
+      "persona_score": 72,
+      "persona_review": "跑 Molmo 3 做视觉指向/分割的，现在能直接走 vLLM 部署，别自己写后处理了。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_c8477fc54656",
-      "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
-      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "story_id": "story_1bf3282ff6c9",
+      "title": "GitHub Copilot 各应用版本现已在用量指标 API 中可用 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-          "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
-          "title_zh": "从 pull request Overview 重新运行检查并管理评审",
-          "title_en": "Rerun checks and manage reviews from pull request Overview",
-          "title_original": "Rerun checks and manage reviews from pull request Overview",
-          "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nDecember 17, 2026 • 2 minutes read\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page .\nYou can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a",
-          "recommend_reason_zh": "GitHub的Overview页可从失败检查菜单选Re-run job，并能在Comments卡片选Dismiss review填写原因，目前公开预览。",
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 各应用版本现已在用量指标 API 中可用 / GitHub Copilot app versions now available in the usage metrics API",
+          "title_zh": "GitHub Copilot 各应用版本现已在用量指标 API 中可用",
+          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+          "summary": null,
+          "recommend_reason_zh": "GitHub Copilot 用量指标 API 新增在每用户报告中显示最新记录的 Copilot app 版本，可用于跟踪版本推送、定位旧版本用户，并在排查问题时核对版本。",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T20:17:50Z",
+          "published_at": "2026-12-18T00:46:43Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub's pull request Overview page now lets users rerun a failed GitHub Actions check from the Checks menu without opening its details page and dismiss a review from the Comments card with a reason, in public preview."
+            "reason": "GitHub Copilot's usage metrics API now includes each user's latest recorded Copilot app version in per-user reports, letting admins track rollouts, find users on older versions, and verify versions during troubleshooting."
           }
         }
       ],
@@ -559,38 +663,38 @@
       ],
       "items": [
         {
-          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-          "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
-          "title_zh": "从 pull request Overview 重新运行检查并管理评审",
-          "title_en": "Rerun checks and manage reviews from pull request Overview",
-          "title_original": "Rerun checks and manage reviews from pull request Overview",
-          "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nDecember 17, 2026 • 2 minutes read\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page .\nYou can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a",
-          "recommend_reason_zh": "GitHub的Overview页可从失败检查菜单选Re-run job，并能在Comments卡片选Dismiss review填写原因，目前公开预览。",
-          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 各应用版本现已在用量指标 API 中可用 / GitHub Copilot app versions now available in the usage metrics API",
+          "title_zh": "GitHub Copilot 各应用版本现已在用量指标 API 中可用",
+          "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+          "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+          "summary": null,
+          "recommend_reason_zh": "GitHub Copilot 用量指标 API 新增在每用户报告中显示最新记录的 Copilot app 版本，可用于跟踪版本推送、定位旧版本用户，并在排查问题时核对版本。",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T20:17:50Z",
+          "published_at": "2026-12-18T00:46:43Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub's pull request Overview page now lets users rerun a failed GitHub Actions check from the Checks menu without opening its details page and dismiss a review from the Comments card with a reason, in public preview."
+            "reason": "GitHub Copilot's usage metrics API now includes each user's latest recorded Copilot app version in per-user reports, letting admins track rollouts, find users on older versions, and verify versions during troubleshooting."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8415,
-      "importance": 0.8415,
-      "importance_score": 0.8415,
+      "score": 0.8373,
+      "importance": 0.8373,
+      "importance_score": 0.8373,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9861,
+        "ai_relevance": 0.91,
+        "recency": 0.9181,
         "story_heat": 0.0
       },
       "category": "official",
@@ -599,32 +703,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T20:17:50Z",
-      "latest_at": "2026-12-17T20:17:50Z",
+      "earliest_at": "2026-12-18T00:46:43Z",
+      "latest_at": "2026-12-18T00:46:43Z",
       "primary_item": {
-        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
-        "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
-        "title_zh": "从 pull request Overview 重新运行检查并管理评审",
-        "title_en": "Rerun checks and manage reviews from pull request Overview",
-        "title_original": "Rerun checks and manage reviews from pull request Overview",
-        "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nDecember 17, 2026 • 2 minutes read\nYou can now rerun failed checks and manage reviews more easily from the new pull request Overview page .\nYou can now retry a failed GitHub Actions check without opening its details page. On Overview, expand Checks , open the menu next to the failed check, a",
-        "recommend_reason_zh": "GitHub的Overview页可从失败检查菜单选Re-run job，并能在Comments卡片选Dismiss review填写原因，目前公开预览。",
-        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+        "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+        "title": "GitHub Copilot 各应用版本现已在用量指标 API 中可用 / GitHub Copilot app versions now available in the usage metrics API",
+        "title_zh": "GitHub Copilot 各应用版本现已在用量指标 API 中可用",
+        "title_en": "GitHub Copilot app versions now available in the usage metrics API",
+        "title_original": "GitHub Copilot app versions now available in the usage metrics API",
+        "summary": null,
+        "recommend_reason_zh": "GitHub Copilot 用量指标 API 新增在每用户报告中显示最新记录的 Copilot app 版本，可用于跟踪版本推送、定位旧版本用户，并在排查问题时核对版本。",
+        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "GitHub's pull request Overview page now lets users rerun a failed GitHub Actions check from the Checks menu without opening its details page and dismiss a review from the Comments card with a reason, in public preview."
+          "reason": "GitHub Copilot's usage metrics API now includes each user's latest recorded Copilot app version in per-user reports, letting admins track rollouts, find users on older versions, and verify versions during troubleshooting."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 72,
-      "persona_review": "UI 小改进，省几次点击；不禁用旧流程就不急。",
+      "persona_score": 62,
+      "persona_review": "做 Copilot 用量看板的可以按版本拆数据了，其他团队不用动。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
@@ -686,15 +790,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8332,
-      "importance": 0.8332,
-      "importance_score": 0.8332,
+      "score": 0.8117,
+      "importance": 0.8117,
+      "importance_score": 0.8117,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9403,
+        "recency": 0.8205,
         "story_heat": 0.0
       },
       "category": "official",
@@ -728,77 +832,77 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_ca49fb5feb6d",
-      "title": "PerfectTed 正在让 AI 成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "primary_url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI News",
+      "story_id": "story_397d1b11bc2b",
+      "title": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
-          "title": "PerfectTed 正在让 AI 成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-          "title_zh": "PerfectTed 正在让 AI 成为每个人的优势",
-          "title_en": "PerfectTed is making AI everyone’s advantage",
-          "title_original": "PerfectTed is making AI everyone’s advantage",
+          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+          "title": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_zh": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
           "summary": null,
-          "recommend_reason_zh": "PerfectTed用ChatGPT、Codex和OpenAI API把营销活动从数月压缩到数周，自动化为活动团队省回约600小时，2026年累计84,000+次交互，支撑其2027年1月美国全国超市与咖啡馆上线。",
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "source": "OpenAI News",
+          "recommend_reason_zh": "NVIDIA微调Nemotron 3.5 Decision判断代理交接，Switchyard在Terminal-Bench 2.1省44.2% API且解题率相近。",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
+          "published_at": "2026-12-17T22:51:03Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch."
+            "reason": "Fine-tuned Nemotron 3.5 Decision predicts when a coding agent can hand off execution, letting Switchyard cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate and 39.0% on DeepSWE 1.1 at a 2.95-point lower solve rate."
           }
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Hugging Face Blog"
       ],
       "items": [
         {
-          "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
-          "title": "PerfectTed 正在让 AI 成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-          "title_zh": "PerfectTed 正在让 AI 成为每个人的优势",
-          "title_en": "PerfectTed is making AI everyone’s advantage",
-          "title_original": "PerfectTed is making AI everyone’s advantage",
+          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+          "title": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_zh": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接",
+          "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+          "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
           "summary": null,
-          "recommend_reason_zh": "PerfectTed用ChatGPT、Codex和OpenAI API把营销活动从数月压缩到数周，自动化为活动团队省回约600小时，2026年累计84,000+次交互，支撑其2027年1月美国全国超市与咖啡馆上线。",
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "source": "OpenAI News",
+          "recommend_reason_zh": "NVIDIA微调Nemotron 3.5 Decision判断代理交接，Switchyard在Terminal-Bench 2.1省44.2% API且解题率相近。",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
+          "published_at": "2026-12-17T22:51:03Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch."
+            "reason": "Fine-tuned Nemotron 3.5 Decision predicts when a coding agent can hand off execution, letting Switchyard cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate and 39.0% on DeepSWE 1.1 at a 2.95-point lower solve rate."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8044,
-      "importance": 0.8044,
-      "importance_score": 0.8044,
+      "score": 0.8407,
+      "importance": 0.8407,
+      "importance_score": 0.8407,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7356,
+        "ai_relevance": 0.95,
+        "recency": 0.8929,
         "story_heat": 0.0
       },
       "category": "official",
@@ -807,61 +911,61 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T00:00:00Z",
-      "latest_at": "2026-12-17T00:00:00Z",
+      "earliest_at": "2026-12-17T22:51:03Z",
+      "latest_at": "2026-12-17T22:51:03Z",
       "primary_item": {
-        "id": "e838dce95e8a31a2f1467d901d77c429cbf0e916",
-        "title": "PerfectTed 正在让 AI 成为每个人的优势 / PerfectTed is making AI everyone’s advantage",
-        "title_zh": "PerfectTed 正在让 AI 成为每个人的优势",
-        "title_en": "PerfectTed is making AI everyone’s advantage",
-        "title_original": "PerfectTed is making AI everyone’s advantage",
+        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
+        "title": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title_zh": "微调 NVIDIA Nemotron 3.5，用于决定 Agent 中的模型交接",
+        "title_en": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "title_original": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
         "summary": null,
-        "recommend_reason_zh": "PerfectTed用ChatGPT、Codex和OpenAI API把营销活动从数月压缩到数周，自动化为活动团队省回约600小时，2026年累计84,000+次交互，支撑其2027年1月美国全国超市与咖啡馆上线。",
-        "url": "https://openai.com/business/customer-stories/perfectted",
-        "source": "OpenAI News",
+        "recommend_reason_zh": "NVIDIA微调Nemotron 3.5 Decision判断代理交接，Switchyard在Terminal-Bench 2.1省44.2% API且解题率相近。",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "PerfectTed uses ChatGPT, Codex and the OpenAI API to cut campaign timelines from months to weeks, save its events team about 600 hours and log 84,000+ interactions in 2026 ahead of a January 2027 US supermarket and café launch."
+          "reason": "Fine-tuned Nemotron 3.5 Decision predicts when a coding agent can hand off execution, letting Switchyard cut actor API spend by 44.2% on Terminal-Bench 2.1 with a similar solve rate and 39.0% on DeepSWE 1.1 at a 2.95-point lower solve rate."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 24,
-      "persona_review": "OpenAI 的客户案例软文，没有新工具新价格，看完不会让你多写一行代码。",
+      "persona_score": 78,
+      "persona_review": "多模型 Agent 交接判定的现成配方，省钱省延迟的可以照抄。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_1e65795ca4b3",
-      "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "story_id": "story_f2227a9044d3",
+      "title": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
           "summary": null,
-          "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "recommend_reason_zh": "GitHub MCP server 新增 list_code_quality_findings 工具，AI agent 无需先查 finding 编号即可定位并分诊仓库的代码质量发现，需启用 code_quality 工具集，且仓库要开启 GitHub Code Quality 并具备查看权限。",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+            "reason": "GitHub MCP server's new list_code_quality_findings tool lets AI agents locate and triage a repository's Code Quality findings without first looking up finding numbers, provided the code_quality toolset is enabled and the repo has GitHub Code Quality on with view access."
           }
         }
       ],
@@ -871,38 +975,38 @@
       ],
       "items": [
         {
-          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
-          "title_en": "Secret risk assessments now show enterprise public leaks",
-          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现 / List GitHub Code Quality findings with the GitHub MCP server",
+          "title_zh": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现",
+          "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+          "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
           "summary": null,
-          "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
-          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "recommend_reason_zh": "GitHub MCP server 新增 list_code_quality_findings 工具，AI agent 无需先查 finding 编号即可定位并分诊仓库的代码质量发现，需启用 code_quality 工具集，且仓库要开启 GitHub Code Quality 并具备查看权限。",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T16:46:51Z",
+          "published_at": "2026-12-17T21:38:38Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+            "reason": "GitHub MCP server's new list_code_quality_findings tool lets AI agents locate and triage a repository's Code Quality findings without first looking up finding numbers, provided the code_quality toolset is enabled and the repo has GitHub Code Quality on with view access."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8327,
-      "importance": 0.8327,
-      "importance_score": 0.8327,
+      "score": 0.8299,
+      "importance": 0.8299,
+      "importance_score": 0.8299,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9373,
+        "ai_relevance": 0.91,
+        "recency": 0.8775,
         "story_heat": 0.0
       },
       "category": "official",
@@ -911,32 +1015,135 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T16:46:51Z",
-      "latest_at": "2026-12-17T16:46:51Z",
+      "earliest_at": "2026-12-17T21:38:38Z",
+      "latest_at": "2026-12-17T21:38:38Z",
       "primary_item": {
-        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
-        "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
-        "title_zh": "秘密风险评估如今显示企业存在公开泄露",
-        "title_en": "Secret risk assessments now show enterprise public leaks",
-        "title_original": "Secret risk assessments now show enterprise public leaks",
+        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+        "title": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现 / List GitHub Code Quality findings with the GitHub MCP server",
+        "title_zh": "使用 GitHub MCP server 列出 GitHub Code Quality 的检测发现",
+        "title_en": "List GitHub Code Quality findings with the GitHub MCP server",
+        "title_original": "List GitHub Code Quality findings with the GitHub MCP server",
         "summary": null,
-        "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
-        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "recommend_reason_zh": "GitHub MCP server 新增 list_code_quality_findings 工具，AI agent 无需先查 finding 编号即可定位并分诊仓库的代码质量发现，需启用 code_quality 工具集，且仓库要开启 GitHub Code Quality 并具备查看权限。",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+          "reason": "GitHub MCP server's new list_code_quality_findings tool lets AI agents locate and triage a repository's Code Quality findings without first looking up finding numbers, provided the code_quality toolset is enabled and the repo has GitHub Code Quality on with view access."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 68,
-      "persona_review": "企业版管理员可据此排查公开仓库里的泄露密钥，安全团队值得开一下。",
+      "persona_score": 78,
+      "persona_review": "已用 Code Quality 的团队可让 agent 直接查看检测发现，配置一下 MCP 就能用。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
+      }
+    },
+    {
+      "story_id": "story_122edfbad64d",
+      "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+      "url": "https://www.aibase.com/news/32977",
+      "primary_url": "https://www.aibase.com/news/32977",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "224ffa86b6d75f63fe9fb5f8416cdde98f53ac62",
+          "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "title_zh": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "title_en": null,
+          "title_original": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "summary": "Toy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nToy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nToy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nExplore AI Fronti",
+          "recommend_reason_zh": "Bilibili的Toy平台10月中结束闭测开放公测，创作者可一键把独立开发或AI生成网页发布为站内小游戏；其累计使用已超2亿次，14岁创作者LING不道的Windows Simulator近300万播放、单月涨粉40多万。",
+          "url": "https://www.aibase.com/news/32977",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T06:41:47.485460Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Bilibili's Toy web content publishing platform opens public beta: turn a webpage into a mini-game with one click",
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "224ffa86b6d75f63fe9fb5f8416cdde98f53ac62",
+          "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "title_zh": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "title_en": null,
+          "title_original": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+          "summary": "Toy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nToy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nToy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nExplore AI Fronti",
+          "recommend_reason_zh": "Bilibili的Toy平台10月中结束闭测开放公测，创作者可一键把独立开发或AI生成网页发布为站内小游戏；其累计使用已超2亿次，14岁创作者LING不道的Windows Simulator近300万播放、单月涨粉40多万。",
+          "url": "https://www.aibase.com/news/32977",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T06:41:47.485460Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Bilibili's Toy web content publishing platform opens public beta: turn a webpage into a mini-game with one click",
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T06:41:47.485460Z",
+      "latest_at": "2026-12-18T06:41:47.485460Z",
+      "primary_item": {
+        "id": "224ffa86b6d75f63fe9fb5f8416cdde98f53ac62",
+        "title": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+        "title_zh": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+        "title_en": null,
+        "title_original": "B站网页内容发布平台Toy开放公测：一键把网页变小游戏",
+        "summary": "Toy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nToy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nToy, Bilibili's web content publishing platform, ended its closed beta in mid-October and officially opened to public beta, allowing Bilibili creators to one-cl\nExplore AI Fronti",
+        "recommend_reason_zh": "Bilibili的Toy平台10月中结束闭测开放公测，创作者可一键把独立开发或AI生成网页发布为站内小游戏；其累计使用已超2亿次，14岁创作者LING不道的Windows Simulator近300万播放、单月涨粉40多万。",
+        "url": "https://www.aibase.com/news/32977",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Bilibili's Toy web content publishing platform opens public beta: turn a webpage into a mini-game with one click",
+          "summary": null,
+          "reason": null
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 72,
+      "persona_review": "网页一键变小游戏，想蹭B站小游戏流量的人今天就能试，但别指望复杂项目能直接转。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
@@ -998,15 +1205,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8261,
-      "importance": 0.8261,
-      "importance_score": 0.8261,
+      "score": 0.8054,
+      "importance": 0.8054,
+      "importance_score": 0.8054,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9004,
+        "recency": 0.7858,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1040,36 +1247,36 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_f8a461e03656",
-      "title": "绘制AI评测生态版图：专业能力、获取渠道与开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "primary_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "story_id": "story_d3933bba18d0",
+      "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "primary_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "source": "Hugging Face Blog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "5fcfefffe3686d68877f4d5e635e246735563a21",
-          "title": "绘制AI评测生态版图：专业能力、获取渠道与开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "title_zh": "绘制AI评测生态版图：专业能力、获取渠道与开放性",
-          "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
+          "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "summary": null,
-          "recommend_reason_zh": "Third-Party AI Evaluator Rolodex收录72家评估机构，31家有发布前或嵌入式访问记录，并揭示访问集中于美英。",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
+          "published_at": "2026-12-17T17:52:43Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK."
+            "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
           }
         }
       ],
@@ -1079,348 +1286,38 @@
       ],
       "items": [
         {
-          "id": "5fcfefffe3686d68877f4d5e635e246735563a21",
-          "title": "绘制AI评测生态版图：专业能力、获取渠道与开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "title_zh": "绘制AI评测生态版图：专业能力、获取渠道与开放性",
-          "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-          "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
+          "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+          "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
           "summary": null,
-          "recommend_reason_zh": "Third-Party AI Evaluator Rolodex收录72家评估机构，31家有发布前或嵌入式访问记录，并揭示访问集中于美英。",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
           "source": "Hugging Face Blog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
+          "published_at": "2026-12-17T17:52:43Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK."
+            "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8224,
-      "importance": 0.8224,
-      "importance_score": 0.8224,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 1.0,
-        "recency": 0.7356,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T00:00:00Z",
-      "latest_at": "2026-12-17T00:00:00Z",
-      "primary_item": {
-        "id": "5fcfefffe3686d68877f4d5e635e246735563a21",
-        "title": "绘制AI评测生态版图：专业能力、获取渠道与开放性 / Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "title_zh": "绘制AI评测生态版图：专业能力、获取渠道与开放性",
-        "title_en": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "title_original": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-        "summary": null,
-        "recommend_reason_zh": "Third-Party AI Evaluator Rolodex收录72家评估机构，31家有发布前或嵌入式访问记录，并揭示访问集中于美英。",
-        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "A rolodex of 72 third-party AI evaluation organizations finds 31 with records of pre-deployment or embedded access, mapping expertise, access and openness as scrutiny concentrates in the US and UK."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 48,
-      "persona_review": "评测生态地图，读一遍能理清该选哪个 benchmark，但没有可上手的新东西。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
-      }
-    },
-    {
-      "story_id": "story_ca53c1d31f4f",
-      "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-      "url": "https://www.aibase.com/news/32963",
-      "primary_url": "https://www.aibase.com/news/32963",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "279da74942db9ade0c76532ae97bde9daed58dde",
-          "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "title_zh": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "title_en": null,
-          "title_original": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "summary": null,
-          "recommend_reason_zh": "Anthropic 12 月 17 日推出“Signing in with Claude”，首批支持 22 款插件，仍在测试且仅限注册登录，不处理支付授权。",
-          "url": "https://www.aibase.com/news/32963",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T11:40:44.546638Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Anthropic launches \"Sign in with Claude\": log in to third-party apps with your Claude account, with 22 plugins supported at launch",
-            "summary": null,
-            "reason": "Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "279da74942db9ade0c76532ae97bde9daed58dde",
-          "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "title_zh": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "title_en": null,
-          "title_original": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-          "summary": null,
-          "recommend_reason_zh": "Anthropic 12 月 17 日推出“Signing in with Claude”，首批支持 22 款插件，仍在测试且仅限注册登录，不处理支付授权。",
-          "url": "https://www.aibase.com/news/32963",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T11:40:44.546638Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Anthropic launches \"Sign in with Claude\": log in to third-party apps with your Claude account, with 22 plugins supported at launch",
-            "summary": null,
-            "reason": "Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7443,
-      "importance": 0.7443,
-      "importance_score": 0.7443,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8707,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T11:40:44.546638Z",
-      "latest_at": "2026-12-17T11:40:44.546638Z",
-      "primary_item": {
-        "id": "279da74942db9ade0c76532ae97bde9daed58dde",
-        "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-        "title_zh": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-        "title_en": null,
-        "title_original": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
-        "summary": null,
-        "recommend_reason_zh": "Anthropic 12 月 17 日推出“Signing in with Claude”，首批支持 22 款插件，仍在测试且仅限注册登录，不处理支付授权。",
-        "url": "https://www.aibase.com/news/32963",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "Anthropic launches \"Sign in with Claude\": log in to third-party apps with your Claude account, with 22 plugins supported at launch",
-          "summary": null,
-          "reason": "Anthropic launched Signing in with Claude on Dec 17, letting users sign into third-party apps with Claude accounts via 22 initial plugins, though it remains in testing, covers registration and login only, and does not handle payment authorization."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 70,
-      "persona_review": "要做 Claude 插件或集成的，现在就接登录入口；不做的先不用管。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
-      }
-    },
-    {
-      "story_id": "story_f9a38e10a1b1",
-      "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
-          "summary": null,
-          "recommend_reason_zh": "GitHub Team 和 Enterprise Cloud 的组织启用 Code Quality 前须先配置账单，而 GitHub Free 会跳过私有或内部仓库的 CodeQL 扫描，需升级付费计划或公开仓库才恢复。",
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-          "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-          "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
-          "title_en": "GitHub Code Quality checks billing before you enable it",
-          "title_original": "GitHub Code Quality checks billing before you enable it",
-          "summary": null,
-          "recommend_reason_zh": "GitHub Team 和 Enterprise Cloud 的组织启用 Code Quality 前须先配置账单，而 GitHub Free 会跳过私有或内部仓库的 CodeQL 扫描，需升级付费计划或公开仓库才恢复。",
-          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T16:20:31Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8316,
-      "importance": 0.8316,
-      "importance_score": 0.8316,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9314,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T16:20:31Z",
-      "latest_at": "2026-12-17T16:20:31Z",
-      "primary_item": {
-        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
-        "title": "GitHub Code Quality 启用前会先核查计费信息 / GitHub Code Quality checks billing before you enable it",
-        "title_zh": "GitHub Code Quality 启用前会先核查计费信息",
-        "title_en": "GitHub Code Quality checks billing before you enable it",
-        "title_original": "GitHub Code Quality checks billing before you enable it",
-        "summary": null,
-        "recommend_reason_zh": "GitHub Team 和 Enterprise Cloud 的组织启用 Code Quality 前须先配置账单，而 GitHub Free 会跳过私有或内部仓库的 CodeQL 扫描，需升级付费计划或公开仓库才恢复。",
-        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "GitHub Team and Enterprise Cloud organizations must have billing configured before enabling GitHub Code Quality on private or internal repositories, while GitHub Free skips CodeQL scanning on those repos unless you upgrade or go public."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 55,
-      "persona_review": "先绑付费才能开，说明这是计费功能——别随手点启用，先算清账单。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
-      }
-    },
-    {
-      "story_id": "story_c7b4af000ea9",
-      "title": "SmolSwarm：通过自蒸馏学会协作 / SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "primary_url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "363af2106e1fb67499eb9081f15697e7ff318a02",
-          "title": "SmolSwarm：通过自蒸馏学会协作 / SmolSwarm: learning to collaborate through self-distillation",
-          "title_zh": "SmolSwarm：通过自蒸馏学会协作",
-          "title_en": "SmolSwarm: learning to collaborate through self-distillation",
-          "title_original": "SmolSwarm: learning to collaborate through self-distillation",
-          "summary": null,
-          "recommend_reason_zh": "这篇内容开源 SmolSwarm 完整配方：用模型自身成功协作样本自蒸馏微调 Qwen3.5-9B，并在最多16个agent的两个数学基准上检验协作的token效率。",
-          "url": "https://huggingface.co/blog/smolswarm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "363af2106e1fb67499eb9081f15697e7ff318a02",
-          "title": "SmolSwarm：通过自蒸馏学会协作 / SmolSwarm: learning to collaborate through self-distillation",
-          "title_zh": "SmolSwarm：通过自蒸馏学会协作",
-          "title_en": "SmolSwarm: learning to collaborate through self-distillation",
-          "title_original": "SmolSwarm: learning to collaborate through self-distillation",
-          "summary": null,
-          "recommend_reason_zh": "这篇内容开源 SmolSwarm 完整配方：用模型自身成功协作样本自蒸馏微调 Qwen3.5-9B，并在最多16个agent的两个数学基准上检验协作的token效率。",
-          "url": "https://huggingface.co/blog/smolswarm",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T00:00:00Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8124,
-      "importance": 0.8124,
-      "importance_score": 0.8124,
+      "score": 0.8296,
+      "importance": 0.8296,
+      "importance_score": 0.8296,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7356,
+        "recency": 0.831,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1429,61 +1326,61 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T00:00:00Z",
-      "latest_at": "2026-12-17T00:00:00Z",
+      "earliest_at": "2026-12-17T17:52:43Z",
+      "latest_at": "2026-12-17T17:52:43Z",
       "primary_item": {
-        "id": "363af2106e1fb67499eb9081f15697e7ff318a02",
-        "title": "SmolSwarm：通过自蒸馏学会协作 / SmolSwarm: learning to collaborate through self-distillation",
-        "title_zh": "SmolSwarm：通过自蒸馏学会协作",
-        "title_en": "SmolSwarm: learning to collaborate through self-distillation",
-        "title_original": "SmolSwarm: learning to collaborate through self-distillation",
+        "id": "75991ce56e8e80e7ccfeeda8efd2affb5e065894",
+        "title": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型 / Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "title_zh": "Granite Switch 4.1.2：用 Granite Switch 增强前沿模型",
+        "title_en": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "title_original": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
         "summary": null,
-        "recommend_reason_zh": "这篇内容开源 SmolSwarm 完整配方：用模型自身成功协作样本自蒸馏微调 Qwen3.5-9B，并在最多16个agent的两个数学基准上检验协作的token效率。",
-        "url": "https://huggingface.co/blog/smolswarm",
+        "recommend_reason_zh": "Granite Switch 4.1.2重训Decision adapter，30B LoRA的Jev Decision Index从53.8升至67.6。",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
         "source": "Hugging Face Blog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "SmolSwarm releases a full recipe for self-distilling Qwen3.5-9B on its own successful collaboration samples, testing swarms of up to 16 agents on two math benchmarks to show larger-swarm performance at a fraction of the tokens."
+          "reason": "Granite Switch 4.1.2 retrains the Decision adapter, lifting the 30B LoRA's Jev Decision Index from 53.8 to 67.6, and shows how a small Switch model pairs with closed frontier models in a modular setup."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 72,
-      "persona_review": "HF 的小模型协作自蒸馏方案，看有没有放出权重和训练脚本，有就值得抄来试多智能体。",
+      "persona_score": 70,
+      "persona_review": "开源权重可直接拉，搭配前沿模型的增广方案，先跑个 demo 看增益再决定接不接。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_77910c4e2029",
-      "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-      "url": "https://www.aibase.com/news/32964",
-      "primary_url": "https://www.aibase.com/news/32964",
+      "story_id": "story_de09b75adba6",
+      "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+      "url": "https://www.aibase.com/news/32976",
+      "primary_url": "https://www.aibase.com/news/32976",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
-          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "id": "b5e1330e29bfb34a1a5871e808bf82536d461463",
+          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "title_zh": "Meta发布Muse Realtime Voice，开放实时语音模型API",
           "title_en": null,
-          "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "summary": null,
-          "recommend_reason_zh": "HappyWan上线一周驱动Alibaba MaaS ARR突破300亿元、提前3个月完成财年目标，视频模型日收入涨250%；它单次可生成45秒含对话与背景音乐视频，API每秒0.3元。",
-          "url": "https://www.aibase.com/news/32964",
+          "title_original": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "summary": "Real-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nReal-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nReal-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nExplore AI Fronti",
+          "recommend_reason_zh": "Meta于12月17日开放Muse Realtime Voice，支持语音对话中把复杂任务异步交给文本模型或自有agent后台处理，并提供200多种预设音色。",
+          "url": "https://www.aibase.com/news/32976",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T11:40:44.546638Z",
+          "published_at": "2026-12-18T06:41:47.485460Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": "HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early",
+            "title": "Meta launches Muse Realtime Voice, opens real-time voice model API",
             "summary": null,
-            "reason": "HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second."
+            "reason": "Meta released Muse Realtime Voice on December 17, letting voice conversations hand complex tasks asynchronously to text models or a user's own agent in the background, with more than 200 preset voices."
           }
         }
       ],
@@ -1493,99 +1390,100 @@
       ],
       "items": [
         {
-          "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
-          "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+          "id": "b5e1330e29bfb34a1a5871e808bf82536d461463",
+          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "title_zh": "Meta发布Muse Realtime Voice，开放实时语音模型API",
           "title_en": null,
-          "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-          "summary": null,
-          "recommend_reason_zh": "HappyWan上线一周驱动Alibaba MaaS ARR突破300亿元、提前3个月完成财年目标，视频模型日收入涨250%；它单次可生成45秒含对话与背景音乐视频，API每秒0.3元。",
-          "url": "https://www.aibase.com/news/32964",
+          "title_original": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+          "summary": "Real-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nReal-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nReal-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nExplore AI Fronti",
+          "recommend_reason_zh": "Meta于12月17日开放Muse Realtime Voice，支持语音对话中把复杂任务异步交给文本模型或自有agent后台处理，并提供200多种预设音色。",
+          "url": "https://www.aibase.com/news/32976",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T11:40:44.546638Z",
+          "published_at": "2026-12-18T06:41:47.485460Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": "HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early",
+            "title": "Meta launches Muse Realtime Voice, opens real-time voice model API",
             "summary": null,
-            "reason": "HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second."
+            "reason": "Meta released Muse Realtime Voice on December 17, letting voice conversations hand complex tasks asynchronously to text models or a user's own agent in the background, with more than 200 preset voices."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7443,
-      "importance": 0.7443,
-      "importance_score": 0.7443,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8707,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-17T11:40:44.546638Z",
-      "latest_at": "2026-12-17T11:40:44.546638Z",
+      "earliest_at": "2026-12-18T06:41:47.485460Z",
+      "latest_at": "2026-12-18T06:41:47.485460Z",
       "primary_item": {
-        "id": "682e6837e9459737ee92f12de3e8d33bb7f92a93",
-        "title": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-        "title_zh": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
+        "id": "b5e1330e29bfb34a1a5871e808bf82536d461463",
+        "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+        "title_zh": "Meta发布Muse Realtime Voice，开放实时语音模型API",
         "title_en": null,
-        "title_original": "HappyWan上线一周驱动阿里MaaS ARR破300亿元，提前3个月完成财年目标",
-        "summary": null,
-        "recommend_reason_zh": "HappyWan上线一周驱动Alibaba MaaS ARR突破300亿元、提前3个月完成财年目标，视频模型日收入涨250%；它单次可生成45秒含对话与背景音乐视频，API每秒0.3元。",
-        "url": "https://www.aibase.com/news/32964",
+        "title_original": "Meta发布Muse Realtime Voice，开放实时语音模型API",
+        "summary": "Real-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nReal-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nReal-Time Voice Interaction Upgraded with Background Task Delegation SupportOn December 17, Meta officially released its real-time voice model Muse Realtime Voi\nExplore AI Fronti",
+        "recommend_reason_zh": "Meta于12月17日开放Muse Realtime Voice，支持语音对话中把复杂任务异步交给文本模型或自有agent后台处理，并提供200多种预设音色。",
+        "url": "https://www.aibase.com/news/32976",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
-          "title": "HappyWan's first week online drives Alibaba's MaaS ARR past RMB 30 billion, hitting its fiscal-year target 3 months early",
+          "title": "Meta launches Muse Realtime Voice, opens real-time voice model API",
           "summary": null,
-          "reason": "HappyWan's first week pushed Alibaba MaaS annual recurring revenue past 30 billion yuan, three months early, with video-model daily revenue up 250%; the model generates 45-second videos with dialogue and music at 0.3 yuan per API second."
+          "reason": "Meta released Muse Realtime Voice on December 17, letting voice conversations hand complex tasks asynchronously to text models or a user's own agent in the background, with more than 200 preset voices."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 35,
-      "persona_review": "ARR数字是给股东看的，API价格和配额都没变，你今天不用做任何事。",
+      "persona_score": 86,
+      "persona_review": "实时语音 API 已开，今天就能接；先跑一遍看延迟和每 token 价格。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_63214b8ee2bd",
-      "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "story_id": "story_214b1e9ba7cf",
+      "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-          "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
-          "title_en": "GitHub Copilot is now generally available in Xcode",
-          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
           "summary": null,
-          "recommend_reason_zh": "Xcode 27.3 中，GitHub Copilot 可直接接入内置编码助手，无需 beta 版，支持全部 Copilot 套餐，并带来跨文件修改等 agentic 能力。",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z",
+          "published_at": "2026-12-17T17:45:23Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits."
+            "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
           }
         }
       ],
@@ -1595,38 +1493,38 @@
       ],
       "items": [
         {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-          "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
-          "title_en": "GitHub Copilot is now generally available in Xcode",
-          "title_original": "GitHub Copilot is now generally available in Xcode",
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
+          "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+          "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
           "summary": null,
-          "recommend_reason_zh": "Xcode 27.3 中，GitHub Copilot 可直接接入内置编码助手，无需 beta 版，支持全部 Copilot 套餐，并带来跨文件修改等 agentic 能力。",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z",
+          "published_at": "2026-12-17T17:45:23Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits."
+            "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8067,
-      "importance": 0.8067,
-      "importance_score": 0.8067,
+      "score": 0.8273,
+      "importance": 0.8273,
+      "importance_score": 0.8273,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7481,
+        "ai_relevance": 0.94,
+        "recency": 0.8296,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1635,61 +1533,61 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T01:09:56Z",
-      "latest_at": "2026-12-17T01:09:56Z",
+      "earliest_at": "2026-12-17T17:45:23Z",
+      "latest_at": "2026-12-17T17:45:23Z",
       "primary_item": {
-        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-        "title": "GitHub Copilot 现已在 Xcode 中正式可用 / GitHub Copilot is now generally available in Xcode",
-        "title_zh": "GitHub Copilot 现已在 Xcode 中正式可用",
-        "title_en": "GitHub Copilot is now generally available in Xcode",
-        "title_original": "GitHub Copilot is now generally available in Xcode",
+        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+        "title": "通过 dotfiles 在云端自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+        "title_zh": "通过 dotfiles 在云端自定义 GitHub Copilot",
+        "title_en": "Customize GitHub Copilot in the cloud with dotfiles",
+        "title_original": "Customize GitHub Copilot in the cloud with dotfiles",
         "summary": null,
-        "recommend_reason_zh": "Xcode 27.3 中，GitHub Copilot 可直接接入内置编码助手，无需 beta 版，支持全部 Copilot 套餐，并带来跨文件修改等 agentic 能力。",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+        "recommend_reason_zh": "现在把个人 skills、custom agents 和 custom instructions 推入 dotfiles 仓库后，Copilot 云端会话就能在任何客户端沿用同一套定制，此前 ~/.copilot 里的配置只能在单机生效，该功能已在 github.com 和 GitHub Enterprise Cloud 上线。",
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "GitHub Copilot now works directly inside Xcode 27.3's built-in coding assistant without a beta Xcode install, supporting all Copilot plans and agentic features such as cross-file edits."
+          "reason": "Pushing personal skills, custom agents and custom instructions to a dotfiles repository lets Copilot cloud sessions carry the same customizations across clients, where ~/.copilot settings previously stayed machine-local; the feature is live on github.com and GitHub Enterprise Cloud."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 86,
-      "persona_review": "写 Swift 的今天就能用，省掉切编辑器的来回，Xcode 里直接补全和改代码。",
+      "persona_score": 80,
+      "persona_review": "配置一次即可跨云端同步，多机协作直接省掉重复设置。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_68c0b8ba9dd8",
-      "title": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-      "url": "https://www.aibase.com/news/32962",
-      "primary_url": "https://www.aibase.com/news/32962",
+      "story_id": "story_7e62c76c9c14",
+      "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+      "url": "https://www.aibase.com/news/32978",
+      "primary_url": "https://www.aibase.com/news/32978",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "9bcae7876feee5068aa4abbe4d2949c3d94d5212",
-          "title": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-          "title_zh": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
+          "id": "e8d1279844a08424cb99d5faf68a32c523a4297e",
+          "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+          "title_zh": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
           "title_en": null,
-          "title_original": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-          "summary": null,
-          "recommend_reason_zh": "12月17日火山引擎全量上线Volcano Managed Agents，已服务超10000家客户，某基金客户接入后问答准确率超95%、端到端延迟降30.4%。",
-          "url": "https://www.aibase.com/news/32962",
+          "title_original": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+          "summary": "On December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nOn December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nOn December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nExplore AI Fronti",
+          "recommend_reason_zh": "OpenAI上线首款Apple Watch版ChatGPT，表盘组件可直连Dot，Mac菜单栏和iPhone系统级控制同步扩展，需watchOS 26以上。",
+          "url": "https://www.aibase.com/news/32978",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T11:40:44.546638Z",
+          "published_at": "2026-12-18T06:41:47.485460Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": "Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.",
+            "title": "OpenAI launches its first ChatGPT app for Apple Watch, letting users connect directly to the Dot agent from the watch face and access it from the Mac menu bar",
             "summary": null,
-            "reason": "Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&A accuracy and 30.4% lower end-to-end latency."
+            "reason": "On December 17, OpenAI launched its first ChatGPT app for Apple Watch, letting watch face complications connect directly to the personal agent Dot while extending controls to the Mac menu bar and iPhone, requiring watchOS 26 or later."
           }
         }
       ],
@@ -1699,201 +1597,100 @@
       ],
       "items": [
         {
-          "id": "9bcae7876feee5068aa4abbe4d2949c3d94d5212",
-          "title": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-          "title_zh": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
+          "id": "e8d1279844a08424cb99d5faf68a32c523a4297e",
+          "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+          "title_zh": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
           "title_en": null,
-          "title_original": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-          "summary": null,
-          "recommend_reason_zh": "12月17日火山引擎全量上线Volcano Managed Agents，已服务超10000家客户，某基金客户接入后问答准确率超95%、端到端延迟降30.4%。",
-          "url": "https://www.aibase.com/news/32962",
+          "title_original": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+          "summary": "On December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nOn December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nOn December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nExplore AI Fronti",
+          "recommend_reason_zh": "OpenAI上线首款Apple Watch版ChatGPT，表盘组件可直连Dot，Mac菜单栏和iPhone系统级控制同步扩展，需watchOS 26以上。",
+          "url": "https://www.aibase.com/news/32978",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T11:40:44.546638Z",
+          "published_at": "2026-12-18T06:41:47.485460Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": "Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.",
+            "title": "OpenAI launches its first ChatGPT app for Apple Watch, letting users connect directly to the Dot agent from the watch face and access it from the Mac menu bar",
             "summary": null,
-            "reason": "Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&A accuracy and 30.4% lower end-to-end latency."
+            "reason": "On December 17, OpenAI launched its first ChatGPT app for Apple Watch, letting watch face complications connect directly to the personal agent Dot while extending controls to the Mac menu bar and iPhone, requiring watchOS 26 or later."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7443,
-      "importance": 0.7443,
-      "importance_score": 0.7443,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8707,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-17T11:40:44.546638Z",
-      "latest_at": "2026-12-17T11:40:44.546638Z",
+      "earliest_at": "2026-12-18T06:41:47.485460Z",
+      "latest_at": "2026-12-18T06:41:47.485460Z",
       "primary_item": {
-        "id": "9bcae7876feee5068aa4abbe4d2949c3d94d5212",
-        "title": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-        "title_zh": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
+        "id": "e8d1279844a08424cb99d5faf68a32c523a4297e",
+        "title": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+        "title_zh": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
         "title_en": null,
-        "title_original": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
-        "summary": null,
-        "recommend_reason_zh": "12月17日火山引擎全量上线Volcano Managed Agents，已服务超10000家客户，某基金客户接入后问答准确率超95%、端到端延迟降30.4%。",
-        "url": "https://www.aibase.com/news/32962",
+        "title_original": "OpenAI上线首款Apple Watch版ChatGPT应用，支持表盘直连Dot代理与Mac菜单栏入口",
+        "summary": "On December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nOn December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nOn December 17, OpenAI launched its first ChatGPT app for Apple Watch, supporting direct access to the personal AI agent Dot through watch face complications, w\nExplore AI Fronti",
+        "recommend_reason_zh": "OpenAI上线首款Apple Watch版ChatGPT，表盘组件可直连Dot，Mac菜单栏和iPhone系统级控制同步扩展，需watchOS 26以上。",
+        "url": "https://www.aibase.com/news/32978",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
-          "title": "Volcano Engine launches Volcano Managed Agents, with its unified Agent API now fully available; the public beta has already served over 10,000 customers.",
+          "title": "OpenAI launches its first ChatGPT app for Apple Watch, letting users connect directly to the Dot agent from the watch face and access it from the Mac menu bar",
           "summary": null,
-          "reason": "Volcano Engine's December 17 general availability launch of Volcano Managed Agents, with a unified Agent API, comes with over 10,000 customers served and a fund client reporting above 95% Q&A accuracy and 30.4% lower end-to-end latency."
+          "reason": "On December 17, OpenAI launched its first ChatGPT app for Apple Watch, letting watch face complications connect directly to the personal agent Dot while extending controls to the Mac menu bar and iPhone, requiring watchOS 26 or later."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 84,
-      "persona_review": "托管 Agent API 全量上线，省掉自建编排层，可先拿小项目试接入对比现有方案。",
+      "persona_score": 42,
+      "persona_review": "手表上聊天入口，普通用户尝鲜用；开发者拿不到新接口或能力变化。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_6e02c688f324",
-      "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-      "url": "https://www.aibase.com/news/32958",
-      "primary_url": "https://www.aibase.com/news/32958",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bf0158bbdbdd77d504d13c47960620cfb5cd0b14",
-          "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "title_zh": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "title_en": null,
-          "title_original": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "summary": null,
-          "recommend_reason_zh": "Alibaba Cloud 宣布 HappyWan 上线 4K 与 4K HDR 模式，支持 4:4:4 采样与 10-bit 色深，原生 4K 输出减少渐变色带、保留高光暗部层次。",
-          "url": "https://www.aibase.com/news/32958",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T07:21:39.484733Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth",
-            "summary": null,
-            "reason": "Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail."
-          }
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bf0158bbdbdd77d504d13c47960620cfb5cd0b14",
-          "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "title_zh": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "title_en": null,
-          "title_original": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-          "summary": null,
-          "recommend_reason_zh": "Alibaba Cloud 宣布 HappyWan 上线 4K 与 4K HDR 模式，支持 4:4:4 采样与 10-bit 色深，原生 4K 输出减少渐变色带、保留高光暗部层次。",
-          "url": "https://www.aibase.com/news/32958",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T07:21:39.484733Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth",
-            "summary": null,
-            "reason": "Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail."
-          }
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7349,
-      "importance": 0.7349,
-      "importance_score": 0.7349,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8181,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-17T07:21:39.484733Z",
-      "latest_at": "2026-12-17T07:21:39.484733Z",
-      "primary_item": {
-        "id": "bf0158bbdbdd77d504d13c47960620cfb5cd0b14",
-        "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-        "title_zh": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-        "title_en": null,
-        "title_original": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
-        "summary": null,
-        "recommend_reason_zh": "Alibaba Cloud 宣布 HappyWan 上线 4K 与 4K HDR 模式，支持 4:4:4 采样与 10-bit 色深，原生 4K 输出减少渐变色带、保留高光暗部层次。",
-        "url": "https://www.aibase.com/news/32958",
-        "source": "AIbase",
-        "source_name": "AIbase",
-        "en": {
-          "title": "HappyWan adds 4K and 4K HDR modes, supporting 4:4:4 sampling and 10-bit color depth",
-          "summary": null,
-          "reason": "Alibaba Cloud's December 17 launch of HappyWan's 4K and 4K HDR modes brings native 4K output with 4:4:4 sampling and 10-bit color depth, reducing gradient banding while preserving highlight and shadow detail."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 66,
-      "persona_review": "做视频后期抠像调色的可直接用，4:4:4和10bit省了返工；纯文本生成用户暂时用不上。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
-      }
-    },
-    {
-      "story_id": "story_d68d3308efd3",
-      "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "story_id": "story_c8477fc54656",
+      "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-          "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_zh": "GitHub CLI：新登录默认使用会过期的 Token",
-          "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "从 pull request Overview 重新运行检查并管理评审",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
           "summary": null,
-          "recommend_reason_zh": "GitHub CLI 2.108 起，gh auth login 经 OAuth 设备流默认申请短期令牌并自动刷新，现有凭据不会自动变更，建议登出后重新登录。",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+          "recommend_reason_zh": "GitHub的Overview页可从失败检查菜单选Re-run job，并能在Comments卡片选Dismiss review填写原因，目前公开预览。",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T21:58:26Z",
+          "published_at": "2026-12-17T20:17:50Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub CLI 2.108 now requests short-lived OAuth access tokens by default when signing in through gh auth login's browser device flow, refreshing them automatically while leaving existing credentials unchanged until users sign out and back in."
+            "reason": "GitHub's pull request Overview page now lets users rerun a failed GitHub Actions check from the Checks menu without opening its details page and dismiss a review from the Comments card with a reason, in public preview."
           }
         }
       ],
@@ -1903,38 +1700,38 @@
       ],
       "items": [
         {
-          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-          "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_zh": "GitHub CLI：新登录默认使用会过期的 Token",
-          "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
-          "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+          "title_zh": "从 pull request Overview 重新运行检查并管理评审",
+          "title_en": "Rerun checks and manage reviews from pull request Overview",
+          "title_original": "Rerun checks and manage reviews from pull request Overview",
           "summary": null,
-          "recommend_reason_zh": "GitHub CLI 2.108 起，gh auth login 经 OAuth 设备流默认申请短期令牌并自动刷新，现有凭据不会自动变更，建议登出后重新登录。",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+          "recommend_reason_zh": "GitHub的Overview页可从失败检查菜单选Re-run job，并能在Comments卡片选Dismiss review填写原因，目前公开预览。",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T21:58:26Z",
+          "published_at": "2026-12-17T20:17:50Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "GitHub CLI 2.108 now requests short-lived OAuth access tokens by default when signing in through gh auth login's browser device flow, refreshing them automatically while leaving existing credentials unchanged until users sign out and back in."
+            "reason": "GitHub's pull request Overview page now lets users rerun a failed GitHub Actions check from the Checks menu without opening its details page and dismiss a review from the Comments card with a reason, in public preview."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7926,
-      "importance": 0.7926,
-      "importance_score": 0.7926,
+      "score": 0.8189,
+      "importance": 0.8189,
+      "importance_score": 0.8189,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.7144,
+        "recency": 0.8606,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1943,61 +1740,61 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T21:58:26Z",
-      "latest_at": "2026-12-16T21:58:26Z",
+      "earliest_at": "2026-12-17T20:17:50Z",
+      "latest_at": "2026-12-17T20:17:50Z",
       "primary_item": {
-        "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-        "title": "GitHub CLI：新登录默认使用会过期的 Token / GitHub CLI: Expiring tokens by default for new sign-ins",
-        "title_zh": "GitHub CLI：新登录默认使用会过期的 Token",
-        "title_en": "GitHub CLI: Expiring tokens by default for new sign-ins",
-        "title_original": "GitHub CLI: Expiring tokens by default for new sign-ins",
+        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+        "title": "从 pull request Overview 重新运行检查并管理评审 / Rerun checks and manage reviews from pull request Overview",
+        "title_zh": "从 pull request Overview 重新运行检查并管理评审",
+        "title_en": "Rerun checks and manage reviews from pull request Overview",
+        "title_original": "Rerun checks and manage reviews from pull request Overview",
         "summary": null,
-        "recommend_reason_zh": "GitHub CLI 2.108 起，gh auth login 经 OAuth 设备流默认申请短期令牌并自动刷新，现有凭据不会自动变更，建议登出后重新登录。",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+        "recommend_reason_zh": "GitHub的Overview页可从失败检查菜单选Re-run job，并能在Comments卡片选Dismiss review填写原因，目前公开预览。",
+        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "GitHub CLI 2.108 now requests short-lived OAuth access tokens by default when signing in through gh auth login's browser device flow, refreshing them automatically while leaving existing credentials unchanged until users sign out and back in."
+          "reason": "GitHub's pull request Overview page now lets users rerun a failed GitHub Actions check from the Checks menu without opening its details page and dismiss a review from the Comments card with a reason, in public preview."
         }
       },
       "persona_id": "pragmatic",
       "persona_score": 72,
-      "persona_review": "CI 里靠 gh 长期 token 的脚本会突然失效，赶紧改用 PAT 或 App token。",
+      "persona_review": "UI 小改进，省几次点击；不禁用旧流程就不急。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     },
     {
-      "story_id": "story_bc53049fc782",
-      "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-      "url": "https://www.aibase.com/news/32959",
-      "primary_url": "https://www.aibase.com/news/32959",
+      "story_id": "story_bfea65eb915a",
+      "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+      "url": "https://www.aibase.com/news/32980",
+      "primary_url": "https://www.aibase.com/news/32980",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8eb517ce02a988521af5ff155dcf15d9b3d16030",
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-          "title_zh": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
+          "id": "d436282f98b1762370403280d590bd24c493150d",
+          "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "title_zh": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
           "title_en": null,
-          "title_original": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-          "summary": null,
-          "recommend_reason_zh": "Meta发布Muse Video 2与Muse Image 2，前者可生成4至30秒720p同步音频视频，在三项Arena视频榜居首，并支持自然语言编辑视频。",
-          "url": "https://www.aibase.com/news/32959",
+          "title_original": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "summary": "OpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nOpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nOpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nExplore AI Fronti",
+          "recommend_reason_zh": "OpenCode 自 2.6.0 起桌面版弃用 Electron，改用基于自研 Rune 框架的 Rust 技术栈，Windows 内存低至约 40MB，安装包最多缩减 40%，启动性能最高提升 100 倍。",
+          "url": "https://www.aibase.com/news/32980",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T07:21:39.484733Z",
+          "published_at": "2026-12-18T06:41:47.485460Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": "Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks",
+            "title": "OpenCode desktop ditches Electron for Rust: memory use as low as 40MB, performance gains up to 100x",
             "summary": null,
-            "reason": "Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release."
+            "reason": "OpenCode’s desktop app, starting with version 2.6.0, drops Electron for a Rust stack built on its in-house Rune framework, cutting Windows memory to about 40MB, installer size by up to 40%, and startup time by up to 100x."
           }
         }
       ],
@@ -2007,70 +1804,278 @@
       ],
       "items": [
         {
-          "id": "8eb517ce02a988521af5ff155dcf15d9b3d16030",
-          "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-          "title_zh": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
+          "id": "d436282f98b1762370403280d590bd24c493150d",
+          "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "title_zh": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
           "title_en": null,
-          "title_original": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-          "summary": null,
-          "recommend_reason_zh": "Meta发布Muse Video 2与Muse Image 2，前者可生成4至30秒720p同步音频视频，在三项Arena视频榜居首，并支持自然语言编辑视频。",
-          "url": "https://www.aibase.com/news/32959",
+          "title_original": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "summary": "OpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nOpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nOpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nExplore AI Fronti",
+          "recommend_reason_zh": "OpenCode 自 2.6.0 起桌面版弃用 Electron，改用基于自研 Rune 框架的 Rust 技术栈，Windows 内存低至约 40MB，安装包最多缩减 40%，启动性能最高提升 100 倍。",
+          "url": "https://www.aibase.com/news/32980",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-17T07:21:39.484733Z",
+          "published_at": "2026-12-18T06:41:47.485460Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": "Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks",
+            "title": "OpenCode desktop ditches Electron for Rust: memory use as low as 40MB, performance gains up to 100x",
             "summary": null,
-            "reason": "Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release."
+            "reason": "OpenCode’s desktop app, starting with version 2.6.0, drops Electron for a Rust stack built on its in-house Rune framework, cutting Windows memory to about 40MB, installer size by up to 40%, and startup time by up to 100x."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7349,
-      "importance": 0.7349,
-      "importance_score": 0.7349,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8181,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-17T07:21:39.484733Z",
-      "latest_at": "2026-12-17T07:21:39.484733Z",
+      "earliest_at": "2026-12-18T06:41:47.485460Z",
+      "latest_at": "2026-12-18T06:41:47.485460Z",
       "primary_item": {
-        "id": "8eb517ce02a988521af5ff155dcf15d9b3d16030",
-        "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-        "title_zh": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
+        "id": "d436282f98b1762370403280d590bd24c493150d",
+        "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+        "title_zh": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
         "title_en": null,
-        "title_original": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
-        "summary": null,
-        "recommend_reason_zh": "Meta发布Muse Video 2与Muse Image 2，前者可生成4至30秒720p同步音频视频，在三项Arena视频榜居首，并支持自然语言编辑视频。",
-        "url": "https://www.aibase.com/news/32959",
+        "title_original": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+        "summary": "OpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nOpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nOpenCode, an open-source AI coding tool, has taken quite a few detours in its technology choices. On December 17, it announced on X that starting with version 2\nExplore AI Fronti",
+        "recommend_reason_zh": "OpenCode 自 2.6.0 起桌面版弃用 Electron，改用基于自研 Rune 框架的 Rust 技术栈，Windows 内存低至约 40MB，安装包最多缩减 40%，启动性能最高提升 100 倍。",
+        "url": "https://www.aibase.com/news/32980",
         "source": "AIbase",
         "source_name": "AIbase",
         "en": {
-          "title": "Meta releases Muse Video 2 and Muse Image 2: can generate 30-second video with synced audio, tops multiple benchmarks",
+          "title": "OpenCode desktop ditches Electron for Rust: memory use as low as 40MB, performance gains up to 100x",
           "summary": null,
-          "reason": "Meta's Muse Video 2 generates 4-to-30-second 720p video with synchronized audio, tops all three Arena video leaderboards, and supports natural-language video editing, alongside the Muse Image 2 release."
+          "reason": "OpenCode’s desktop app, starting with version 2.6.0, drops Electron for a Rust stack built on its in-house Rune framework, cutting Windows memory to about 40MB, installer size by up to 40%, and startup time by up to 100x."
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 73,
-      "persona_review": "30秒音画同步算能用的一档，先确认 Meta 是否开放 API；不给接口就只是刷榜。",
+      "persona_score": 74,
+      "persona_review": "桌面端可换用新版本，内存省得多；但生态插件要不要重装，先看迁移说明。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-17T21:31:02.080233Z"
+        "scored_at": "2026-12-18T07:00:58.411439Z"
+      }
+    },
+    {
+      "story_id": "story_1e65795ca4b3",
+      "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
+          "title_en": "Secret risk assessments now show enterprise public leaks",
+          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "summary": null,
+          "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:46:51Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+          "title_zh": "秘密风险评估如今显示企业存在公开泄露",
+          "title_en": "Secret risk assessments now show enterprise public leaks",
+          "title_original": "Secret risk assessments now show enterprise public leaks",
+          "summary": null,
+          "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:46:51Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8112,
+      "importance": 0.8112,
+      "importance_score": 0.8112,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.818,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T16:46:51Z",
+      "latest_at": "2026-12-17T16:46:51Z",
+      "primary_item": {
+        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+        "title": "秘密风险评估如今显示企业存在公开泄露 / Secret risk assessments now show enterprise public leaks",
+        "title_zh": "秘密风险评估如今显示企业存在公开泄露",
+        "title_en": "Secret risk assessments now show enterprise public leaks",
+        "title_original": "Secret risk assessments now show enterprise public leaks",
+        "summary": null,
+        "recommend_reason_zh": "GitHub Enterprise Cloud 客户现可在 secret risk assessment 中查看 enterprise 被公开监控归因的泄露密钥数量，即便未开通 Secret Protection，组织管理员需企业级权限才能查看公开监控数据。",
+        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": "GitHub Enterprise Cloud customers can now see in secret risk assessment how many leaked secrets public monitoring attributed to their enterprise, even without Secret Protection, though viewing that data requires organization admins with enterprise-level permissions."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 68,
+      "persona_review": "企业版管理员可据此排查公开仓库里的泄露密钥，安全团队值得开一下。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-18T07:00:58.411439Z"
+      }
+    },
+    {
+      "story_id": "story_b1ef65aa52ad",
+      "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+      "url": "https://www.aibase.com/news/32982",
+      "primary_url": "https://www.aibase.com/news/32982",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0a5378a95e7e96f4a8aa24ced1cbae1d2f5d44dc",
+          "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "title_zh": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "title_en": null,
+          "title_original": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "summary": "Put an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nPut an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nPut an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nExplore AI Fronti",
+          "recommend_reason_zh": "微软 Copilot 负责人 Charles Lamanna 称，团队功能开发与现有产品排障效率提升 3 至 5 倍，节省的时间用于打磨质量、安全和性能，内部还在讨论给软件工程师换新职称。",
+          "url": "https://www.aibase.com/news/32982",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T06:41:47.485460Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Microsoft Copilot chief says software engineers' way of working has changed: the company is internally weighing new job titles, with productivity up 3 to 5 times",
+            "summary": null,
+            "reason": "Microsoft Copilot lead Charles Lamanna says his team's feature development and troubleshooting of existing products are 3 to 5 times more efficient, with saved time going to quality, security and performance while new engineer titles are discussed."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "0a5378a95e7e96f4a8aa24ced1cbae1d2f5d44dc",
+          "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "title_zh": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "title_en": null,
+          "title_original": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+          "summary": "Put an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nPut an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nPut an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nExplore AI Fronti",
+          "recommend_reason_zh": "微软 Copilot 负责人 Charles Lamanna 称，团队功能开发与现有产品排障效率提升 3 至 5 倍，节省的时间用于打磨质量、安全和性能，内部还在讨论给软件工程师换新职称。",
+          "url": "https://www.aibase.com/news/32982",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T06:41:47.485460Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Microsoft Copilot chief says software engineers' way of working has changed: the company is internally weighing new job titles, with productivity up 3 to 5 times",
+            "summary": null,
+            "reason": "Microsoft Copilot lead Charles Lamanna says his team's feature development and troubleshooting of existing products are 3 to 5 times more efficient, with saved time going to quality, security and performance while new engineer titles are discussed."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T06:41:47.485460Z",
+      "latest_at": "2026-12-18T06:41:47.485460Z",
+      "primary_item": {
+        "id": "0a5378a95e7e96f4a8aa24ced1cbae1d2f5d44dc",
+        "title": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+        "title_zh": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+        "title_en": null,
+        "title_original": "微软 Copilot 负责人称软件工程师工作方式已变：内部酝酿新职称，生产力提升 3 至 5 倍",
+        "summary": "Put an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nPut an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nPut an engineer’s computer from a year ago next to one from today, and the apps used, workflows, and time allocation are completely different—this is the observ\nExplore AI Fronti",
+        "recommend_reason_zh": "微软 Copilot 负责人 Charles Lamanna 称，团队功能开发与现有产品排障效率提升 3 至 5 倍，节省的时间用于打磨质量、安全和性能，内部还在讨论给软件工程师换新职称。",
+        "url": "https://www.aibase.com/news/32982",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Microsoft Copilot chief says software engineers' way of working has changed: the company is internally weighing new job titles, with productivity up 3 to 5 times",
+          "summary": null,
+          "reason": "Microsoft Copilot lead Charles Lamanna says his team's feature development and troubleshooting of existing products are 3 to 5 times more efficient, with saved time going to quality, security and performance while new engineer titles are discussed."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 28,
+      "persona_review": "3-5 倍是自家宣传口径，没产品没数据；职称怎么改跟你明天写代码无关。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-18T07:00:58.411439Z"
       }
     }
   ]
