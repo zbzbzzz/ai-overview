@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 582,
+  "pool": 585,
   "news": 10,
-  "news_window": "近 7 天（2026-12-12 ~ 2026-12-18）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 243 · 资讯束",
+  "news_window": "近 7 天（2026-12-13 ~ 2026-12-19）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 266 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,8 +79,30 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-17 19:14 ~ 12-18 19:14）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 41 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-18 06:06 ~ 12-19 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 45 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "score": 73.6,
+      "newest": "2026-12-18T16:00:00+08:00",
+      "bullets": [
+        "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
+        "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Anthropic 发布「Claude 猜想」270 条 AI 生物学假设目录，并设最高 1 亿美元验证资助基金",
+      "url": "https://www.aibase.com/news/32989",
+      "score": 67.2,
+      "newest": "2026-12-18T19:18:57.623691+08:00",
+      "bullets": [
+        "Anthropic 公开「Claude 猜想（Claude Conjectures）」目录，包含 270 条由 AI 自主提出并经人类科学家筛选的生物学研究假设。",
+        "同步设立最高 1 亿美元专项资助基金，面向全球科研人员开放申请，推动对这些 AI 科学猜想的实验验证。"
+      ],
+      "sources": 2
+    },
     {
       "title": "Mistral 发布开放权重模型 Mistral Nano 与 Flash5：与 NVIDIA 合作从零预训练，对标 DeepSeek V4.1 Flash",
       "url": "https://www.aibase.com/news/32969",
@@ -104,6 +126,28 @@
       "sources": 1
     },
     {
+      "title": "马斯克披露 Grok 路线图：1.7T 参数 Grok 4.8 下周发布，Grok 4.9 约三至四周后推出",
+      "url": "https://www.aibase.com/news/32983",
+      "score": 63.8,
+      "newest": "2026-12-18T19:18:57.623691+08:00",
+      "bullets": [
+        "马斯克披露 xAI 最新模型迭代节奏：1.7T 参数规模的模型正推进强化学习训练，计划下周以 Grok 4.8 之名正式发布。",
+        "后续版本 Grok 4.9 预计在三至四周后推出，X 平台相关讨论量过去 7 天达 4,671 帖、热度显著飙升。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "DeepSeek 正式上线语音助手：提供四种海洋音色，接入 iOS 灵动岛与实时活动像打电话",
+      "url": "https://www.aibase.com/news/32990",
+      "score": 63.4,
+      "newest": "2026-12-18T19:18:57.623691+08:00",
+      "bullets": [
+        "DeepSeek 语音能力正式上线，提供四种海洋主题音色可选，交互形态直接融入系统级通话体验而非传统按住录音。",
+        "在 iOS 端深度接入灵动岛与实时活动（Live Activities），锁屏状态下即可直接挂断或静音麦克风。"
+      ],
+      "sources": 1
+    },
+    {
       "title": "Anthropic 桌面端 Claude 上线测试版 Quick Write：支持跨应用快捷键语音输入、60 种语言识别与划词改写",
       "url": "https://www.aibase.com/news/32970",
       "score": 61.8,
@@ -115,84 +159,80 @@
       "sources": 1
     },
     {
+      "title": "OpenAI 揭秘 ChatGPT「Intelligent UI」架构：让模型按回答内容动态生成最匹配的交互界面",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "score": 61.0,
+      "newest": "2026-12-18T16:00:00+08:00",
+      "bullets": [
+        "OpenAI 技术团队详解 ChatGPT 新一代响应系统 Intelligent UI，突破纯文本/Markdown 限制，为每次回答动态构建更丰富的视觉与交互组件。",
+        "对 AI 应用前端与 Generative UI 工程师具有直接架构参考价值，展示流式文本与结构化组件块协同渲染的设计思路。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Google Gemini Helium 在 GitHub Copilot 全面可用：支持应用、CLI 与 VS Code 多步代理编码",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "score": 60.8,
+      "newest": "2026-12-19T02:58:43+08:00",
+      "bullets": [
+        "Google 的 Gemini Helium 现已在 GitHub Copilot 正式全面可用（GA），面向通过多步工具调用完成任务的代理式编码（agentic coding）场景。",
+        "开发者可在 Copilot 应用、CLI 及 VS Code 中直接调用，按用量以模型方公开定价计费。"
+      ],
+      "sources": 1
+    },
+    {
       "title": "OpenAI 上线首款 Apple Watch 版 ChatGPT 应用，支持表盘直连 Dot 个人代理并扩展 Mac 菜单栏入口",
       "url": "https://www.aibase.com/news/32978",
-      "score": 55.6,
-      "newest": "2026-12-18T14:41:47.485460+08:00",
+      "score": 58.8,
+      "newest": "2026-12-18T19:18:57.623691+08:00",
       "bullets": [
         "OpenAI 发布首款 Apple Watch 版 ChatGPT（需 watchOS 26 及以上），支持通过表盘组件直连个人 AI 代理 Dot 查看消息、语音回复或直接通话。",
         "同步扩展 Mac 菜单栏快捷入口与 iPhone 系统级控制，强化多端常驻语音交互体验。"
       ],
-      "sources": 1
-    },
-    {
-      "title": "开源 AI 编程工具 OpenCode 2.6.0 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
-      "url": "https://www.aibase.com/news/32980",
-      "score": 53.8,
-      "newest": "2026-12-18T14:41:47.485460+08:00",
-      "bullets": [
-        "OpenCode 宣布自 2.6.0 版本起放弃 Electron，改用团队自研 Rust 框架 Rune 重构桌面端（此前曾经历 Tauri 到 Electron 的迁移）。",
-        "新桌面端内存占用低至 40MB、性能最高提升 100 倍，显著改善本地 AI 编程客户端的资源开销。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "NVIDIA 分享微调 Nemotron 3.5 Decision 实现 Agent 模型交接：面向多模型路由与任务切分",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "score": 53.6,
-      "newest": "2026-12-18T06:51:03+08:00",
-      "bullets": [
-        "NVIDIA 在 Hugging Face 博客详解如何微调 Nemotron 3.5 Decision，专门用于判断 Agent 执行过程中何时将任务交接给其他模型。",
-        "为多模型协作与成本/能力动态路由提供了可复现的微调思路与实践参考。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Google 发布面向生物医学的 EmbeddingGemma：统一医学影像、临床文本与单细胞嵌入，33 项基准中 32 项领先",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "score": 50.4,
-      "newest": "2026-12-18T01:00:00+08:00",
-      "bullets": [
-        "EmbeddingGemma for Biomedicine 将医学影像、临床文本与单细胞数据统一到同一嵌入空间，在 33 项生物医学基准测试中拿下 32 项第一。",
-        "支持 Matryoshka 维数截断，可将 768 维嵌入压缩至 256 维，检索存储开销最多降低 3 倍。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Suno 推出免提示混音功能 Spin：底层搭载 v6 模型并登陆双端，支持调情绪、增减乐器与改词",
-      "url": "https://www.aibase.com/news/32968",
-      "score": 49.4,
-      "newest": "2026-12-18T10:19:42.149685+08:00",
-      "bullets": [
-        "Suno 推出无需文本提示词的混音功能 Spin，用户可直接预设情绪、增减乐器、调节节奏与修改歌词，对现有曲目或自有作品重新编曲。",
-        "底层由 Suno v6 模型驱动，调参即可触发生成并同步登陆双端。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "GitHub Copilot 支持通过 dotfiles 仓库同步云端配置：个人 Skills、自定义 Agent 与指令跨客户端生效",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "score": 49.0,
-      "newest": "2026-12-18T01:45:23+08:00",
-      "bullets": [
-        "开发者把个人 skills、custom agents 和 custom instructions 推送到 dotfiles 仓库后，Copilot 云端会话即可在任意客户端沿用同一套配置。",
-        "此前 ~/.copilot 中的本地配置仅限单机使用，新能力现已在 github.com 与 GitHub Enterprise Cloud 正式上线。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "火山引擎发布全托管 Agent 平台「火山 Managed Agents」并全量上线：以统一 Agent API 嵌入企业系统，公测已服务超 1 万家客户、累计运行超 1000 万个 Session",
-      "url": "https://www.aibase.com/news/32962",
-      "score": 48.5,
-      "newest": "2026-12-17T19:40:44.546638+08:00",
-      "bullets": [
-        "火山引擎 12 月 17 日发布全托管 Agent 平台「火山 Managed Agents」，可通过火山方舟控制台接入；本地已跑通的 Agent Loop 无需重写即可迁移上云，并支持自托管模式连接本地与云端 Agent。",
-        "平台提供云沙箱弹性扩缩容、基于 OpenViking 的跨会话长期记忆和统一运行看板，公测至今已服务超 10000 家客户，累计运行超 1000 万个 Session。"
-      ],
-      "sources": 1
+      "sources": 2
     }
   ],
   "focus_24h": [
+    {
+      "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "score": 73.6,
+      "bullets": [
+        "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
+        "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
+      ],
+      "links": [
+        {
+          "label": "Official AI",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 发布「Claude 猜想」270 条 AI 生物学假设目录，并设最高 1 亿美元验证资助基金",
+      "url": "https://www.aibase.com/news/32989",
+      "score": 67.2,
+      "bullets": [
+        "Anthropic 公开「Claude 猜想（Claude Conjectures）」目录，包含 270 条由 AI 自主提出并经人类科学家筛选的生物学研究假设。",
+        "同步设立最高 1 亿美元专项资助基金，面向全球科研人员开放申请，推动对这些 AI 科学猜想的实验验证。"
+      ],
+      "links": [
+        {
+          "label": "AIBase",
+          "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
+          "url": "https://www.aibase.com/news/32989",
+          "date": "2026-12-18"
+        },
+        {
+          "label": "AIBase",
+          "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
+          "url": "https://www.aibase.com/news/32988",
+          "date": "2026-12-18"
+        }
+      ]
+    },
     {
       "title": "Mistral 发布开放权重模型 Mistral Nano 与 Flash5：与 NVIDIA 合作从零预训练，对标 DeepSeek V4.1 Flash",
       "url": "https://www.aibase.com/news/32969",
@@ -206,40 +246,6 @@
           "label": "AIBase",
           "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
           "url": "https://www.aibase.com/news/32969",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "title": "Meta 发布实时语音模型 Muse Realtime Voice 并开放 API，支持低延迟语音对话与后台异步委派 Agent 任务",
-      "url": "https://www.aibase.com/news/32976",
-      "score": 64.2,
-      "bullets": [
-        "Meta 通过 Meta Model API 向开发者开放端到端语音对话模型 Muse Realtime Voice，采用 speech-to-speech 架构主打低延迟与自然流畅交互。",
-        "支持在实时语音对话过程中，将复杂任务异步委派给文本模型或开发者自有 Agent 后台执行。"
-      ],
-      "links": [
-        {
-          "label": "AIBase",
-          "title": "Meta发布Muse Realtime Voice，开放实时语音模型API",
-          "url": "https://www.aibase.com/news/32976",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic 桌面端 Claude 上线测试版 Quick Write：支持跨应用快捷键语音输入、60 种语言识别与划词改写",
-      "url": "https://www.aibase.com/news/32970",
-      "score": 61.8,
-      "bullets": [
-        "Claude 桌面端（Mac/Windows/Linux）推出测试版语音输入功能 Quick Write，按住快捷键即可在大多数应用或网页中语音听写并由 AI 自动润色，另支持快捷键起草回复或改写选中文本。",
-        "隐私边界明确：仅在按住快捷键期间触发，不截屏且支持 60 种语言识别。"
-      ],
-      "links": [
-        {
-          "label": "AIBase",
-          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
-          "url": "https://www.aibase.com/news/32970",
           "date": "2026-12-18"
         }
       ]
@@ -925,7 +931,7 @@
       "XiaomingX/ai-money-maker-handbook",
       "KeygraphHQ/shannon",
       "unslothai/unsloth",
-      "Leonxlnx/cinetic"
+      "commaai/openpilot"
     ],
     "开发工具链": [
       "DietrichGebert/ponytail",
