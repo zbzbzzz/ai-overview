@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 595,
+  "pool": 597,
   "news": 10,
-  "news_window": "近 7 天（2026-12-13 ~ 2026-12-19）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 269 · 资讯束",
+  "news_window": "近 7 天（2026-12-14 ~ 2026-12-20）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 254 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,7 +78,7 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-18 19:07 ~ 12-19 19:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 51 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-19 06:05 ~ 12-20 06:05）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 36 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "Meta 开源 30B 多模态模型 Muse Glimmer 1.5：Apache 2.0 协议，单张 24GB 显卡可本地运行并支持百万 Token 上下文",
@@ -93,6 +93,18 @@
       "sources": 4
     },
     {
+      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 82.6,
+      "newest": "2026-12-20T04:05:57+08:00",
+      "bullets": [
+        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
+        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
+        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
+      ],
+      "sources": 7
+    },
+    {
       "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "score": 80.2,
@@ -100,18 +112,6 @@
       "bullets": [
         "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
         "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
-      ],
-      "sources": 4
-    },
-    {
-      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 78.2,
-      "newest": "2026-12-19T12:20:40+08:00",
-      "bullets": [
-        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
-        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
-        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
       ],
       "sources": 4
     },
@@ -128,15 +128,51 @@
       "sources": 2
     },
     {
-      "title": "Robinhood 向约 3000 万美国客户开放通过 ChatGPT、Muse 与 Grok Bot 插件交易股票，Grok Bot 支持可选关闭人工审批",
-      "url": "https://www.techmeme.com/261218/p27",
-      "score": 71.2,
-      "newest": "2026-12-19T03:15:00+08:00",
+      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 74.0,
+      "newest": "2026-12-20T01:55:00+08:00",
       "bullets": [
-        "美国券商 Robinhood 正式向约 3000 万美国客户开放通过 ChatGPT、Meta Muse 和 Grok Bot 插件直接下单交易股票等资产。",
-        "其中 Grok Bot 用户可自主选择关闭交易前的人工确认环节，AI 代理直接执行真实金融交易的权限边界引发广泛关注。"
+        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
+        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
       ],
-      "sources": 1
+      "sources": 3
+    },
+    {
+      "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "score": 72.4,
+      "newest": "2026-12-20T00:30:00+08:00",
+      "bullets": [
+        "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
+        "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
+        "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
+      ],
+      "sources": 4
+    },
+    {
+      "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型：可在 Muse 应用内或通过 Agent 和 API 使用，视频每秒输入输出 0.08 美元、图像每张 0.01 美元",
+      "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+      "score": 71.2,
+      "newest": "2026-12-19T09:23:13+08:00",
+      "bullets": [
+        "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，定位是把一个想法变成一部影片，可在 Muse 中使用，也可交给 Agent 通过 API 调用。",
+        "Muse Video 2 可按提示词生成最长 30 秒的视频，支持以图片、视频或音频作为参考；定价为每秒输入与输出视频 0.08 美元，Muse Image 2 为每张 0.01 美元。",
+        "Meta 向一批 filmmaker 提供了早期体验，并公开了他们用这两款模型配合其他工具制作的短片。"
+      ],
+      "sources": 5
+    },
+    {
+      "title": "OpenAI 内部研究显示：Codex 自主做出的研究设计决策 7 个月暴增 16 倍，43% 情况下研究员不清楚 Agent 做了什么",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
+      "score": 70.6,
+      "newest": "2026-12-20T02:46:58+08:00",
+      "bullets": [
+        "OpenAI 对 94 名内部研究人员的实证研究显示，Codex 自主承担的研究设计决策数量在 2026 年 4 月至 11 月间增长了 16 倍。",
+        "Codex 仅主动披露了不到一半的较关键决策；在针对最重要决策的测试中，参与研究员的答题正确率仅为 51%，且有 43% 的时间不确定 Agent 具体做了什么。",
+        "该研究直接揭示了高自治编码/科研 Agent 普及后「人类失察」的工程与审计挑战。"
+      ],
+      "sources": 2
     },
     {
       "title": "OpenAI 称其模型可为陌生芯片自动编写推理软件：28 小时内为 Etched 芯片构建 Kimi K3 推理内核，性能逼近硬件上限",
@@ -150,17 +186,6 @@
       "sources": 1
     },
     {
-      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 69.6,
-      "newest": "2026-12-19T00:15:01+08:00",
-      "bullets": [
-        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
-        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
-      ],
-      "sources": 1
-    },
-    {
       "title": "OpenAI 推出 ChatGPT for Marketing：接入 Canva、Figma、Shopify、Mailchimp 等近 50 款工具，打通客户调研与方案撰写",
       "url": "https://x.com/andrew_jennings/status/2134110068685582840",
       "score": 68.4,
@@ -170,28 +195,6 @@
         "工具可自动拉取业务数据进行客户调研并撰写营销 brief，覆盖从洞察、内容制作到投放协同的核心工作流。"
       ],
       "sources": 1
-    },
-    {
-      "title": "Anthropic 发布「Claude 猜想」270 条 AI 生物学假设目录，并设最高 1 亿美元验证资助基金",
-      "url": "https://www.aibase.com/news/32989",
-      "score": 67.2,
-      "newest": "2026-12-18T19:18:57.623691+08:00",
-      "bullets": [
-        "Anthropic 公开「Claude 猜想（Claude Conjectures）」目录，包含 270 条由 AI 自主提出并经人类科学家筛选的生物学研究假设。",
-        "同步设立最高 1 亿美元专项资助基金，面向全球科研人员开放申请，推动对这些 AI 科学猜想的实验验证。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "Meta 发布实时语音模型 Muse Realtime Voice 并开放 API，支持低延迟语音对话与后台异步委派 Agent 任务",
-      "url": "https://www.aibase.com/news/32976",
-      "score": 66.4,
-      "newest": "2026-12-19T09:33:27+08:00",
-      "bullets": [
-        "Meta 通过 Meta Model API 向开发者开放端到端语音对话模型 Muse Realtime Voice，采用 speech-to-speech 架构主打低延迟与自然流畅交互。",
-        "支持在实时语音对话过程中，将复杂任务异步委派给文本模型或开发者自有 Agent 后台执行。"
-      ],
-      "sources": 2
     }
   ],
   "focus_24h": [
@@ -232,6 +235,60 @@
       ]
     },
     {
+      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 82.6,
+      "bullets": [
+        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
+        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
+        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
+      ],
+      "links": [
+        {
+          "label": "Anthropic",
+          "title": "Expanding safeguards for AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "X / Sam McCandlish",
+          "title": "Anthropic 扩大对 LLM 研究的限制",
+          "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model",
+          "url": "https://www.techmeme.com/261218/p46",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Expanding safeguards for AI research 社区讨论",
+          "url": "https://news.ycombinator.com/item?id=50960304",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
+          "date": ""
+        },
+        {
+          "label": "TechCrunch",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+          "date": ""
+        },
+        {
+          "label": "Business Insider",
+          "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
+          "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
+          "date": ""
+        }
+      ]
+    },
+    {
       "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "score": 80.2,
@@ -262,42 +319,6 @@
           "label": "Slashdot",
           "title": "OpenAI 新款 GPT-Live-1.2 模型能同时听、说、看",
           "url": "https://slashdot.org/story/26/12/18/1945244/openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once",
-          "date": "2026-12-19"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 78.2,
-      "bullets": [
-        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
-        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
-        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
-      ],
-      "links": [
-        {
-          "label": "Anthropic",
-          "title": "Expanding safeguards for AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "X / Sam McCandlish",
-          "title": "Anthropic 扩大对 LLM 研究的限制",
-          "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Techmeme",
-          "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model",
-          "url": "https://www.techmeme.com/261218/p46",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Hacker News",
-          "title": "Expanding safeguards for AI research 社区讨论",
-          "url": "https://news.ycombinator.com/item?id=50960304",
           "date": "2026-12-19"
         }
       ]
@@ -917,8 +938,8 @@
     "heygen-com/hyperframes",
     "BitterSecurity/Decepticon",
     "BaaRai/ARTEX",
-    "DietrichGebert/ponytail",
     "mattpocock/skills",
+    "DietrichGebert/ponytail",
     "mksglu/context-mode",
     "Niko1221/Strata",
     "hindsightai/hindsight",
@@ -930,16 +951,16 @@
       "heygen-com/hyperframes",
       "BitterSecurity/Decepticon",
       "BaaRai/ARTEX",
-      "DietrichGebert/ponytail",
       "mattpocock/skills",
+      "DietrichGebert/ponytail",
       "mksglu/context-mode",
       "Niko1221/Strata",
       "hindsightai/hindsight",
       "magnitudedev/magnitude"
     ],
     "Skill": [
-      "DietrichGebert/ponytail",
       "mattpocock/skills",
+      "DietrichGebert/ponytail",
       "mksglu/context-mode",
       "tt-a1i/archify",
       "cloudflare/security-audit-skill",
@@ -980,9 +1001,9 @@
       "NousResearch/hermes-agent",
       "langbot-app/LangBot",
       "PurpleDoubleD/locally-uncensored",
-      "XiaomingX/ai-money-maker-handbook",
       "KeygraphHQ/shannon",
       "Leonxlnx/cinetic",
+      "XiaomingX/ai-money-maker-handbook",
       "unslothai/unsloth"
     ],
     "开发工具链": [
@@ -1005,9 +1026,9 @@
       "anthropics/prompt-eng-interactive-tutorial",
       "anthropics/claude-cookbooks",
       "karpathy/nn-zero-to-hero",
+      "unitycatalog/unitycatalog",
       "HelixDB/helix-foundry",
-      "microsoft/ML-For-Beginners",
-      "unitycatalog/unitycatalog"
+      "microsoft/ML-For-Beginners"
     ]
   }
 }
