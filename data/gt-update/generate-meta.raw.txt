@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 585,
+  "pool": 595,
   "news": 10,
-  "news_window": "近 7 天（2026-12-13 ~ 2026-12-19）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 266 · 资讯束",
+  "news_window": "近 7 天（2026-12-13 ~ 2026-12-19）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 269 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,16 +79,96 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-18 06:06 ~ 12-19 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 45 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-18 19:07 ~ 12-19 19:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 51 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "Meta 开源 30B 多模态模型 Muse Glimmer 1.5：Apache 2.0 协议，单张 24GB 显卡可本地运行并支持百万 Token 上下文",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "score": 87.4,
+      "newest": "2026-12-19T18:00:53+08:00",
+      "bullets": [
+        "Meta 以 Apache 2.0 协议开源 30B 稠密多模态模型 Muse Glimmer 1.5，面向编码与 Agentic 任务，支持工具调用、跨重启持久状态与数小时长会话。",
+        "模型在单张 24GB 显存消费级 GPU 或兼容 Mac 上即可本地运行，量化后 32GB 内存可容纳 100 万 Token 上下文，NVFP4 量化平均精度损失仅 1.3%（低于 int4 的 2.0%）。",
+        "在 Artificial Analysis Intelligence Index 中获 31 分，幻觉率由前代 84% 大幅降至 34%，权重已上线 Hugging Face。"
+      ],
+      "sources": 4
+    },
     {
       "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "score": 73.6,
-      "newest": "2026-12-18T16:00:00+08:00",
+      "score": 80.2,
+      "newest": "2026-12-19T07:07:29+08:00",
       "bullets": [
         "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
         "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
+      ],
+      "sources": 4
+    },
+    {
+      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 78.2,
+      "newest": "2026-12-19T12:20:40+08:00",
+      "bullets": [
+        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
+        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
+        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
+      ],
+      "sources": 4
+    },
+    {
+      "title": "OpenAI 将 Skydive 语音控屏功能扩展至 Windows 版 ChatGPT，Plus 与 Business Standard 用户可限时每周免费试用 1 小时",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "score": 77.8,
+      "newest": "2026-12-19T07:51:10+08:00",
+      "bullets": [
+        "OpenAI 将此前仅限 macOS 的 Skydive 语音电脑操控界面正式推送至 Windows 版 ChatGPT 桌面应用。",
+        "用户可通过自然语音实时指挥电脑完成点击、输入与跨应用导航操作，显著拓宽桌面端 Agent 使用人群。",
+        "OpenAI 同步宣布，Plus 与 Business Standard 订阅用户可在 1 月 2 日前每周免费试用 Skydive 一小时。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "Robinhood 向约 3000 万美国客户开放通过 ChatGPT、Muse 与 Grok Bot 插件交易股票，Grok Bot 支持可选关闭人工审批",
+      "url": "https://www.techmeme.com/261218/p27",
+      "score": 71.2,
+      "newest": "2026-12-19T03:15:00+08:00",
+      "bullets": [
+        "美国券商 Robinhood 正式向约 3000 万美国客户开放通过 ChatGPT、Meta Muse 和 Grok Bot 插件直接下单交易股票等资产。",
+        "其中 Grok Bot 用户可自主选择关闭交易前的人工确认环节，AI 代理直接执行真实金融交易的权限边界引发广泛关注。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 称其模型可为陌生芯片自动编写推理软件：28 小时内为 Etched 芯片构建 Kimi K3 推理内核，性能逼近硬件上限",
+      "url": "https://www.techmeme.com/261218/p44",
+      "score": 70.4,
+      "newest": "2026-12-19T09:35:01+08:00",
+      "bullets": [
+        "OpenAI 披露其前沿模型已具备为陌生专用 AI 芯片自动编写底层推理软件的能力。",
+        "实测中，模型仅用 28 小时即为 Etched 芯片构建出 Kimi K3 推理内核，运行性能逼近芯片理论硬件上限，有望大幅降低新型 AI 芯片的软件生态适配门槛。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 69.6,
+      "newest": "2026-12-19T00:15:01+08:00",
+      "bullets": [
+        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
+        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 推出 ChatGPT for Marketing：接入 Canva、Figma、Shopify、Mailchimp 等近 50 款工具，打通客户调研与方案撰写",
+      "url": "https://x.com/andrew_jennings/status/2134110068685582840",
+      "score": 68.4,
+      "newest": "2026-12-19T10:14:24+08:00",
+      "bullets": [
+        "OpenAI 面向企业营销团队推出 ChatGPT for Marketing，内置对 Canva、Figma、Shopify、Mailchimp 等近 50 款主流营销与电商工具的连接器。",
+        "工具可自动拉取业务数据进行客户调研并撰写营销 brief，覆盖从洞察、内容制作到投放协同的核心工作流。"
       ],
       "sources": 1
     },
@@ -104,99 +184,58 @@
       "sources": 2
     },
     {
-      "title": "Mistral 发布开放权重模型 Mistral Nano 与 Flash5：与 NVIDIA 合作从零预训练，对标 DeepSeek V4.1 Flash",
-      "url": "https://www.aibase.com/news/32969",
-      "score": 64.8,
-      "newest": "2026-12-18T10:19:42.149685+08:00",
-      "bullets": [
-        "Mistral 距上代 Flash4 发布仅四个月推出两款开放权重模型 Mistral Nano 与 Flash5，与 NVIDIA 合作从零预训练。",
-        "重点强化长序列注意力与自主任务能力，主打欧洲本土训练与可追溯性，直接对标 DeepSeek V4.1 Flash。"
-      ],
-      "sources": 1
-    },
-    {
       "title": "Meta 发布实时语音模型 Muse Realtime Voice 并开放 API，支持低延迟语音对话与后台异步委派 Agent 任务",
       "url": "https://www.aibase.com/news/32976",
-      "score": 64.2,
-      "newest": "2026-12-18T14:41:47.485460+08:00",
+      "score": 66.4,
+      "newest": "2026-12-19T09:33:27+08:00",
       "bullets": [
         "Meta 通过 Meta Model API 向开发者开放端到端语音对话模型 Muse Realtime Voice，采用 speech-to-speech 架构主打低延迟与自然流畅交互。",
         "支持在实时语音对话过程中，将复杂任务异步委派给文本模型或开发者自有 Agent 后台执行。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "马斯克披露 Grok 路线图：1.7T 参数 Grok 4.8 下周发布，Grok 4.9 约三至四周后推出",
-      "url": "https://www.aibase.com/news/32983",
-      "score": 63.8,
-      "newest": "2026-12-18T19:18:57.623691+08:00",
-      "bullets": [
-        "马斯克披露 xAI 最新模型迭代节奏：1.7T 参数规模的模型正推进强化学习训练，计划下周以 Grok 4.8 之名正式发布。",
-        "后续版本 Grok 4.9 预计在三至四周后推出，X 平台相关讨论量过去 7 天达 4,671 帖、热度显著飙升。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "DeepSeek 正式上线语音助手：提供四种海洋音色，接入 iOS 灵动岛与实时活动像打电话",
-      "url": "https://www.aibase.com/news/32990",
-      "score": 63.4,
-      "newest": "2026-12-18T19:18:57.623691+08:00",
-      "bullets": [
-        "DeepSeek 语音能力正式上线，提供四种海洋主题音色可选，交互形态直接融入系统级通话体验而非传统按住录音。",
-        "在 iOS 端深度接入灵动岛与实时活动（Live Activities），锁屏状态下即可直接挂断或静音麦克风。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Anthropic 桌面端 Claude 上线测试版 Quick Write：支持跨应用快捷键语音输入、60 种语言识别与划词改写",
-      "url": "https://www.aibase.com/news/32970",
-      "score": 61.8,
-      "newest": "2026-12-18T10:19:42.149685+08:00",
-      "bullets": [
-        "Claude 桌面端（Mac/Windows/Linux）推出测试版语音输入功能 Quick Write，按住快捷键即可在大多数应用或网页中语音听写并由 AI 自动润色，另支持快捷键起草回复或改写选中文本。",
-        "隐私边界明确：仅在按住快捷键期间触发，不截屏且支持 60 种语言识别。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "OpenAI 揭秘 ChatGPT「Intelligent UI」架构：让模型按回答内容动态生成最匹配的交互界面",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "score": 61.0,
-      "newest": "2026-12-18T16:00:00+08:00",
-      "bullets": [
-        "OpenAI 技术团队详解 ChatGPT 新一代响应系统 Intelligent UI，突破纯文本/Markdown 限制，为每次回答动态构建更丰富的视觉与交互组件。",
-        "对 AI 应用前端与 Generative UI 工程师具有直接架构参考价值，展示流式文本与结构化组件块协同渲染的设计思路。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Google Gemini Helium 在 GitHub Copilot 全面可用：支持应用、CLI 与 VS Code 多步代理编码",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "score": 60.8,
-      "newest": "2026-12-19T02:58:43+08:00",
-      "bullets": [
-        "Google 的 Gemini Helium 现已在 GitHub Copilot 正式全面可用（GA），面向通过多步工具调用完成任务的代理式编码（agentic coding）场景。",
-        "开发者可在 Copilot 应用、CLI 及 VS Code 中直接调用，按用量以模型方公开定价计费。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "OpenAI 上线首款 Apple Watch 版 ChatGPT 应用，支持表盘直连 Dot 个人代理并扩展 Mac 菜单栏入口",
-      "url": "https://www.aibase.com/news/32978",
-      "score": 58.8,
-      "newest": "2026-12-18T19:18:57.623691+08:00",
-      "bullets": [
-        "OpenAI 发布首款 Apple Watch 版 ChatGPT（需 watchOS 26 及以上），支持通过表盘组件直连个人 AI 代理 Dot 查看消息、语音回复或直接通话。",
-        "同步扩展 Mac 菜单栏快捷入口与 iPhone 系统级控制，强化多端常驻语音交互体验。"
       ],
       "sources": 2
     }
   ],
   "focus_24h": [
     {
+      "title": "Meta 开源 30B 多模态模型 Muse Glimmer 1.5：Apache 2.0 协议，单张 24GB 显卡可本地运行并支持百万 Token 上下文",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "score": 87.4,
+      "bullets": [
+        "Meta 以 Apache 2.0 协议开源 30B 稠密多模态模型 Muse Glimmer 1.5，面向编码与 Agentic 任务，支持工具调用、跨重启持久状态与数小时长会话。",
+        "模型在单张 24GB 显存消费级 GPU 或兼容 Mac 上即可本地运行，量化后 32GB 内存可容纳 100 万 Token 上下文，NVFP4 量化平均精度损失仅 1.3%（低于 int4 的 2.0%）。",
+        "在 Artificial Analysis Intelligence Index 中获 31 分，幻觉率由前代 84% 大幅降至 34%，权重已上线 Hugging Face。"
+      ],
+      "links": [
+        {
+          "label": "Meta Research",
+          "title": "Muse Glimmer 1.5",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Meta Dev",
+          "title": "Muse Glimmer 30B 模型页",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Hugging Face",
+          "title": "Muse-Glimmer-1.5-30B 权重",
+          "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Meta 的 Muse Glimmer 1.5 可在单张 24GB 显存显卡上本地运行",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
       "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "score": 73.6,
+      "score": 80.2,
       "bullets": [
         "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
         "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
@@ -207,46 +246,60 @@
           "title": "Introducing GPT-Live-1.2 with full-duplex video",
           "url": "https://openai.com/index/introducing-gpt-live-1-2",
           "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic 发布「Claude 猜想」270 条 AI 生物学假设目录，并设最高 1 亿美元验证资助基金",
-      "url": "https://www.aibase.com/news/32989",
-      "score": 67.2,
-      "bullets": [
-        "Anthropic 公开「Claude 猜想（Claude Conjectures）」目录，包含 270 条由 AI 自主提出并经人类科学家筛选的生物学研究假设。",
-        "同步设立最高 1 亿美元专项资助基金，面向全球科研人员开放申请，推动对这些 AI 科学猜想的实验验证。"
-      ],
-      "links": [
-        {
-          "label": "AIBase",
-          "title": "Anthropic 发布 270 条 AI 生物学猜想：设最高 1 亿美元资助验证",
-          "url": "https://www.aibase.com/news/32989",
-          "date": "2026-12-18"
         },
         {
-          "label": "AIBase",
-          "title": "Anthropic发布“Claude猜想”目录含270条生物学假设，最高资助1亿美元推进验证",
-          "url": "https://www.aibase.com/news/32988",
-          "date": "2026-12-18"
+          "label": "X / OpenAI",
+          "title": "Live video and audio rolling out to ChatGPT across all paid plans",
+          "url": "https://x.com/thsottiaux/status/2134009075126161575",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "MacRumors",
+          "title": "ChatGPT 语音上线实时视频，搭载全新 GPT-Live-1.2 模型",
+          "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Slashdot",
+          "title": "OpenAI 新款 GPT-Live-1.2 模型能同时听、说、看",
+          "url": "https://slashdot.org/story/26/12/18/1945244/openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once",
+          "date": "2026-12-19"
         }
       ]
     },
     {
-      "title": "Mistral 发布开放权重模型 Mistral Nano 与 Flash5：与 NVIDIA 合作从零预训练，对标 DeepSeek V4.1 Flash",
-      "url": "https://www.aibase.com/news/32969",
-      "score": 64.8,
+      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "score": 78.2,
       "bullets": [
-        "Mistral 距上代 Flash4 发布仅四个月推出两款开放权重模型 Mistral Nano 与 Flash5，与 NVIDIA 合作从零预训练。",
-        "重点强化长序列注意力与自主任务能力，主打欧洲本土训练与可追溯性，直接对标 DeepSeek V4.1 Flash。"
+        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
+        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
+        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
       ],
       "links": [
         {
-          "label": "AIBase",
-          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
-          "url": "https://www.aibase.com/news/32969",
-          "date": "2026-12-18"
+          "label": "Anthropic",
+          "title": "Expanding safeguards for AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "X / Sam McCandlish",
+          "title": "Anthropic 扩大对 LLM 研究的限制",
+          "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model",
+          "url": "https://www.techmeme.com/261218/p46",
+          "date": "2026-12-19"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Expanding safeguards for AI research 社区讨论",
+          "url": "https://news.ycombinator.com/item?id=50960304",
+          "date": "2026-12-19"
         }
       ]
     }
@@ -863,27 +916,27 @@
   "repo_names_overall": [
     "stablyai/orca",
     "heygen-com/hyperframes",
-    "BaaRai/ARTEX",
     "BitterSecurity/Decepticon",
+    "BaaRai/ARTEX",
     "DietrichGebert/ponytail",
     "mattpocock/skills",
     "mksglu/context-mode",
+    "Niko1221/Strata",
     "hindsightai/hindsight",
-    "magnitudedev/magnitude",
-    "Niko1221/Strata"
+    "magnitudedev/magnitude"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "heygen-com/hyperframes",
-      "BaaRai/ARTEX",
       "BitterSecurity/Decepticon",
+      "BaaRai/ARTEX",
       "DietrichGebert/ponytail",
       "mattpocock/skills",
       "mksglu/context-mode",
+      "Niko1221/Strata",
       "hindsightai/hindsight",
-      "magnitudedev/magnitude",
-      "Niko1221/Strata"
+      "magnitudedev/magnitude"
     ],
     "Skill": [
       "DietrichGebert/ponytail",
@@ -891,56 +944,56 @@
       "mksglu/context-mode",
       "tt-a1i/archify",
       "cloudflare/security-audit-skill",
+      "shanraisshan/claude-code-best-practice",
+      "openai/plugins",
       "koala73/worldmonitor",
       "msitarzewski/agency-agents",
-      "RinDig/icm-architect",
-      "shanraisshan/claude-code-best-practice",
-      "openai/plugins"
+      "RinDig/icm-architect"
     ],
     "Agent": [
       "stablyai/orca",
       "heygen-com/hyperframes",
-      "BaaRai/ARTEX",
       "BitterSecurity/Decepticon",
+      "BaaRai/ARTEX",
       "DietrichGebert/ponytail",
       "mksglu/context-mode",
       "hindsightai/hindsight",
       "tt-a1i/archify",
-      "langbot-app/LangBot",
-      "NousResearch/hermes-agent"
+      "NousResearch/hermes-agent",
+      "shanraisshan/claude-code-best-practice"
     ],
     "模型与推理": [
-      "magnitudedev/magnitude",
       "Niko1221/Strata",
-      "langbot-app/LangBot",
+      "magnitudedev/magnitude",
       "NousResearch/hermes-agent",
+      "langbot-app/LangBot",
       "PurpleDoubleD/locally-uncensored",
       "jesdga95/basalt",
+      "paperclipai/paperclip",
       "AlexsJones/llmfit",
-      "Zagitta/gpu-unlock",
-      "unslothai/unsloth",
-      "shiyu-coder/Kronos"
+      "shiyu-coder/Kronos",
+      "Zagitta/gpu-unlock"
     ],
     "应用与产品": [
       "heygen-com/hyperframes",
       "BitterSecurity/Decepticon",
       "Niko1221/Strata",
-      "langbot-app/LangBot",
       "NousResearch/hermes-agent",
+      "langbot-app/LangBot",
       "PurpleDoubleD/locally-uncensored",
       "XiaomingX/ai-money-maker-handbook",
       "KeygraphHQ/shannon",
-      "unslothai/unsloth",
-      "commaai/openpilot"
+      "Leonxlnx/cinetic",
+      "unslothai/unsloth"
     ],
     "开发工具链": [
       "DietrichGebert/ponytail",
-      "magnitudedev/magnitude",
       "Niko1221/Strata",
-      "langbot-app/LangBot",
-      "jesdga95/basalt",
+      "magnitudedev/magnitude",
       "shanraisshan/claude-code-best-practice",
       "openai/plugins",
+      "langbot-app/LangBot",
+      "jesdga95/basalt",
       "AlexsJones/llmfit",
       "localsend/localsend",
       "Zagitta/gpu-unlock"
@@ -948,12 +1001,12 @@
     "数据与评测": [
       "cloudflare/security-audit-skill",
       "open-webui/open-webui",
-      "future-agi/future-agi",
       "openai/openai-cookbook",
+      "future-agi/future-agi",
       "anthropics/prompt-eng-interactive-tutorial",
       "anthropics/claude-cookbooks",
-      "HelixDB/helix-foundry",
       "karpathy/nn-zero-to-hero",
+      "HelixDB/helix-foundry",
       "microsoft/ML-For-Beginners",
       "unitycatalog/unitycatalog"
     ]
