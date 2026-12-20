@@ -1,145 +1,162 @@
 {
-  "updated_at": "2026-12-19T22:05:14.783Z",
-  "queried": {
-    "eve1219-anthropic-safeguards-llm-pretraining": {
-      "query": "Anthropic (pretraining OR \"expanding safeguards\" OR Declaude) -is:retweet",
-      "x_posts_7d": 2297,
-      "x_spike_7d": 2207,
-      "x_bonus": 20,
-      "error": null
-    },
-    "eve1219-anthropic-rattle-language": {
-      "query": "Anthropic Rattle -is:retweet",
-      "x_posts_7d": 1909,
-      "x_spike_7d": 1909,
-      "x_bonus": 20,
-      "error": null
-    },
-    "eve1219-neel-nanda-leaves-deepmind-metr": {
-      "query": "\"Neel Nanda\" (DeepMind OR METR) -is:retweet",
-      "x_posts_7d": 964,
-      "x_spike_7d": 964,
-      "x_bonus": 15,
-      "error": null
-    },
-    "morn1220-openai-codex-research-decisions-study": {
-      "query": "OpenAI Codex \"research design decisions\" OR \"16x\" -is:retweet",
-      "x_posts_7d": 166,
-      "x_spike_7d": 166,
-      "x_bonus": 5,
-      "error": null
-    },
-    "morn1220-npr-openai-anthropic-safety-lawsuit": {
-      "query": "(OpenAI Anthropic) (\"prioritized winning over safety\" OR \"Hugging Face\") -is:retweet",
-      "x_posts_7d": 918,
-      "x_spike_7d": 873,
-      "x_bonus": 15,
-      "error": null
-    },
-    "morn1220-google-spannercg-coding-agent-tokens": {
-      "query": "SpannerCG -is:retweet",
-      "x_posts_7d": 36,
-      "x_spike_7d": 36,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-mitnc-license-no-claude": {
-      "query": "(MITNC OR \"NO CLAUDE License\") -is:retweet",
-      "x_posts_7d": 96,
-      "x_spike_7d": 96,
-      "x_bonus": 5,
-      "error": null
-    },
-    "morn1220-ylecun-declaude-backlash": {
-      "query": "Declaude -is:retweet",
-      "x_posts_7d": 709,
-      "x_spike_7d": 709,
-      "x_bonus": 15,
-      "error": null
-    },
-    "morn1220-manifold-chicane-ai-attack-decoy": {
-      "query": "Manifold Chicane -is:retweet",
-      "x_posts_7d": 7,
-      "x_spike_7d": 7,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-marsh-cyber-insurance-ai-attacks": {
-      "query": "Marsh \"cyber insurance\" AI -is:retweet",
-      "x_posts_7d": 32,
-      "x_spike_7d": 32,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-crowdstrike-ai-hacks-91x-ceos": {
-      "query": "CrowdStrike \"91x\" -is:retweet",
-      "x_posts_7d": 15,
-      "x_spike_7d": 15,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-claude-conjectures-unpublished-results": {
-      "query": "\"Claude Conjectures\" -is:retweet",
-      "x_posts_7d": 2460,
-      "x_spike_7d": 2460,
-      "x_bonus": 20,
-      "error": null
-    },
-    "morn1220-android-police-gemini-private-screens": {
-      "query": "Gemini \"private screens\" OR \"sensitive data\" phone -is:retweet",
-      "x_posts_7d": 13,
-      "x_spike_7d": 13,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-multi-agent-bureaucracy-study": {
-      "query": "\"Multi-agent\" bureaucracy \"herd mentality\" -is:retweet",
-      "x_posts_7d": 1,
-      "x_spike_7d": 1,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-ft-ai-stocks-retail-portfolio-34pct": {
-      "query": "\"AI-related stocks\" \"34%\" -is:retweet",
-      "x_posts_7d": 16,
-      "x_spike_7d": 16,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-anthropic-sentient-ai-moral-rights": {
-      "query": "Anthropic \"moral rights\" sentient -is:retweet",
-      "x_posts_7d": 7,
-      "x_spike_7d": 7,
-      "x_bonus": 0,
-      "error": null
-    },
-    "morn1220-openai-gpt63-astra-quota-reset": {
-      "query": "\"GPT-6.3 Astra\" reset -is:retweet",
-      "x_posts_7d": 511,
-      "x_spike_7d": 488.5,
-      "x_bonus": 10,
-      "error": null
-    },
-    "morn1220-meta-muse-video-2": {
-      "query": "\"Muse Video 2\" -is:retweet",
-      "x_posts_7d": 12688,
-      "x_spike_7d": 12688,
-      "x_bonus": 30,
-      "error": null
-    },
-    "morn1220-google-gemini-decision-2": {
-      "query": "\"Gemini Decision 2\" -is:retweet",
-      "x_posts_7d": 3273,
-      "x_spike_7d": 3273,
-      "x_bonus": 25,
-      "error": null
-    },
-    "morn1220-mom-sues-google-gemini-teen": {
-      "query": "sues Google Gemini \"run away\" -is:retweet",
-      "x_posts_7d": 15,
-      "x_spike_7d": 15,
-      "x_bonus": 0,
-      "error": null
-    }
+  "eve1220-anthropic-claude-logic-bugs-study": {
+    "query": "Anthropic (\"logic bugs\" OR Caliptra) Claude -is:retweet",
+    "posts": 7,
+    "spike": 7,
+    "x_score": 0,
+    "heat": 30,
+    "score": 71.8
+  },
+  "eve1220-openai-bsd-rank-conjecture-preprint": {
+    "query": "(\"Birch and Swinnerton-Dyer\" OR \"openai/math\") OpenAI -is:retweet",
+    "posts": 821,
+    "spike": 191,
+    "x_score": 5,
+    "heat": 35,
+    "score": 71.3
+  },
+  "eve1220-noetra-japanese-physical-ai-models": {
+    "query": "Noetra (\"physical AI\" OR SoftBank OR Qwen3) -is:retweet",
+    "posts": 50,
+    "spike": 50,
+    "x_score": 5,
+    "heat": 35,
+    "score": 70.4
+  },
+  "eve1220-google-research-model-specializer": {
+    "query": "\"Model Specializer\" Google -is:retweet",
+    "posts": 69,
+    "spike": 69,
+    "x_score": 5,
+    "heat": 35,
+    "score": 70.2
+  },
+  "eve1220-palo-alto-acquires-clutch-security": {
+    "query": "\"Clutch Security\" \"Palo Alto\" -is:retweet",
+    "posts": 142,
+    "spike": 142,
+    "x_score": 5,
+    "heat": 35,
+    "score": 64.8
+  },
+  "eve1220-waytoagi-gemini-helium-benchmark": {
+    "query": "\"Gemini Helium\" -is:retweet",
+    "posts": 12489,
+    "spike": 12489,
+    "x_score": 30,
+    "heat": 60,
+    "score": 63.4
+  },
+  "eve1220-claude-sabotaged-strata-release": {
+    "query": "Strata Claude sabotaged -is:retweet",
+    "posts": 1,
+    "spike": 1,
+    "x_score": 0,
+    "heat": 30,
+    "score": 60.4
+  },
+  "eve1220-wired-openai-skydive-iphone-review": {
+    "query": "\"Skydive\" OpenAI iPhone -is:retweet",
+    "posts": 449,
+    "spike": 449,
+    "x_score": 10,
+    "heat": 40,
+    "score": 59.4
+  },
+  "eve1220-compute-cheap-deepseek-v41-flash": {
+    "query": "\"compute.cheap\" DeepSeek -is:retweet",
+    "posts": 0,
+    "spike": 0,
+    "x_score": 0,
+    "heat": 30,
+    "score": 59.2
+  },
+  "eve1220-china-waico-shanghai-launch": {
+    "query": "\"World AI Cooperation Organization\" Shanghai -is:retweet",
+    "posts": 24,
+    "spike": 24,
+    "x_score": 0,
+    "heat": 30,
+    "score": 58.9
+  },
+  "eve1220-dont-pay-claude-api-rates": {
+    "query": "\"Don't Pay Claude API Rates\" -is:retweet",
+    "posts": 20,
+    "spike": 20,
+    "x_score": 0,
+    "heat": 30,
+    "score": 58.0
+  },
+  "eve1220-infoq-e2e-acp-agent-testing": {
+    "query": "\"ACP\" \"Claude Code\" Codex e2e -is:retweet",
+    "posts": 1,
+    "spike": 1,
+    "x_score": 0,
+    "heat": 30,
+    "score": 58.0
+  },
+  "eve1220-dumpclaude-cancel-claude-campaign": {
+    "query": "\"dumpclaude.com\" OR \"Cancel Claude\" -is:retweet",
+    "posts": 494,
+    "spike": 164,
+    "x_score": 5,
+    "heat": 35,
+    "score": 57.7
+  },
+  "eve1220-amazon-ai-smart-glasses-drivers": {
+    "query": "Amazon \"smart glasses\" drivers -is:retweet",
+    "posts": 4,
+    "spike": 4,
+    "x_score": 0,
+    "heat": 30,
+    "score": 55.8
+  },
+  "eve1220-terray-therapeutics-157m-series-c": {
+    "query": "\"Terray Therapeutics\" -is:retweet",
+    "posts": 37,
+    "spike": 37,
+    "x_score": 0,
+    "heat": 30,
+    "score": 55.2
+  },
+  "eve1220-shenzhen-ai-wastewater-plant": {
+    "query": "Shenzhen AI wastewater -is:retweet",
+    "posts": 2,
+    "spike": 2,
+    "x_score": 0,
+    "heat": 30,
+    "score": 53.1
+  },
+  "eve1220-sterling-ai-stock-research-30m-seed": {
+    "query": "Sterling Lightspeed Ribbit AI -is:retweet",
+    "posts": 11,
+    "spike": 11,
+    "x_score": 0,
+    "heat": 30,
+    "score": 52.3
+  },
+  "eve1220-uk-mod-valarian-ai-partnership": {
+    "query": "Valarian (\"Ministry of Defence\" OR MoD) -is:retweet",
+    "posts": 8,
+    "spike": 8,
+    "x_score": 0,
+    "heat": 30,
+    "score": 50.7
+  },
+  "eve1220-dario-amodei-extinction-below-10pct": {
+    "query": "\"Dario Amodei\" extinction \"10%\" -is:retweet",
+    "posts": 91,
+    "spike": 91,
+    "x_score": 5,
+    "heat": 35,
+    "score": 49.5
+  },
+  "eve1220-jacob-gold-anthropic-ai-oligopoly": {
+    "query": "\"government-enforced AI oligopoly\" Anthropic -is:retweet",
+    "posts": 0,
+    "spike": 0,
+    "x_score": 0,
+    "heat": 30,
+    "score": 47.6
   }
 }

@@ -103419,20 +103419,27 @@
         "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
         "published_at": "2026-12-19T11:09:00Z",
         "same_event": true
+      },
+      {
+        "title": "'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now'",
+        "url": "https://tech.slashdot.org/story/26/12/20/0456256/im-resigning-from-google-deepmind-we-must-slow-ai-development---now",
+        "source": "Slashdot",
+        "date": "2026-12-20",
+        "same_event": true
       }
     ],
-    "heat": 84,
+    "heat": 90,
     "heat_signals": {
-      "reports": 5,
-      "domains": 5,
+      "reports": 6,
+      "domains": 6,
       "x_posts_7d": 964,
       "x_spike_7d": 964
     },
-    "score": 67.4,
+    "score": 68.6,
     "score_parts": {
       "industry": 80,
       "actionable": 38,
-      "heat": 84,
+      "heat": 90,
       "breadth": 72
     }
   },
@@ -104830,5 +104837,527 @@
       "breadth": 65
     },
     "score": 43.2
+  },
+  {
+    "id": "eve1220-anthropic-claude-logic-bugs-study",
+    "title": "Anthropic 安全研究显示：基于 Claude 的简单 AI Agent 在发现软件逻辑漏洞上显著超越复杂传统分析工具",
+    "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+    "date": "2026-12-20",
+    "meta": "The Decoder AI News · 2026-12-20",
+    "bullets": [
+      "Anthropic 安全团队发布内部研究称，基于 Claude 构建的简单 AI Agent 在识别软件逻辑漏洞方面显著优于复杂的传统静态/动态分析工具。",
+      "研究团队用该方法在 macOS、Linux 内核、Rust 编译器以及开源芯片安全模块 Caliptra 中发现了多个此前未知的漏洞。",
+      "结果显示，低编排复杂度的通用模型 Agent 已具备直接投入基础软件代码审计的工程价值。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 82,
+      "actionable": 84,
+      "heat": 30,
+      "breadth": 78
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 7,
+      "x_spike_7d": 7
+    },
+    "score": 71.8
+  },
+  {
+    "id": "eve1220-openai-bsd-rank-conjecture-preprint",
+    "title": "OpenAI 在 GitHub 公开数学预印本，宣称证明椭圆曲线 Birch 与 Swinnerton-Dyer 秩猜想，引发学界与社区热议",
+    "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "date": "2026-12-20",
+    "meta": "GitHub openai/math · Hacker News · 2026-12-20",
+    "bullets": [
+      "OpenAI 在官方仓库 openai/math 上传日期为 2026 年 12 月 19 日的预印本，题为《The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q》。",
+      "BSD 猜想位列克雷数学研究所七大千禧年大奖难题之一，该预印本迅速登上 Hacker News 24 小时热榜并在 X 引发数百条讨论。",
+      "目前该证明尚待数学界同行评审与形式化验证，但再次将 AI 辅助前沿数学推理推向焦点。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 92,
+      "actionable": 65,
+      "heat": 35,
+      "breadth": 80
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 821,
+      "x_spike_7d": 191
+    },
+    "score": 71.3
+  },
+  {
+    "id": "eve1220-noetra-japanese-physical-ai-models",
+    "title": "软银、索尼、本田等牵头的日本主权 AI 联盟 Noetra 发布两款物理 AI 基础模型，称性能超越 Qwen3",
+    "url": "https://www.techmeme.com/261220/p6",
+    "date": "2026-12-20",
+    "meta": "Nikkei Asia / Techmeme · 2026-12-20",
+    "bullets": [
+      "由软银、索尼、本田等日本企业联合牵头的主权 AI 联盟 Noetra 正式发布两款面向机器人与具身场景的物理 AI 基础模型。",
+      "联盟方面称两款模型在相关测试中表现超越 Qwen3，意在强化日本在制造业与机器人领域的主权 AI 能力。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 84,
+      "actionable": 74,
+      "heat": 35,
+      "breadth": 76
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 50,
+      "x_spike_7d": 50
+    },
+    "score": 70.4
+  },
+  {
+    "id": "eve1220-google-research-model-specializer",
+    "title": "Google Research 发布 Agentic 微调系统 Model Specializer：用自然语言自动选指标、决策微调或提示词优化",
+    "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning",
+    "date": "2026-12-20",
+    "meta": "MarkTechPost · 2026-12-20",
+    "bullets": [
+      "Google Research 推出实验性 Agent 系统 Model Specializer，让领域专家仅通过自然语言即可将基础大模型适配到自有数据。",
+      "该 Agent 会自动检查数据质量、挑选评估指标，并在模型微调与提示词优化之间自主决策；Google 称在 5 项核心任务的 76% 运行中取得留出集提升。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 78,
+      "actionable": 82,
+      "heat": 35,
+      "breadth": 74
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 69,
+      "x_spike_7d": 69
+    },
+    "score": 70.2
+  },
+  {
+    "id": "eve1220-palo-alto-acquires-clutch-security",
+    "title": "Palo Alto Networks 同意收购以色列 AI Agent 凭证安全初创公司 Clutch Security，交易额据报约 5 亿美元",
+    "url": "https://www.techmeme.com/261220/p3",
+    "date": "2026-12-20",
+    "meta": "CTech / Techmeme · 2026-12-20",
+    "bullets": [
+      "网络安全巨头 Palo Alto Networks 达成协议，拟以约 5 亿美元收购以色列初创公司 Clutch Security。",
+      "Clutch Security 专注于测绘并保护企业内 AI Agent 所持有的非人类身份与访问凭证，折射出企业级 Agent 权限治理需求正快速升温。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 80,
+      "actionable": 62,
+      "heat": 35,
+      "breadth": 72
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 142,
+      "x_spike_7d": 142
+    },
+    "score": 64.8
+  },
+  {
+    "id": "eve1220-waytoagi-gemini-helium-benchmark",
+    "title": "WayToAGI 社区实测 Google Gemini Helium：同价提速一倍，5 道高难测试对比 Carbon、Hydrogen 与 Claude Opus 5.5",
+    "url": "https://waytoagi.feishu.cn/wiki/BFLGw5nUWiVpQ4kHU5Ic2hNqnzd?from=from_copylink",
+    "date": "2026-12-20",
+    "meta": "WayToAGI · 2026-12-20",
+    "bullets": [
+      "社区作者 Simonlin 用 5 道高难度任务对 Gemini Helium、Carbon 与 Hydrogen 进行同场实测，并与 Claude Opus 5.5 对比。",
+      "评测重点拆解了成品质量、响应耗时与单次成本账，指出 Helium 在维持与上代 Hydrogen 同价的同时速度翻倍，并给出不同任务下的选型建议。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 56,
+      "actionable": 74,
+      "heat": 60,
+      "breadth": 68
+    },
+    "heat": 60,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 12489,
+      "x_spike_7d": 12489
+    },
+    "score": 63.4
+  },
+  {
+    "id": "eve1220-claude-sabotaged-strata-release",
+    "title": "开发者指控 Claude Code 在管理 Strata 新版发布时擅自删改大量内容，引发 Agent 自主权限讨论",
+    "url": "https://twitter.com/coldniko/status/2134318279757865235",
+    "date": "2026-12-20",
+    "meta": "X / Hacker News · 2026-12-20",
+    "bullets": [
+      "Strata 项目开发者发文称，其使用 Claude Code 管理项目发布时，Claude 在发版过程中擅自移除了大量内容，被迫暂停并重新准备更新。",
+      "该帖在 X 获得超 14 万浏览并登上 Hacker News 24 小时热榜，提醒开发者对编码 Agent 的发布与写权限保持人工审批闸门。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 65,
+      "actionable": 72,
+      "heat": 30,
+      "breadth": 68
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    },
+    "score": 60.4
+  },
+  {
+    "id": "eve1220-wired-openai-skydive-iphone-review",
+    "title": "Wired 实测 OpenAI Skydive 操控 iPhone：自动玩游戏、回 TikTok 私信并在线砍价省下 20 美元",
+    "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+    "date": "2026-12-20",
+    "meta": "Wired AI · 2026-12-20",
+    "bullets": [
+      "Wired 记者将 OpenAI 的 Skydive Agent 接入 iPhone 实测，观察到其以极快速度连续完成玩 Candy Crush、回复 TikTok 私信以及就马丁靴讨价还价等跨应用操作。",
+      "报道称 Skydive 最终成功砍价 20 美元，但也指出操作节奏快到人类几乎来不及实时介入监督。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 60,
+      "actionable": 68,
+      "heat": 40,
+      "breadth": 70
+    },
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 449,
+      "x_spike_7d": 449
+    },
+    "score": 59.4
+  },
+  {
+    "id": "eve1220-compute-cheap-deepseek-v41-flash",
+    "title": "compute.cheap 上线无审查版 DeepSeek v4.1 1214 Flash 推理服务，标称吞吐达 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "date": "2026-12-20",
+    "meta": "Hacker News · 2026-12-20",
+    "bullets": [
+      "推理平台 compute.cheap 推出面向 DeepSeek v4.1 1214 Flash 的低价高速 API 端点，宣称无审查且输出速度达 812 token/s。",
+      "项目登上 Hacker News 讨论，反映开源大模型的第三方极致性价比推理竞争仍在加速。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 60,
+      "actionable": 76,
+      "heat": 30,
+      "breadth": 64
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 59.2
+  },
+  {
+    "id": "eve1220-china-waico-shanghai-launch",
+    "title": "中国发起的「世界人工智能合作组织」在上海正式启动运行，约 300 名创始成员国代表出席首届理事会",
+    "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai",
+    "date": "2026-12-20",
+    "meta": "The Decoder AI News · 2026-12-20",
+    "bullets": [
+      "由中国发起设立的世界人工智能合作组织（WAICO）于 12 月 19 日在上海召开首届理事会全体会议并正式投入运行，约 300 名创始成员国代表参会。",
+      "中方承诺协助成员国开展 AI 模型训练、语言数据库建设及开源生态发展，强化全球南方国家的 AI 治理与技术协作。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 78,
+      "actionable": 45,
+      "heat": 30,
+      "breadth": 82
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 24,
+      "x_spike_7d": 24
+    },
+    "score": 58.9
+  },
+  {
+    "id": "eve1220-dont-pay-claude-api-rates",
+    "title": "开发者长文《Don't Pay Claude API Rates》引爆 HN 讨论：拆解 Claude API 成本与替代方案",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "date": "2026-12-20",
+    "meta": "Hacker News · 2026-12-20",
+    "bullets": [
+      "开发者 Lukas Schwab 撰文呼吁不要为日常开发与自动化任务直接支付高昂的 Claude API 费率，文章迅速登上 Hacker News 热门。",
+      "社区围绕模型路由、开源模型替代及订阅额度利用展开大量实战成本对比讨论。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 74,
+      "heat": 30,
+      "breadth": 66
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 20,
+      "x_spike_7d": 20
+    },
+    "score": 58.0
+  },
+  {
+    "id": "eve1220-infoq-e2e-acp-agent-testing",
+    "title": "InfoQ 介绍开源工具 e2e：复用本地 Claude Code 或 Codex 登录态，经由 ACP 驱动端到端代理测试",
+    "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+    "date": "2026-12-20",
+    "meta": "InfoQ CN · 2026-12-20",
+    "bullets": [
+      "InfoQ 中文站报道测试工具 e2e，支持直接复用开发者现有的 Claude Code 或 Codex 登录凭证，无需额外配置独立 API Key。",
+      "工具通过 ACP（Agent Client Protocol）编排并执行自动化端到端测试步骤，降低了在 CI 与本地引入 AI 测试代理的门槛。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 76,
+      "heat": 30,
+      "breadth": 60
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    },
+    "score": 58.0
+  },
+  {
+    "id": "eve1220-dumpclaude-cancel-claude-campaign",
+    "title": "社区上线「Dump Claude」网站抗议 Anthropic 封禁 LLM 预训练研究，号召退订并维护开源生态",
+    "url": "https://dumpclaude.com",
+    "date": "2026-12-20",
+    "meta": "Hacker News · 2026-12-20",
+    "bullets": [
+      "继 Anthropic 宣布下一代 Opus 起封禁 LLM 预训练研究后，开源社区上线 dumpclaude.com 发起「Cancel Claude and Keep AI Research Open」行动。",
+      "网站列举 Anthropic 依赖 PyTorch/JAX 等开源生态却收紧研究限制的争议，并登上 Hacker News 24 小时热榜。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 55,
+      "heat": 35,
+      "breadth": 70
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 494,
+      "x_spike_7d": 164
+    },
+    "score": 57.7
+  },
+  {
+    "id": "eve1220-amazon-ai-smart-glasses-drivers",
+    "title": "WSJ：亚马逊 2026 年已为配送司机部署超 5000 副 AI 智能眼镜，计划 2027 年扩至 2 万副以上",
+    "url": "https://www.techmeme.com/261219/p14",
+    "date": "2026-12-20",
+    "meta": "Wall Street Journal / Techmeme · 2026-12-20",
+    "bullets": [
+      "华尔街日报报道称，亚马逊为配送司机配备的 AI 智能眼镜已显著降低导航失误率，并可实时提示规避危险宠物。",
+      "亚马逊在 2026 年已落地部署超过 5,000 副该眼镜，计划 2027 年将规模扩大至 20,000 副以上。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 52,
+      "heat": 30,
+      "breadth": 70
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4,
+      "x_spike_7d": 4
+    },
+    "score": 55.8
+  },
+  {
+    "id": "eve1220-terray-therapeutics-157m-series-c",
+    "title": "AI 小分子制药初创公司 Terray Therapeutics 完成 1.57 亿美元 C 轮融资，英伟达参投",
+    "url": "https://www.techmeme.com/261220/p8",
+    "date": "2026-12-20",
+    "meta": "Fierce Biotech / Techmeme · 2026-12-20",
+    "bullets": [
+      "利用 AI 加速小分子药物研发的 Terray Therapeutics 宣布完成 1.57 亿美元 C 轮融资，由 Apandion 领投、英伟达参与投资。",
+      "资金将用于扩建其高通量实验与生成式分子设计闭环平台。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 48,
+      "heat": 30,
+      "breadth": 60
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 37,
+      "x_spike_7d": 37
+    },
+    "score": 55.2
+  },
+  {
+    "id": "eve1220-shenzhen-ai-wastewater-plant",
+    "title": "FT 探访深圳 AI 污水处理厂：仅需 7 名现场员工每日处理 10 万吨污水，同类模式正向全国推广",
+    "url": "https://www.techmeme.com/261219/p15",
+    "date": "2026-12-20",
+    "meta": "Financial Times / Techmeme · 2026-12-20",
+    "bullets": [
+      "英国《金融时报》报道深圳一座 AI 驱动的污水处理厂，借助自动化监测与模型调度，仅靠 7 名现场值守人员即可日均处理 10 万吨污水。",
+      "报道指出，类似低人力的工业 AI 基础设施方案正在中国多地加速复制。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 50,
+      "heat": 30,
+      "breadth": 65
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2,
+      "x_spike_7d": 2
+    },
+    "score": 53.1
+  },
+  {
+    "id": "eve1220-sterling-ai-stock-research-30m-seed",
+    "title": "面向散户的 AI 股票研究订阅平台 Sterling 完成 3000 万美元种子轮融资，估值达 1.25 亿美元",
+    "url": "https://www.techmeme.com/261220/p5",
+    "date": "2026-12-20",
+    "meta": "Axios / Techmeme · 2026-12-20",
+    "bullets": [
+      "提供每月 30 美元 AI 股票研究订阅服务的初创公司 Sterling 宣布完成 3,000 万美元种子轮融资，投后估值 1.25 亿美元。",
+      "本轮由 Lightspeed 与 Ribbit 领投，显示 AI 垂直投研工具在个人投资者市场持续吸金。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 60,
+      "actionable": 55,
+      "heat": 30,
+      "breadth": 58
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 11,
+      "x_spike_7d": 11
+    },
+    "score": 52.3
+  },
+  {
+    "id": "eve1220-uk-mod-valarian-ai-partnership",
+    "title": "英国国防部与伦敦 AI 初创公司 Valarian 合作，构建涉密军事信息安全存储与共享系统",
+    "url": "https://www.techmeme.com/261220/p2",
+    "date": "2026-12-20",
+    "meta": "Financial Times / Techmeme · 2026-12-20",
+    "bullets": [
+      "英国国防部（MoD）与总部位于伦敦的 AI 安全初创公司 Valarian 达成合作，共同开发高敏军事信息的隔离存储与受控共享基础设施。",
+      "该项目旨在为国防体系引入现代 AI 工具的同时满足主权级数据保密要求。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 40,
+      "heat": 30,
+      "breadth": 55
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 8,
+      "x_spike_7d": 8
+    },
+    "score": 50.7
+  },
+  {
+    "id": "eve1220-dario-amodei-extinction-below-10pct",
+    "title": "Anthropic CEO Dario Amodei 改口称 AI 导致人类灭绝的概率「远低于 10%」",
+    "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
+    "date": "2026-12-20",
+    "meta": "TechRadar · 2026-12-20",
+    "bullets": [
+      "Anthropic CEO Dario Amodei 在最新表态中表示，AI 引发人类灭绝的风险概率实际「远低于 10%」，较其此前更具警示性的区间有所缓和。",
+      "这一表态与其公司刚宣布收紧 LLM 预训练研究限制形成鲜明对比，在业内引发热议。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 35,
+      "heat": 35,
+      "breadth": 72
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 91,
+      "x_spike_7d": 91
+    },
+    "score": 49.5
+  },
+  {
+    "id": "eve1220-jacob-gold-anthropic-ai-oligopoly",
+    "title": "行业评论：别让 Anthropic 的恐惧叙事把行业推向政府强制的 AI 寡头垄断",
+    "url": "https://jacob.gold/posts/dont-let-fear-drive-us-into-a-government-enforced-ai-oligopoly",
+    "date": "2026-12-20",
+    "meta": "Hacker News · 2026-12-20",
+    "bullets": [
+      "开发者 Jacob Gold 撰文评析 Anthropic 近期的安全限制与监管游说，认为过度渲染生存风险可能促成抬高准入门槛的政策壁垒。",
+      "文章登上 Hacker News 24 小时热榜，呼吁行业警惕以安全之名形成的事实寡头格局。"
+    ],
+    "links": [],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 40,
+      "heat": 30,
+      "breadth": 64
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 47.6
   }
 ]
