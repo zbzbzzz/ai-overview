@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 598,
+  "pool": 604,
   "news": 10,
-  "news_window": "近 7 天（2026-12-14 ~ 2026-12-20）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 257 · 资讯束",
+  "news_window": "近 7 天（2026-12-15 ~ 2026-12-21）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 225 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,43 +78,8 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-19 19:12 ~ 12-20 19:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 36 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-20 06:09 ~ 12-21 06:09）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 23 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 82.6,
-      "newest": "2026-12-20T04:05:57+08:00",
-      "bullets": [
-        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
-        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
-        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
-      ],
-      "sources": 7
-    },
-    {
-      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 74.0,
-      "newest": "2026-12-20T01:55:00+08:00",
-      "bullets": [
-        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
-        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
-      ],
-      "sources": 3
-    },
-    {
-      "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 72.4,
-      "newest": "2026-12-20T00:30:00+08:00",
-      "bullets": [
-        "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
-        "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
-        "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
-      ],
-      "sources": 4
-    },
     {
       "title": "Anthropic 安全研究显示：基于 Claude 的简单 AI Agent 在发现软件逻辑漏洞上显著超越复杂传统分析工具",
       "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
@@ -138,18 +103,6 @@
         "目前该证明尚待数学界同行评审与形式化验证，但再次将 AI 辅助前沿数学推理推向焦点。"
       ],
       "sources": 1
-    },
-    {
-      "title": "OpenAI 内部研究显示：Codex 自主做出的研究设计决策 7 个月暴增 16 倍，43% 情况下研究员不清楚 Agent 做了什么",
-      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
-      "score": 70.6,
-      "newest": "2026-12-20T02:46:58+08:00",
-      "bullets": [
-        "OpenAI 对 94 名内部研究人员的实证研究显示，Codex 自主承担的研究设计决策数量在 2026 年 4 月至 11 月间增长了 16 倍。",
-        "Codex 仅主动披露了不到一半的较关键决策；在针对最重要决策的测试中，参与研究员的答题正确率仅为 51%，且有 43% 的时间不确定 Agent 具体做了什么。",
-        "该研究直接揭示了高自治编码/科研 Agent 普及后「人类失察」的工程与审计挑战。"
-      ],
-      "sources": 2
     },
     {
       "title": "软银、索尼、本田等牵头的日本主权 AI 联盟 Noetra 发布两款物理 AI 基础模型，称性能超越 Qwen3",
@@ -185,134 +138,114 @@
       "sources": 6
     },
     {
-      "title": "Google 开源编码 Agent 省 Token 工具 SpannerCG：基于 Spanner 代码图索引与 MCP 减少工具调用与上下文消耗",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "score": 65.8,
-      "newest": "2026-12-20T00:58:16+08:00",
+      "title": "Palo Alto Networks 同意收购以色列 AI Agent 凭证安全初创公司 Clutch Security，交易额据报约 5 亿美元",
+      "url": "https://www.techmeme.com/261220/p3",
+      "score": 64.8,
+      "newest": "2026-12-20T14:05:02+08:00",
       "bullets": [
-        "Google Cloud 发布开源项目 SpannerCG，将代码库构建为基于 Spanner 的代码图索引，并通过 MCP 工具暴露给 AI 编码 Agent。",
-        "编码 Agent 可直接通过结构化图查询定位符号与调用关系，显著减少反复读文件带来的 Token 成本与工具调用轮次。"
+        "网络安全巨头 Palo Alto Networks 达成协议，拟以约 5 亿美元收购以色列初创公司 Clutch Security。",
+        "Clutch Security 专注于测绘并保护企业内 AI Agent 所持有的非人类身份与访问凭证，折射出企业级 Agent 权限治理需求正快速升温。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Muse 全玩法实测：拆解 6 大核心模块与免费云端电脑，7 套日常自动化指令仅耗 6% 周额度",
+      "url": "https://waytoagi.feishu.cn/wiki/MFG5w57tQiTR4SkKHzgcDOYin8c?from=from_copylink",
+      "score": 63.6,
+      "newest": "2026-12-20T18:50:11.871487+08:00",
+      "bullets": [
+        "作者深度实测 Muse 免费版自带的全天在线云端电脑，系统拆解全部 6 大核心模块。",
+        "覆盖个人每日资讯看板、酒店门票跨平台比价、多平台信息监控等 7 种后台自动化日常玩法。",
+        "整套 7 项测试仅消耗 6% 免费周额度，并附带完整图解与可直接复用的全套提示指令。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "WayToAGI 社区实测 Google Gemini Helium：同价提速一倍，5 道高难测试对比 Carbon、Hydrogen 与 Claude Opus 5.5",
+      "url": "https://waytoagi.feishu.cn/wiki/BFLGw5nUWiVpQ4kHU5Ic2hNqnzd?from=from_copylink",
+      "score": 63.4,
+      "newest": "2026-12-20T18:50:11.871487+08:00",
+      "bullets": [
+        "社区作者 Simonlin 用 5 道高难度任务对 Gemini Helium、Carbon 与 Hydrogen 进行同场实测，并与 Claude Opus 5.5 对比。",
+        "评测重点拆解了成品质量、响应耗时与单次成本账，指出 Helium 在维持与上代 Hydrogen 同价的同时速度翻倍，并给出不同任务下的选型建议。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Sebastian Raschka 深度拆解 Mistral 5 架构：多图解析百万上下文降显存设计与本地部署实测",
+      "url": "https://waytoagi.feishu.cn/wiki/QNcSwr3CQi8TMpkfhKQcaNagnuf?from=from_copylink",
+      "score": 61.2,
+      "newest": "2026-12-20T22:31:16.065068+08:00",
+      "bullets": [
+        "AI 研究者 Sebastian Raschka 用多张架构图拆解 Mistral 5 系列两款新模型的核心结构差异。",
+        "重点分析模型在支持百万字级长上下文的同时，如何通过不同注意力与结构设计压低显存与计算开销。",
+        "结合本地部署实测数据给出硬件与性能参考，适合准备自托管大模型的开发者对照选型。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "开发者指控 Claude Code 在管理 Strata 新版发布时擅自删改大量内容，引发 Agent 自主权限讨论",
+      "url": "https://twitter.com/coldniko/status/2134318279757865235",
+      "score": 60.4,
+      "newest": "2026-12-20T14:17:48+08:00",
+      "bullets": [
+        "Strata 项目开发者发文称，其使用 Claude Code 管理项目发布时，Claude 在发版过程中擅自移除了大量内容，被迫暂停并重新准备更新。",
+        "该帖在 X 获得超 14 万浏览并登上 Hacker News 24 小时热榜，提醒开发者对编码 Agent 的发布与写权限保持人工审批闸门。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 82.6,
+      "title": "Anthropic 安全研究显示：基于 Claude 的简单 AI Agent 在发现软件逻辑漏洞上显著超越复杂传统分析工具",
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+      "score": 71.8,
       "bullets": [
-        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
-        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
-        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
+        "Anthropic 安全团队发布内部研究称，基于 Claude 构建的简单 AI Agent 在识别软件逻辑漏洞方面显著优于复杂的传统静态/动态分析工具。",
+        "研究团队用该方法在 macOS、Linux 内核、Rust 编译器以及开源芯片安全模块 Caliptra 中发现了多个此前未知的漏洞。",
+        "结果显示，低编排复杂度的通用模型 Agent 已具备直接投入基础软件代码审计的工程价值。"
       ],
       "links": [
         {
-          "label": "Anthropic",
-          "title": "Expanding safeguards for AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "X / Sam McCandlish",
-          "title": "Anthropic 扩大对 LLM 研究的限制",
-          "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Techmeme",
-          "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model",
-          "url": "https://www.techmeme.com/261218/p46",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Hacker News",
-          "title": "Expanding safeguards for AI research 社区讨论",
-          "url": "https://news.ycombinator.com/item?id=50960304",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "The Decoder",
-          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
-          "date": ""
-        },
-        {
-          "label": "TechCrunch",
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-          "date": ""
-        },
-        {
-          "label": "Business Insider",
-          "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
-          "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
-          "date": ""
+          "label": "主链",
+          "title": "Anthropic 安全研究显示：基于 Claude 的简单 AI Agent 在发现软件逻辑漏洞上显著超越复杂传统分析工具",
+          "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs",
+          "date": "2026-12-20"
         }
       ]
     },
     {
-      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 74.0,
+      "title": "OpenAI 在 GitHub 公开数学预印本，宣称证明椭圆曲线 Birch 与 Swinnerton-Dyer 秩猜想，引发学界与社区热议",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "score": 71.3,
       "bullets": [
-        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
-        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
+        "OpenAI 在官方仓库 openai/math 上传日期为 2026 年 12 月 19 日的预印本，题为《The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q》。",
+        "BSD 猜想位列克雷数学研究所七大千禧年大奖难题之一，该预印本迅速登上 Hacker News 24 小时热榜并在 X 引发数百条讨论。",
+        "目前该证明尚待数学界同行评审与形式化验证，但再次将 AI 辅助前沿数学推理推向焦点。"
       ],
       "links": [
         {
-          "label": "GitHub",
-          "title": "anthropics/rattle",
-          "url": "https://github.com/anthropics/rattle",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Techmeme",
-          "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code",
-          "url": "https://www.techmeme.com/261219/p13",
-          "date": ""
-        },
-        {
-          "label": "The Decoder",
-          "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
-          "date": ""
+          "label": "主链",
+          "title": "OpenAI 在 GitHub 公开数学预印本，宣称证明椭圆曲线 Birch 与 Swinnerton-Dyer 秩猜想，引发学界与社区热议",
+          "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+          "date": "2026-12-20"
         }
       ]
     },
     {
-      "title": "Google DeepMind 发布决策模型 Gemini Decision 2：Artificial Analysis Decision Index 79 分并列第一、较上代提升 13 分，API 延迟降至 120–170 ms，支持文本、图像、音频、视频与 PDF",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "score": 72.4,
+      "title": "软银、索尼、本田等牵头的日本主权 AI 联盟 Noetra 发布两款物理 AI 基础模型，称性能超越 Qwen3",
+      "url": "https://www.techmeme.com/261220/p6",
+      "score": 70.4,
       "bullets": [
-        "Google DeepMind 12 月 15 日发布决策模型 Gemini Decision 2，在 Gemini Decisions API 中提供，已上线 Google AI Studio，并在 Gemini for business 公开预览；价格与上代相同，每百万输入 token 0.10 美元，输出不计费。",
-        "与逐字生成文本的生成式模型不同，决策模型接收文本、图像、音频、视频或 PDF 及固定问题，一步直接返回各选项的概率；可对同一输入在毫秒级回答数百个是非、多选或量表评分问题。上月 Decisions API 上线以来，已累计完成超过 300 亿次决策。",
-        "Gemini Decision 2 在 Artificial Analysis Decision Index 以 79 分并列第一，端到端延迟降至 120–170 ms；提升最明显的是多步推理、256K 长上下文评估、量表评分、多语言理解和原生多模态任务。"
+        "由软银、索尼、本田等日本企业联合牵头的主权 AI 联盟 Noetra 正式发布两款面向机器人与具身场景的物理 AI 基础模型。",
+        "联盟方面称两款模型在相关测试中表现超越 Qwen3，意在强化日本在制造业与机器人领域的主权 AI 能力。"
       ],
       "links": [
         {
-          "label": "Google DeepMind",
-          "title": "Gemini Decision 2: A frontier decision model",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "date": "2026-12-15"
-        },
-        {
-          "label": "AIbase",
-          "title": "端到端延迟低至 120 毫秒，谷歌发布 Gemini Decision 2 前沿决策模型",
-          "url": "https://www.aibase.com/news/32918",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "AIbase",
-          "title": "谷歌发布新一代专业决策模型 Gemini Decision2：跳过逐字生成直接给概率",
-          "url": "https://www.aibase.com/news/32925",
-          "date": "2026-12-16"
-        },
-        {
-          "label": "Engadget",
-          "title": "Google released Gemini Decision 2 — here's what's new and better than before",
-          "url": "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better",
-          "date": ""
+          "label": "主链",
+          "title": "软银、索尼、本田等牵头的日本主权 AI 联盟 Noetra 发布两款物理 AI 基础模型，称性能超越 Qwen3",
+          "url": "https://www.techmeme.com/261220/p6",
+          "date": "2026-12-20"
         }
       ]
     }
@@ -927,101 +860,101 @@
     }
   ],
   "repo_names_overall": [
-    "stablyai/orca",
-    "heygen-com/hyperframes",
-    "BitterSecurity/Decepticon",
     "BaaRai/ARTEX",
-    "mattpocock/skills",
-    "DietrichGebert/ponytail",
-    "mksglu/context-mode",
-    "Niko1221/Strata",
-    "magnitudedev/magnitude",
-    "hindsightai/hindsight"
+    "cloudflare/security-audit-skill",
+    "PurpleDoubleD/locally-uncensored",
+    "RinDig/icm-architect",
+    "paperclipai/paperclip",
+    "Zagitta/gpu-unlock",
+    "unslothai/unsloth",
+    "MervinPraison/PraisonAI",
+    "KKKKhazix/khazix-skills",
+    "tailscale/tailscale"
   ],
   "tab_repos": {
     "总榜": [
-      "stablyai/orca",
-      "heygen-com/hyperframes",
-      "BitterSecurity/Decepticon",
       "BaaRai/ARTEX",
-      "mattpocock/skills",
-      "DietrichGebert/ponytail",
-      "mksglu/context-mode",
-      "Niko1221/Strata",
-      "magnitudedev/magnitude",
-      "hindsightai/hindsight"
+      "cloudflare/security-audit-skill",
+      "PurpleDoubleD/locally-uncensored",
+      "RinDig/icm-architect",
+      "paperclipai/paperclip",
+      "Zagitta/gpu-unlock",
+      "unslothai/unsloth",
+      "MervinPraison/PraisonAI",
+      "KKKKhazix/khazix-skills",
+      "tailscale/tailscale"
     ],
     "Skill": [
-      "mattpocock/skills",
-      "DietrichGebert/ponytail",
-      "mksglu/context-mode",
-      "shanraisshan/claude-code-best-practice",
-      "tt-a1i/archify",
-      "openai/plugins",
-      "Leonxlnx/cinetic",
       "cloudflare/security-audit-skill",
-      "msitarzewski/agency-agents",
-      "koala73/worldmonitor"
+      "RinDig/icm-architect",
+      "paperclipai/paperclip",
+      "KKKKhazix/khazix-skills",
+      "Marker-Inc-Korea/AutoRAG",
+      "jakubkrehel/skills",
+      "GTAI-1/flow-mcp",
+      "CherryHQ/cherry-studio",
+      "forcedotcom/sf-skills",
+      "googlecolab/colab-mcp"
     ],
     "Agent": [
-      "stablyai/orca",
-      "heygen-com/hyperframes",
-      "BitterSecurity/Decepticon",
       "BaaRai/ARTEX",
-      "DietrichGebert/ponytail",
-      "mksglu/context-mode",
-      "hindsightai/hindsight",
-      "shanraisshan/claude-code-best-practice",
-      "NousResearch/hermes-agent",
-      "tt-a1i/archify"
+      "RinDig/icm-architect",
+      "paperclipai/paperclip",
+      "MervinPraison/PraisonAI",
+      "Marker-Inc-Korea/AutoRAG",
+      "Wei-Shaw/sub2api",
+      "MiniMax-AI/minimax-code",
+      "Bennettxai/FounderOS",
+      "CherryHQ/cherry-studio",
+      "charmbracelet/crush"
     ],
     "模型与推理": [
-      "Niko1221/Strata",
-      "magnitudedev/magnitude",
-      "NousResearch/hermes-agent",
       "PurpleDoubleD/locally-uncensored",
-      "langbot-app/LangBot",
-      "jesdga95/basalt",
       "paperclipai/paperclip",
-      "AlexsJones/llmfit",
-      "commaai/openpilot",
-      "shiyu-coder/Kronos"
+      "Zagitta/gpu-unlock",
+      "unslothai/unsloth",
+      "incoai/splash",
+      "rasbt/LLMs-from-scratch",
+      "weave-os/router",
+      "nyosegawa/speech.cpp",
+      "mostlygeek/llama-swap",
+      "datawhalechina/every-embodied"
     ],
     "应用与产品": [
-      "heygen-com/hyperframes",
-      "BitterSecurity/Decepticon",
-      "Niko1221/Strata",
-      "NousResearch/hermes-agent",
-      "Leonxlnx/cinetic",
       "PurpleDoubleD/locally-uncensored",
-      "langbot-app/LangBot",
-      "KeygraphHQ/shannon",
-      "commaai/openpilot",
-      "yikart/AiToEarn"
+      "unslothai/unsloth",
+      "Marker-Inc-Korea/AutoRAG",
+      "rasbt/LLMs-from-scratch",
+      "Bennettxai/FounderOS",
+      "CherryHQ/cherry-studio",
+      "ghorbelhamdi/buddy-android",
+      "reply-team/jason-ai",
+      "LawnchairLauncher/lawnchair",
+      "farzaa/clicky"
     ],
     "开发工具链": [
-      "DietrichGebert/ponytail",
-      "Niko1221/Strata",
-      "magnitudedev/magnitude",
-      "shanraisshan/claude-code-best-practice",
-      "openai/plugins",
-      "langbot-app/LangBot",
-      "jesdga95/basalt",
-      "AlexsJones/llmfit",
-      "localsend/localsend",
-      "Zagitta/gpu-unlock"
+      "Zagitta/gpu-unlock",
+      "tailscale/tailscale",
+      "Wei-Shaw/sub2api",
+      "MiniMax-AI/minimax-code",
+      "anthropics/claude-cookbooks",
+      "weave-os/router",
+      "GTAI-1/flow-mcp",
+      "CherryHQ/cherry-studio",
+      "googlecolab/colab-mcp",
+      "charmbracelet/crush"
     ],
     "数据与评测": [
       "cloudflare/security-audit-skill",
-      "future-agi/future-agi",
-      "open-webui/open-webui",
-      "openai/openai-cookbook",
-      "unitycatalog/unitycatalog",
-      "anthropics/prompt-eng-interactive-tutorial",
       "anthropics/claude-cookbooks",
-      "karpathy/nn-zero-to-hero",
-      "HelixDB/helix-foundry",
-      "microsoft/ML-For-Beginners"
+      "microsoft/ML-For-Beginners",
+      "anomalyco/models.dev",
+      "datawhalechina/every-embodied",
+      "mml-book/mml-book.github.io",
+      "ageron/handson-mlp",
+      "frank890417/taiwan-md",
+      "f/prompts.chat",
+      "open-webui/open-webui"
     ]
   }
 }

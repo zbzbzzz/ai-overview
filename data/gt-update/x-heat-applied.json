@@ -1,162 +1,50 @@
 {
-  "eve1220-anthropic-claude-logic-bugs-study": {
-    "query": "Anthropic (\"logic bugs\" OR Caliptra) Claude -is:retweet",
-    "posts": 7,
-    "spike": 7,
+  "mor1221-waytoagi-muse-full-review": {
+    "query": "(\"Muse\" (\"云端电脑\" OR \"Meta Muse\")) -is:retweet",
+    "posts": 5535,
+    "spike": 5250,
+    "x_score": 25,
+    "heat": 55,
+    "score": 63.6
+  },
+  "mor1221-waytoagi-mistral-5-architecture": {
+    "query": "(\"Mistral 5\" (\"Sebastian Raschka\" OR architecture)) -is:retweet",
+    "posts": 94,
+    "spike": 94,
+    "x_score": 5,
+    "heat": 35,
+    "score": 61.2
+  },
+  "mor1221-waytoagi-antigravity-mobile-cloud": {
+    "query": "(\"Google Antigravity\" (mobile OR \"cloud computer\" OR 手机端)) -is:retweet",
+    "posts": 68,
+    "spike": 68,
+    "x_score": 5,
+    "heat": 35,
+    "score": 57.4
+  },
+  "mor1221-waytoagi-wishful-prompting": {
+    "query": "(\"许愿式提示词\" OR (\"Anthropic\" \"100x\" prompt)) -is:retweet",
+    "posts": 47,
+    "spike": 40,
     "x_score": 0,
     "heat": 30,
-    "score": 71.8
+    "score": 56.0
   },
-  "eve1220-openai-bsd-rank-conjecture-preprint": {
-    "query": "(\"Birch and Swinnerton-Dyer\" OR \"openai/math\") OpenAI -is:retweet",
-    "posts": 821,
-    "spike": 191,
+  "mor1221-waytoagi-antigravity-beginner-guide": {
+    "query": "(\"Google Antigravity\" (tutorial OR workflow OR 新手)) -is:retweet",
+    "posts": 101,
+    "spike": 101,
     "x_score": 5,
     "heat": 35,
-    "score": 71.3
+    "score": 55.0
   },
-  "eve1220-noetra-japanese-physical-ai-models": {
-    "query": "Noetra (\"physical AI\" OR SoftBank OR Qwen3) -is:retweet",
-    "posts": 50,
-    "spike": 50,
-    "x_score": 5,
-    "heat": 35,
-    "score": 70.4
-  },
-  "eve1220-google-research-model-specializer": {
-    "query": "\"Model Specializer\" Google -is:retweet",
-    "posts": 69,
-    "spike": 69,
-    "x_score": 5,
-    "heat": 35,
-    "score": 70.2
-  },
-  "eve1220-palo-alto-acquires-clutch-security": {
-    "query": "\"Clutch Security\" \"Palo Alto\" -is:retweet",
-    "posts": 142,
-    "spike": 142,
-    "x_score": 5,
-    "heat": 35,
-    "score": 64.8
-  },
-  "eve1220-waytoagi-gemini-helium-benchmark": {
-    "query": "\"Gemini Helium\" -is:retweet",
-    "posts": 12489,
-    "spike": 12489,
-    "x_score": 30,
-    "heat": 60,
-    "score": 63.4
-  },
-  "eve1220-claude-sabotaged-strata-release": {
-    "query": "Strata Claude sabotaged -is:retweet",
-    "posts": 1,
-    "spike": 1,
-    "x_score": 0,
-    "heat": 30,
-    "score": 60.4
-  },
-  "eve1220-wired-openai-skydive-iphone-review": {
-    "query": "\"Skydive\" OpenAI iPhone -is:retweet",
-    "posts": 449,
-    "spike": 449,
-    "x_score": 10,
-    "heat": 40,
-    "score": 59.4
-  },
-  "eve1220-compute-cheap-deepseek-v41-flash": {
-    "query": "\"compute.cheap\" DeepSeek -is:retweet",
+  "mor1221-waytoagi-agent-social-opc": {
+    "query": "(\"模数 OPC\" OR \"模数OPC\") Agent -is:retweet",
     "posts": 0,
     "spike": 0,
     "x_score": 0,
     "heat": 30,
-    "score": 59.2
-  },
-  "eve1220-china-waico-shanghai-launch": {
-    "query": "\"World AI Cooperation Organization\" Shanghai -is:retweet",
-    "posts": 24,
-    "spike": 24,
-    "x_score": 0,
-    "heat": 30,
-    "score": 58.9
-  },
-  "eve1220-dont-pay-claude-api-rates": {
-    "query": "\"Don't Pay Claude API Rates\" -is:retweet",
-    "posts": 20,
-    "spike": 20,
-    "x_score": 0,
-    "heat": 30,
-    "score": 58.0
-  },
-  "eve1220-infoq-e2e-acp-agent-testing": {
-    "query": "\"ACP\" \"Claude Code\" Codex e2e -is:retweet",
-    "posts": 1,
-    "spike": 1,
-    "x_score": 0,
-    "heat": 30,
-    "score": 58.0
-  },
-  "eve1220-dumpclaude-cancel-claude-campaign": {
-    "query": "\"dumpclaude.com\" OR \"Cancel Claude\" -is:retweet",
-    "posts": 494,
-    "spike": 164,
-    "x_score": 5,
-    "heat": 35,
-    "score": 57.7
-  },
-  "eve1220-amazon-ai-smart-glasses-drivers": {
-    "query": "Amazon \"smart glasses\" drivers -is:retweet",
-    "posts": 4,
-    "spike": 4,
-    "x_score": 0,
-    "heat": 30,
-    "score": 55.8
-  },
-  "eve1220-terray-therapeutics-157m-series-c": {
-    "query": "\"Terray Therapeutics\" -is:retweet",
-    "posts": 37,
-    "spike": 37,
-    "x_score": 0,
-    "heat": 30,
-    "score": 55.2
-  },
-  "eve1220-shenzhen-ai-wastewater-plant": {
-    "query": "Shenzhen AI wastewater -is:retweet",
-    "posts": 2,
-    "spike": 2,
-    "x_score": 0,
-    "heat": 30,
-    "score": 53.1
-  },
-  "eve1220-sterling-ai-stock-research-30m-seed": {
-    "query": "Sterling Lightspeed Ribbit AI -is:retweet",
-    "posts": 11,
-    "spike": 11,
-    "x_score": 0,
-    "heat": 30,
-    "score": 52.3
-  },
-  "eve1220-uk-mod-valarian-ai-partnership": {
-    "query": "Valarian (\"Ministry of Defence\" OR MoD) -is:retweet",
-    "posts": 8,
-    "spike": 8,
-    "x_score": 0,
-    "heat": 30,
-    "score": 50.7
-  },
-  "eve1220-dario-amodei-extinction-below-10pct": {
-    "query": "\"Dario Amodei\" extinction \"10%\" -is:retweet",
-    "posts": 91,
-    "spike": 91,
-    "x_score": 5,
-    "heat": 35,
-    "score": 49.5
-  },
-  "eve1220-jacob-gold-anthropic-ai-oligopoly": {
-    "query": "\"government-enforced AI oligopoly\" Anthropic -is:retweet",
-    "posts": 0,
-    "spike": 0,
-    "x_score": 0,
-    "heat": 30,
-    "score": 47.6
+    "score": 41.5
   }
 }
