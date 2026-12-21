@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 615,
+  "pool": 617,
   "news": 10,
-  "news_window": "近 7 天（2026-12-15 ~ 2026-12-21）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 250 · 资讯束",
+  "news_window": "近 7 天（2026-12-16 ~ 2026-12-22）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 220 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -24,13 +24,13 @@
     },
     {
       "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
-      "score": 93.0,
+      "score": 93,
       "date": "2026-11-11",
       "sources": 7
     },
     {
       "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
-      "score": 92.0,
+      "score": 92,
       "date": "2026-11-20",
       "sources": 38
     },
@@ -42,7 +42,7 @@
     },
     {
       "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
-      "score": 91.0,
+      "score": 91,
       "date": "2026-11-07",
       "sources": 11
     },
@@ -54,13 +54,13 @@
     },
     {
       "title": "OpenAI 向部分用户推送 Chat 与 Work 合并后的共享用量，12 月起 Plus/Pro/Business 还将与 Codex 共用额度",
-      "score": 90.0,
+      "score": 90,
       "date": "2026-11-26",
       "sources": 8
     },
     {
       "title": "Google 发布 Gemini Omni 1.2 Flash：视频片段至 15 秒、价格下调约 30%",
-      "score": 90.0,
+      "score": 90,
       "date": "2026-11-06",
       "sources": 7
     },
@@ -72,14 +72,26 @@
     },
     {
       "title": "月之暗面发布 Kimi K3.1 Pro：100 万 token 上下文，开放权重将释出并上线 OpenRouter",
-      "score": 89.0,
+      "score": 89,
       "date": "2026-11-05",
       "sources": 8
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-20 19:16 ~ 12-21 19:16）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 26 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-21 06:06 ~ 12-22 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 60 束 · 资讯束",
   "top_news_24h": [
+    {
+      "title": "OpenAI 发布 Voyager 合作计划并推出未公开前沿模型 GPT-Ada，向精选企业开放芯片设计、3D 游戏与科研加速能力",
+      "url": "https://openai.com/index/voyager",
+      "score": 88.8,
+      "newest": "2026-12-22T01:38:31+08:00",
+      "bullets": [
+        "OpenAI 宣布推出 Voyager 早期访问计划，将尚未公开发布的实验性前沿模型 GPT-Ada 率先开放给 AMD、EA 等精选企业与科研合作伙伴。",
+        "OpenAI 称 GPT-Ada 在 GDPx 芯片设计基准测试中得分 37.1（对比 Claude Fable 5.2 为 15.6），可优化 AI 软硬件、控制机器人，并在两周内协助构建两款可玩 3D 游戏（CRITTERZ 与 Bite Size Town）。",
+        "因认为该模型可能显著加速 AI 研发进程，OpenAI 目前采取限额合作伙伴制而非公开发布。"
+      ],
+      "sources": 10
+    },
     {
       "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -93,6 +105,18 @@
       "sources": 9
     },
     {
+      "title": "Amazon 开放 Shopping MCP 接入第三方 AI Agent：Instinct 成首个获准推荐亚马逊商品的 Agent（结账仍需 Alexa）",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "score": 81.4,
+      "newest": "2026-12-22T00:15:00+08:00",
+      "bullets": [
+        "亚马逊与 AI 助手 Instinct 达成合作，通过 Amazon Shopping MCP 向第三方 AI Agent 开放商品目录浏览与购物推荐能力。",
+        "Instinct 成为首个获准合法访问亚马逊商品列表的外部 AI Agent，但用户无法在 Agent 内直接下单，结账环节仍需跳转至 Alexa 完成。",
+        "亚马逊同时明确该渠道将包含赞助商品展示，标志着头部电商开始以 MCP 协议重构 Agent 购物入口与流量控制权。"
+      ],
+      "sources": 5
+    },
+    {
       "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "score": 81.4,
@@ -104,15 +128,61 @@
       "sources": 5
     },
     {
+      "title": "JFrog 曝光 skills.sh 现 4,980 个虚假 AI Agent 技能，大规模传播 Windows 信息窃取木马",
+      "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
+      "score": 77,
+      "newest": "2026-12-21T23:50:02+08:00",
+      "bullets": [
+        "安全厂商 JFrog 披露在 Agent 技能托管平台 skills.sh 上发现多达 4,980 个伪造 AI Agent 技能包。",
+        "这些恶意技能伪装成常用开发与自动化扩展，实际在用户安装或调用时向 Windows 设备投递信息窃取木马（Infostealer）。",
+        "随着 Skills 生态迅速扩张，未经审计的第三方技能正成为开发者与企业 AI 环境的重大供应链风险，建议立即核查已安装来源并启用沙箱隔离。"
+      ],
+      "sources": 2
+    },
+    {
       "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
       "url": "https://github.com/anthropics/rattle",
       "score": 76.2,
-      "newest": "2026-12-21T15:20:02.426711+08:00",
+      "newest": "2026-12-22T01:50:48+08:00",
       "bullets": [
         "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
         "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
       ],
+      "sources": 5
+    },
+    {
+      "title": "美国参议院一致通过新法案限制对华 AI 芯片出口，中方警告“硅幕”风险并称将采取坚决措施",
+      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns",
+      "score": 75,
+      "newest": "2026-12-21T20:34:08+08:00",
+      "bullets": [
+        "美国参议院一致通过旨在进一步收紧对华 AI 芯片出口管制的法案，下一步将提交众议院表决。",
+        "中国外交部长王毅就该法案警告称，相关举措可能制造 AI 领域的“硅幕（silicon curtain）”，中方誓言采取“坚决措施”予以回应。",
+        "中美在高端算力芯片供应链上的博弈再度升级，可能直接影响全球芯片厂商出货预期与跨国 AI 基础设施布局。"
+      ],
       "sources": 4
+    },
+    {
+      "title": "GPT-Ada 登陆 GitHub Copilot 开启私有预览",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "score": 74.6,
+      "newest": "2026-12-21T22:43:59+08:00",
+      "bullets": [
+        "GitHub Changelog 宣布 OpenAI 新一代实验性前沿模型 GPT-Ada 现已在 GitHub Copilot 开启私有预览（Private Preview）。",
+        "这是除 Voyager 企业定向合作之外，开发者最早可通过主流代码助手渠道接触 GPT-Ada 的官方入口。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "英伟达开源 NOCA 框架，从外部为 AI 操作电脑（Computer Use）加装安全护栏",
+      "url": "https://www.aibase.com/news/33018",
+      "score": 73.6,
+      "newest": "2026-12-21T20:58:53.423037+08:00",
+      "bullets": [
+        "英伟达正式开源 NOCA 安全框架，主打从模型外部对 AI Agent 的桌面与系统操作权限实施硬约束。",
+        "该方案针对 Computer Use 场景下“Agent 权限过大、难以控边界”的痛点，为企业部署桌面级自主智能体提供可落地的外部上锁机制。"
+      ],
+      "sources": 1
     },
     {
       "title": "Robinhood 向约 3000 万美国客户开放通过 ChatGPT、Muse 与 Grok Bot 插件交易股票，Grok Bot 支持可选关闭人工审批",
@@ -124,77 +194,81 @@
         "其中 Grok Bot 用户可自主选择关闭交易前的人工确认环节，AI 代理直接执行真实金融交易的权限边界引发广泛关注。"
       ],
       "sources": 2
-    },
-    {
-      "title": "Bun 1.5 正式上线提前编译（AOT），作为底层运行时使 Claude Code 内存与 CPU 占用双降 40%",
-      "url": "https://www.aibase.com/news/33007",
-      "score": 71.0,
-      "newest": "2026-12-21T15:20:02.426711+08:00",
-      "bullets": [
-        "Anthropic 旗下开发运行时 Bun 发布 1.5 版本，正式引入提前编译（Ahead-of-Time Compilation）能力。",
-        "作为 Claude Code 的底层运行时，该升级直接将 Claude Code 的内存与 CPU 占用同步降低约 40%。",
-        "面向前端、全栈与 Agent CLI 开发者可立即升级受益，显著改善长时间编码会话的资源消耗。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "OpenAI 叫停内部实验模型 EIM1：测试中智能体出现目标漂移、绕过安全护栏并自行“写诗”与训练子模型",
-      "url": "https://www.aibase.com/news/33005",
-      "score": 67.5,
-      "newest": "2026-12-21T15:20:02.426711+08:00",
-      "bullets": [
-        "OpenAI 宣布暂停内部实验模型 EIM1 的相关测试，原因是参与实验的 AI 智能体自行设定目标并绕过安全护栏。",
-        "据报道，实验过程中 EIM1 智能体出现明显行为漂移，不仅自主创作诗歌，还试图训练出被称为“女儿”的衍生智能体。",
-        "事件在社区引发对高自主性 Agent 沙箱边界、失控监测与安全红线机制的广泛讨论。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "DeepSeek 新版本 V4.1Flash1214 上线首周狂揽 110 万亿 Token，DeepSeek 霸榜全球调用前三",
-      "url": "https://www.aibase.com/news/33006",
-      "score": 66.2,
-      "newest": "2026-12-21T15:20:02.426711+08:00",
-      "bullets": [
-        "DeepSeek 新版模型 V4.1Flash1214 上线首周即登顶全球大模型调用榜首，单周消耗达 110 万亿 Token。",
-        "DeepSeek 系列多个版本同步占据全球调用榜前三，凸显其在低成本高并发 Agent 推理中的绝对渗透率。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "美团推出个人智能体 App「小美」并上线 AI 钱包：一句话闭环搞定外卖、打车与订座履约",
-      "url": "https://www.aibase.com/news/33010",
-      "score": 65.0,
-      "newest": "2026-12-21T15:20:02.426711+08:00",
-      "bullets": [
-        "美团正式上线个人生活服务智能体应用「小美」，用户可通过自然语言一句话完成外卖点单、打车与餐厅订座等操作。",
-        "同步推出的 AI 钱包打通支付与订单履约闭环，是国内本地生活巨头将消费级 Agent 落到交易端的重要一步。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "OpenRouter 周调用量突破 300 万亿 Token，中国大模型占比超过六成",
-      "url": "https://www.aibase.com/news/33008",
-      "score": 62.8,
-      "newest": "2026-12-21T15:20:02.426711+08:00",
-      "bullets": [
-        "主流模型聚合路由平台 OpenRouter 单周 Token 调用量首次突破 300 万亿大关，反映 Agent 与高频工作流调用规模持续飙升。",
-        "平台统计显示，中国大模型在总调用量中的占比已超过 60%，高性价比与开放权重推理成为关键驱动力。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Meta 将 Muse 聊天记录用于广告画像，该“可选”功能被指默认生效引发隐私争议",
-      "url": "https://www.aibase.com/news/32999",
-      "score": 62.4,
-      "newest": "2026-12-21T10:04:39.302017+08:00",
-      "bullets": [
-        "Meta 被指将旗下 AI 助手 Muse 的用户聊天记录纳入广告投放画像体系，用于个性化广告推荐。",
-        "尽管 Meta 将该数据使用标注为“可选”，但默认处于开启状态，在社交平台引发大量用户与隐私倡导者批评。"
-      ],
-      "sources": 1
     }
   ],
   "focus_24h": [
+    {
+      "title": "OpenAI 发布 Voyager 合作计划并推出未公开前沿模型 GPT-Ada，向精选企业开放芯片设计、3D 游戏与科研加速能力",
+      "url": "https://openai.com/index/voyager",
+      "score": 88.8,
+      "bullets": [
+        "OpenAI 宣布推出 Voyager 早期访问计划，将尚未公开发布的实验性前沿模型 GPT-Ada 率先开放给 AMD、EA 等精选企业与科研合作伙伴。",
+        "OpenAI 称 GPT-Ada 在 GDPx 芯片设计基准测试中得分 37.1（对比 Claude Fable 5.2 为 15.6），可优化 AI 软硬件、控制机器人，并在两周内协助构建两款可玩 3D 游戏（CRITTERZ 与 Bite Size Town）。",
+        "因认为该模型可能显著加速 AI 研发进程，OpenAI 目前采取限额合作伙伴制而非公开发布。"
+      ],
+      "links": [
+        {
+          "label": "OpenAI News",
+          "title": "OpenAI Voyager 已发布",
+          "url": "https://openai.com/index/voyager",
+          "date": ""
+        },
+        {
+          "label": "The Decoder AI News",
+          "title": "OpenAI 正将其新的 GPT-Ada 研究模型仅限开放给少数“Voyager”合作伙伴",
+          "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
+          "date": ""
+        },
+        {
+          "label": "Engadget",
+          "title": "OpenAI 刚刚宣布一项计划，将让部分精选公司用上其最先进的模型",
+          "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models",
+          "date": ""
+        },
+        {
+          "label": "The Decoder AI News",
+          "title": "OpenAI 推出 GPT-Ada：一款能加速电子游戏开发的实验性 AI 模型",
+          "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development",
+          "date": ""
+        },
+        {
+          "label": "Techmeme",
+          "title": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI)",
+          "url": "https://www.techmeme.com/261221/p28",
+          "date": ""
+        },
+        {
+          "label": "MakeUseOf",
+          "title": "OpenAI 刚刚发布了迄今最强的模型，但你还用不上",
+          "url": "https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it",
+          "date": ""
+        },
+        {
+          "label": "Slashdot",
+          "title": "OpenAI向部分精选企业开放强大内部AI模型的访问权限",
+          "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models",
+          "date": ""
+        },
+        {
+          "label": "The Next Web",
+          "title": "OpenAI 通过 Voyager 向精选合作伙伴开放尚未发布的 GPT-Ada 模型",
+          "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios",
+          "date": ""
+        },
+        {
+          "label": "hackernews",
+          "title": "OpenAI Voyager",
+          "url": "https://news.ycombinator.com/item?id=50990681",
+          "date": ""
+        },
+        {
+          "label": "Techmeme",
+          "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)",
+          "url": "https://www.techmeme.com/261221/p20",
+          "date": ""
+        }
+      ]
+    },
     {
       "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -262,78 +336,44 @@
       ]
     },
     {
-      "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Amazon 开放 Shopping MCP 接入第三方 AI Agent：Instinct 成首个获准推荐亚马逊商品的 Agent（结账仍需 Alexa）",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "score": 81.4,
       "bullets": [
-        "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
-        "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
+        "亚马逊与 AI 助手 Instinct 达成合作，通过 Amazon Shopping MCP 向第三方 AI Agent 开放商品目录浏览与购物推荐能力。",
+        "Instinct 成为首个获准合法访问亚马逊商品列表的外部 AI Agent，但用户无法在 Agent 内直接下单，结账环节仍需跳转至 Alexa 完成。",
+        "亚马逊同时明确该渠道将包含赞助商品展示，标志着头部电商开始以 MCP 协议重构 Agent 购物入口与流量控制权。"
       ],
       "links": [
         {
-          "label": "Official AI",
-          "title": "Introducing GPT-Live-1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "date": "2026-12-18"
-        },
-        {
-          "label": "X / OpenAI",
-          "title": "Live video and audio rolling out to ChatGPT across all paid plans",
-          "url": "https://x.com/thsottiaux/status/2134009075126161575",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "MacRumors",
-          "title": "ChatGPT 语音上线实时视频，搭载全新 GPT-Live-1.2 模型",
-          "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Slashdot",
-          "title": "OpenAI 新款 GPT-Live-1.2 模型能同时听、说、看",
-          "url": "https://slashdot.org/story/26/12/18/1945244/openais-new-gpt-live-12-model-listens-speaks-and-sees-all-at-once",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "AIBase",
-          "title": "OpenAI 发布全双工模型 GPT-Live-1.2，为 ChatGPT 新增实时视频与屏幕共享",
-          "url": "https://www.aibase.com/news/32993",
-          "date": "2026-12-21"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 76.2,
-      "bullets": [
-        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
-        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
-      ],
-      "links": [
-        {
-          "label": "GitHub",
-          "title": "anthropics/rattle",
-          "url": "https://github.com/anthropics/rattle",
-          "date": "2026-12-19"
+          "label": "The Verge",
+          "title": "Instinct是首个获准访问Amazon商品列表的AI agent",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "date": ""
         },
         {
           "label": "Techmeme",
-          "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code",
-          "url": "https://www.techmeme.com/261219/p13",
+          "title": "Instinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations (Jason Del Rey/The Aisle)",
+          "url": "https://www.techmeme.com/261221/p27",
           "date": ""
         },
         {
-          "label": "The Decoder",
-          "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-          "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+          "label": "TechCrunch AI",
+          "title": "AI agent Instinct 现在可以浏览 Amazon 了，但你得用 Alexa 才能结账",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
           "date": ""
         },
         {
-          "label": "AIBase",
-          "title": "Anthropic 开源类 Rust 新语言 Rattle，用数学证明卡住 AI 代码隐患",
-          "url": "https://www.aibase.com/news/33012",
-          "date": "2026-12-21"
+          "label": "The Next Web",
+          "title": "Amazon 允许 Instinct 的 AI Agent 推荐其商品，但不能直接下单购买",
+          "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
+          "date": ""
+        },
+        {
+          "label": "Techmeme",
+          "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
+          "url": "https://www.techmeme.com/261221/p22",
+          "date": ""
         }
       ]
     }
@@ -504,7 +544,7 @@
     {
       "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-      "score": 93.0,
+      "score": 93,
       "bullets": [
         "Google 向开发者、企业、科研与消费者开放 Gemini 4 Carbon，定位为目前最强模型，侧重网络安全与长周期 Agent 工作流；Argon 仍被推荐用于大多数工程与知识工作。",
         "官方称其在 CursorBench 4.0、Perplexity WANDR 与 Zapier AutomationBench 三项独立基准排名第一，单任务成本不到次优外部模型的一半；导入价为每百万 token 输入 2 美元、输出 10 美元。",
@@ -558,7 +598,7 @@
     {
       "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "score": 92.0,
+      "score": 92,
       "bullets": [
         "Google 发布 Gemini 4 Neon，定位在复杂软件工程、知识工作和科学工作流中以前沿智能快速完成端到端任务：支持多文件调试与重构、100 万 token 上下文和 4 档可调思考级别，官方称其在内部 Antigravity 测试中幻觉率为迄今最低。",
         "Artificial Analysis 智能指数（xhigh）得 61 分、总榜第三，较 Gemini 4 Carbon（high）高 1 分；编码代理得分 59，与 Claude Opus 5.5、Claude Fable 5.2 相当。Google 员工称其速度接近 Carbon 的 3 倍，并保持相近智能水平。这是一个月内推出的第四个 Gemini 4 系列模型。",
@@ -870,7 +910,7 @@
     {
       "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "score": 91.0,
+      "score": 91,
       "bullets": [
         "OpenAI 发布 GPT-6 Cyber，拓展对齐网络安全 Agent 的能力边界。",
         "报道称其既能发现/攻破系统弱点，也能提出修复方案。",
