@@ -1,194 +1,452 @@
 {
-  "morn1222-openai-voyager-gpt-ada": {
-    "query": "(\"OpenAI Voyager\" OR \"GPT-Ada\") -is:retweet",
-    "posts": 7551,
-    "spike": 7551,
-    "x_score": 25,
-    "heat": 100,
-    "score": 88.8
-  },
-  "morn1222-amazon-instinct-shopping-mcp": {
-    "query": "(Instinct Amazon (MCP OR Alexa OR shopping)) -is:retweet",
-    "posts": 428,
-    "spike": 420.5,
-    "x_score": 10,
-    "heat": 79,
-    "score": 81.4
-  },
-  "morn1222-skills-sh-malicious-jfrog": {
-    "query": "(\"skills.sh\" (JFrog OR malware OR 4980 OR 4000)) -is:retweet",
-    "posts": 11,
-    "spike": 11,
+  "0": {
+    "idx": 0,
+    "label": "NVIDIA Microduck",
+    "query": "Microduck (NVIDIA OR \"Isaac Sim\") -is:retweet",
+    "total": 52,
+    "spike": 22,
     "x_score": 0,
-    "heat": 41,
-    "score": 77.0
+    "days": [
+      6,
+      4,
+      1,
+      2,
+      8,
+      1,
+      16,
+      14
+    ]
   },
-  "morn1222-us-senate-ai-chip-export-bill": {
-    "query": "(Senate \"AI chip\" export China) -is:retweet",
-    "posts": 1305,
-    "spike": 1297.5,
-    "x_score": 20,
-    "heat": 83,
-    "score": 75.0
-  },
-  "morn1222-gpt-ada-github-copilot": {
-    "query": "(\"GPT-Ada\" Copilot) -is:retweet",
-    "posts": 73,
-    "spike": 73,
-    "x_score": 5,
-    "heat": 35,
-    "score": 74.6
-  },
-  "morn1222-nvidia-noca-framework": {
-    "query": "(Nvidia NOCA) -is:retweet",
-    "posts": 884,
-    "spike": 884,
-    "x_score": 15,
-    "heat": 45,
-    "score": 73.6
-  },
-  "morn1222-earendil-pi-roam-25m": {
-    "query": "(Earendil OR \"Pi Roam\") -is:retweet",
-    "posts": 385,
-    "spike": 377.5,
-    "x_score": 10,
-    "heat": 51,
-    "score": 71.6
-  },
-  "morn1222-shopify-shell-agent": {
-    "query": "(Shopify Shell (AI OR agent)) -is:retweet",
-    "posts": 50,
-    "spike": 50,
-    "x_score": 5,
-    "heat": 35,
-    "score": 68.0
-  },
-  "morn1222-deepseek-pay-as-you-go": {
-    "query": "(DeepSeek (\"pay-as-you-go\" OR \"pay as you go\" OR subscription)) -is:retweet",
-    "posts": 906,
-    "spike": 861,
-    "x_score": 15,
-    "heat": 45,
-    "score": 67.8
-  },
-  "morn1222-gpt-63-astra-throughput": {
-    "query": "(\"GPT-6.3\" Astra) -is:retweet",
-    "posts": 65107,
-    "spike": 58949.5,
-    "x_score": 30,
-    "heat": 60,
-    "score": 67.4
-  },
-  "morn1222-tencent-workbuddy-code": {
-    "query": "(\"WorkBuddy Code\" OR (WorkBuddy 腾讯)) -is:retweet",
-    "posts": 814,
-    "spike": 784,
-    "x_score": 15,
-    "heat": 45,
-    "score": 65.0
-  },
-  "morn1222-micro1-acquires-openhands": {
-    "query": "(Micro1 OpenHands) -is:retweet",
-    "posts": 109,
-    "spike": 109,
-    "x_score": 5,
-    "heat": 35,
-    "score": 63.8
-  },
-  "morn1222-eu-nvidia-huggingface-review": {
-    "query": "(Nvidia \"Hugging Face\" (EU OR antitrust OR 12.9)) -is:retweet",
-    "posts": 170,
-    "spike": 162.5,
-    "x_score": 5,
-    "heat": 35,
-    "score": 63.3
-  },
-  "morn1222-github-fake-fixes-openai-anthropic": {
-    "query": "(GitHub \"fake fixes\" (OpenAI OR Anthropic)) -is:retweet",
-    "posts": 73,
-    "spike": 73,
-    "x_score": 5,
-    "heat": 35,
-    "score": 66.4
-  },
-  "morn1222-anthropic-shares-drop-11pct": {
-    "query": "(Anthropic shares (11% OR drop OR fall)) -is:retweet",
-    "posts": 785,
-    "spike": 710,
-    "x_score": 15,
-    "heat": 45,
-    "score": 58.0
-  },
-  "morn1222-ny-ai-training-data-disclosure": {
-    "query": "(\"New York\" AI \"training data\" disclose) -is:retweet",
-    "posts": 6,
-    "spike": 6,
+  "1": {
+    "idx": 1,
+    "label": "Git 2.98",
+    "query": "\"Git 2.98\" -is:retweet",
+    "total": 36,
+    "spike": 36,
     "x_score": 0,
-    "heat": 30,
-    "score": 58.7
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      7,
+      28
+    ]
   },
-  "morn1222-openai-chatgpt-loyalty-program": {
-    "query": "(ChatGPT (loyalty OR \"reward points\")) -is:retweet",
-    "posts": 215,
-    "spike": 207.5,
-    "x_score": 10,
-    "heat": 40,
-    "score": 60.8
-  },
-  "morn1222-proton-privacy-translate": {
-    "query": "(Proton (Translate OR Lumo) Google) -is:retweet",
-    "posts": 43,
-    "spike": 43,
-    "x_score": 0,
-    "heat": 30,
-    "score": 60.6
-  },
-  "morn1222-google-deleted-post-search-pact": {
-    "query": "(Google \"25-year\" OR \"25 years\" \"deleted post\" AI) -is:retweet",
-    "posts": 4,
-    "spike": 4,
-    "x_score": 0,
-    "heat": 41,
-    "score": 59.8
-  },
-  "morn1222-ai-giants-energy-traders": {
-    "query": "(Anthropic \"energy traders\") -is:retweet",
-    "posts": 20,
+  "2": {
+    "idx": 2,
+    "label": "GitHub Copilot skills",
+    "query": "\"Copilot skills\" GitHub -is:retweet",
+    "total": 20,
     "spike": 20,
     "x_score": 0,
-    "heat": 41,
-    "score": 56.0
+    "days": [
+      0,
+      0,
+      2,
+      4,
+      2,
+      0,
+      6,
+      6
+    ]
   },
-  "morn1222-openai-samsung-hey-chatgpt": {
-    "query": "(\"Hey ChatGPT\" Samsung) -is:retweet",
-    "posts": 56,
-    "spike": 56,
-    "x_score": 5,
-    "heat": 35,
-    "score": 57.4
-  },
-  "morn1222-arctic-wolf-rad-security": {
-    "query": "(\"Arctic Wolf\" \"RAD Security\") -is:retweet",
-    "posts": 17,
+  "3": {
+    "idx": 3,
+    "label": "B站 updream",
+    "query": "updream AI -is:retweet",
+    "total": 17,
     "spike": 17,
     "x_score": 0,
-    "heat": 30,
-    "score": 55.8
+    "days": [
+      0,
+      2,
+      4,
+      1,
+      1,
+      1,
+      4,
+      4
+    ]
   },
-  "morn1222-chatbots-block-mental-health-tests": {
-    "query": "(chatbot \"mental health\" \"independent\" testing) -is:retweet",
-    "posts": 5,
-    "spike": 5,
+  "7": {
+    "idx": 7,
+    "label": "Suno v6.1",
+    "query": "\"Suno v6.1\" -is:retweet",
+    "total": 553,
+    "spike": 0,
     "x_score": 0,
-    "heat": 30,
-    "score": 54.8
+    "days": [
+      111,
+      105,
+      67,
+      65,
+      79,
+      50,
+      46,
+      30
+    ]
   },
-  "morn1222-stagwell-ai-agent-ads": {
-    "query": "(Stagwell \"AI agent\" ads) -is:retweet",
-    "posts": 1,
-    "spike": 1,
+  "9": {
+    "idx": 9,
+    "label": "Claude Code 100%",
+    "query": "\"Claude Code\" \"100%\" -is:retweet",
+    "total": 4200,
+    "spike": 2137.5,
+    "x_score": 20,
+    "days": [
+      275,
+      498,
+      494,
+      472,
+      504,
+      554,
+      915,
+      488
+    ]
+  },
+  "11": {
+    "idx": 11,
+    "label": "Google 70 tips 2026",
+    "query": "Google \"70\" tips prompts 2026 -is:retweet",
+    "total": 12,
+    "spike": 12,
     "x_score": 0,
-    "heat": 30,
-    "score": 52.8
+    "days": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0,
+      5,
+      3
+    ]
+  },
+  "12": {
+    "idx": 12,
+    "label": "LiquidAI LFM3 DFlash2",
+    "query": "(LFM3 OR DFlash2) -is:retweet",
+    "total": 1335,
+    "spike": 675,
+    "x_score": 15,
+    "days": [
+      88,
+      148,
+      166,
+      143,
+      180,
+      163,
+      246,
+      201
+    ]
+  },
+  "15": {
+    "idx": 15,
+    "label": "Claude 5.6 Copilot",
+    "query": "(\"Opus 5.6\" OR \"Sonnet 5.6\") Copilot -is:retweet",
+    "total": 137,
+    "spike": 129.5,
+    "x_score": 5,
+    "days": [
+      1,
+      1,
+      1,
+      5,
+      2,
+      0,
+      30,
+      97
+    ]
+  },
+  "17": {
+    "idx": 17,
+    "label": "Anthropic 14d",
+    "query": "Anthropic \"14 days\" -is:retweet",
+    "total": 206,
+    "spike": 168.5,
+    "x_score": 5,
+    "days": [
+      5,
+      10,
+      11,
+      19,
+      16,
+      11,
+      11,
+      123
+    ]
+  },
+  "18": {
+    "idx": 18,
+    "label": "Kimi K3.2 Flash",
+    "query": "(\"Kimi K3.2\" OR \"K3.2 Flash\") -is:retweet",
+    "total": 2278,
+    "spike": 2270.5,
+    "x_score": 20,
+    "days": [
+      1,
+      10,
+      48,
+      130,
+      64,
+      61,
+      239,
+      1725
+    ]
+  },
+  "19": {
+    "idx": 19,
+    "label": "XPeng Robotaxi",
+    "query": "(XPeng Robotaxi OR \"小鹏悠游\") -is:retweet",
+    "total": 95,
+    "spike": 80,
+    "x_score": 5,
+    "days": [
+      2,
+      5,
+      4,
+      7,
+      2,
+      2,
+      1,
+      72
+    ]
+  },
+  "20": {
+    "idx": 20,
+    "label": "Nadella frontier AI",
+    "query": "Nadella (\"frontier\" OR \"safety\") AI -is:retweet",
+    "total": 204,
+    "spike": 166.5,
+    "x_score": 5,
+    "days": [
+      6,
+      5,
+      2,
+      4,
+      8,
+      61,
+      104,
+      14
+    ]
+  },
+  "21": {
+    "idx": 21,
+    "label": "Google Antigravity app",
+    "query": "Google \"Antigravity\" app -is:retweet",
+    "total": 2000,
+    "spike": 1422.5,
+    "x_score": 20,
+    "days": [
+      77,
+      189,
+      117,
+      287,
+      261,
+      171,
+      572,
+      326
+    ]
+  },
+  "22": {
+    "idx": 22,
+    "label": "Google retracted blog",
+    "query": "Google (\"retracted\" OR \"deleted\") blog (\"clicks\" OR \"AI search\") -is:retweet",
+    "total": 58,
+    "spike": 58,
+    "x_score": 5,
+    "days": [
+      0,
+      3,
+      0,
+      4,
+      0,
+      0,
+      36,
+      15
+    ]
+  },
+  "23": {
+    "idx": 23,
+    "label": "Jensen Huang letter",
+    "query": "\"Jensen Huang\" letter -is:retweet",
+    "total": 345,
+    "spike": 292.5,
+    "x_score": 10,
+    "days": [
+      7,
+      19,
+      15,
+      59,
+      78,
+      24,
+      112,
+      31
+    ]
+  },
+  "24": {
+    "idx": 24,
+    "label": "OpenAI perplexity",
+    "query": "OpenAI perplexity -is:retweet",
+    "total": 1258,
+    "spike": 470.5,
+    "x_score": 10,
+    "days": [
+      105,
+      168,
+      160,
+      215,
+      226,
+      139,
+      185,
+      60
+    ]
+  },
+  "26": {
+    "idx": 26,
+    "label": "Claude 5.6 release",
+    "query": "(\"Claude Opus 5.6\" OR \"Claude Sonnet 5.6\") -is:retweet",
+    "total": 11620,
+    "spike": 11020,
+    "x_score": 30,
+    "days": [
+      80,
+      141,
+      167,
+      152,
+      147,
+      110,
+      4783,
+      6040
+    ]
+  },
+  "28": {
+    "idx": 28,
+    "label": "GPT-6.2 Cyber",
+    "query": "(\"GPT-6.2 Cyber\" OR \"GPT-6.2Cyber\" OR \"ExploitBench\") -is:retweet",
+    "total": 2362,
+    "spike": 2324.5,
+    "x_score": 20,
+    "days": [
+      5,
+      246,
+      196,
+      39,
+      15,
+      11,
+      633,
+      1217
+    ]
+  },
+  "30": {
+    "idx": 30,
+    "label": "GPT-Ada piano robot",
+    "query": "\"GPT-Ada\" (piano OR robot) -is:retweet",
+    "total": 272,
+    "spike": 272,
+    "x_score": 10,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      205,
+      67
+    ]
+  },
+  "32": {
+    "idx": 32,
+    "label": "Meta Muse Network",
+    "query": "\"Muse Network\" Meta -is:retweet",
+    "total": 842,
+    "spike": 842,
+    "x_score": 15,
+    "days": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      260,
+      581
+    ]
+  },
+  "34": {
+    "idx": 34,
+    "label": "Mureka V9.6",
+    "query": "\"Mureka V9.6\" -is:retweet",
+    "total": 15,
+    "spike": 15,
+    "x_score": 0,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      13
+    ]
+  },
+  "35": {
+    "idx": 35,
+    "label": "Meta 82TiB books",
+    "query": "Meta (\"82TiB\" OR \"82 TB\" OR \"pirated books\" OR \"LibGen\") -is:retweet",
+    "total": 149,
+    "spike": 74,
+    "x_score": 5,
+    "days": [
+      10,
+      14,
+      24,
+      14,
+      2,
+      5,
+      34,
+      46
+    ]
+  },
+  "36": {
+    "idx": 36,
+    "label": "Claude Constitution",
+    "query": "Claude \"Constitution\" -is:retweet",
+    "total": 714,
+    "spike": 526.5,
+    "x_score": 15,
+    "days": [
+      25,
+      32,
+      27,
+      27,
+      41,
+      28,
+      245,
+      289
+    ]
+  },
+  "37": {
+    "idx": 37,
+    "label": "Hunyuan Hy4.1 Flash",
+    "query": "(\"Hy4.1\" OR \"Hunyuan 4.1\") -is:retweet",
+    "total": 138,
+    "spike": 138,
+    "x_score": 5,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      66,
+      72
+    ]
   }
 }

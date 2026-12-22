@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 617,
+  "pool": 626,
   "news": 10,
-  "news_window": "近 7 天（2026-12-16 ~ 2026-12-22）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 220 · 资讯束",
+  "news_window": "近 7 天（2026-12-16 ~ 2026-12-22）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 250 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -24,13 +24,13 @@
     },
     {
       "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
-      "score": 93,
+      "score": 93.0,
       "date": "2026-11-11",
       "sources": 7
     },
     {
       "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
-      "score": 92,
+      "score": 92.0,
       "date": "2026-11-20",
       "sources": 38
     },
@@ -42,7 +42,7 @@
     },
     {
       "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
-      "score": 91,
+      "score": 91.0,
       "date": "2026-11-07",
       "sources": 11
     },
@@ -54,13 +54,13 @@
     },
     {
       "title": "OpenAI 向部分用户推送 Chat 与 Work 合并后的共享用量，12 月起 Plus/Pro/Business 还将与 Codex 共用额度",
-      "score": 90,
+      "score": 90.0,
       "date": "2026-11-26",
       "sources": 8
     },
     {
       "title": "Google 发布 Gemini Omni 1.2 Flash：视频片段至 15 秒、价格下调约 30%",
-      "score": 90,
+      "score": 90.0,
       "date": "2026-11-06",
       "sources": 7
     },
@@ -72,65 +72,66 @@
     },
     {
       "title": "月之暗面发布 Kimi K3.1 Pro：100 万 token 上下文，开放权重将释出并上线 OpenRouter",
-      "score": 89,
+      "score": 89.0,
       "date": "2026-11-05",
       "sources": 8
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-21 06:06 ~ 12-22 06:06）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 60 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-21 19:11 ~ 12-22 19:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 62 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "OpenAI 发布 Voyager 合作计划并推出未公开前沿模型 GPT-Ada，向精选企业开放芯片设计、3D 游戏与科研加速能力",
       "url": "https://openai.com/index/voyager",
       "score": 88.8,
-      "newest": "2026-12-22T01:38:31+08:00",
+      "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
         "OpenAI 宣布推出 Voyager 早期访问计划，将尚未公开发布的实验性前沿模型 GPT-Ada 率先开放给 AMD、EA 等精选企业与科研合作伙伴。",
         "OpenAI 称 GPT-Ada 在 GDPx 芯片设计基准测试中得分 37.1（对比 Claude Fable 5.2 为 15.6），可优化 AI 软硬件、控制机器人，并在两周内协助构建两款可玩 3D 游戏（CRITTERZ 与 Bite Size Town）。",
         "因认为该模型可能显著加速 AI 研发进程，OpenAI 目前采取限额合作伙伴制而非公开发布。"
       ],
-      "sources": 10
+      "sources": 11
     },
     {
-      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 82.6,
-      "newest": "2026-12-21T10:04:39.302017+08:00",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：加量不加价，支持一句话生成 3D 打印模型",
+      "url": "https://www.aibase.com/news/33028",
+      "score": 86.8,
+      "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
-        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
-        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
-        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
+        "Anthropic 同步推出 Claude Opus 5.6 与 Sonnet 5.6 两款新模型，定价保持不变。",
+        "多模态与工程创作能力升级，演示中支持用一句话直接生成可用的 3D 打印件模型。",
+        "两款模型同步推进开发者生态接入，社区关注度爆发。"
       ],
-      "sources": 9
+      "sources": 1
     },
     {
       "title": "Amazon 开放 Shopping MCP 接入第三方 AI Agent：Instinct 成首个获准推荐亚马逊商品的 Agent（结账仍需 Alexa）",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "score": 81.4,
-      "newest": "2026-12-22T00:15:00+08:00",
+      "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
         "亚马逊与 AI 助手 Instinct 达成合作，通过 Amazon Shopping MCP 向第三方 AI Agent 开放商品目录浏览与购物推荐能力。",
         "Instinct 成为首个获准合法访问亚马逊商品列表的外部 AI Agent，但用户无法在 Agent 内直接下单，结账环节仍需跳转至 Alexa 完成。",
         "亚马逊同时明确该渠道将包含赞助商品展示，标志着头部电商开始以 MCP 协议重构 Agent 购物入口与流量控制权。"
       ],
-      "sources": 5
+      "sources": 6
     },
     {
-      "title": "OpenAI 发布实时语音与全双工视频模型 GPT-Live-1.2：支持边听、边说、边看同步交互",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "score": 81.4,
-      "newest": "2026-12-21T10:04:39.302017+08:00",
+      "title": "月之暗面发布首个 Flash 模型 Kimi K3.2 Flash：100 万 tokens 上下文，输入 2 元/百万 tokens",
+      "url": "https://www.aibase.com/news/33036",
+      "score": 78.0,
+      "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
-        "OpenAI 推出新一代语音模型 GPT-Live-1.2，原生支持全双工实时视频（full-duplex video），可在 ChatGPT 中同时听、说、看并自然打断对话。",
-        "相比前代 GPT-Live 模型，语音自然度与实时多模态理解进一步提升，直面 Google Gemini Live 全双工路线竞争。"
+        "月之暗面推出旗下首款 Flash 定位模型 Kimi K3.2 Flash，主打高性价比与长文本处理。",
+        "支持 100 万 tokens 超长上下文，API 定价每百万 token 输入 2 元、输出 8 元。",
+        "显著拉低长上下文推理门槛，适合批量文档分析与高并发 Agent 场景。"
       ],
-      "sources": 5
+      "sources": 1
     },
     {
       "title": "JFrog 曝光 skills.sh 现 4,980 个虚假 AI Agent 技能，大规模传播 Windows 信息窃取木马",
       "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
-      "score": 77,
+      "score": 77.0,
       "newest": "2026-12-21T23:50:02+08:00",
       "bullets": [
         "安全厂商 JFrog 披露在 Agent 技能托管平台 skills.sh 上发现多达 4,980 个伪造 AI Agent 技能包。",
@@ -140,20 +141,21 @@
       "sources": 2
     },
     {
-      "title": "Anthropic 开源类 Rust 依赖类型语言 Rattle：支持 AnTT 契约验证与已验证 x86 Linux 编译后端",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 76.2,
-      "newest": "2026-12-22T01:50:48+08:00",
+      "title": "OpenAI 发布 GPT-6.2 Cyber 并放宽安全限制，ExploitBench Plus 跑分领先",
+      "url": "https://www.aibase.com/news/33026",
+      "score": 75.0,
+      "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
-        "Anthropic 在 GitHub 开源依赖类型系统编程语言 Rattle，语法贴近 Rust，允许函数直接用 AnTT 编写 requires/ensures 形式化契约。",
-        "语言在 MIR 中间表示上定义了完整形式语义，并配备经验证的编译后端可直接输出 x86 Linux 二进制；官方提示项目目前尚未完成第三方安全审计。"
+        "OpenAI 推出面向网络安全攻防与漏洞研究的专用模型 GPT-6.2 Cyber。",
+        "针对授权安全场景放宽部分安全限制，在 ExploitBench Plus 评测中取得领先成绩。",
+        "进一步加剧 AI 自动化漏洞挖掘与防御的行业竞争与合规讨论。"
       ],
-      "sources": 5
+      "sources": 1
     },
     {
       "title": "美国参议院一致通过新法案限制对华 AI 芯片出口，中方警告“硅幕”风险并称将采取坚决措施",
       "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns",
-      "score": 75,
+      "score": 75.0,
       "newest": "2026-12-21T20:34:08+08:00",
       "bullets": [
         "美国参议院一致通过旨在进一步收紧对华 AI 芯片出口管制的法案，下一步将提交众议院表决。",
@@ -161,6 +163,18 @@
         "中美在高端算力芯片供应链上的博弈再度升级，可能直接影响全球芯片厂商出货预期与跨国 AI 基础设施布局。"
       ],
       "sources": 4
+    },
+    {
+      "title": "谷歌发布 Antigravity 原生移动端 App，支持 iOS/Android 远程管理 AI 编程",
+      "url": "https://www.aibase.com/news/33033",
+      "score": 74.8,
+      "newest": "2026-12-22T11:55:57.572343+08:00",
+      "bullets": [
+        "谷歌推出 Antigravity 双端原生移动应用，开发者可随时随地查看与调度 AI 编程任务。",
+        "支持手机端远程审批、监控执行进度与管理云端代码工作流。",
+        "推动 AI 编程从桌面 IDE 向移动异步协作延伸。"
+      ],
+      "sources": 1
     },
     {
       "title": "GPT-Ada 登陆 GitHub Copilot 开启私有预览",
@@ -174,26 +188,16 @@
       "sources": 1
     },
     {
-      "title": "英伟达开源 NOCA 框架，从外部为 AI 操作电脑（Computer Use）加装安全护栏",
-      "url": "https://www.aibase.com/news/33018",
-      "score": 73.6,
-      "newest": "2026-12-21T20:58:53.423037+08:00",
+      "title": "GitHub Copilot 正式上线 Claude Opus 5.6 与 Claude Sonnet 5.6",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "score": 73.7,
+      "newest": "2026-12-22T06:00:36+08:00",
       "bullets": [
-        "英伟达正式开源 NOCA 安全框架，主打从模型外部对 AI Agent 的桌面与系统操作权限实施硬约束。",
-        "该方案针对 Computer Use 场景下“Agent 权限过大、难以控边界”的痛点，为企业部署桌面级自主智能体提供可落地的外部上锁机制。"
+        "GitHub 官方 Changelog 宣布 Claude Opus 5.6 与 Claude Sonnet 5.6 登陆 GitHub Copilot。",
+        "Copilot 开发者可直接切换最新 Claude 5.6 系列模型用于代码生成与评审。",
+        "进一步强化多模型编程助手的即时可用性。"
       ],
       "sources": 1
-    },
-    {
-      "title": "Robinhood 向约 3000 万美国客户开放通过 ChatGPT、Muse 与 Grok Bot 插件交易股票，Grok Bot 支持可选关闭人工审批",
-      "url": "https://www.techmeme.com/261218/p27",
-      "score": 73.4,
-      "newest": "2026-12-21T10:04:39.302017+08:00",
-      "bullets": [
-        "美国券商 Robinhood 正式向约 3000 万美国客户开放通过 ChatGPT、Meta Muse 和 Grok Bot 插件直接下单交易股票等资产。",
-        "其中 Grok Bot 用户可自主选择关闭交易前的人工确认环节，AI 代理直接执行真实金融交易的权限边界引发广泛关注。"
-      ],
-      "sources": 2
     }
   ],
   "focus_24h": [
@@ -266,72 +270,30 @@
           "title": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)",
           "url": "https://www.techmeme.com/261221/p20",
           "date": ""
+        },
+        {
+          "label": "AIBase",
+          "title": "两天搓出 JS 引擎、从零画 CPU，OpenAI 新模型 GPT-Ada 亮相",
+          "url": "https://www.aibase.com/news/33025",
+          "date": "2026-12-22"
         }
       ]
     },
     {
-      "title": "Anthropic 宣布扩大 AI 研究安全限制：自下一代 Opus 模型起阻止 LLM 预训练研究，并刻意放缓模型自研能力提升",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "score": 82.6,
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：加量不加价，支持一句话生成 3D 打印模型",
+      "url": "https://www.aibase.com/news/33028",
+      "score": 86.8,
       "bullets": [
-        "Anthropic 官方发布安全公告，宣布从下一代 Opus 模型开始屏蔽针对大语言模型预训练的研究用途，同时调整训练策略以放缓 Claude 在 LLM 研发上的能力增长。",
-        "Anthropic 表示，其目标是让新模型在自动化 LLM 研发方面的能力不显著超越 Opus 5.5，以降低失控递归自我改进带来的前沿安全风险。",
-        "联合创始人 Sam McCandlish 公开回应称，这一限制可能不受部分开发者欢迎，但在当前节点是出于安全考量必须迈出的正确一步。"
+        "Anthropic 同步推出 Claude Opus 5.6 与 Sonnet 5.6 两款新模型，定价保持不变。",
+        "多模态与工程创作能力升级，演示中支持用一句话直接生成可用的 3D 打印件模型。",
+        "两款模型同步推进开发者生态接入，社区关注度爆发。"
       ],
       "links": [
         {
-          "label": "Anthropic",
-          "title": "Expanding safeguards for AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "X / Sam McCandlish",
-          "title": "Anthropic 扩大对 LLM 研究的限制",
-          "url": "https://twitter.com/Sam_McCandlish/status/2134118897267728668",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Techmeme",
-          "title": "Anthropic says it will block LLM pretraining research starting with its next Opus model",
-          "url": "https://www.techmeme.com/261218/p46",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "Hacker News",
-          "title": "Expanding safeguards for AI research 社区讨论",
-          "url": "https://news.ycombinator.com/item?id=50960304",
-          "date": "2026-12-19"
-        },
-        {
-          "label": "The Decoder",
-          "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs",
-          "date": ""
-        },
-        {
-          "label": "TechCrunch",
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-          "date": ""
-        },
-        {
-          "label": "Business Insider",
-          "title": "A new tech backlash is erupting over Anthropic’s latest Claude safeguards: 'Very bad decision'",
-          "url": "https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12",
-          "date": ""
-        },
-        {
           "label": "AIBase",
-          "title": "Anthropic拟自下一代Opus起屏蔽外部预训练研究，内部实验室豁免",
-          "url": "https://www.aibase.com/news/33002",
-          "date": "2026-12-21"
-        },
-        {
-          "label": "AIBase",
-          "title": "股价刚冲上 2 万亿美元，Anthropic 禁外部用 Claude 研训 AI 引众怒",
-          "url": "https://www.aibase.com/news/32998",
-          "date": "2026-12-21"
+          "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
+          "url": "https://www.aibase.com/news/33028",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -374,6 +336,12 @@
           "title": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
           "url": "https://www.techmeme.com/261221/p22",
           "date": ""
+        },
+        {
+          "label": "AIBase",
+          "title": "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa",
+          "url": "https://www.aibase.com/news/33027",
+          "date": "2026-12-22"
         }
       ]
     }
@@ -544,7 +512,7 @@
     {
       "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-      "score": 93,
+      "score": 93.0,
       "bullets": [
         "Google 向开发者、企业、科研与消费者开放 Gemini 4 Carbon，定位为目前最强模型，侧重网络安全与长周期 Agent 工作流；Argon 仍被推荐用于大多数工程与知识工作。",
         "官方称其在 CursorBench 4.0、Perplexity WANDR 与 Zapier AutomationBench 三项独立基准排名第一，单任务成本不到次优外部模型的一半；导入价为每百万 token 输入 2 美元、输出 10 美元。",
@@ -598,7 +566,7 @@
     {
       "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "score": 92,
+      "score": 92.0,
       "bullets": [
         "Google 发布 Gemini 4 Neon，定位在复杂软件工程、知识工作和科学工作流中以前沿智能快速完成端到端任务：支持多文件调试与重构、100 万 token 上下文和 4 档可调思考级别，官方称其在内部 Antigravity 测试中幻觉率为迄今最低。",
         "Artificial Analysis 智能指数（xhigh）得 61 分、总榜第三，较 Gemini 4 Carbon（high）高 1 分；编码代理得分 59，与 Claude Opus 5.5、Claude Fable 5.2 相当。Google 员工称其速度接近 Carbon 的 3 倍，并保持相近智能水平。这是一个月内推出的第四个 Gemini 4 系列模型。",
@@ -910,7 +878,7 @@
     {
       "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "score": 91,
+      "score": 91.0,
       "bullets": [
         "OpenAI 发布 GPT-6 Cyber，拓展对齐网络安全 Agent 的能力边界。",
         "报道称其既能发现/攻破系统弱点，也能提出修复方案。",
@@ -992,12 +960,12 @@
     "BitterSecurity/Decepticon",
     "heygen-com/hyperframes",
     "mattpocock/skills",
+    "Leonxlnx/cinetic",
+    "debpalash/VoiceStudio",
     "DietrichGebert/ponytail",
-    "mksglu/context-mode",
-    "Niko1221/Strata",
-    "magnitudedev/magnitude",
     "shanraisshan/claude-code-best-practice",
-    "Leonxlnx/cinetic"
+    "Niko1221/Strata",
+    "magnitudedev/magnitude"
   ],
   "tab_repos": {
     "总榜": [
@@ -1005,84 +973,84 @@
       "BitterSecurity/Decepticon",
       "heygen-com/hyperframes",
       "mattpocock/skills",
+      "Leonxlnx/cinetic",
+      "debpalash/VoiceStudio",
       "DietrichGebert/ponytail",
-      "mksglu/context-mode",
-      "Niko1221/Strata",
-      "magnitudedev/magnitude",
       "shanraisshan/claude-code-best-practice",
-      "Leonxlnx/cinetic"
+      "Niko1221/Strata",
+      "magnitudedev/magnitude"
     ],
     "Skill": [
       "mattpocock/skills",
-      "DietrichGebert/ponytail",
-      "mksglu/context-mode",
-      "shanraisshan/claude-code-best-practice",
       "Leonxlnx/cinetic",
+      "DietrichGebert/ponytail",
+      "shanraisshan/claude-code-best-practice",
       "openai/plugins",
+      "mksglu/context-mode",
       "tt-a1i/archify",
       "RinDig/icm-architect",
-      "msitarzewski/agency-agents",
-      "google-gemini/gemini-skills"
+      "google-gemini/gemini-skills",
+      "MengTo/Skills"
     ],
     "Agent": [
       "stablyai/orca",
       "BitterSecurity/Decepticon",
       "heygen-com/hyperframes",
       "DietrichGebert/ponytail",
-      "mksglu/context-mode",
       "shanraisshan/claude-code-best-practice",
+      "mksglu/context-mode",
       "NousResearch/hermes-agent",
       "tt-a1i/archify",
       "RinDig/icm-architect",
-      "msitarzewski/agency-agents"
+      "langbot-app/LangBot"
     ],
     "模型与推理": [
       "Niko1221/Strata",
       "magnitudedev/magnitude",
       "NousResearch/hermes-agent",
-      "jesdga95/basalt",
       "commaai/openpilot",
+      "jesdga95/basalt",
       "langbot-app/LangBot",
       "AlexsJones/llmfit",
-      "shiyu-coder/Kronos",
       "HKUDS/Vibe-Trading",
+      "shiyu-coder/Kronos",
       "ollama/ollama"
     ],
     "应用与产品": [
       "BitterSecurity/Decepticon",
       "heygen-com/hyperframes",
-      "Niko1221/Strata",
       "Leonxlnx/cinetic",
+      "debpalash/VoiceStudio",
+      "Niko1221/Strata",
       "NousResearch/hermes-agent",
       "commaai/openpilot",
       "langbot-app/LangBot",
       "KeygraphHQ/shannon",
-      "yikart/AiToEarn",
-      "ardia-browser/ardia"
+      "yikart/AiToEarn"
     ],
     "开发工具链": [
       "DietrichGebert/ponytail",
+      "shanraisshan/claude-code-best-practice",
       "Niko1221/Strata",
       "magnitudedev/magnitude",
-      "shanraisshan/claude-code-best-practice",
       "openai/plugins",
       "jesdga95/basalt",
+      "fastrepl/anarlog",
       "langbot-app/LangBot",
-      "AlexsJones/llmfit",
       "sickn33/agentic-awesome-skills",
-      "localsend/localsend"
+      "NVIDIA/garak"
     ],
     "数据与评测": [
       "sickn33/agentic-awesome-skills",
+      "NVIDIA/garak",
       "future-agi/future-agi",
-      "open-webui/open-webui",
       "unitycatalog/unitycatalog",
       "openai/openai-cookbook",
+      "open-webui/open-webui",
       "elder-plinius/T3MP3ST",
       "HelixDB/helix-foundry",
-      "Unstructured-IO/unstructured",
-      "open-metadata/OpenMetadata",
-      "NVIDIA-NeMo/Nemotron"
+      "aimeoa/hanshuang-codex",
+      "open-metadata/OpenMetadata"
     ]
   }
 }
