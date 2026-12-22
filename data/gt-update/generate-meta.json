@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 626,
+  "pool": 627,
   "news": 10,
-  "news_window": "近 7 天（2026-12-16 ~ 2026-12-22）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 250 · 资讯束",
+  "news_window": "近 7 天（2026-12-17 ~ 2026-12-23）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 207 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,7 +78,7 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-21 19:11 ~ 12-22 19:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 62 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-22 06:13 ~ 12-23 06:13）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 35 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "OpenAI 发布 Voyager 合作计划并推出未公开前沿模型 GPT-Ada，向精选企业开放芯片设计、3D 游戏与科研加速能力",
@@ -129,40 +129,16 @@
       "sources": 1
     },
     {
-      "title": "JFrog 曝光 skills.sh 现 4,980 个虚假 AI Agent 技能，大规模传播 Windows 信息窃取木马",
-      "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer",
-      "score": 77.0,
-      "newest": "2026-12-21T23:50:02+08:00",
-      "bullets": [
-        "安全厂商 JFrog 披露在 Agent 技能托管平台 skills.sh 上发现多达 4,980 个伪造 AI Agent 技能包。",
-        "这些恶意技能伪装成常用开发与自动化扩展，实际在用户安装或调用时向 Windows 设备投递信息窃取木马（Infostealer）。",
-        "随着 Skills 生态迅速扩张，未经审计的第三方技能正成为开发者与企业 AI 环境的重大供应链风险，建议立即核查已安装来源并启用沙箱隔离。"
-      ],
-      "sources": 2
-    },
-    {
       "title": "OpenAI 发布 GPT-6.2 Cyber 并放宽安全限制，ExploitBench Plus 跑分领先",
       "url": "https://www.aibase.com/news/33026",
-      "score": 75.0,
+      "score": 77.2,
       "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
         "OpenAI 推出面向网络安全攻防与漏洞研究的专用模型 GPT-6.2 Cyber。",
         "针对授权安全场景放宽部分安全限制，在 ExploitBench Plus 评测中取得领先成绩。",
         "进一步加剧 AI 自动化漏洞挖掘与防御的行业竞争与合规讨论。"
       ],
-      "sources": 1
-    },
-    {
-      "title": "美国参议院一致通过新法案限制对华 AI 芯片出口，中方警告“硅幕”风险并称将采取坚决措施",
-      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns",
-      "score": 75.0,
-      "newest": "2026-12-21T20:34:08+08:00",
-      "bullets": [
-        "美国参议院一致通过旨在进一步收紧对华 AI 芯片出口管制的法案，下一步将提交众议院表决。",
-        "中国外交部长王毅就该法案警告称，相关举措可能制造 AI 领域的“硅幕（silicon curtain）”，中方誓言采取“坚决措施”予以回应。",
-        "中美在高端算力芯片供应链上的博弈再度升级，可能直接影响全球芯片厂商出货预期与跨国 AI 基础设施布局。"
-      ],
-      "sources": 4
+      "sources": 2
     },
     {
       "title": "谷歌发布 Antigravity 原生移动端 App，支持 iOS/Android 远程管理 AI 编程",
@@ -177,25 +153,50 @@
       "sources": 1
     },
     {
-      "title": "GPT-Ada 登陆 GitHub Copilot 开启私有预览",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
-      "score": 74.6,
-      "newest": "2026-12-21T22:43:59+08:00",
+      "title": "腾讯混元开放 Hy4.1 Flash 公测：1/12 成本实现略胜 Hy4 的综合表现",
+      "url": "https://www.aibase.com/news/33023",
+      "score": 71.0,
+      "newest": "2026-12-22T11:55:57.572343+08:00",
       "bullets": [
-        "GitHub Changelog 宣布 OpenAI 新一代实验性前沿模型 GPT-Ada 现已在 GitHub Copilot 开启私有预览（Private Preview）。",
-        "这是除 Voyager 企业定向合作之外，开发者最早可通过主流代码助手渠道接触 GPT-Ada 的官方入口。"
+        "腾讯混元宣布开放轻量化模型 Hy4.1 Flash 公测。",
+        "官方称其推理成本降至 Hy4 的 1/12，同时综合效果略优于前代主力模型 Hy4。",
+        "适合对延迟与调用成本敏感的企业级业务与高频 Agent 节点。"
       ],
       "sources": 1
     },
     {
-      "title": "GitHub Copilot 正式上线 Claude Opus 5.6 与 Claude Sonnet 5.6",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "score": 73.7,
-      "newest": "2026-12-22T06:00:36+08:00",
+      "title": "OpenAI 升级金融服务版 ChatGPT：接入 GPT-6.3 Astra，强化金融推理与企业筛选",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "score": 69.6,
+      "newest": "2026-12-23T03:00:00+08:00",
       "bullets": [
-        "GitHub 官方 Changelog 宣布 Claude Opus 5.6 与 Claude Sonnet 5.6 登陆 GitHub Copilot。",
-        "Copilot 开发者可直接切换最新 Claude 5.6 系列模型用于代码生成与评审。",
-        "进一步强化多模型编程助手的即时可用性。"
+        "OpenAI 宣布面向金融服务行业升级 ChatGPT for Financial Services，底层引入 GPT-6.3 Astra 模型以提升金融推理与判断能力。",
+        "本次更新强化了金融检索体验，新增公司筛选（company screening）工具并扩展金融数据覆盖范围。",
+        "面向金融从业者提供更深入的投资与机会评估支持，官方同步开放企业销售对接入口。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Meta 上线 Muse Network：打通好友 AI 助手实现协同约饭与日程安排",
+      "url": "https://www.aibase.com/news/33042",
+      "score": 68.8,
+      "newest": "2026-12-22T15:36:36.572825+08:00",
+      "bullets": [
+        "Meta 推出 Muse Network，允许不同用户的 Muse 个人 AI 助手之间直接通信协作。",
+        "首批场景涵盖自动协调好友时间、约饭局与多人行程安排。",
+        "探索社交网络从“人与人”向“Agent 与 Agent 互联”演进。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Anthropic 更新 Claude 新版“宪法”：划定多 Agent 协作与高危操作红线",
+      "url": "https://www.aibase.com/news/33024",
+      "score": 68.2,
+      "newest": "2026-12-22T11:55:57.572343+08:00",
+      "bullets": [
+        "Anthropic 发布新版 Claude 宪法，针对 Agent 时代补齐行为边界与安全准则。",
+        "明确要求模型不可盲从其他 AI 同伴指令，涉及删库等高危操作必须先向人类确认。",
+        "为多 Agent 系统安全治理与权限隔离提供行业参考范本。"
       ],
       "sources": 1
     }
@@ -1001,8 +1002,8 @@
       "mksglu/context-mode",
       "NousResearch/hermes-agent",
       "tt-a1i/archify",
-      "RinDig/icm-architect",
-      "langbot-app/LangBot"
+      "kingcharleslzy-ai/dsh-purge",
+      "RinDig/icm-architect"
     ],
     "模型与推理": [
       "Niko1221/Strata",
@@ -1034,11 +1035,11 @@
       "Niko1221/Strata",
       "magnitudedev/magnitude",
       "openai/plugins",
+      "kingcharleslzy-ai/dsh-purge",
       "jesdga95/basalt",
       "fastrepl/anarlog",
       "langbot-app/LangBot",
-      "sickn33/agentic-awesome-skills",
-      "NVIDIA/garak"
+      "sickn33/agentic-awesome-skills"
     ],
     "数据与评测": [
       "sickn33/agentic-awesome-skills",
