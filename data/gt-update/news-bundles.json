@@ -108055,7 +108055,15 @@
         "label": "AIBase",
         "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
         "url": "https://www.aibase.com/news/33042",
-        "date": "2026-12-22"
+        "date": "2026-12-22",
+        "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "Meta推出Muse Network，支持多用户AI代理后台协同与任务执行",
+        "url": "https://www.aibase.com/news/33052",
+        "date": "2026-12-23",
+        "same_event": true
       }
     ],
     "bullets": [
@@ -108064,15 +108072,15 @@
       "探索社交网络从“人与人”向“Agent 与 Agent 互联”演进。"
     ],
     "summary": "Meta 推出 Muse Network，允许不同用户的 Muse 个人 AI 助手之间直接通信协作。",
-    "score": 68.8,
+    "score": 70.0,
     "score_parts": {
       "industry": 74,
       "actionable": 74,
-      "heat": 45,
+      "heat": 51,
       "breadth": 80
     },
     "heat_signals": {
-      "reports": 1,
+      "reports": 2,
       "domains": 1,
       "x_posts_7d": 842,
       "x_spike_7d": 842.0
@@ -108231,21 +108239,28 @@
         "url": "https://openai.com/index/chatgpt-financial-services-updates",
         "date": "2026-12-23",
         "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "金融版 ChatGPT 换上 GPT-6.3 Astra，投行测分反超竞品且成本降七成",
+        "url": "https://www.aibase.com/news/33058",
+        "date": "2026-12-23",
+        "same_event": true
       }
     ],
     "score_parts": {
       "industry": 78,
       "actionable": 82,
-      "heat": 35,
+      "heat": 46,
       "breadth": 68
     },
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
+      "reports": 2,
+      "domains": 2,
       "x_posts_7d": 132,
       "x_spike_7d": 132.0
     },
-    "score": 69.6
+    "score": 71.8
   },
   {
     "title": "Google DeepMind 发布自主 AI Agent 实时安全监督方案",
@@ -108559,5 +108574,681 @@
       "x_spike_7d": null
     },
     "score": 35.9
+  },
+  {
+    "title": "近万个恶意 AI 技能攻陷 skills.sh 榜单（LeaderboardCoup 供应链攻击），假诊断脚本窃取钱包与密码",
+    "url": "https://www.aibase.com/news/33051",
+    "date": "2026-12-23",
+    "bullets": [
+      "安全研究机构披露 Vercel 旗下 AI Agent 技能平台 skills.sh 遭遇名为 LeaderboardCoup 的大规模供应链攻击，涉及约 9,100 个恶意 AI 编程技能。",
+      "攻击者通过刷榜将恶意技能推上热门列表，借助伪造诊断脚本在 Windows 端投递信息窃密木马，窃取加密钱包与浏览器密码。",
+      "凸显第三方 Agent Skill 生态缺乏签名与沙箱校验的隐患，开发者安装外部技能前需严格审查脚本来源。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码",
+        "url": "https://www.aibase.com/news/33051",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 82,
+      "actionable": 88,
+      "heat": 45,
+      "breadth": 82
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 632,
+      "x_spike_7d": 632.0
+    },
+    "score": 76.4
+  },
+  {
+    "title": "李飞飞团队 World Labs 发布生成式 3D 世界模型 Martel，一分钟生成可编辑 3D 场景",
+    "url": "https://www.aibase.com/news/33063",
+    "date": "2026-12-23",
+    "bullets": [
+      "李飞飞领衔的 World Labs 正式推出生成式 3D 世界模型 Martel，主打约一分钟内快速构建可编辑 3D 虚拟世界。",
+      "相比传统视频生成模型，Martel 聚焦空间一致性与三维可交互编辑，面向游戏制作、仿真训练与空间计算场景。",
+      "与同期前沿语言模型发布同日亮相，标志着空间智能与世界模型进入加速产品化阶段。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "李飞飞团队发布生成式 3D 世界模型 Martel，一分钟造出可编辑 3D 世界",
+        "url": "https://www.aibase.com/news/33063",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 84,
+      "actionable": 78,
+      "heat": 35,
+      "breadth": 72
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 104,
+      "x_spike_7d": 104.0
+    },
+    "score": 71.2
+  },
+  {
+    "title": "Grok Bot 正式接入苹果 iMessage：支持单聊与群聊协同定餐、订行程",
+    "url": "https://www.aibase.com/news/33065",
+    "date": "2026-12-23",
+    "bullets": [
+      "马斯克旗下 AI 智能体 Grok Bot 宣布正式接入苹果 iMessage，支持一对一对话及拉入群聊协作。",
+      "可在群聊场景中直接协调多人需求，完成定餐、预订小木屋与行程规划等协同任务。",
+      "将 AI Agent 从独立 App 延伸至高频原生即时通讯入口，降低日常社交协作门槛。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "url": "https://www.aibase.com/news/33065",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 80,
+      "heat": 45,
+      "breadth": 82
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 825,
+      "x_spike_7d": 742.5
+    },
+    "score": 70.8
+  },
+  {
+    "title": "Anthropic 更新 Claude 5.6 文档：取消 JSON 输出保证，失败及隐藏文本均计费",
+    "url": "https://www.aibase.com/news/33062",
+    "date": "2026-12-23",
+    "bullets": [
+      "Anthropic 更新 Claude 平台结构化输出规范，明确 Claude 5.6 及 Claude 5.5 之后模型取消严格的 JSON 输出格式保证。",
+      "新版计费规则同时说明，结构化输出失败及模型内部隐藏文本所消耗的 Token 均计入账单。",
+      "依赖严格 JSON Schema 的生产流水线需补强客户端校验、重试与成本监控策略。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Anthropic更新Claude5.6文档:取消JSON输出保证，失败及隐藏文本均计费",
+        "url": "https://www.aibase.com/news/33062",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 88,
+      "heat": 35,
+      "breadth": 76
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 107,
+      "x_spike_7d": 107.0
+    },
+    "score": 69.8
+  },
+  {
+    "title": "谷歌开源 GNM 参数化数字人生态：单图直出可商用 3D 头部与全身预览",
+    "url": "https://www.aibase.com/news/33061",
+    "date": "2026-12-23",
+    "bullets": [
+      "谷歌在 GitHub 开源参数化人体模型与视觉感知生态 GNM，仓库星标迅速突破 8.3K。",
+      "支持从单张图像直接生成可用于商业场景的 3D 头部与全身数字人预览，降低 3D 角色建模门槛。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "谷歌开源 GNM 数字人生态，单图直出可商用 3D 头部与全身预览",
+        "url": "https://www.aibase.com/news/33061",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 84,
+      "heat": 30,
+      "breadth": 68
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 30,
+      "x_spike_7d": 30.0
+    },
+    "score": 68.4
+  },
+  {
+    "title": "ChatGPT 打通微软 Office 聊天记录与插件同步，免费用户亦可跨端续写",
+    "url": "https://www.aibase.com/news/33057",
+    "date": "2026-12-23",
+    "bullets": [
+      "OpenAI 升级微软 Office 版 ChatGPT 插件，打通对话历史、技能、插件与长期记忆的跨设备同步。",
+      "免费用户同样可用，实现手机端构思讨论、电脑端 Office 文档无缝接力修改的工作流。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "ChatGPT 打通微软 Office 聊天记录，手机聊完电脑接着改",
+        "url": "https://www.aibase.com/news/33057",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 82,
+      "heat": 30,
+      "breadth": 86
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 31,
+      "x_spike_7d": 31.0
+    },
+    "score": 66.4
+  },
+  {
+    "title": "Anthropic 为苹果端 Claude 上线自动填密码预览，支持 Passkey 逐次安全把关",
+    "url": "https://www.aibase.com/news/33054",
+    "date": "2026-12-23",
+    "bullets": [
+      "Anthropic 在 iPhone 与 Mac 端为 Claude 及 Claude Duet 推出已保存登录信息填充的 Beta 预览。",
+      "每次调用凭据均需通过 Passkey 逐次确认，在提升 Agent 自动化登录效率的同时控制权限边界。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Claude 苹果端能自己填密码了，Passkey 逐次把关",
+        "url": "https://www.aibase.com/news/33054",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 76,
+      "heat": 35,
+      "breadth": 72
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 93,
+      "x_spike_7d": 78.0
+    },
+    "score": 62.6
+  },
+  {
+    "title": "谷歌集中清退部分 AI Pro 订阅，黑五 99 美元年付亦遭强退",
+    "url": "https://www.aibase.com/news/33056",
+    "date": "2026-12-23",
+    "bullets": [
+      "多名用户反馈谷歌近期集中取消部分 Google AI Pro 订阅资格，包括黑五期间购买的 99 美元特惠年付方案。",
+      "引发订阅用户对跨区或促销资格审核标准不透明的广泛讨论，已购用户需留意账单与退款通知。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "谷歌集中清退部分 AI Pro 订阅，黑五 99 美元年付也遭强退",
+        "url": "https://www.aibase.com/news/33056",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 48,
+      "actionable": 66,
+      "heat": 40,
+      "breadth": 68
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 237,
+      "x_spike_7d": 207.0
+    },
+    "score": 53.8
+  },
+  {
+    "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+    "url": "https://www.aibase.com/news/33053",
+    "date": "2026-12-23",
+    "bullets": [
+      "谷歌开始在搜索 AI Overviews 与 AI Mode 中测试全新广告样式及对话式赞助推荐板块。",
+      "标志着 AI 搜索商业化进一步提速，传统 SEO 与搜索竞价生态将面临交互形态重构。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "谷歌在 AI 概览与 AI 模式测试新广告格式及对话式赞助板块",
+        "url": "https://www.aibase.com/news/33053",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 42,
+      "heat": 30,
+      "breadth": 82
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 31,
+      "x_spike_7d": 31.0
+    },
+    "score": 53.2
+  },
+  {
+    "title": "西湖大学刘晓东团队 AI 设计的帕金森干细胞新药 ALC01 获批人体临床试验",
+    "url": "https://www.aibase.com/news/33064",
+    "date": "2026-12-23",
+    "bullets": [
+      "西湖大学刘晓东团队宣布，基于虚拟干细胞模型在 400 亿种变化中筛选设计的帕金森病干细胞新药 ALC01 获批进入人体临床试验。",
+      "成为 AI 驱动细胞疗法从计算预测迈向临床验证的代表性进展。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "预测400亿种变化后，AI设计的帕金森干细胞疗法获批人体试验",
+        "url": "https://www.aibase.com/news/33064",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 30,
+      "heat": 30,
+      "breadth": 62
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0.0
+    },
+    "score": 50.8
+  },
+  {
+    "title": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
+    "url": "https://www.aibase.com/news/33059",
+    "date": "2026-12-23",
+    "bullets": [
+      "谷歌正在安卓端 Gemini 应用中测试单会话内关键词搜索以及长文本回复折叠功能。",
+      "有助于用户在多轮长对话中更快回溯历史信息并提升移动端浏览效率。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "谷歌测试安卓版 Gemini 单聊内搜索与长回复折叠功能",
+        "url": "https://www.aibase.com/news/33059",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 40,
+      "actionable": 58,
+      "heat": 30,
+      "breadth": 64
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3,
+      "x_spike_7d": 3.0
+    },
+    "score": 45.8
+  },
+  {
+    "title": "报告称 AI 替代人工致利润外流，英国未来十年或年亏 1100 亿英镑税收",
+    "url": "https://www.aibase.com/news/33060",
+    "date": "2026-12-23",
+    "bullets": [
+      "最新测算指出，若 AI 大规模替代本土劳动力且算力与利润向海外科技巨头集中，英国未来十年可能面临每年约 1100 亿英镑的税收缺口。",
+      "加剧欧洲政界关于数字税与 AI 收益再分配机制的紧迫讨论。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "AI 替人干活利润外流，英国未来十年或年亏 1100 亿英镑税",
+        "url": "https://www.aibase.com/news/33060",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 26,
+      "heat": 30,
+      "breadth": 68
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 30,
+      "x_spike_7d": 30.0
+    },
+    "score": 43.8
+  },
+  {
+    "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+    "url": "https://www.aibase.com/news/33055",
+    "date": "2026-12-23",
+    "bullets": [
+      "OpenAI 为 Mac 端 ChatGPT Skydive 客户端加入 /festive 节日命令彩蛋，触发后可在界面展示圣诞彩灯效果。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "OpenAI 为 Mac 版 ChatGPT Skydive 上线 /festive 圣诞彩灯彩蛋",
+        "url": "https://www.aibase.com/news/33055",
+        "date": "2026-12-23",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 22,
+      "actionable": 36,
+      "heat": 40,
+      "breadth": 48
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 8146,
+      "x_spike_7d": 308.5
+    },
+    "score": 32.4
+  },
+  {
+    "title": "OpenAI：GPT-Ada 助力物理学家在数十年难题上取得进展",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "date": "2026-12-21",
+    "bullets": [
+      "OpenAI 发布科研进展文章，介绍未公开前沿模型 GPT-Ada 协助物理学家在多项困扰学界数十年的理论物理问题上取得突破。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "date": "2026-12-21",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 80,
+      "actionable": 42,
+      "heat": 45,
+      "breadth": 64
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 548,
+      "x_spike_7d": 548.0
+    },
+    "score": 60.0
+  },
+  {
+    "title": "OpenAI 发布下一代游戏开发愿景：前沿模型赋能 3D 游戏全流程",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "date": "2026-12-21",
+    "bullets": [
+      "OpenAI 撰文阐述前沿 AI 模型在 3D 资产生成、玩法原型与游戏管线自动化中的落地方向。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "The next generation of game development",
+        "url": "https://openai.com/index/next-generation-game-development",
+        "date": "2026-12-21",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 52,
+      "heat": 30,
+      "breadth": 60
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 18,
+      "x_spike_7d": 18.0
+    },
+    "score": 54.8
+  },
+  {
+    "title": "OpenAI 客户案例：Hebbia 借助 GPT-6.3 Astra 将金融分析步骤减少 40%",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "date": "2026-12-21",
+    "bullets": [
+      "金融 AI 平台 Hebbia 分享迁移至 GPT-6.3 Astra 后的实测效果，复杂金融问答达成正确结论的推理步骤减少 40%。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "date": "2026-12-21",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 56,
+      "actionable": 54,
+      "heat": 30,
+      "breadth": 48
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 49.4
+  },
+  {
+    "title": "OpenAI 客户案例：Qodo 借助模型提速代码审查 1.5 倍且 Token 消耗减半",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "date": "2026-12-18",
+    "bullets": [
+      "代码审查工具 Qodo 公布生产案例：引入 OpenAI 新模型后代码评审速度提升 1.5 倍，同时 Token 消耗降低 50%。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "date": "2026-12-18",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 56,
+      "heat": 30,
+      "breadth": 50
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 48.6
+  },
+  {
+    "title": "OpenAI 客户案例：小型财富管理机构综合运用 ChatGPT 与 Codex 提效",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "date": "2026-12-18",
+    "bullets": [
+      "财富管理公司 Abundance Wealth Counselors 分享如何将 ChatGPT 与 Codex 嵌入客户研究与内部流程自动化。"
+    ],
+    "links": [
+      {
+        "label": "OpenAI",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "date": "2026-12-18",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 44,
+      "actionable": 48,
+      "heat": 30,
+      "breadth": 44
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 42.4
+  },
+  {
+    "title": "GitHub Code Scanning 新增 SARIF 上传处理完成 Webhook 事件",
+    "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+    "date": "2026-12-21",
+    "bullets": [
+      "GitHub 更新 Code Scanning，为 SARIF 扫描结果处理完成新增专属 Webhook 事件，便于自动化安全门禁集成。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Code scanning webhook for completed SARIF uploads",
+        "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+        "date": "2026-12-21",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 34,
+      "actionable": 46,
+      "heat": 30,
+      "breadth": 36
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 37.0
+  },
+  {
+    "title": "GitHub CLI 新登录默认启用限时过期 Token（GA）",
+    "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+    "date": "2026-12-17",
+    "bullets": [
+      "GitHub CLI 正式默认对新登录会话启用限时过期 Token，强化命令行凭据安全。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+        "date": "2026-12-17",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 34,
+      "actionable": 48,
+      "heat": 30,
+      "breadth": 44
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 38.4
+  },
+  {
+    "title": "GitHub Enterprise Teams 成员上限提升至 15,000 人",
+    "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+    "date": "2026-12-17",
+    "bullets": [
+      "GitHub Enterprise Teams 现已支持单团队最多 15,000 名成员，满足超大型组织权限管理需求。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Enterprise teams now support up to 15,000 members",
+        "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+        "date": "2026-12-17",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 30,
+      "actionable": 34,
+      "heat": 30,
+      "breadth": 36
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 31.8
+  },
+  {
+    "title": "GitHub Enterprise Importer 新增 IP 地址段以支持新区域流量",
+    "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+    "date": "2026-12-17",
+    "bullets": [
+      "GitHub Enterprise Importer 宣布新增出口 IP 段以支持区域迁移流量，企业防火墙白名单需同步更新。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "New IP ranges for GitHub Enterprise Importer",
+        "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+        "date": "2026-12-17",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 26,
+      "actionable": 36,
+      "heat": 30,
+      "breadth": 28
+    },
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": null,
+      "x_spike_7d": null
+    },
+    "score": 30.0
   }
 ]

@@ -1,82 +1,217 @@
 [
   {
     "full": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca",
+    "name": "orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "lang": "TypeScript",
-    "stars": 201875,
-    "week": 19558
-  },
-  {
-    "full": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "desc": "Autonomous Hacking Agent for Red Team",
-    "lang": "Python",
-    "stars": 21785,
-    "week": 9491
-  },
-  {
-    "full": "heygen-com/hyperframes",
-    "url": "https://github.com/heygen-com/hyperframes",
-    "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-    "lang": "TypeScript",
-    "stars": 111538,
-    "week": 9437
-  },
-  {
-    "full": "mattpocock/skills",
-    "url": "https://github.com/mattpocock/skills",
-    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-    "lang": "Shell",
-    "stars": 354583,
-    "week": 7773
-  },
-  {
-    "full": "DietrichGebert/ponytail",
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "lang": "JavaScript",
-    "stars": 217751,
-    "week": 5590
-  },
-  {
-    "full": "mksglu/context-mode",
-    "url": "https://github.com/mksglu/context-mode",
-    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "lang": "JavaScript",
-    "stars": 43657,
-    "week": 4725
-  },
-  {
-    "full": "Niko1221/Strata",
-    "url": "https://github.com/Niko1221/Strata",
-    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "lang": "C++",
-    "stars": 67345,
-    "week": 4537
-  },
-  {
-    "full": "magnitudedev/magnitude",
-    "url": "https://github.com/magnitudedev/magnitude",
-    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-    "lang": "Rust",
-    "stars": 23839,
-    "week": 4510
-  },
-  {
-    "full": "shanraisshan/claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "lang": "HTML",
-    "stars": 74815,
-    "week": 4495
+    "stars": 206648,
+    "week": 19518,
+    "topics": [],
+    "url": "https://github.com/stablyai/orca",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Agent"
+      ],
+      "updated": "2026-10-21",
+      "source": "executor"
+    }
   },
   {
     "full": "Leonxlnx/cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
+    "name": "cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": 8683,
-    "week": 4287
+    "stars": 11038,
+    "week": 8028,
+    "topics": [],
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "_sources": [
+      "all",
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "应用与产品"
+      ],
+      "updated": "2026-12-17",
+      "source": "executor-evening-model"
+    }
+  },
+  {
+    "full": "mattpocock/skills",
+    "name": "skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 355824,
+    "week": 7707,
+    "topics": [],
+    "url": "https://github.com/mattpocock/skills",
+    "_sources": [
+      "all",
+      "shell"
+    ],
+    "types": {
+      "types": [
+        "Skill"
+      ],
+      "updated": "2026-10-21",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "BitterSecurity/Decepticon",
+    "name": "Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 22868,
+    "week": 7614,
+    "topics": [],
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "_sources": [
+      "all",
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "应用与产品"
+      ],
+      "updated": "2026-12-07",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "heygen-com/hyperframes",
+    "name": "hyperframes",
+    "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+    "lang": "TypeScript",
+    "stars": 112518,
+    "week": 6148,
+    "topics": [],
+    "url": "https://github.com/heygen-com/hyperframes",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "应用与产品",
+        "Agent"
+      ],
+      "updated": "2026-10-21",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "debpalash/VoiceStudio",
+    "name": "VoiceStudio",
+    "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "lang": "Python",
+    "stars": 133840,
+    "week": 5818,
+    "topics": [],
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "应用与产品"
+      ],
+      "updated": "2026-10-31",
+      "source": "keyword-fallback"
+    }
+  },
+  {
+    "full": "DietrichGebert/ponytail",
+    "name": "ponytail",
+    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "lang": "JavaScript",
+    "stars": 217751,
+    "week": 5590,
+    "topics": [],
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "types": {
+      "types": [
+        "Skill",
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-10-10",
+      "source": "grok-bot"
+    },
+    "_sources": [
+      "javascript"
+    ]
+  },
+  {
+    "full": "shanraisshan/claude-code-best-practice",
+    "name": "claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 75300,
+    "week": 5211,
+    "topics": [],
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "_sources": [
+      "all",
+      "html"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-10-24",
+      "source": "executor-keywords"
+    }
+  },
+  {
+    "full": "Niko1221/Strata",
+    "name": "Strata",
+    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "lang": "C++",
+    "stars": 67107,
+    "week": 4537,
+    "topics": [],
+    "url": "https://github.com/Niko1221/Strata",
+    "types": {
+      "types": [
+        "模型与推理",
+        "应用与产品",
+        "开发工具链"
+      ],
+      "updated": "2026-12-06",
+      "source": "grok-bot"
+    },
+    "_sources": [
+      "c++",
+      "cpp"
+    ]
+  },
+  {
+    "full": "magnitudedev/magnitude",
+    "name": "magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 24538,
+    "week": 4045,
+    "topics": [],
+    "url": "https://github.com/magnitudedev/magnitude",
+    "_sources": [
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-12-05",
+      "source": "grok-bot"
+    }
   }
 ]
