@@ -4,7 +4,7 @@
     "name": "orca",
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "lang": "TypeScript",
-    "stars": 206648,
+    "stars": 207644,
     "week": 19518,
     "topics": [],
     "url": "https://github.com/stablyai/orca",
@@ -24,7 +24,7 @@
     "name": "cinetic",
     "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
     "lang": "TypeScript",
-    "stars": 11038,
+    "stars": 11520,
     "week": 8028,
     "topics": [],
     "url": "https://github.com/Leonxlnx/cinetic",
@@ -46,7 +46,7 @@
     "name": "skills",
     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
     "lang": "Shell",
-    "stars": 355824,
+    "stars": 356171,
     "week": 7707,
     "topics": [],
     "url": "https://github.com/mattpocock/skills",
@@ -67,7 +67,7 @@
     "name": "Decepticon",
     "desc": "Autonomous Hacking Agent for Red Team",
     "lang": "Python",
-    "stars": 22868,
+    "stars": 23144,
     "week": 7614,
     "topics": [],
     "url": "https://github.com/BitterSecurity/Decepticon",
@@ -89,7 +89,7 @@
     "name": "hyperframes",
     "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
     "lang": "TypeScript",
-    "stars": 112518,
+    "stars": 112849,
     "week": 6148,
     "topics": [],
     "url": "https://github.com/heygen-com/hyperframes",
@@ -110,8 +110,8 @@
     "name": "VoiceStudio",
     "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
     "lang": "Python",
-    "stars": 133840,
-    "week": 5818,
+    "stars": 134690,
+    "week": 5854,
     "topics": [],
     "url": "https://github.com/debpalash/VoiceStudio",
     "_sources": [
@@ -126,39 +126,16 @@
     }
   },
   {
-    "full": "DietrichGebert/ponytail",
-    "name": "ponytail",
-    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "lang": "JavaScript",
-    "stars": 217751,
-    "week": 5590,
-    "topics": [],
-    "url": "https://github.com/DietrichGebert/ponytail",
-    "types": {
-      "types": [
-        "Skill",
-        "Agent",
-        "开发工具链"
-      ],
-      "updated": "2026-10-10",
-      "source": "grok-bot"
-    },
-    "_sources": [
-      "javascript"
-    ]
-  },
-  {
     "full": "shanraisshan/claude-code-best-practice",
     "name": "claude-code-best-practice",
     "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
     "lang": "HTML",
-    "stars": 75300,
+    "stars": 75420,
     "week": 5211,
     "topics": [],
     "url": "https://github.com/shanraisshan/claude-code-best-practice",
     "_sources": [
-      "all",
-      "html"
+      "all"
     ],
     "types": {
       "types": [
@@ -171,34 +148,11 @@
     }
   },
   {
-    "full": "Niko1221/Strata",
-    "name": "Strata",
-    "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-    "lang": "C++",
-    "stars": 67107,
-    "week": 4537,
-    "topics": [],
-    "url": "https://github.com/Niko1221/Strata",
-    "types": {
-      "types": [
-        "模型与推理",
-        "应用与产品",
-        "开发工具链"
-      ],
-      "updated": "2026-12-06",
-      "source": "grok-bot"
-    },
-    "_sources": [
-      "c++",
-      "cpp"
-    ]
-  },
-  {
     "full": "magnitudedev/magnitude",
     "name": "magnitude",
     "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
     "lang": "Rust",
-    "stars": 24538,
+    "stars": 24696,
     "week": 4045,
     "topics": [],
     "url": "https://github.com/magnitudedev/magnitude",
@@ -213,5 +167,1496 @@
       "updated": "2026-12-05",
       "source": "grok-bot"
     }
+  },
+  {
+    "full": "openai/plugins",
+    "name": "plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 12927,
+    "week": 3920,
+    "topics": [],
+    "url": "https://github.com/openai/plugins",
+    "_sources": [
+      "all",
+      "javascript"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "开发工具链"
+      ],
+      "updated": "2026-12-17",
+      "source": "executor-morning-model"
+    }
+  },
+  {
+    "full": "NousResearch/hermes-agent",
+    "name": "hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "stars": 275729,
+    "week": 2988,
+    "topics": [],
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "模型与推理",
+        "应用与产品"
+      ],
+      "updated": "2026-12-13",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "mksglu/context-mode",
+    "name": "context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 44144,
+    "week": 2916,
+    "topics": [],
+    "url": "https://github.com/mksglu/context-mode",
+    "_sources": [
+      "javascript"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent"
+      ],
+      "updated": "2026-12-09",
+      "source": "grok-bot-evening"
+    }
+  },
+  {
+    "full": "fastrepl/anarlog",
+    "name": "anarlog",
+    "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "lang": "Rust",
+    "stars": 13783,
+    "week": 2823,
+    "topics": [],
+    "url": "https://github.com/fastrepl/anarlog",
+    "_sources": [
+      "all",
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "开发工具链"
+      ],
+      "updated": "2026-11-06",
+      "source": "keyword-fallback"
+    }
+  },
+  {
+    "full": "kingcharleslzy-ai/dsh-purge",
+    "name": "dsh-purge",
+    "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+    "lang": "JavaScript",
+    "stars": 21406,
+    "week": 2492,
+    "topics": [],
+    "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+    "_sources": [
+      "javascript"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-23",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "google-gemini/gemini-skills",
+    "name": "gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "stars": 7876,
+    "week": 2379,
+    "topics": [],
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "_sources": [
+      "all",
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Skill"
+      ],
+      "updated": "2026-12-05",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "commaai/openpilot",
+    "name": "openpilot",
+    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "lang": "Python",
+    "stars": 66650,
+    "week": 2160,
+    "topics": [],
+    "url": "https://github.com/commaai/openpilot",
+    "_sources": [
+      "all",
+      "python"
+    ],
+    "types": {
+      "types": [
+        "应用与产品",
+        "模型与推理"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "HKUDS/Vibe-Trading",
+    "name": "Vibe-Trading",
+    "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "lang": "Python",
+    "stars": 43107,
+    "week": 2103,
+    "topics": [],
+    "url": "https://github.com/HKUDS/Vibe-Trading",
+    "_sources": [
+      "all",
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent",
+        "模型与推理"
+      ],
+      "updated": "2026-10-26",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "jesdga95/basalt",
+    "name": "basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 9605,
+    "week": 2060,
+    "topics": [],
+    "url": "https://github.com/jesdga95/basalt",
+    "_sources": [
+      "c++"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-12-07",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "NVIDIA/garak",
+    "name": "garak",
+    "desc": "the LLM vulnerability scanner",
+    "lang": "Python",
+    "stars": 12892,
+    "week": 1924,
+    "topics": [],
+    "url": "https://github.com/NVIDIA/garak",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "数据与评测",
+        "开发工具链"
+      ],
+      "updated": "2026-12-22",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "0x4m4/hexstrike-ai",
+    "name": "hexstrike-ai",
+    "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+    "lang": "Python",
+    "stars": 16552,
+    "week": 1867,
+    "topics": [],
+    "url": "https://github.com/0x4m4/hexstrike-ai",
+    "_sources": [
+      "all",
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "kalil0321/reverse-api-engineer",
+    "name": "reverse-api-engineer",
+    "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "lang": "Python",
+    "stars": 8484,
+    "week": 1718,
+    "topics": [],
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "_sources": [
+      "python"
+    ],
+    "types": [
+      "开发工具链",
+      "Agent"
+    ]
+  },
+  {
+    "full": "yikart/AiToEarn",
+    "name": "AiToEarn",
+    "desc": "Let's use AI to Earn!",
+    "lang": "TypeScript",
+    "stars": 30983,
+    "week": 1713,
+    "topics": [],
+    "url": "https://github.com/yikart/AiToEarn",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "应用与产品",
+        "Agent"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "msitarzewski/agency-agents",
+    "name": "agency-agents",
+    "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+    "lang": "Shell",
+    "stars": 177531,
+    "week": 1579,
+    "topics": [],
+    "url": "https://github.com/msitarzewski/agency-agents",
+    "_sources": [
+      "shell"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "Skill"
+      ],
+      "updated": "2026-10-21",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "deepseek-ai/3FS",
+    "name": "3FS",
+    "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "lang": "C++",
+    "stars": 12522,
+    "week": 1383,
+    "topics": [],
+    "url": "https://github.com/deepseek-ai/3FS",
+    "_sources": [
+      "all",
+      "c++"
+    ],
+    "types": [
+      "模型与推理",
+      "开发工具链"
+    ]
+  },
+  {
+    "full": "garrytan/gstack",
+    "name": "gstack",
+    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "lang": "TypeScript",
+    "stars": 145550,
+    "week": 1340,
+    "topics": [],
+    "url": "https://github.com/garrytan/gstack",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent",
+        "开发工具链"
+      ],
+      "source": "grok-bot",
+      "updated": "2026-10-24"
+    }
+  },
+  {
+    "full": "ardia-browser/ardia",
+    "name": "ardia",
+    "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+    "lang": "Rust",
+    "stars": 5814,
+    "week": 1313,
+    "topics": [],
+    "url": "https://github.com/ardia-browser/ardia",
+    "_sources": [
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "应用与产品",
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-01",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "citrolabs/ego-lite",
+    "name": "ego-lite",
+    "desc": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
+    "lang": "JavaScript",
+    "stars": 29496,
+    "week": 1292,
+    "topics": [],
+    "url": "https://github.com/citrolabs/ego-lite",
+    "_sources": [
+      "javascript"
+    ],
+    "types": {
+      "types": [
+        "Agent"
+      ],
+      "updated": "2026-10-20",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "name": "open-seo-mcp-claude-skills",
+    "desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+    "lang": "Shell",
+    "stars": 13122,
+    "week": 1218,
+    "topics": [],
+    "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "_sources": [
+      "shell"
+    ],
+    "types": {
+      "types": [
+        "Skill"
+      ],
+      "updated": "2026-12-06",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "shiyu-coder/Kronos",
+    "name": "Kronos",
+    "desc": "Kronos: A Foundation Model for the Language of Financial Markets",
+    "lang": "Python",
+    "stars": 50585,
+    "week": 1188,
+    "topics": [],
+    "url": "https://github.com/shiyu-coder/Kronos",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-10-24",
+      "source": "executor-keywords"
+    }
+  },
+  {
+    "full": "HiveForensics-AI/knolo-core",
+    "name": "knolo-core",
+    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "lang": "JavaScript",
+    "stars": 1376,
+    "week": 1160,
+    "topics": [],
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "_sources": [
+      "javascript"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "1jehuang/jcode",
+    "name": "jcode",
+    "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "lang": "Rust",
+    "stars": 23949,
+    "week": 1094,
+    "topics": [],
+    "url": "https://github.com/1jehuang/jcode",
+    "_sources": [
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent",
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-10-25",
+      "source": "keyword-fallback"
+    }
+  },
+  {
+    "full": "aquasecurity/trivy",
+    "name": "trivy",
+    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "lang": "Go",
+    "stars": 41321,
+    "week": 1065,
+    "topics": [],
+    "url": "https://github.com/aquasecurity/trivy",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "应用与产品"
+      ],
+      "source": "keywords"
+    }
+  },
+  {
+    "full": "future-agi/future-agi",
+    "name": "future-agi",
+    "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "lang": "Python",
+    "stars": 3853,
+    "week": 1001,
+    "topics": [],
+    "url": "https://github.com/future-agi/future-agi",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "数据与评测",
+        "Agent"
+      ],
+      "updated": "2026-12-14",
+      "source": "executor-evening-model"
+    }
+  },
+  {
+    "full": "t8y2/motty",
+    "name": "motty",
+    "desc": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+    "lang": "Go",
+    "stars": 5381,
+    "week": 971,
+    "topics": [],
+    "url": "https://github.com/t8y2/motty",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "应用与产品",
+        "开发工具链"
+      ],
+      "updated": "2026-12-22",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "trycua/cua",
+    "name": "cua",
+    "desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+    "lang": "Rust",
+    "stars": 36923,
+    "week": 959,
+    "topics": [],
+    "url": "https://github.com/trycua/cua",
+    "_sources": [
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-08",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "ollama/ollama",
+    "name": "ollama",
+    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "lang": "Go",
+    "stars": 191203,
+    "week": 946,
+    "topics": [],
+    "url": "https://github.com/ollama/ollama",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-10-10",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "Wan-Video/Wan2.2",
+    "name": "Wan2.2",
+    "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "lang": "Python",
+    "stars": 20643,
+    "week": 547,
+    "topics": [],
+    "url": "https://github.com/Wan-Video/Wan2.2",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-12-13",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "Javis603/token-monitor",
+    "name": "token-monitor",
+    "desc": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
+    "lang": "JavaScript",
+    "stars": 4913,
+    "week": 505,
+    "topics": [],
+    "url": "https://github.com/Javis603/token-monitor",
+    "_sources": [
+      "javascript"
+    ],
+    "types": {
+      "types": [
+        "开发工具链",
+        "应用与产品"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "wshobson/agents",
+    "name": "agents",
+    "desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+    "lang": "Python",
+    "stars": 44070,
+    "week": 464,
+    "topics": [],
+    "url": "https://github.com/wshobson/agents",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "Skill",
+        "开发工具链"
+      ],
+      "updated": "2026-10-21",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "rasbt/LLMs-from-scratch",
+    "name": "LLMs-from-scratch",
+    "desc": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+    "lang": "Jupyter Notebook",
+    "stars": 110430,
+    "week": 412,
+    "topics": [],
+    "url": "https://github.com/rasbt/LLMs-from-scratch",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "应用与产品"
+      ],
+      "updated": "2026-10-24",
+      "source": "executor-keywords"
+    }
+  },
+  {
+    "full": "monid-ai/monid",
+    "name": "monid",
+    "desc": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+    "lang": "TypeScript",
+    "stars": 5919,
+    "week": 406,
+    "topics": [],
+    "url": "https://github.com/monid-ai/monid",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-17",
+      "source": "executor-evening-model"
+    }
+  },
+  {
+    "full": "livekit/agents",
+    "name": "agents",
+    "desc": "A framework for building realtime voice AI agents 🤖🎙️📹",
+    "lang": "Python",
+    "stars": 16010,
+    "week": 388,
+    "topics": [],
+    "url": "https://github.com/livekit/agents",
+    "_sources": [
+      "python"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-22",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "mw00/project-maya",
+    "name": "project-maya",
+    "desc": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
+    "lang": "C++",
+    "stars": 4440,
+    "week": 373,
+    "topics": [],
+    "url": "https://github.com/mw00/project-maya",
+    "_sources": [
+      "c++"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "openai/openai-cookbook",
+    "name": "openai-cookbook",
+    "desc": "Examples and guides for using the OpenAI API",
+    "lang": "Jupyter Notebook",
+    "stars": 78662,
+    "week": 364,
+    "topics": [],
+    "url": "https://github.com/openai/openai-cookbook",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "数据与评测",
+        "开发工具链"
+      ],
+      "updated": "2026-11-17",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "cube-js/cube",
+    "name": "cube",
+    "desc": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+    "lang": "Rust",
+    "stars": 21771,
+    "week": 359,
+    "topics": [],
+    "url": "https://github.com/cube-js/cube",
+    "_sources": [
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "Agent"
+      ],
+      "updated": "2026-10-25",
+      "source": "keyword-fallback"
+    }
+  },
+  {
+    "full": "davidondrej/cloudroom",
+    "name": "cloudroom",
+    "desc": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
+    "lang": "TypeScript",
+    "stars": 2914,
+    "week": 334,
+    "topics": [],
+    "url": "https://github.com/davidondrej/cloudroom",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-18",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "CodebuffAI/freebuff",
+    "name": "freebuff",
+    "desc": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+    "lang": "TypeScript",
+    "stars": 15091,
+    "week": 331,
+    "topics": [],
+    "url": "https://github.com/CodebuffAI/freebuff",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "CherryHQ/cherry-studio",
+    "name": "cherry-studio",
+    "desc": "Your AI workspace for models, agents, and productivity.",
+    "lang": "TypeScript",
+    "stars": 54747,
+    "week": 319,
+    "topics": [],
+    "url": "https://github.com/CherryHQ/cherry-studio",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent",
+        "应用与产品",
+        "开发工具链"
+      ],
+      "updated": "2026-10-25",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "microsoft/AI-For-Beginners",
+    "name": "AI-For-Beginners",
+    "desc": "12 Weeks, 24 Lessons, AI for All!",
+    "lang": "Jupyter Notebook",
+    "stars": 72172,
+    "week": 272,
+    "topics": [],
+    "url": "https://github.com/microsoft/AI-For-Beginners",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "开发工具链"
+      ],
+      "updated": "2026-10-26",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "misakano7545/workbuddy2api-panel",
+    "name": "workbuddy2api-panel",
+    "desc": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
+    "lang": "Go",
+    "stars": 2237,
+    "week": 267,
+    "topics": [],
+    "url": "https://github.com/misakano7545/workbuddy2api-panel",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "开发工具链"
+      ],
+      "updated": "2026-11-24",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "ZSeven-W/op-studio",
+    "name": "op-studio",
+    "desc": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
+    "lang": "Rust",
+    "stars": 7918,
+    "week": 259,
+    "topics": [],
+    "url": "https://github.com/ZSeven-W/op-studio",
+    "_sources": [
+      "rust"
+    ],
+    "types": {
+      "types": [
+        "应用与产品"
+      ],
+      "updated": "2026-12-22",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "wondelai/skills",
+    "name": "skills",
+    "desc": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
+    "lang": "Shell",
+    "stars": 3781,
+    "week": 258,
+    "topics": [],
+    "url": "https://github.com/wondelai/skills",
+    "_sources": [
+      "shell"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "Agent"
+      ],
+      "updated": "2026-11-05",
+      "source": "grok-bot-morning"
+    }
+  },
+  {
+    "full": "elder-plinius/T3MP3ST",
+    "name": "T3MP3ST",
+    "desc": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
+    "lang": "TypeScript",
+    "stars": 7540,
+    "week": 257,
+    "topics": [],
+    "url": "https://github.com/elder-plinius/T3MP3ST",
+    "_sources": [
+      "typescript"
+    ],
+    "types": [
+      "Agent",
+      "数据与评测"
+    ]
+  },
+  {
+    "full": "Armur-Ai/Pentest-Swarm-AI",
+    "name": "Pentest-Swarm-AI",
+    "desc": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
+    "lang": "Go",
+    "stars": 3813,
+    "week": 256,
+    "topics": [],
+    "url": "https://github.com/Armur-Ai/Pentest-Swarm-AI",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "Agent"
+      ],
+      "updated": "2026-12-08",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "cline/cline",
+    "name": "cline",
+    "desc": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+    "lang": "TypeScript",
+    "stars": 72316,
+    "week": 228,
+    "topics": [],
+    "url": "https://github.com/cline/cline",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-10-25",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "mudler/LocalAI",
+    "name": "LocalAI",
+    "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+    "lang": "Go",
+    "stars": 51107,
+    "week": 221,
+    "topics": [],
+    "url": "https://github.com/mudler/LocalAI",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "应用与产品"
+      ],
+      "source": "grok-bot",
+      "updated": "2026-10-24"
+    }
+  },
+  {
+    "full": "VoltAgent/awesome-claude-code-subagents",
+    "name": "awesome-claude-code-subagents",
+    "desc": "A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases",
+    "lang": "Shell",
+    "stars": 27485,
+    "week": 191,
+    "topics": [],
+    "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+    "_sources": [
+      "shell"
+    ],
+    "types": {
+      "types": [
+        "Agent"
+      ],
+      "updated": "2026-12-11",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "cloudflare/cloudflare-os",
+    "name": "cloudflare-os",
+    "desc": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+    "lang": "TypeScript",
+    "stars": 12198,
+    "week": 171,
+    "topics": [],
+    "url": "https://github.com/cloudflare/cloudflare-os",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "应用与产品",
+        "Agent",
+        "开发工具链"
+      ],
+      "updated": "2026-10-10",
+      "source": "grok"
+    }
+  },
+  {
+    "full": "eugenioenko/ttt",
+    "name": "ttt",
+    "desc": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
+    "lang": "Go",
+    "stars": 1473,
+    "week": 166,
+    "topics": [],
+    "url": "https://github.com/eugenioenko/ttt",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "应用与产品"
+      ],
+      "updated": "2026-10-27",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "HelixDB/helix-foundry",
+    "name": "helix-foundry",
+    "desc": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
+    "lang": "Go",
+    "stars": 2811,
+    "week": 165,
+    "topics": [],
+    "url": "https://github.com/HelixDB/helix-foundry",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "数据与评测"
+      ],
+      "updated": "2026-12-15",
+      "source": "executor-evening-model"
+    }
+  },
+  {
+    "full": "microsoft/ML-For-Beginners",
+    "name": "ML-For-Beginners",
+    "desc": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+    "lang": "Jupyter Notebook",
+    "stars": 92974,
+    "week": 161,
+    "topics": [],
+    "url": "https://github.com/microsoft/ML-For-Beginners",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "数据与评测"
+      ],
+      "updated": "2026-11-21",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "The-Art-of-Hacking/h4cker",
+    "name": "h4cker",
+    "desc": "This repository is maintained by Omar Santos ( @santosomar ) and includes thousands of resources related to ethical hacking, bug bounties, digital forensics and incident response (DFIR), AI security, vulnerability research, exploit development, reverse engineering, and more. 🔥 Also check: https://hackertraining.org",
+    "lang": "Jupyter Notebook",
+    "stars": 30779,
+    "week": 148,
+    "topics": [],
+    "url": "https://github.com/The-Art-of-Hacking/h4cker",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "开发工具链"
+      ],
+      "updated": "2026-10-26",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "vllm-project/semantic-router",
+    "name": "semantic-router",
+    "desc": "An open, programmable decision layer for models and compute.",
+    "lang": "Go",
+    "stars": 6881,
+    "week": 145,
+    "topics": [],
+    "url": "https://github.com/vllm-project/semantic-router",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-12-17",
+      "source": "executor-morning-model"
+    }
+  },
+  {
+    "full": "0xShug0/audio.cpp",
+    "name": "audio.cpp",
+    "desc": "An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.",
+    "lang": "C++",
+    "stars": 5022,
+    "week": 142,
+    "topics": [],
+    "url": "https://github.com/0xShug0/audio.cpp",
+    "_sources": [
+      "c++"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-12-17",
+      "source": "executor-evening-model"
+    }
+  },
+  {
+    "full": "tesseract-ocr/tesseract",
+    "name": "tesseract",
+    "desc": "Tesseract Open Source OCR Engine (main repository)",
+    "lang": "C++",
+    "stars": 78056,
+    "week": 131,
+    "topics": [],
+    "url": "https://github.com/tesseract-ocr/tesseract",
+    "_sources": [
+      "c++"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-12-22",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "aldinokemal/go-whatsapp-web-multidevice",
+    "name": "go-whatsapp-web-multidevice",
+    "desc": "GOWA - WhatsApp REST API with support for UI, Voice & Video Call, Webhooks, Multi Account, MCP, and Chatwoot. Built with Golang for efficient memory use.",
+    "lang": "Go",
+    "stars": 5335,
+    "week": 116,
+    "topics": [],
+    "url": "https://github.com/aldinokemal/go-whatsapp-web-multidevice",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "开发工具链"
+      ],
+      "updated": "2026-12-18",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "anomalyco/models.dev",
+    "name": "models.dev",
+    "desc": "An open-source database of AI models.",
+    "lang": "TypeScript",
+    "stars": 8073,
+    "week": 113,
+    "topics": [],
+    "url": "https://github.com/anomalyco/models.dev",
+    "_sources": [
+      "typescript"
+    ],
+    "types": {
+      "types": [
+        "数据与评测",
+        "开发工具链"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "NVIDIA-NeMo/Nemotron",
+    "name": "Nemotron",
+    "desc": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
+    "lang": "Jupyter Notebook",
+    "stars": 2757,
+    "week": 83,
+    "topics": [],
+    "url": "https://github.com/NVIDIA-NeMo/Nemotron",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "数据与评测",
+        "开发工具链"
+      ],
+      "updated": "2026-10-24",
+      "source": "executor-keywords"
+    }
+  },
+  {
+    "full": "SimoneAvogadro/android-reverse-engineering-skill",
+    "name": "android-reverse-engineering-skill",
+    "desc": "Claude Code skill to support Android app's reverse engineering",
+    "lang": "Shell",
+    "stars": 8971,
+    "week": 73,
+    "topics": [],
+    "url": "https://github.com/SimoneAvogadro/android-reverse-engineering-skill",
+    "_sources": [
+      "shell"
+    ],
+    "types": {
+      "types": [
+        "Skill",
+        "应用与产品"
+      ],
+      "updated": "2026-10-15",
+      "source": "model"
+    }
+  },
+  {
+    "full": "microsoft/onnxruntime",
+    "name": "onnxruntime",
+    "desc": "ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",
+    "lang": "C++",
+    "stars": 279,
+    "week": 71,
+    "topics": [],
+    "url": "https://github.com/microsoft/onnxruntime",
+    "_sources": [
+      "c++"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-11-09",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "google-ai-edge/LiteRT",
+    "name": "LiteRT",
+    "desc": "LiteRT, successor to TensorFlow Lite. is Google's On-device framework for high-performance ML & GenAI deployment on edge platforms, via efficient conversion, runtime, and optimization",
+    "lang": "C++",
+    "stars": 3774,
+    "week": 71,
+    "topics": [],
+    "url": "https://github.com/google-ai-edge/LiteRT",
+    "_sources": [
+      "c++"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "开发工具链"
+      ],
+      "updated": "2026-12-19",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "milvus-io/milvus",
+    "name": "milvus",
+    "desc": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+    "lang": "Go",
+    "stars": 46941,
+    "week": 68,
+    "topics": [],
+    "url": "https://github.com/milvus-io/milvus",
+    "_sources": [
+      "go"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-10-25",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "ed-donner/llm_engineering",
+    "name": "llm_engineering",
+    "desc": "Repo to accompany my mastering LLM engineering course",
+    "lang": "Jupyter Notebook",
+    "stars": 8338,
+    "week": 68,
+    "topics": [],
+    "url": "https://github.com/ed-donner/llm_engineering",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-10-24",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "langchain-ai/langchain-academy",
+    "name": "langchain-academy",
+    "desc": "",
+    "lang": "Jupyter Notebook",
+    "stars": 3152,
+    "week": 67,
+    "topics": [],
+    "url": "https://github.com/langchain-ai/langchain-academy",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "数据与评测"
+      ],
+      "updated": "2026-12-22",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "AI4Finance-Foundation/FinRL",
+    "name": "FinRL",
+    "desc": "FinRL®: Financial Reinforcement Learning. 🔥",
+    "lang": "Jupyter Notebook",
+    "stars": 17380,
+    "week": 64,
+    "topics": [],
+    "url": "https://github.com/AI4Finance-Foundation/FinRL",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "开发工具链"
+      ],
+      "updated": "2026-10-22",
+      "source": "executor"
+    }
+  },
+  {
+    "full": "DataTalksClub/llm-zoomcamp",
+    "name": "llm-zoomcamp",
+    "desc": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
+    "lang": "Jupyter Notebook",
+    "stars": 7982,
+    "week": 59,
+    "topics": [],
+    "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "数据与评测"
+      ],
+      "updated": "2026-11-07",
+      "source": "keyword-fallback"
+    }
+  },
+  {
+    "full": "facebookresearch/audiocraft",
+    "name": "audiocraft",
+    "desc": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
+    "lang": "Jupyter Notebook",
+    "stars": 24084,
+    "week": 52,
+    "topics": [],
+    "url": "https://github.com/facebookresearch/audiocraft",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-11-21",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "mrdbourke/pytorch-deep-learning",
+    "name": "pytorch-deep-learning",
+    "desc": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
+    "lang": "Jupyter Notebook",
+    "stars": 19607,
+    "week": 45,
+    "topics": [],
+    "url": "https://github.com/mrdbourke/pytorch-deep-learning",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理",
+        "数据与评测"
+      ],
+      "updated": "2026-11-05",
+      "source": "grok-bot-morning"
+    }
+  },
+  {
+    "full": "QwenLM/Qwen3-VL",
+    "name": "Qwen3-VL",
+    "desc": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Group.",
+    "lang": "Jupyter Notebook",
+    "stars": 20365,
+    "week": 37,
+    "topics": [],
+    "url": "https://github.com/QwenLM/Qwen3-VL",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "模型与推理"
+      ],
+      "updated": "2026-11-11",
+      "source": "grok-bot"
+    }
+  },
+  {
+    "full": "microsoft/OmniParser",
+    "name": "OmniParser",
+    "desc": "A simple screen parsing tool towards pure vision based GUI agent",
+    "lang": "Jupyter Notebook",
+    "stars": 25702,
+    "week": 23,
+    "topics": [],
+    "url": "https://github.com/microsoft/OmniParser",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": {
+      "types": [
+        "Agent",
+        "模型与推理"
+      ],
+      "updated": "2026-10-13",
+      "source": "grokbot"
+    }
+  },
+  {
+    "full": "google/flax",
+    "name": "flax",
+    "desc": "Flax is a neural network library for JAX that is designed for flexibility.",
+    "lang": "Jupyter Notebook",
+    "stars": 7394,
+    "week": 10,
+    "topics": [],
+    "url": "https://github.com/google/flax",
+    "_sources": [
+      "jupyter-notebook"
+    ],
+    "types": [
+      "模型与推理",
+      "开发工具链"
+    ]
   }
 ]
