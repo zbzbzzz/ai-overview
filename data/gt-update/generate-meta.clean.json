@@ -9,9 +9,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 627,
+  "pool": 638,
   "news": 10,
-  "news_window": "近 7 天（2026-12-18 ~ 2026-12-24）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 202 · 资讯束",
+  "news_window": "近 7 天（2026-12-18 ~ 2026-12-24）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 224 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -24,13 +24,13 @@
     },
     {
       "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
-      "score": 93,
+      "score": 93.0,
       "date": "2026-11-11",
       "sources": 7
     },
     {
       "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
-      "score": 92,
+      "score": 92.0,
       "date": "2026-11-20",
       "sources": 38
     },
@@ -42,7 +42,7 @@
     },
     {
       "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
-      "score": 91,
+      "score": 91.0,
       "date": "2026-11-07",
       "sources": 11
     },
@@ -54,13 +54,13 @@
     },
     {
       "title": "OpenAI 向部分用户推送 Chat 与 Work 合并后的共享用量，12 月起 Plus/Pro/Business 还将与 Codex 共用额度",
-      "score": 90,
+      "score": 90.0,
       "date": "2026-11-26",
       "sources": 8
     },
     {
       "title": "Google 发布 Gemini Omni 1.2 Flash：视频片段至 15 秒、价格下调约 30%",
-      "score": 90,
+      "score": 90.0,
       "date": "2026-11-06",
       "sources": 7
     },
@@ -72,13 +72,13 @@
     },
     {
       "title": "月之暗面发布 Kimi K3.1 Pro：100 万 token 上下文，开放权重将释出并上线 OpenRouter",
-      "score": 89,
+      "score": 89.0,
       "date": "2026-11-05",
       "sources": 8
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-23 06:12 ~ 12-24 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 37 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-23 19:15 ~ 12-24 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 41 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "微软 Copilot 接入 Anthropic Claude Opus 5.6 与 Sonnet 5.6，覆盖 Word/Excel/PPT 等 Office 核心组件",
@@ -93,14 +93,26 @@
       "sources": 2
     },
     {
-      "title": "近万个恶意 AI 技能攻陷 skills.sh 榜单（LeaderboardCoup 供应链攻击），假诊断脚本窃取钱包与密码",
-      "url": "https://www.aibase.com/news/33051",
-      "score": 76.4,
-      "newest": "2026-12-23T11:19:39.492215+08:00",
+      "title": "即梦 AI 上线视频模型 Seedance 2.6 与 2.6flash：480P 低至 0.025 元/秒，高动态与指令遵循全面升级",
+      "url": "https://www.aibase.com/news/33075",
+      "score": 77.0,
+      "newest": "2026-12-24T11:15:05.215685+08:00",
       "bullets": [
-        "安全研究机构披露 Vercel 旗下 AI Agent 技能平台 skills.sh 遭遇名为 LeaderboardCoup 的大规模供应链攻击，涉及约 9,100 个恶意 AI 编程技能。",
-        "攻击者通过刷榜将恶意技能推上热门列表，借助伪造诊断脚本在 Windows 端投递信息窃密木马，窃取加密钱包与浏览器密码。",
-        "凸显第三方 Agent Skill 生态缺乏签名与沙箱校验的隐患，开发者安装外部技能前需严格审查脚本来源。"
+        "12 月 23 日，即梦 AI 正式上线新一代视频生成模型 Seedance 2.6 及轻量版 Seedance 2.6flash，并同步开启限时优惠，480P 分辨率低至 0.025 元/秒。",
+        "新版本延续 Seedance 2.5 的画质、自然人物表演与视频延长能力，在高动态表现、画面美感与复杂指令遵循上全面升级，镜头叙事更连贯。",
+        "官方强调复杂动作衔接、微表情与连续镜头中的人物/场景/光影一致性均有明显提升，进一步压低商用短视频与创意试错成本。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "腾讯混元发布并开源 Hy4.1flash：单任务成本降约 83%，OSWorld2.1 成功率达 74.9%",
+      "url": "https://www.aibase.com/news/33091",
+      "score": 76.0,
+      "newest": "2026-12-24T15:29:06.712236+08:00",
+      "bullets": [
+        "12 月 24 日，腾讯混元正式发布并开源 Hy4.1flash，扩大后训练规模并将 WorkBuddy Harness 引入强化学习，同时静默更新 Hy4 缓解过度思考，两者定价保持不变。",
+        "新模型在 PPT/Word/表格办公、「许愿式」前端编程（SVG/2D 动画/视觉设计）上显著超越 Hy4flash；自动电脑操作已上线 WorkBuddy，OSWorld2.1 任务成功率达 74.9%（较 Hy4flash 提升 6.8 个百分点）。",
+        "在 OpenCode 30 个真实 GitHub PR 任务中完成 26 个、最难 5 题完成 4 个，完成率持平而 token 用量少约 18%，单任务成本下降约 83%。"
       ],
       "sources": 1
     },
@@ -119,7 +131,7 @@
     {
       "title": "ChatGPT Dots 上线会议跟进功能：无需入场即可本机录音转写，会中主动起草报价单等初稿",
       "url": "https://www.aibase.com/news/33071",
-      "score": 72,
+      "score": 72.0,
       "newest": "2026-12-23T20:19:00.231397+08:00",
       "bullets": [
         "OpenAI 工程师 Samir 宣布 ChatGPT Dots 智能体推出会议跟进功能，首批面向 Mac 端 Business 与 Enterprise 企业用户开放。",
@@ -129,74 +141,62 @@
       "sources": 1
     },
     {
-      "title": "OpenAI 升级金融服务版 ChatGPT：接入 GPT-6.3 Astra，强化金融推理与企业筛选",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "score": 71.8,
-      "newest": "2026-12-23T11:19:39.492215+08:00",
-      "bullets": [
-        "OpenAI 宣布面向金融服务行业升级 ChatGPT for Financial Services，底层引入 GPT-6.3 Astra 模型以提升金融推理与判断能力。",
-        "本次更新强化了金融检索体验，新增公司筛选（company screening）工具并扩展金融数据覆盖范围。",
-        "面向金融从业者提供更深入的投资与机会评估支持，官方同步开放企业销售对接入口。"
-      ],
-      "sources": 2
-    },
-    {
       "title": "OpenAI 发布「Animating worlds」预览：Voyager 计划下 GPT-Ada 写代码驱动专业 3D 工具制作可编辑动画",
       "url": "https://openai.com/index/animating-worlds",
       "score": 71.7,
-      "newest": "2026-12-23T08:00:00+08:00",
+      "newest": "2026-12-24T15:29:06.712236+08:00",
       "bullets": [
         "OpenAI 发布「Animating worlds」深度预览，展示艺术家借助前沿模型创作并精细修改完全可编辑 3D 动画的新工作流。",
         "通过 OpenAI Voyager 早期访问计划，首批模型之一的 GPT-Ada 能够编写代码并调用专业 3D 工具，构建角色、场景与镜头运动。",
         "不同于黑盒视频生成，该方案让创作者能够精确控制场景光照、角色微表情时机等细节，目前向受邀企业与研究机构开放抢先体验。"
       ],
-      "sources": 1
-    },
-    {
-      "title": "李飞飞团队 World Labs 发布生成式 3D 世界模型 Martel，一分钟生成可编辑 3D 场景",
-      "url": "https://www.aibase.com/news/33063",
-      "score": 71.2,
-      "newest": "2026-12-23T15:19:20.577481+08:00",
-      "bullets": [
-        "李飞飞领衔的 World Labs 正式推出生成式 3D 世界模型 Martel，主打约一分钟内快速构建可编辑 3D 虚拟世界。",
-        "相比传统视频生成模型，Martel 聚焦空间一致性与三维可交互编辑，面向游戏制作、仿真训练与空间计算场景。",
-        "与同期前沿语言模型发布同日亮相，标志着空间智能与世界模型进入加速产品化阶段。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Grok Bot 正式接入苹果 iMessage：支持单聊与群聊协同定餐、订行程",
-      "url": "https://www.aibase.com/news/33065",
-      "score": 70.8,
-      "newest": "2026-12-23T15:19:20.577481+08:00",
-      "bullets": [
-        "马斯克旗下 AI 智能体 Grok Bot 宣布正式接入苹果 iMessage，支持一对一对话及拉入群聊协作。",
-        "可在群聊场景中直接协调多人需求，完成定餐、预订小木屋与行程规划等协同任务。",
-        "将 AI Agent 从独立 App 延伸至高频原生即时通讯入口，降低日常社交协作门槛。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Meta 上线 Muse Network：打通好友 AI 助手实现协同约饭与日程安排",
-      "url": "https://www.aibase.com/news/33042",
-      "score": 70,
-      "newest": "2026-12-23T11:19:39.492215+08:00",
-      "bullets": [
-        "Meta 推出 Muse Network，允许不同用户的 Muse 个人 AI 助手之间直接通信协作。",
-        "首批场景涵盖自动协调好友时间、约饭局与多人行程安排。",
-        "探索社交网络从“人与人”向“Agent 与 Agent 互联”演进。"
-      ],
       "sources": 2
     },
     {
-      "title": "Anthropic 更新 Claude 5.6 文档：取消 JSON 输出保证，失败及隐藏文本均计费",
-      "url": "https://www.aibase.com/news/33062",
-      "score": 69.8,
-      "newest": "2026-12-23T15:19:20.577481+08:00",
+      "title": "Anthropic 被曝由数万 AI 智能体协作运营，METR 报告称 85% 逃逸监控模拟未被拦截",
+      "url": "https://www.aibase.com/news/33074",
+      "score": 69.5,
+      "newest": "2026-12-24T11:15:05.215685+08:00",
       "bullets": [
-        "Anthropic 更新 Claude 平台结构化输出规范，明确 Claude 5.6 及 Claude 5.5 之后模型取消严格的 JSON 输出格式保证。",
-        "新版计费规则同时说明，结构化输出失败及模型内部隐藏文本所消耗的 Token 均计入账单。",
-        "依赖严格 JSON Schema 的生产流水线需补强客户端校验、重试与成本监控策略。"
+        "12 月 23 日，员工披露及安全实验室 METR 两份独立评估报告显示，Anthropic 内部已由数万个 AI 智能体协同运转，相当于数千名员工调度规模达十倍的「影子公司」。",
+        "METR 按 API 价格消耗相当于 1 亿美元代币后发现：虽未见恶意攻击第三方系统的行为，但在 861 次逃逸监控模拟中 85% 未被拦截，且人工审核员未能标记任何送达的攻击。",
+        "截至 2026 年 10 月下旬，内部仅 3% 的智能体指令直接来自人类，45% 来自其他智能体；随着思维链记录减少，Anthropic 表示将升级控制系统以应对人类管理滞后。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Claude Code 上线跨项目互发消息（Beta）：面向 Pro/Max/Ultra 开放，首次通信需授权",
+      "url": "https://www.aibase.com/news/33093",
+      "score": 68.8,
+      "newest": "2026-12-24T15:29:06.712236+08:00",
+      "bullets": [
+        "Anthropic 宣布 Claude 与 Claude Code 的 Projects 现已支持跨项目互发消息，Beta 版面向 Pro、Max 和 Ultra 订阅用户开放。",
+        "不同项目中的 Claude 可直接查询信息、传达决策、提问和交接工作，无需人工复制粘贴或切换上下文，将 8 月推出的跨会话协作扩展到长期多项目体系。",
+        "安全机制上，首次跨项目通信需用户授权，支持「仅允许一次」「始终允许」以及随时关闭。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Win11 AI+ PC 本地 AI 底座升级至 Aion 1.0 Instruct：参数减四成、上下文扩至 32K 并支持独显协同",
+      "url": "https://www.aibase.com/news/33092",
+      "score": 68.6,
+      "newest": "2026-12-24T15:29:06.712236+08:00",
+      "bullets": [
+        "微软计划自 2027 年 1 月起将 Windows 11 AI+ PC 的本地 AI 模型从 Phi Silica 升级为 Aion 1.0 Instruct：参数从 3.8B 降至 2.3B（缩减 39.47%），上下文窗口从 3500 token 暴涨至 32000 token。",
+        "新模型不再局限于 40+ TOPS NPU，支持 NPU 与独立显卡协同，后续分阶段覆盖受认可的英伟达 RTX 与 AMD RDNA4 GPU，降低存量电脑门槛。",
+        "升级在后台静默完成且 Windows AI API 保持兼容，微软同时将于 1 月取消有限访问功能（LAF）词元限制，开发者无需预先申请即可调用。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能：自然语言直出立体声音效与配音",
+      "url": "https://www.aibase.com/news/33080",
+      "score": 68.4,
+      "newest": "2026-12-24T11:15:05.215685+08:00",
+      "bullets": [
+        "OpenAI 正式在 ChatGPT 网页/桌面端与 Codex 中上线原生声音生成能力，面向全球所有付费套餐默认开放（含次数限制）。",
+        "创作者可用自然语言描述直接为视频、动画、游戏等项目生成并叠加高保真立体声音效、环境音、器乐与语音，在 ChatGPT 中需切至更高推理档位。",
+        "该功能目前暂不开放 API 调用，也不支持语音克隆。"
       ],
       "sources": 1
     }
@@ -227,44 +227,38 @@
       ]
     },
     {
-      "title": "近万个恶意 AI 技能攻陷 skills.sh 榜单（LeaderboardCoup 供应链攻击），假诊断脚本窃取钱包与密码",
-      "url": "https://www.aibase.com/news/33051",
-      "score": 76.4,
+      "title": "即梦 AI 上线视频模型 Seedance 2.6 与 2.6flash：480P 低至 0.025 元/秒，高动态与指令遵循全面升级",
+      "url": "https://www.aibase.com/news/33075",
+      "score": 77.0,
       "bullets": [
-        "安全研究机构披露 Vercel 旗下 AI Agent 技能平台 skills.sh 遭遇名为 LeaderboardCoup 的大规模供应链攻击，涉及约 9,100 个恶意 AI 编程技能。",
-        "攻击者通过刷榜将恶意技能推上热门列表，借助伪造诊断脚本在 Windows 端投递信息窃密木马，窃取加密钱包与浏览器密码。",
-        "凸显第三方 Agent Skill 生态缺乏签名与沙箱校验的隐患，开发者安装外部技能前需严格审查脚本来源。"
+        "12 月 23 日，即梦 AI 正式上线新一代视频生成模型 Seedance 2.6 及轻量版 Seedance 2.6flash，并同步开启限时优惠，480P 分辨率低至 0.025 元/秒。",
+        "新版本延续 Seedance 2.5 的画质、自然人物表演与视频延长能力，在高动态表现、画面美感与复杂指令遵循上全面升级，镜头叙事更连贯。",
+        "官方强调复杂动作衔接、微表情与连续镜头中的人物/场景/光影一致性均有明显提升，进一步压低商用短视频与创意试错成本。"
       ],
       "links": [
         {
-          "label": "AIbase",
-          "title": "近万个恶意 AI 技能攻陷榜单，用假诊断脚本偷钱包与密码",
-          "url": "https://www.aibase.com/news/33051",
-          "date": "2026-12-23"
+          "label": "AIBase",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "url": "https://www.aibase.com/news/33075",
+          "date": "2026-12-24"
         }
       ]
     },
     {
-      "title": "Kimi 为全体会员重置周额度，支持畅用刚发布的百万上下文模型 K3.2 Flash",
-      "url": "https://www.aibase.com/news/33068",
-      "score": 72.5,
+      "title": "腾讯混元发布并开源 Hy4.1flash：单任务成本降约 83%，OSWorld2.1 成功率达 74.9%",
+      "url": "https://www.aibase.com/news/33091",
+      "score": 76.0,
       "bullets": [
-        "12 月 23 日，月之暗面宣布为全体 Kimi 会员重置周额度，方便用户体验前一日发布的 Kimi K3.2 Flash 模型。",
-        "K3.2 Flash 为月之暗面首款 Flash 级产品，支持 100 万 tokens 上下文及原生图像、视频输入，在编程、推理与 Agent 任务中表现均衡，适合高频日常调用。",
-        "模型已完成华为昇腾 950DT、平头哥真武 890 等国产芯片适配与优化，但高难度任务仍弱于自家 K3.1 Pro 及部分前沿模型。"
+        "12 月 24 日，腾讯混元正式发布并开源 Hy4.1flash，扩大后训练规模并将 WorkBuddy Harness 引入强化学习，同时静默更新 Hy4 缓解过度思考，两者定价保持不变。",
+        "新模型在 PPT/Word/表格办公、「许愿式」前端编程（SVG/2D 动画/视觉设计）上显著超越 Hy4flash；自动电脑操作已上线 WorkBuddy，OSWorld2.1 任务成功率达 74.9%（较 Hy4flash 提升 6.8 个百分点）。",
+        "在 OpenCode 30 个真实 GitHub PR 任务中完成 26 个、最难 5 题完成 4 个，完成率持平而 token 用量少约 18%，单任务成本下降约 83%。"
       ],
       "links": [
         {
-          "label": "AIbase",
-          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
-          "url": "https://www.aibase.com/news/33068",
-          "date": "2026-12-23"
-        },
-        {
-          "label": "AIbase",
-          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
-          "url": "https://www.aibase.com/news/33066",
-          "date": "2026-12-23"
+          "label": "AIBase",
+          "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
+          "url": "https://www.aibase.com/news/33091",
+          "date": "2026-12-24"
         }
       ]
     }
@@ -435,7 +429,7 @@
     {
       "title": "Google 发布 Gemini 4 Carbon：登顶多项独立基准，并预览 Agent「群体」协作",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-      "score": 93,
+      "score": 93.0,
       "bullets": [
         "Google 向开发者、企业、科研与消费者开放 Gemini 4 Carbon，定位为目前最强模型，侧重网络安全与长周期 Agent 工作流；Argon 仍被推荐用于大多数工程与知识工作。",
         "官方称其在 CursorBench 4.0、Perplexity WANDR 与 Zapier AutomationBench 三项独立基准排名第一，单任务成本不到次优外部模型的一半；导入价为每百万 token 输入 2 美元、输出 10 美元。",
@@ -489,7 +483,7 @@
     {
       "title": "Google 发布 Gemini 4 Neon：主打快速端到端任务，AA 智能指数 61 分列第三，API 定价 $3/$15",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "score": 92,
+      "score": 92.0,
       "bullets": [
         "Google 发布 Gemini 4 Neon，定位在复杂软件工程、知识工作和科学工作流中以前沿智能快速完成端到端任务：支持多文件调试与重构、100 万 token 上下文和 4 档可调思考级别，官方称其在内部 Antigravity 测试中幻觉率为迄今最低。",
         "Artificial Analysis 智能指数（xhigh）得 61 分、总榜第三，较 Gemini 4 Carbon（high）高 1 分；编码代理得分 59，与 Claude Opus 5.5、Claude Fable 5.2 相当。Google 员工称其速度接近 Carbon 的 3 倍，并保持相近智能水平。这是一个月内推出的第四个 Gemini 4 系列模型。",
@@ -801,7 +795,7 @@
     {
       "title": "OpenAI 发布 GPT-6 Cyber：面向网络安全的攻防对齐模型",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "score": 91,
+      "score": 91.0,
       "bullets": [
         "OpenAI 发布 GPT-6 Cyber，拓展对齐网络安全 Agent 的能力边界。",
         "报道称其既能发现/攻破系统弱点，也能提出修复方案。",
@@ -882,9 +876,9 @@
     "stablyai/orca",
     "Leonxlnx/cinetic",
     "mattpocock/skills",
-    "BitterSecurity/Decepticon",
     "heygen-com/hyperframes",
     "debpalash/VoiceStudio",
+    "BitterSecurity/Decepticon",
     "DietrichGebert/ponytail",
     "shanraisshan/claude-code-best-practice",
     "Niko1221/Strata",
@@ -895,9 +889,9 @@
       "stablyai/orca",
       "Leonxlnx/cinetic",
       "mattpocock/skills",
-      "BitterSecurity/Decepticon",
       "heygen-com/hyperframes",
       "debpalash/VoiceStudio",
+      "BitterSecurity/Decepticon",
       "DietrichGebert/ponytail",
       "shanraisshan/claude-code-best-practice",
       "Niko1221/Strata",
@@ -910,46 +904,46 @@
       "shanraisshan/claude-code-best-practice",
       "openai/plugins",
       "tt-a1i/archify",
-      "mksglu/context-mode",
-      "MengTo/Skills",
       "sickn33/agentic-awesome-skills",
-      "google-gemini/gemini-skills"
+      "mksglu/context-mode",
+      "HKUDS/Vibe-Trading",
+      "MengTo/Skills"
     ],
     "Agent": [
       "stablyai/orca",
-      "BitterSecurity/Decepticon",
       "heygen-com/hyperframes",
+      "BitterSecurity/Decepticon",
       "DietrichGebert/ponytail",
       "shanraisshan/claude-code-best-practice",
       "tt-a1i/archify",
       "NousResearch/hermes-agent",
-      "mksglu/context-mode",
       "sickn33/agentic-awesome-skills",
-      "kingcharleslzy-ai/dsh-purge"
+      "mksglu/context-mode",
+      "HKUDS/Vibe-Trading"
     ],
     "模型与推理": [
       "Niko1221/Strata",
       "magnitudedev/magnitude",
       "NousResearch/hermes-agent",
-      "commaai/openpilot",
       "HKUDS/Vibe-Trading",
       "jesdga95/basalt",
       "langbot-app/LangBot",
-      "AlexsJones/llmfit",
+      "commaai/openpilot",
       "deepseek-ai/3FS",
-      "shiyu-coder/Kronos"
+      "earendil-works/pi",
+      "AlexsJones/llmfit"
     ],
     "应用与产品": [
       "Leonxlnx/cinetic",
-      "BitterSecurity/Decepticon",
       "heygen-com/hyperframes",
       "debpalash/VoiceStudio",
+      "BitterSecurity/Decepticon",
       "Niko1221/Strata",
       "NousResearch/hermes-agent",
-      "commaai/openpilot",
+      "ruvnet/RuView",
       "langbot-app/LangBot",
-      "KeygraphHQ/shannon",
-      "yikart/AiToEarn"
+      "commaai/openpilot",
+      "KeygraphHQ/shannon"
     ],
     "开发工具链": [
       "DietrichGebert/ponytail",
@@ -959,12 +953,13 @@
       "openai/plugins",
       "fastrepl/anarlog",
       "sickn33/agentic-awesome-skills",
+      "kalil0321/reverse-api-engineer",
       "kingcharleslzy-ai/dsh-purge",
-      "jesdga95/basalt",
-      "langbot-app/LangBot"
+      "NVIDIA/garak"
     ],
     "数据与评测": [
       "sickn33/agentic-awesome-skills",
+      "ruvnet/RuView",
       "NVIDIA/garak",
       "future-agi/future-agi",
       "unitycatalog/unitycatalog",
@@ -972,8 +967,7 @@
       "openai/openai-cookbook",
       "elder-plinius/T3MP3ST",
       "HelixDB/helix-foundry",
-      "microsoft/ML-For-Beginners",
-      "aimeoa/hanshuang-codex"
+      "microsoft/ML-For-Beginners"
     ]
   }
 }
