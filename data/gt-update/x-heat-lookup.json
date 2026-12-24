@@ -1,72 +1,8 @@
 {
-  "shanghai_opc_token": {
-    "query": "(\"OPC\" \"Token\" 上海) OR (\"词元补贴\" 上海) -is:retweet",
-    "x_posts_7d": 75,
-    "x_spike_7d": 75,
-    "x_pts": 5,
-    "days": [
-      0,
-      1,
-      0,
-      0,
-      0,
-      1,
-      36,
-      37
-    ]
-  },
-  "claude_code_cross_project": {
-    "query": "(\"Claude Code\" (\"cross-project\" OR \"across projects\" OR \"跨项目\")) -is:retweet",
-    "x_posts_7d": 86,
-    "x_spike_7d": 86,
-    "x_pts": 5,
-    "days": [
-      0,
-      4,
-      6,
-      8,
-      6,
-      6,
-      22,
-      34
-    ]
-  },
-  "win11_aion_1_0": {
-    "query": "(\"Aion 1.0\" (\"Phi Silica\" OR \"Windows 11\" OR Microsoft)) -is:retweet",
-    "x_posts_7d": 8,
-    "x_spike_7d": 8,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      0,
-      2,
-      0,
-      1,
-      4,
-      1
-    ]
-  },
-  "tencent_hy41flash_oss": {
-    "query": "(\"Hy4.1\" OR \"Hy4.1flash\" OR \"Hy4.1-Flash\" OR \"Hunyuan 4.1\") -is:retweet",
-    "x_posts_7d": 818,
-    "x_spike_7d": 818,
-    "x_pts": 15,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      68,
-      105,
-      39,
-      606
-    ]
-  },
-  "lingguang_payti": {
-    "query": "(\"PayTI\" (灵光 OR 支付宝 OR 蚂蚁)) -is:retweet",
-    "x_posts_7d": 1,
-    "x_spike_7d": 1,
+  "minimax_bunny_harness": {
+    "query": "\"MiniMax Bunny\" -is:retweet",
+    "x_posts_7d": 6,
+    "x_spike_7d": 6,
     "x_pts": 0,
     "days": [
       0,
@@ -75,78 +11,94 @@
       0,
       0,
       0,
-      0,
-      1
-    ]
-  },
-  "openai_90b_compute_ipo": {
-    "query": "(OpenAI (\"$90B\" OR \"$90 billion\" OR \"900亿美元\" OR \"900 亿美元\") (compute OR IPO OR 上市)) -is:retweet",
-    "x_posts_7d": 166,
-    "x_spike_7d": 83.5,
-    "x_pts": 5,
-    "days": [
-      11,
-      21,
-      8,
       1,
-      7,
-      3,
-      54,
-      61
-    ]
-  },
-  "baidu_xiaoda_pc": {
-    "query": "(\"百度\" \"小搭\") OR (\"百度搭子\" \"秒哒\") -is:retweet",
-    "x_posts_7d": 13,
-    "x_spike_7d": 13,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      8,
       5
     ]
   },
-  "openai_drop_intel_mac": {
-    "query": "(OpenAI (\"Intel Mac\" OR \"Intel Macs\") (ChatGPT OR Codex)) -is:retweet",
-    "x_posts_7d": 152,
-    "x_spike_7d": 137,
+  "ai_anim_director_skill": {
+    "query": "(\"动画导演\" Skill) OR (\"AI动画\" Skill) -is:retweet",
+    "x_posts_7d": 42,
+    "x_spike_7d": 42,
+    "x_pts": 0,
+    "days": [
+      0,
+      7,
+      1,
+      9,
+      8,
+      4,
+      2,
+      11
+    ]
+  },
+  "voice_local_agent_oss": {
+    "query": "(\"声控\" \"Agent\" 开源) -is:retweet",
+    "x_posts_7d": 342,
+    "x_spike_7d": 319.5,
+    "x_pts": 10,
+    "days": [
+      3,
+      64,
+      34,
+      185,
+      40,
+      0,
+      1,
+      15
+    ]
+  },
+  "hello_mona_chatgpt_mv": {
+    "query": "(\"Hello Mona\" ChatGPT) -is:retweet",
+    "x_posts_7d": 0,
+    "x_spike_7d": 0,
+    "x_pts": 0,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "anthropic_nextgen_product": {
+    "query": "(Anthropic (\"下一代模型\" OR \"next-generation\" OR \"build products\") (\"做产品\" OR \"product\")) -is:retweet",
+    "x_posts_7d": 174,
+    "x_spike_7d": 144,
     "x_pts": 5,
     "days": [
-      2,
       4,
-      27,
-      32,
-      25,
+      8,
+      16,
+      26,
+      40,
+      23,
+      28,
+      29
+    ]
+  },
+  "gemini_neon_note_skill": {
+    "query": "(\"Gemini Neon\" Skill) OR (\"图文笔记\" \"Gemini Neon\") -is:retweet",
+    "x_posts_7d": 70,
+    "x_spike_7d": 62.5,
+    "x_pts": 5,
+    "days": [
+      1,
+      3,
+      8,
+      13,
       10,
       13,
-      39
+      18,
+      4
     ]
   },
-  "altman_federal_regulator": {
-    "query": "(\"Sam Altman\" (federal OR regulator OR \"smarter than humans\" OR \"联邦监管\")) -is:retweet",
-    "x_posts_7d": 1277,
-    "x_spike_7d": 1134.5,
-    "x_pts": 20,
-    "days": [
-      20,
-      19,
-      17,
-      33,
-      21,
-      14,
-      375,
-      778
-    ]
-  },
-  "metareal_ai_only_ban": {
-    "query": "(\"MetaReal\" (AI OR Rosetta OR \"工作禁令\")) -is:retweet",
-    "x_posts_7d": 22,
-    "x_spike_7d": 22,
+  "agent_eval_panorama": {
+    "query": "(\"Agent Eval\" \"全景图\") OR (\"Agent Eval\" \"12 条赛道\") -is:retweet",
+    "x_posts_7d": 3,
+    "x_spike_7d": 3,
     "x_pts": 0,
     "days": [
       0,
@@ -154,111 +106,31 @@
       0,
       0,
       0,
-      3,
-      3,
-      16
-    ]
-  },
-  "gpt63_astra_handwriting_audio": {
-    "query": "(\"GPT-6.3 Astra\" (handwriting OR audio OR microphone OR 录音 OR 笔迹)) -is:retweet",
-    "x_posts_7d": 2209,
-    "x_spike_7d": 56.5,
-    "x_pts": 5,
-    "days": [
-      287,
-      464,
-      338,
-      290,
-      282,
-      227,
-      156,
-      165
-    ]
-  },
-  "tencent_qclaw_shutdown": {
-    "query": "(\"QClaw\" (腾讯 OR Tencent OR 停运 OR 关停)) -is:retweet",
-    "x_posts_7d": 261,
-    "x_spike_7d": 261,
-    "x_pts": 10,
-    "days": [
-      0,
-      6,
-      3,
-      14,
-      8,
-      14,
-      47,
-      169
-    ]
-  },
-  "sensenova_decision_4b": {
-    "query": "(\"SenseNova-Decision-4B\" OR \"SenseNova-Decision\") -is:retweet",
-    "x_posts_7d": 154,
-    "x_spike_7d": 154,
-    "x_pts": 5,
-    "days": [
       0,
       0,
-      0,
-      0,
-      0,
-      0,
-      72,
-      82
-    ]
-  },
-  "openai_native_sound_gen": {
-    "query": "(OpenAI (ChatGPT OR Codex) (\"sound generation\" OR \"sound effects\" OR \"声音生成\")) -is:retweet",
-    "x_posts_7d": 370,
-    "x_spike_7d": 317.5,
-    "x_pts": 10,
-    "days": [
-      7,
-      9,
-      7,
-      5,
-      2,
-      0,
-      3,
-      337
-    ]
-  },
-  "cloudflare_react_ai_hackers": {
-    "query": "(Cloudflare REACT (\"3000%\" OR \"3,000%\" OR \"28GB\")) -is:retweet",
-    "x_posts_7d": 88,
-    "x_spike_7d": 88,
-    "x_pts": 5,
-    "days": [
-      1,
-      0,
-      2,
-      1,
-      1,
-      5,
-      32,
-      46
-    ]
-  },
-  "logan_kilpatrick_notifications": {
-    "query": "(\"Logan Kilpatrick\" (notifications OR \"personal agent\" OR \"a16z\")) -is:retweet",
-    "x_posts_7d": 41,
-    "x_spike_7d": 41,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      1,
-      0,
-      0,
-      12,
-      25,
       3
     ]
   },
-  "tencent_hunyuan_layoff_denial": {
-    "query": "(\"混元\" (\"裁员40%\" OR \"裁员 40%\")) OR (\"Hunyuan\" \"40%\" layoffs) -is:retweet",
-    "x_posts_7d": 20,
-    "x_spike_7d": 20,
+  "boris_cc_best_practices": {
+    "query": "(Boris \"Claude Code\" (\"best practices\" OR \"最佳实践\")) -is:retweet",
+    "x_posts_7d": 33,
+    "x_spike_7d": 33,
+    "x_pts": 0,
+    "days": [
+      0,
+      5,
+      2,
+      2,
+      1,
+      4,
+      8,
+      11
+    ]
+  },
+  "copilot_jetbrains_cron": {
+    "query": "(\"Copilot for JetBrains\" (\"cron\" OR \"Automations\" OR \"MCP elicitation\")) -is:retweet",
+    "x_posts_7d": 5,
+    "x_spike_7d": 5,
     "x_pts": 0,
     "days": [
       0,
@@ -266,57 +138,57 @@
       0,
       0,
       0,
-      3,
-      8,
-      9
+      0,
+      0,
+      5
     ]
   },
-  "seedance_2_6_jimeng": {
-    "query": "(\"Seedance 2.6\" OR \"Seedance2.6\") -is:retweet",
-    "x_posts_7d": 19058,
-    "x_spike_7d": 14190.5,
-    "x_pts": 30,
+  "openai_ive_retail_store": {
+    "query": "(OpenAI (\"Jony Ive\" OR \"艾维\") (\"store\" OR \"stores\" OR \"retail\" OR \"experience space\" OR \"实体店\" OR \"体验空间\")) -is:retweet",
+    "x_posts_7d": 46,
+    "x_spike_7d": 46,
+    "x_pts": 0,
     "days": [
-      649,
-      4253,
-      3927,
-      2668,
-      3528,
-      2020,
-      1398,
-      615
-    ]
-  },
-  "anthropic_metr_85pct_escape": {
-    "query": "(METR Anthropic (\"85%\" OR \"Samuel Marks\" OR \"shadow company\" OR \"861\")) -is:retweet",
-    "x_posts_7d": 1102,
-    "x_spike_7d": 1094.5,
-    "x_pts": 20,
-    "days": [
+      0,
       1,
-      3,
+      1,
+      0,
       2,
-      4,
-      5,
-      55,
-      704,
-      328
+      0,
+      0,
+      42
     ]
   },
-  "openai_sonnet_eim1": {
-    "query": "(\"A Sonnet for Another Machine\" OR \"EIM-1\") OpenAI -is:retweet",
-    "x_posts_7d": 700,
-    "x_spike_7d": 700,
+  "figure_the_loop_rl": {
+    "query": "(Figure \"The Loop\" (\"Figure 03\" OR \"Figure03\" OR robot OR robots OR 机器人)) -is:retweet",
+    "x_posts_7d": 646,
+    "x_spike_7d": 638.5,
     "x_pts": 15,
     "days": [
-      0,
-      0,
-      0,
-      0,
-      9,
+      1,
       4,
       2,
-      685
+      4,
+      8,
+      156,
+      297,
+      174
+    ]
+  },
+  "fireworks_deepseek_v41_deepswe": {
+    "query": "(Fireworks \"DeepSeek V4.1 Flash\") OR (\"DeepSeek V4.1 Flash\" \"DeepSWE\") -is:retweet",
+    "x_posts_7d": 297,
+    "x_spike_7d": 289.5,
+    "x_pts": 10,
+    "days": [
+      1,
+      19,
+      25,
+      23,
+      30,
+      45,
+      64,
+      90
     ]
   }
 }

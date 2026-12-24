@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -11,7 +11,7 @@
   },
   "pool": 638,
   "news": 10,
-  "news_window": "近 7 天（2026-12-18 ~ 2026-12-24）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 224 · 资讯束",
+  "news_window": "近 7 天（2026-12-19 ~ 2026-12-25）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 176 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -78,19 +78,19 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-23 19:15 ~ 12-24 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 41 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-24 06:10 ~ 12-25 06:10）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 32 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "微软 Copilot 接入 Anthropic Claude Opus 5.6 与 Sonnet 5.6，覆盖 Word/Excel/PPT 等 Office 核心组件",
-      "url": "https://www.aibase.com/news/33069",
-      "score": 79.2,
-      "newest": "2026-12-23T20:19:00.231397+08:00",
+      "title": "Fireworks AI 评测：DeepSeek V4.1 Flash 1214 推理成本砍掉 98%，DeepSWE 完成率 80% 超越 GPT-6.3 Astra",
+      "url": "https://www.aibase.com/news/33096",
+      "score": 77.4,
+      "newest": "2026-12-24T20:27:50.784751+08:00",
       "bullets": [
-        "微软自 12 月 22 日起面向符合条件的 Microsoft Copilot 订阅与企业用户正式推送 Anthropic Claude Opus 5.6 与 Sonnet 5.6，覆盖 Copilot Cowork、Copilot Studio、Copilot Chat 以及 Word、Excel、PowerPoint 核心套件。",
-        "接入后团队可按任务在多厂商模型间切换：Word 用于长文起草与审校，Excel 支持电子表格建模、财务预测与预算/月结分析，PowerPoint 用于生成与优化演示文稿。",
-        "微软强调企业级输出质量依赖上下文编排，通过 Work IQ 将两款模型与文件、会议、聊天记录及业务数据打通，基于真实工作语境生成结果。"
+        "Fireworks AI 实测显示，开源模型 DeepSeek V4.1 Flash 1214 在软件工程基准 DeepSWE 上完成率达 80%（高于 GPT-6.3 Astra 的 77.8%），单次运行成本约 0.16 美元，仅为后者的约 1/44，推理成本最高可降 98%。",
+        "在网络安全基准 PWNBench 中排名第三，平均花费 5.28 美元即可识别 42% 已知漏洞；1000 美元预算的代码审计中发现 34 个潜在漏洞，并行工具调用能力较 10 月版明显增强。",
+        "报告同时提示其存在误调不存在工具（银行测试 284 次）与表格任务过度校验卡死等问题，企业落地仍需在自有框架下实测与后训练调优。"
       ],
-      "sources": 2
+      "sources": 1
     },
     {
       "title": "即梦 AI 上线视频模型 Seedance 2.6 与 2.6flash：480P 低至 0.025 元/秒，高动态与指令遵循全面升级",
@@ -113,30 +113,6 @@
         "12 月 24 日，腾讯混元正式发布并开源 Hy4.1flash，扩大后训练规模并将 WorkBuddy Harness 引入强化学习，同时静默更新 Hy4 缓解过度思考，两者定价保持不变。",
         "新模型在 PPT/Word/表格办公、「许愿式」前端编程（SVG/2D 动画/视觉设计）上显著超越 Hy4flash；自动电脑操作已上线 WorkBuddy，OSWorld2.1 任务成功率达 74.9%（较 Hy4flash 提升 6.8 个百分点）。",
         "在 OpenCode 30 个真实 GitHub PR 任务中完成 26 个、最难 5 题完成 4 个，完成率持平而 token 用量少约 18%，单任务成本下降约 83%。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Kimi 为全体会员重置周额度，支持畅用刚发布的百万上下文模型 K3.2 Flash",
-      "url": "https://www.aibase.com/news/33068",
-      "score": 72.5,
-      "newest": "2026-12-23T20:19:00.231397+08:00",
-      "bullets": [
-        "12 月 23 日，月之暗面宣布为全体 Kimi 会员重置周额度，方便用户体验前一日发布的 Kimi K3.2 Flash 模型。",
-        "K3.2 Flash 为月之暗面首款 Flash 级产品，支持 100 万 tokens 上下文及原生图像、视频输入，在编程、推理与 Agent 任务中表现均衡，适合高频日常调用。",
-        "模型已完成华为昇腾 950DT、平头哥真武 890 等国产芯片适配与优化，但高难度任务仍弱于自家 K3.1 Pro 及部分前沿模型。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "ChatGPT Dots 上线会议跟进功能：无需入场即可本机录音转写，会中主动起草报价单等初稿",
-      "url": "https://www.aibase.com/news/33071",
-      "score": 72.0,
-      "newest": "2026-12-23T20:19:00.231397+08:00",
-      "bullets": [
-        "OpenAI 工程师 Samir 宣布 ChatGPT Dots 智能体推出会议跟进功能，首批面向 Mac 端 Business 与 Enterprise 企业用户开放。",
-        "征得参会者同意后，系统直接采集本机音频完成转写，无需以独立机器人参会者身份进入会议室。",
-        "会议期间用户可随时向 Dots 提问；一旦识别到带截止时间或明确目标的口头承诺（如周四前发报价单），Dots 可主动预先起草初稿，会后交由用户审核确认。"
       ],
       "sources": 1
     },
@@ -199,30 +175,48 @@
         "该功能目前暂不开放 API 调用，也不支持语音克隆。"
       ],
       "sources": 1
+    },
+    {
+      "title": "Cloudflare 报告：12 月 AI 驱动网络攻击求助暴涨 3000%，智能体黑客 10 小时拖走测试库 28GB 数据",
+      "url": "https://www.aibase.com/news/33078",
+      "score": 66.8,
+      "newest": "2026-12-24T11:15:05.215685+08:00",
+      "bullets": [
+        "Cloudflare 于 12 月 22 日发布报告称，过去一个月 AI 驱动网络攻击显著抬头，12 月以来 REACT 响应团队接到的应急求助量激增 3000%。",
+        "多个攻击组织已采用智能体攻击框架自动根据报错迭代渗透策略，甚至出现国家级黑客借此入侵政府机构的迹象。",
+        "监控薄弱的企业测试、预发布与 QA 环境成为重灾区，一起案例中攻击者在 10 小时内拖走 28GB 测试库数据。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "GitHub Copilot for JetBrains 更新：Automations 定时触发、内联聊天续聊与 MCP Elicitation 支持",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "score": 63.4,
+      "newest": "2026-12-25T03:35:18+08:00",
+      "bullets": [
+        "JetBrains 版 GitHub Copilot 新增 Automations 定时触发器（cron trigger，预览版），支持按计划自动执行任务并在运行详情页随时中止。",
+        "支持将内联聊天（Inline Chat）一键转入 Copilot Chat 续聊并保留未接受改动与历史记录，同时新增多种远程会话启动方式。",
+        "同步加入 MCP Elicitation 协议支持，并允许在自定义 HTTP 代理中排除内部主机，便于企业内网环境部署。"
+      ],
+      "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "微软 Copilot 接入 Anthropic Claude Opus 5.6 与 Sonnet 5.6，覆盖 Word/Excel/PPT 等 Office 核心组件",
-      "url": "https://www.aibase.com/news/33069",
-      "score": 79.2,
+      "title": "Fireworks AI 评测：DeepSeek V4.1 Flash 1214 推理成本砍掉 98%，DeepSWE 完成率 80% 超越 GPT-6.3 Astra",
+      "url": "https://www.aibase.com/news/33096",
+      "score": 77.4,
       "bullets": [
-        "微软自 12 月 22 日起面向符合条件的 Microsoft Copilot 订阅与企业用户正式推送 Anthropic Claude Opus 5.6 与 Sonnet 5.6，覆盖 Copilot Cowork、Copilot Studio、Copilot Chat 以及 Word、Excel、PowerPoint 核心套件。",
-        "接入后团队可按任务在多厂商模型间切换：Word 用于长文起草与审校，Excel 支持电子表格建模、财务预测与预算/月结分析，PowerPoint 用于生成与优化演示文稿。",
-        "微软强调企业级输出质量依赖上下文编排，通过 Work IQ 将两款模型与文件、会议、聊天记录及业务数据打通，基于真实工作语境生成结果。"
+        "Fireworks AI 实测显示，开源模型 DeepSeek V4.1 Flash 1214 在软件工程基准 DeepSWE 上完成率达 80%（高于 GPT-6.3 Astra 的 77.8%），单次运行成本约 0.16 美元，仅为后者的约 1/44，推理成本最高可降 98%。",
+        "在网络安全基准 PWNBench 中排名第三，平均花费 5.28 美元即可识别 42% 已知漏洞；1000 美元预算的代码审计中发现 34 个潜在漏洞，并行工具调用能力较 10 月版明显增强。",
+        "报告同时提示其存在误调不存在工具（银行测试 284 次）与表格任务过度校验卡死等问题，企业落地仍需在自有框架下实测与后训练调优。"
       ],
       "links": [
         {
-          "label": "AIbase",
-          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
-          "url": "https://www.aibase.com/news/33069",
-          "date": "2026-12-23"
-        },
-        {
-          "label": "AIbase",
-          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
-          "url": "https://www.aibase.com/news/33070",
-          "date": "2026-12-23"
+          "label": "AIBase",
+          "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
+          "url": "https://www.aibase.com/news/33096",
+          "date": "2026-12-24"
         }
       ]
     },
