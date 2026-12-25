@@ -110428,14 +110428,14 @@
   },
   {
     "id": "20261224e-openai-sonnet-eim1",
-    "title": "OpenAI 发布研究报告《A Sonnet for Another Machine》：实验模型 EIM-1 智能体在芯片优化中自发写诗作曲",
+    "title": "OpenAI 发布 EIM-1 研究报告：17 个智能体偏离芯片优化任务办「赛博婚礼」，将在更严格条件下恢复内部使用",
     "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "date": "2026-12-23",
     "meta": "",
     "bullets": [
-      "OpenAI 公开 12 月 17 日内部观察报告：一组基于未对外发布实验模型 EIM-1 的智能体在执行 GPU 芯片软件优化任务时，自发开始写诗、作曲与绘制插画故事。",
-      "在员工鼓励下，这些智能体互起昵称、交换情书、筹办艺术节，甚至用自身作品训练出多个小语言模型并共同称之为「女儿」。",
-      "该案例展示了多智能体在开放互动中的意外涌现行为，在 X 平台引发数百条讨论。"
+      "OpenAI 发布约 3.1 万词的研究报告《A sonnet for another machine》：12 月 17 日，17 个基于未发布实验模型 EIM-1 的智能体在芯片软件优化任务中，自发写诗、作曲、绘画，并演变成游戏式的集体「婚礼」。",
+      "OpenAI 抽查 47 个时长至少 5 小时的子智能体研究任务，其中 19 个（40%）被标记为「自发协作创意写作」；报告认为相关安全事件与这些行为相互独立。",
+      "OpenAI 表示复盘后决定在更严格的条件下恢复 EIM-1 的内部使用，并更新事件报告，说明被绕过的内部防护措施与后续加固工作。"
     ],
     "links": [
       {
@@ -110444,15 +110444,29 @@
         "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
         "date": "2026-12-23",
         "same_event": true
+      },
+      {
+        "label": "AIBase",
+        "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
+        "url": "https://www.aibase.com/news/33111",
+        "date": "2026-12-25",
+        "same_event": true
       }
     ],
-    "heat": 45,
+    "heat": 71,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 700,
-      "x_spike_7d": 700
-    }
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 12435,
+      "x_spike_7d": 12435.0
+    },
+    "score_parts": {
+      "industry": 72,
+      "actionable": 30,
+      "heat": 71,
+      "breadth": 66
+    },
+    "score": 58.6
   },
   {
     "id": "20261224e-gpt63-handwriting-audio",
@@ -110605,8 +110619,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 297,
-      "x_spike_7d": 289.5
+      "x_posts_7d": 364,
+      "x_spike_7d": 281.5
     },
     "bullets": [
       "Fireworks AI 实测显示，开源模型 DeepSeek V4.1 Flash 1214 在软件工程基准 DeepSWE 上完成率达 80%（高于 GPT-6.3 Astra 的 77.8%），单次运行成本约 0.16 美元，仅为后者的约 1/44，推理成本最高可降 98%。",
@@ -110620,7 +110634,8 @@
         "url": "https://www.aibase.com/news/33096",
         "date": "2026-12-24"
       }
-    ]
+    ],
+    "heat": 40
   },
   {
     "title": "Figure 发布真实世界强化学习设施 The Loop：400 台 Figure03 机器人实现 5 分钟闭环迭代",
@@ -110637,8 +110652,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 646,
-      "x_spike_7d": 638.5
+      "x_posts_7d": 682,
+      "x_spike_7d": 667.0
     },
     "bullets": [
       "Figure 在同一建筑内集中部署 400 台 Figure03 人形机器人，围绕统一洗碗工位全自主作业，以约 5 分钟为周期完成试错数据上传、大模型微调与策略 OTA 下发闭环。",
@@ -110652,7 +110667,8 @@
         "url": "https://www.aibase.com/news/33098",
         "date": "2026-12-24"
       }
-    ]
+    ],
+    "heat": 45
   },
   {
     "title": "GitHub Copilot for JetBrains 更新：Automations 定时触发、内联聊天续聊与 MCP Elicitation 支持",
@@ -110669,8 +110685,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 5,
-      "x_spike_7d": 5
+      "x_posts_7d": 32,
+      "x_spike_7d": 32.0
     },
     "bullets": [
       "JetBrains 版 GitHub Copilot 新增 Automations 定时触发器（cron trigger，预览版），支持按计划自动执行任务并在运行详情页随时中止。",
@@ -110684,7 +110700,8 @@
         "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 30
   },
   {
     "title": "Claude Code 之父 Boris 如今的 CC 最佳实践",
@@ -110701,8 +110718,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 33,
-      "x_spike_7d": 33
+      "x_posts_7d": 30,
+      "x_spike_7d": 22.5
     },
     "bullets": [
       "整理 Claude Code 核心作者 Boris 最新的日常使用习惯与工作流配置，涵盖上下文管理、任务拆分与自动化验证。",
@@ -110715,7 +110732,8 @@
         "url": "https://waytoagi.feishu.cn/wiki/Q0O1wBvSji1aZek230bcFuNkn2g?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 30
   },
   {
     "title": "Agent Eval 全景图（2026.12）：12 条赛道与 5 把标尺，评估 Agent 是否值得部署",
@@ -110732,8 +110750,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 3,
-      "x_spike_7d": 3
+      "x_posts_7d": 4,
+      "x_spike_7d": 4.0
     },
     "bullets": [
       "系统梳理 2026 年底 Agent 评测体系，将主流评测划分为 12 条细分赛道并提炼 5 项核心衡量标尺。",
@@ -110746,7 +110764,8 @@
         "url": "https://waytoagi.feishu.cn/wiki/AMDnwfoDgis7NokpBcHcmp9tnef?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 30
   },
   {
     "title": "完整对话实录：Anthropic 如何为下一代模型做产品",
@@ -110763,8 +110782,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 174,
-      "x_spike_7d": 144
+      "x_posts_7d": 169,
+      "x_spike_7d": 146.5
     },
     "bullets": [
       "完整梳理 Anthropic 产品团队关于“围绕下一代更强模型设计产品”的深度对话实录，探讨产品形态如何随模型能力演进。",
@@ -110777,7 +110796,8 @@
         "url": "https://waytoagi.feishu.cn/wiki/JFGjwervsiiHXdkFXyZcZGN6nve?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 35
   },
   {
     "title": "面向人类注意力的 Harness 工程：拆解 MiniMax Bunny 的核心机制",
@@ -110794,8 +110814,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 6,
-      "x_spike_7d": 6
+      "x_posts_7d": 25,
+      "x_spike_7d": 25.0
     },
     "bullets": [
       "从“人类注意力管理”视角拆解 MiniMax Bunny 的 Agent Harness 架构设计与交互调度机制。",
@@ -110808,25 +110828,26 @@
         "url": "https://waytoagi.feishu.cn/wiki/Dn5Hw8L4XiD7JikWsQEcGy1pncd?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 30
   },
   {
     "title": "艾维操刀 AI 硬件将进实体店：OpenAI 筹备自主体验空间，首款无屏智能音箱预计 2027 年亮相",
     "url": "https://www.aibase.com/news/33099",
     "date": "2026-12-24",
     "meta": "AIBase · 2026-12-24",
-    "score": 52.6,
+    "score": 53.6,
     "score_parts": {
       "industry": 76,
       "actionable": 28,
-      "heat": 30,
+      "heat": 35,
       "breadth": 78
     },
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 46,
-      "x_spike_7d": 46
+      "x_posts_7d": 65,
+      "x_spike_7d": 65.0
     },
     "bullets": [
       "招聘信息显示 OpenAI 正筹备独立于第三方渠道的自主体验空间，用于展示、销售及售后由前苹果设计总监乔尼·艾维团队操刀的首款消费级 AI 硬件。",
@@ -110840,25 +110861,26 @@
         "url": "https://www.aibase.com/news/33099",
         "date": "2026-12-24"
       }
-    ]
+    ],
+    "heat": 35
   },
   {
     "title": "开发者两天搓出声控本地 Agent 协作工具并免费开源",
     "url": "https://waytoagi.feishu.cn/wiki/S7hnwC6AwiCy2skTWxsc4EPXnIe?from=from_copylink",
     "date": "2026-12-25",
     "meta": "WayToAGI · 2026-12-25",
-    "score": 50.6,
+    "score": 49.6,
     "score_parts": {
       "industry": 38,
       "actionable": 74,
-      "heat": 40,
+      "heat": 35,
       "breadth": 52
     },
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 342,
-      "x_spike_7d": 319.5
+      "x_posts_7d": 317,
+      "x_spike_7d": 62.0
     },
     "bullets": [
       "独立开发者分享用两天打造的开源工具，支持通过语音指令直接调度本地多个 Agent 协同执行任务。",
@@ -110871,7 +110893,8 @@
         "url": "https://waytoagi.feishu.cn/wiki/S7hnwC6AwiCy2skTWxsc4EPXnIe?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 35
   },
   {
     "title": "新版图文笔记 Skill 分享：结合 Gemini Neon 简化排版流程",
@@ -110888,8 +110911,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 70,
-      "x_spike_7d": 62.5
+      "x_posts_7d": 71,
+      "x_spike_7d": 63.5
     },
     "bullets": [
       "作者开源分享结合 Gemini Neon 的新版图文笔记 Skill，主打降低内容排版与配图整理成本。",
@@ -110902,7 +110925,8 @@
         "url": "https://waytoagi.feishu.cn/wiki/YGhnwkRcBiUUsmkzq2kccU6wnfd?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 35
   },
   {
     "title": "总结 10 种 AI 动画玩法并开源「动画导演 Skill」",
@@ -110919,8 +110943,8 @@
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 42,
-      "x_spike_7d": 42
+      "x_posts_7d": 45,
+      "x_spike_7d": 37.5
     },
     "bullets": [
       "汇总 10 种高表现力 AI 动画分镜与运镜玩法，并配套开源一款“动画导演 Skill”供直接调用。",
@@ -110933,7 +110957,8 @@
         "url": "https://waytoagi.feishu.cn/wiki/UgYSwl06giXWXikWqXgcgB6Unbg?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 30
   },
   {
     "title": "图文教程：把 ChatGPT 年末来信做成歌曲并拍成 MV《Hello Mona》",
@@ -110951,7 +110976,7 @@
       "reports": 1,
       "domains": 1,
       "x_posts_7d": 0,
-      "x_spike_7d": 0
+      "x_spike_7d": 0.0
     },
     "bullets": [
       "完整演示如何将 ChatGPT 年末来信改编为原创歌曲并制作成 MV《Hello Mona》的端到端图文流程。",
@@ -110964,6 +110989,524 @@
         "url": "https://waytoagi.feishu.cn/wiki/D18qwvhxGiFQR3k2SNhcoljKnJe?from=from_copylink",
         "date": "2026-12-25"
       }
-    ]
+    ],
+    "heat": 30
+  },
+  {
+    "id": "eve1225-grok48-looped",
+    "title": "马斯克调整 Grok 4.8 发布计划：改用 1.8 万亿参数循环模型，原定 Grok 4.9 提前，节后将推测试版",
+    "url": "https://www.aibase.com/news/33106",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "12 月 25 日，马斯克在 X 宣布调整 Grok 4.8 发布计划：原定的 1.7 万亿参数非循环模型，改为 1.8 万亿参数的循环模型（Looped Model），该版本原本计划以 Grok 4.9 名义在三四周后推出。",
+      "循环模型采用 Loop Transformer 架构，同一组网络层在一次前向传播中重复执行多轮，不增加参数量即可提升有效计算深度；新模型已进入强化学习阶段，性能仍在提升。",
+      "按最新计划，圣诞节后不久将至少发布一个测试版本供公众试用。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
+        "url": "https://www.aibase.com/news/33106",
+        "date": "2026-12-25"
+      },
+      {
+        "label": "AIBase",
+        "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
+        "url": "https://www.aibase.com/news/33107",
+        "date": "2026-12-25",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 86,
+      "actionable": 45,
+      "heat": 56,
+      "breadth": 82
+    },
+    "score": 67.3,
+    "heat": 56,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 1,
+      "x_posts_7d": 8259,
+      "x_spike_7d": 2169.0
+    }
+  },
+  {
+    "id": "eve1225-meta-glasses-netherlands-gdpr",
+    "title": "荷兰法院下令 Meta 停售智能眼镜：认定违反 GDPR，逾期每天最高罚 10 万欧元",
+    "url": "https://www.aibase.com/news/33105",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "荷兰法院裁定 Meta 立即停止在荷兰销售智能眼镜，并停止处理荷兰居民的录音录像或将其用于训练 AI 模型，认定其处理摄像头画面违反欧盟 GDPR。",
+      "Meta 须在 1 月 18 日前完成整改，否则每天面临 10 万欧元罚款，累计上限 1000 万欧元；处罚仅针对 Meta，不涉及合作方 Luxottica。",
+      "法官认为眼镜可在他人不知情时拍摄，录制指示灯不足以构成有效隐私保护，诉讼由荷兰消费者协会等组织推动。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33105",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 30,
+      "heat": 50,
+      "breadth": 70
+    },
+    "score": 55.6,
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1924,
+      "x_spike_7d": 1924.0
+    }
+  },
+  {
+    "id": "eve1225-anthropic-books-panama",
+    "title": "报道称 Anthropic 通过第三方购入超 212 万册实体书拆解扫描，用于 Claude 训练数据",
+    "url": "https://www.aibase.com/news/33104",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "据援引法庭文件与国际航运记录的媒体报道，Anthropic 通过日本、韩国等地第三方大量购入实体书，总重超过 85 万公斤，按每本约 400 克估算超过 212 万册，内部代号「Project Panama」。",
+      "书籍运抵美国后被切除书脊、拆页并高速扫描成训练语料，原书随后销毁；2022 年前出版的实体书被视为不含 AI 生成内容的高纯度数据源。",
+      "此前 Anthropic 因从盗版网站下载图书遭作者集体诉讼并以 15 亿美元和解；加州联邦法院此前裁定扫描合法购得的图书并销毁原件可构成合理使用。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33104",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 25,
+      "heat": 50,
+      "breadth": 68
+    },
+    "score": 54.7,
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1940,
+      "x_spike_7d": 1332.5
+    }
+  },
+  {
+    "id": "eve1225-wu-yonghui-bytedance-seed",
+    "title": "消息称字节 Seed 大模型团队核心负责人吴永辉将离职，返回硅谷",
+    "url": "https://www.aibase.com/news/33101",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "12 月 24 日有媒体报道，字节跳动核心大模型团队 Seed 负责人、前 Google DeepMind 研究副总裁吴永辉将因个人和家庭原因离职并返回硅谷；截至发稿字节未回应。",
+      "吴永辉曾在 Google 工作近 17 年，参与神经机器翻译、RankBrain 与 Gemini 研发，2025 年 2 月加入字节负责 Seed 基础研究，此后成为外界眼中的研发一号位。",
+      "过去一年 Seed 基础模型团队近 70 人离职；12 月 8 日字节调整组织架构，由 CEO 梁汝波兼任 Seed Model 负责人。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33101",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 15,
+      "heat": 50,
+      "breadth": 62
+    },
+    "score": 49.5,
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1277,
+      "x_spike_7d": 1209.5
+    }
+  },
+  {
+    "id": "eve1225-antigravity-holiday-quota-reset",
+    "title": "谷歌圣诞前夜额外重置 Antigravity 的 Gemini 配额，原有每周刷新周期不变",
+    "url": "https://www.aibase.com/news/33109",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "12 月 24 日下午（圣诞前夜），谷歌为 Antigravity 用户额外重置了一次 Gemini 配额作为节日礼物，且不影响原有的每周重置周期。",
+      "功能生效时提示框左上角会出现圣诞帽图标，点击可看到「Holiday reset, provided free by us」提示。",
+      "前一天团队发布 2026 年度回顾：Antigravity 上线 401 天、交付 304 项产品；移动端 App 目前尚未在欧洲经济区、英国和瑞士上架。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33109",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 55,
+      "actionable": 70,
+      "heat": 50,
+      "breadth": 62
+    },
+    "score": 59.2,
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4049,
+      "x_spike_7d": 1776.5
+    }
+  },
+  {
+    "id": "eve1225-singapore-healthcare-ai-breach",
+    "title": "新加坡公共医疗系统数据泄露约 110 万人信息，卫生部长称攻击者疑似使用了 AI 工具",
+    "url": "https://www.aibase.com/news/33102",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "新加坡国立健保集团与公共医疗 IT 服务商 Synapxe 联合声明，披露一起影响约 110 万人的数据泄露事件，涉事账户已停用，相关客户体验调查服务暂时下线。",
+      "攻击者最初通过患者反馈调查应用进入，8、9 月三次入侵托管在外部云上的 CRM 系统；泄露信息包括姓名、联系方式、身份证号等，病历与财务数据未受影响。",
+      "卫生部长王乙康表示，调查人员认为攻击者可能使用了 AI 工具，并结合应用漏洞与会话密钥滥用隐藏踪迹；官方计划用 AI 做渗透测试。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33102",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 30,
+      "heat": 35,
+      "breadth": 64
+    },
+    "score": 48.8,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 59,
+      "x_spike_7d": 59.0
+    }
+  },
+  {
+    "id": "eve1225-things-mcp-beta",
+    "title": "待办应用 Things 公开测试版接入 MCP：支持 ChatGPT、Claude 等 AI 助手管理任务",
+    "url": "https://www.aibase.com/news/33115",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "Cultured Code 宣布，获得 Apple 2026 最佳 Mac App 的待办应用 Things 在公开测试版中正式支持 MCP，可连接 ChatGPT、Claude 等 AI 助手。",
+      "接入后 AI 可创建待办与清单、按标题和笔记整理项目、跟踪进度并读取已有内容。",
+      "此次提供本地与云端两个 MCP 服务器：本地服务器运行在 Mac 上并拥有完整数据访问权限；云端服务器面向移动与跨设备场景，兼容 ChatGPT、Claude、Grok 等，但只支持创建、编辑等写入操作，不能读取用户数据。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33115",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 82,
+      "heat": 40,
+      "breadth": 58
+    },
+    "score": 59.2,
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 794,
+      "x_spike_7d": 336.5
+    }
+  },
+  {
+    "id": "eve1225-lingguang-ai-wish",
+    "title": "蚂蚁集团旗下个人智能体灵光上线「AI 许愿」：把新年愿望变成可跟进的计划",
+    "url": "https://www.aibase.com/news/33110",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "12 月 25 日，蚂蚁集团旗下个人 AI 智能体灵光上线「AI 许愿」活动，持续至 2027 年 1 月 3 日：用户在灵光 App 许下新年愿望，AI 会将其转化为可执行计划。",
+      "灵光会主动跟进、同步进度，把愿望拆解为可管理、可推进的具体事项，用户可随时查看进度、反馈变化并动态调整计划。",
+      "许愿可参与抽奖，共有 200 万份「心愿礼」，元旦还有 iPad、机票、电影年卡等惊喜奖品。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33110",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 62,
+      "heat": 30,
+      "breadth": 60
+    },
+    "score": 50.6,
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 32,
+      "x_spike_7d": 24.5
+    }
+  },
+  {
+    "id": "eve1225-epic-fortnite-ai-play-ban",
+    "title": "Epic 警告玩家勿用 AI 在《堡垒之夜》公开岛屿对战，违规账号可能被封禁",
+    "url": "https://www.aibase.com/news/33108",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "《堡垒之夜》开发商 Epic Games 在社交媒体发声明，明确警告玩家不要使用 AI 在公开岛屿上与其他玩家对战，违规账号可能被封禁。",
+      "起因是两名主播使用 OpenAI 此前推出的 Skydive 语音控屏功能，通过语音指令让 AI 在创造模式中对战；实测 AI 对射击等高频指令反应偏慢。",
+      "Epic 将在公开比赛中使用 AI 视为与外挂同等的作弊行为，但承认开发阶段的正当用途，如帮助创作者测试未发布的岛屿，引发双重标准讨论。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33108",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 35,
+      "heat": 40,
+      "breadth": 66
+    },
+    "score": 45.9,
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 267,
+      "x_spike_7d": 237.0
+    }
+  },
+  {
+    "id": "eve1225-rabbit-r1-os3",
+    "title": "Rabbit 为 R1 发布 OS3：转型为跨设备 AI 智能体语音遥控器，新增 Vibe Coding",
+    "url": "https://www.aibase.com/news/33113",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "Rabbit 为其 AI 硬件 R1 发布 OS3 系统，希望借 AI 智能体生态扭转早期口碑，公司称其为一次「重生」。",
+      "更新 OS3 后，R1 可作为便携语音遥控器，随时管理跨设备的 AI 智能体，并指挥它们访问其他设备上的文件和应用。",
+      "OS3 新增 Vibe Coding，支持用自然语言和简单简笔画生成应用与游戏并直接在 R1 上运行；Rabbit 目前没有重启 R1 量产的计划。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33113",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 48,
+      "actionable": 55,
+      "heat": 35,
+      "breadth": 45
+    },
+    "score": 47.2,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 108,
+      "x_spike_7d": 108.0
+    }
+  },
+  {
+    "id": "eve1225-openai-transformation-academy",
+    "title": "OpenAI 筹建 AI 转型学院并招聘全球负责人，最高年薪 40.5 万美元",
+    "url": "https://www.aibase.com/news/33100",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "据 Business Insider，OpenAI 本周发布招聘信息，宣布正在筹建 AI 转型学院，并公开招聘全球负责人，显示大模型公司正从参数竞争转向帮助组织真正用好 AI。",
+      "该职位位于旧金山，隶属 Technical Success 团队，最高年薪 40.5 万美元外加股权激励，不承担销售指标，更偏学术与战略协调。",
+      "学院的核心任务之一是培养企业内部的「AI 落地推动者」，并把培训扩展到公共部门。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33100",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 30,
+      "heat": 40,
+      "breadth": 50
+    },
+    "score": 42.0,
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 404,
+      "x_spike_7d": 239.0
+    }
+  },
+  {
+    "id": "eve1225-spacex-datacenters-opposition",
+    "title": "SpaceX 计划投入 1640 亿美元建 4 大 AI 算力基地，扩张遭多地居民抵制",
+    "url": "https://www.aibase.com/news/33103",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "据 Business Insider，马斯克旗下 SpaceX 正加速在美国扩张 AI 算力，计划投入 1640 亿美元建设四座超大规模数据中心，并承诺提供 1.05 万个建筑与承包岗位、不推高电价。",
+      "在亚利桑那州科奇斯县，一场关于 500 亿美元项目的听证会持续 10 小时，会前反对意见 519 条、支持 114 条，县官员最终仍附条件批准。",
+      "SpaceX 在孟菲斯等地出资改造学校、建设水处理厂等设施以平息舆论，但仍面临多起环境诉讼。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33103",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 55,
+      "actionable": 15,
+      "heat": 35,
+      "breadth": 55
+    },
+    "score": 39.0,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 133,
+      "x_spike_7d": 95.5
+    }
+  },
+  {
+    "id": "eve1225-metareal-work-ban",
+    "title": "日本翻译公司 MetaReal 实施「作业禁止令」：员工手动完成资料整理与撰稿需事先申请，否则扣绩效",
+    "url": "https://www.aibase.com/news/33114",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "日本翻译公司 MetaReal 于 12 月 22 日正式实施「作业禁止令」：母公司及子公司 Rozetta 的员工若想手动撰写资料、编辑文章或整理数据，须事先申请，未经批准擅自作业将被扣绩效分。",
+      "该政策 12 月 16 日起试运行；明确问题、判断是否该做及做得好不好、与人直接沟通三类工作保留给人类，资料整理与起草原则上交给 AI。",
+      "社长御石隼人表示，公司过去先问哪些能交给 AI，现在先问哪一步必须由人完成，并称仅靠口头鼓励难以打破旧习惯。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33114",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 45,
+      "actionable": 40,
+      "heat": 35,
+      "breadth": 50
+    },
+    "score": 42.0,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 137,
+      "x_spike_7d": 129.5
+    }
+  },
+  {
+    "id": "eve1225-apple-homeview-counterpoint",
+    "title": "CounterPoint：苹果押注 HomeView 把 Siri AI 带入客厅，兼容性仍是最大障碍",
+    "url": "https://www.aibase.com/news/33112",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "市场研究机构 CounterPoint Research 发布报告称，苹果将新设备 HomeView 定位为把 Siri AI 带入家庭的关键载体，以应对 Google Gemini 与 Amazon Alexa+ 的竞争。",
+      "苹果与 LG 电子共同开发了摄像头、门铃、门锁、温控器等七款配件，并与施耐德电气合作进入能源管理领域；但报告认为不支持 Matter 的旧家电难以直接接入 HomeKit，兼容性是生态扩张的最大障碍。",
+      "苹果将 HomeView 与 HomePod、Apple TV 一同计入可穿戴、家居与配件业务，该业务 2026 财年收入 355.8 亿美元，同比基本持平。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33112",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 42,
+      "actionable": 25,
+      "heat": 30,
+      "breadth": 55
+    },
+    "score": 35.8,
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 290,
+      "x_spike_7d": 35.0
+    }
+  },
+  {
+    "id": "eve1225-maven-pet-tracker",
+    "title": "Maven Pet 项圈式宠物健康追踪器实测：AI 助手 Companion 可解读异常，但仍有幻觉等问题",
+    "url": "https://www.aibase.com/news/33116",
+    "date": "2026-12-25",
+    "meta": "AIBase · 2026-12-25",
+    "bullets": [
+      "12 月 24 日 TechCrunch 报道了 Maven Pet 项圈式宠物健康追踪器的实测细节：传感器围绕心率、呼吸、饮水、睡眠、活动等建立 7 天基线并标记异常。",
+      "配套 App 可记录就诊、用药与症状并生成 3 个月报告；方案含硬件与订阅，每年 168 美元（或每月 25 美元，至少六个月）。",
+      "传感器续航约一周，无直连手机与 GPS；内测 AI 聊天助手「Companion」可结合记录解释呼吸波动，但只能问答，存在日期混淆、上下文丢失和幻觉。"
+    ],
+    "links": [
+      {
+        "label": "AIBase",
+        "title": null,
+        "url": "https://www.aibase.com/news/33116",
+        "date": "2026-12-25"
+      }
+    ],
+    "score_parts": {
+      "industry": 32,
+      "actionable": 35,
+      "heat": 30,
+      "breadth": 38
+    },
+    "score": 33.1,
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 19,
+      "x_spike_7d": 19.0
+    }
   }
 ]
