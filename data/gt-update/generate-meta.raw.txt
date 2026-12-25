@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -12,7 +12,7 @@
   },
   "pool": 646,
   "news": 10,
-  "news_window": "近 7 天（2026-12-19 ~ 2026-12-25）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 193 · 资讯束",
+  "news_window": "近 7 天（2026-12-20 ~ 2026-12-26）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 192 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,17 +79,29 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-24 19:15 ~ 12-25 19:15）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 28 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-25 06:02 ~ 12-26 06:02）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 22 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "Fireworks AI 评测：DeepSeek V4.1 Flash 1214 推理成本砍掉 98%，DeepSWE 完成率 80% 超越 GPT-6.3 Astra",
-      "url": "https://www.aibase.com/news/33096",
-      "score": 77.4,
-      "newest": "2026-12-24T20:27:50.784751+08:00",
+      "title": "智谱正式开源 7540 亿参数旗舰模型 GLM-5.4：采用 Loop Transformer 架构，权重上架 Hugging Face 并支持商用",
+      "url": "https://www.aibase.com/news/33118",
+      "score": 79.9,
+      "newest": "2026-12-25T20:13:37.131738+08:00",
       "bullets": [
-        "Fireworks AI 实测显示，开源模型 DeepSeek V4.1 Flash 1214 在软件工程基准 DeepSWE 上完成率达 80%（高于 GPT-6.3 Astra 的 77.8%），单次运行成本约 0.16 美元，仅为后者的约 1/44，推理成本最高可降 98%。",
-        "在网络安全基准 PWNBench 中排名第三，平均花费 5.28 美元即可识别 42% 已知漏洞；1000 美元预算的代码审计中发现 34 个潜在漏洞，并行工具调用能力较 10 月版明显增强。",
-        "报告同时提示其存在误调不存在工具（银行测试 284 次）与表格任务过度校验卡死等问题，企业落地仍需在自有框架下实测与后训练调优。"
+        "智谱 AI 在发布一个月后履约开源 GLM-5.4 模型权重，在 Hugging Face 提供 MXFP8 与 BF16 版本，支持本地部署、微调及商业用途。",
+        "该模型总参数 7540 亿，首次在旗舰模型中采用 Loop Transformer 架构，通过循环复用中间 28 层将等效深度从 78 层扩展至 106 层，官方称能力对标 2T–3T 参数规模模型。",
+        "GLM-5.4 已接入 SGLang 与 vLLM 等主流推理框架；第三方团队 RadixArk 同步推出 MXFP4-FP8 量化版本，体积缩减 45.5% 的同时 HumanEval 编程得分仍达 98.78%。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "Cognition 推出 Devin iOS 手机端：支持随时发起云端编程任务、实时语音沟通与 PR 审核合并",
+      "url": "https://www.aibase.com/news/33120",
+      "score": 69.3,
+      "newest": "2026-12-25T20:13:37.131738+08:00",
+      "bullets": [
+        "Cognition 正式将 AI 编程助手 Devin 带到 iPhone 与 iPad，开发者可在移动端发起任务、接收需决策推送，并在 Needs 列表中直接审阅或合并 Pull Request。",
+        "实际编码由云端 Devin 持续执行，关闭 App 也不中断；同时支持实时语音对话，便于通勤或步行时口头推进需求。",
+        "Android 版本也已在 Google Play 开启公测，且由 Devin 自身的 Bot 构建完成。"
       ],
       "sources": 1
     },
@@ -106,26 +118,26 @@
       "sources": 2
     },
     {
-      "title": "GitHub Copilot for JetBrains 更新：Automations 定时触发、内联聊天续聊与 MCP Elicitation 支持",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "score": 63.4,
-      "newest": "2026-12-25T03:35:18+08:00",
+      "title": "阿里发布音乐大模型 HappyShrimp 2.0 并开放 API：新增人声模仿、全能参考、精细编辑与 10 分钟长曲生成",
+      "url": "https://www.aibase.com/news/33122",
+      "score": 63.5,
+      "newest": "2026-12-25T20:13:37.131738+08:00",
       "bullets": [
-        "JetBrains 版 GitHub Copilot 新增 Automations 定时触发器（cron trigger，预览版），支持按计划自动执行任务并在运行详情页随时中止。",
-        "支持将内联聊天（Inline Chat）一键转入 Copilot Chat 续聊并保留未接受改动与历史记录，同时新增多种远程会话启动方式。",
-        "同步加入 MCP Elicitation 协议支持，并允许在自定义 HTTP 代理中排除内部主机，便于企业内网环境部署。"
+        "阿里音乐生成大模型 HappyShrimp 发布 2.0 版本并同步开放 API，主打从「随机抽卡」迈向「精细可控」的音乐创作。",
+        "人声模仿可还原唱腔、咬字习惯乃至地方口音，并支持双人声对唱与自然语言指定主歌、副歌及和声分配。",
+        "全能参考支持上传最多 3 段参考音频分别控制旋律、人声与风格，同时支持精细编辑和最长 10 分钟长曲生成。"
       ],
       "sources": 1
     },
     {
-      "title": "Figure 发布真实世界强化学习设施 The Loop：400 台 Figure03 机器人实现 5 分钟闭环迭代",
-      "url": "https://www.aibase.com/news/33098",
-      "score": 62.8,
-      "newest": "2026-12-24T20:27:50.784751+08:00",
+      "title": "Ideogram 推出 4.6 Layerize 智能图层拆解：一键将平面海报反拆为 20–120 个可编辑透明图层",
+      "url": "https://www.aibase.com/news/33119",
+      "score": 63.2,
+      "newest": "2026-12-25T20:13:37.131738+08:00",
       "bullets": [
-        "Figure 在同一建筑内集中部署 400 台 Figure03 人形机器人，围绕统一洗碗工位全自主作业，以约 5 分钟为周期完成试错数据上传、大模型微调与策略 OTA 下发闭环。",
-        "创始人 Brett Adcock 表示 The Loop 旨在让机器人通过物理世界交互积累经验；按测算区分 60% 与 56% 成功率每组需约 2400 次尝试，此前 Helix2.5 在 30 个未见家庭的 420 次测试中成功率约 56%。",
-        "目前 Figure 尚未公开设施选址、Helix 版本及安全重置机制，消费级开售仍需等待安全性与可靠性验证。"
+        "Ideogram 上线 4.6 Layerize 功能，可将扁平 JPG/PNG 海报一键拆分为约 20 个独立透明图层，复杂插画最高可拆至 120 层。",
+        "支持双击直接修改可编辑文字，移走主体元素后系统会自动补全背景空缺，免去改图重生成的繁琐流程。",
+        "官方称新功能速度提升 3 倍、成本降低 38%，在实测中分层更细腻稳定。"
       ],
       "sources": 1
     },
@@ -166,24 +178,14 @@
       "sources": 2
     },
     {
-      "title": "Claude Code 之父 Boris 如今的 CC 最佳实践",
-      "url": "https://waytoagi.feishu.cn/wiki/Q0O1wBvSji1aZek230bcFuNkn2g?from=from_copylink",
-      "score": 58.2,
-      "newest": "2026-12-25T03:58:47.836606+08:00",
+      "title": "Google DeepMind 发布 MultiVerse 基准：实测 12 个模型在跨应用日常任务中最高仍失误近三分之一",
+      "url": "https://www.aibase.com/news/33123",
+      "score": 56.6,
+      "newest": "2026-12-25T20:13:37.131738+08:00",
       "bullets": [
-        "整理 Claude Code 核心作者 Boris 最新的日常使用习惯与工作流配置，涵盖上下文管理、任务拆分与自动化验证。",
-        "面向高频使用终端编码 Agent 的工程师，提供可直接复用的提示策略与工程协作范式。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Agent Eval 全景图（2026.12）：12 条赛道与 5 把标尺，评估 Agent 是否值得部署",
-      "url": "https://waytoagi.feishu.cn/wiki/AMDnwfoDgis7NokpBcHcmp9tnef?from=from_copylink",
-      "score": 58.2,
-      "newest": "2026-12-25T03:58:47.836606+08:00",
-      "bullets": [
-        "系统梳理 2026 年底 Agent 评测体系，将主流评测划分为 12 条细分赛道并提炼 5 项核心衡量标尺。",
-        "面向准备将 Agent 投入生产环境的团队，提供上线前的可靠性、成本与效果评估框架。"
+        "Google DeepMind 推出 MultiVerse 评测基准，在模拟 Gmail、Slack 等多服务协作环境中测试 12 个主流 AI 模型，表现最佳的模型在近三分之一的日常任务中仍会出错。",
+        "基准重点考察信息缺失时的边界判断：例如改期邮件缺少明确时间时，若 Agent 擅自套用日历里的常规时间而非向用户确认，即判定失败。",
+        "研究指出，抑制不确定场景下的「过度脑补」并保留人类确认检查点，是 AI Agent 真正进入日常工作流的关键门槛。"
       ],
       "sources": 1
     },
@@ -202,20 +204,38 @@
   ],
   "focus_24h": [
     {
-      "title": "Fireworks AI 评测：DeepSeek V4.1 Flash 1214 推理成本砍掉 98%，DeepSWE 完成率 80% 超越 GPT-6.3 Astra",
-      "url": "https://www.aibase.com/news/33096",
-      "score": 77.4,
+      "title": "智谱正式开源 7540 亿参数旗舰模型 GLM-5.4：采用 Loop Transformer 架构，权重上架 Hugging Face 并支持商用",
+      "url": "https://www.aibase.com/news/33118",
+      "score": 79.9,
       "bullets": [
-        "Fireworks AI 实测显示，开源模型 DeepSeek V4.1 Flash 1214 在软件工程基准 DeepSWE 上完成率达 80%（高于 GPT-6.3 Astra 的 77.8%），单次运行成本约 0.16 美元，仅为后者的约 1/44，推理成本最高可降 98%。",
-        "在网络安全基准 PWNBench 中排名第三，平均花费 5.28 美元即可识别 42% 已知漏洞；1000 美元预算的代码审计中发现 34 个潜在漏洞，并行工具调用能力较 10 月版明显增强。",
-        "报告同时提示其存在误调不存在工具（银行测试 284 次）与表格任务过度校验卡死等问题，企业落地仍需在自有框架下实测与后训练调优。"
+        "智谱 AI 在发布一个月后履约开源 GLM-5.4 模型权重，在 Hugging Face 提供 MXFP8 与 BF16 版本，支持本地部署、微调及商业用途。",
+        "该模型总参数 7540 亿，首次在旗舰模型中采用 Loop Transformer 架构，通过循环复用中间 28 层将等效深度从 78 层扩展至 106 层，官方称能力对标 2T–3T 参数规模模型。",
+        "GLM-5.4 已接入 SGLang 与 vLLM 等主流推理框架；第三方团队 RadixArk 同步推出 MXFP4-FP8 量化版本，体积缩减 45.5% 的同时 HumanEval 编程得分仍达 98.78%。"
       ],
       "links": [
         {
-          "label": "AIBase",
-          "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
-          "url": "https://www.aibase.com/news/33096",
-          "date": "2026-12-24"
+          "label": "AIbase",
+          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
+          "url": "https://www.aibase.com/news/33118",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "title": "Cognition 推出 Devin iOS 手机端：支持随时发起云端编程任务、实时语音沟通与 PR 审核合并",
+      "url": "https://www.aibase.com/news/33120",
+      "score": 69.3,
+      "bullets": [
+        "Cognition 正式将 AI 编程助手 Devin 带到 iPhone 与 iPad，开发者可在移动端发起任务、接收需决策推送，并在 Needs 列表中直接审阅或合并 Pull Request。",
+        "实际编码由云端 Devin 持续执行，关闭 App 也不中断；同时支持实时语音对话，便于通勤或步行时口头推进需求。",
+        "Android 版本也已在 Google Play 开启公测，且由 Devin 自身的 Bot 构建完成。"
+      ],
+      "links": [
+        {
+          "label": "AIbase",
+          "title": "Devin发布iOS手机端，写代码不必守着电脑",
+          "url": "https://www.aibase.com/news/33120",
+          "date": ""
         }
       ]
     },
@@ -239,24 +259,6 @@
           "label": "AIBase",
           "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
           "url": "https://www.aibase.com/news/33107",
-          "date": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "title": "GitHub Copilot for JetBrains 更新：Automations 定时触发、内联聊天续聊与 MCP Elicitation 支持",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "score": 63.4,
-      "bullets": [
-        "JetBrains 版 GitHub Copilot 新增 Automations 定时触发器（cron trigger，预览版），支持按计划自动执行任务并在运行详情页随时中止。",
-        "支持将内联聊天（Inline Chat）一键转入 Copilot Chat 续聊并保留未接受改动与历史记录，同时新增多种远程会话启动方式。",
-        "同步加入 MCP Elicitation 协议支持，并允许在自定义 HTTP 代理中排除内部主机，便于企业内网环境部署。"
-      ],
-      "links": [
-        {
-          "label": "Official AI",
-          "title": "Automations cron trigger and more in Copilot for JetBrains",
-          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
           "date": "2026-12-25"
         }
       ]

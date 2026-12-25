@@ -1,450 +1,122 @@
 {
-  "grok48_looped": {
-    "query": "(\"Grok 4.8\" OR \"Grok4.8\" OR \"Grok 4.9\") -is:retweet",
-    "x_posts_7d": 8259,
-    "x_spike_7d": 2169.0,
-    "x_pts": 20,
-    "days": [
-      971,
-      812,
-      512,
-      970,
-      856,
-      858,
-      1621,
-      1659
-    ]
+  "morn26-zhipu-glm54-oss": {
+    "query": "(\"GLM-5.4\" OR \"GLM 5.4\") -is:retweet",
+    "counts": [
+      9,
+      251,
+      182,
+      153,
+      199,
+      1205,
+      1811,
+      975
+    ],
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4785,
+      "x_spike_7d": 4718
+    },
+    "heat": 55
   },
-  "lingguang_ai_wish": {
-    "query": "(灵光 (许愿 OR \"AI许愿\" OR 愿望)) -is:retweet",
-    "x_posts_7d": 32,
-    "x_spike_7d": 24.5,
-    "x_pts": 0,
-    "days": [
-      1,
+  "morn26-devin-ios-app": {
+    "query": "(Devin (iOS OR iPhone OR iPad OR \"mobile app\" OR 手机端) (Cognition OR app OR coding OR 代码)) -is:retweet",
+    "counts": [
       1,
       3,
-      1,
-      0,
-      13,
-      9,
-      4
-    ]
-  },
-  "antigravity_holiday_reset": {
-    "query": "(Antigravity (quota OR 配额 OR reset OR 重置 OR holiday)) -is:retweet",
-    "x_posts_7d": 4049,
-    "x_spike_7d": 1776.5,
-    "x_pts": 20,
-    "days": [
-      303,
-      346,
-      276,
-      382,
-      310,
-      476,
-      725,
-      1231
-    ]
-  },
-  "epic_fortnite_ai_cheat": {
-    "query": "((Fortnite OR \"堡垒之夜\") (AI) (cheat OR cheating OR ban OR 封禁 OR 作弊 OR Skydive)) -is:retweet",
-    "x_posts_7d": 267,
-    "x_spike_7d": 237.0,
-    "x_pts": 10,
-    "days": [
-      4,
-      4,
-      14,
-      46,
-      74,
-      68,
-      41,
-      16
-    ]
-  },
-  "meta_glasses_netherlands": {
-    "query": "(Meta (glasses OR 眼镜 OR 智能眼镜) (Netherlands OR Dutch OR 荷兰)) -is:retweet",
-    "x_posts_7d": 1924,
-    "x_spike_7d": 1924.0,
-    "x_pts": 20,
-    "days": [
-      0,
-      0,
-      0,
-      1,
-      1,
-      43,
-      1302,
-      577
-    ]
-  },
-  "anthropic_books_panama": {
-    "query": "(Anthropic (books OR 图书 OR Panama OR 扫描)) -is:retweet",
-    "x_posts_7d": 1940,
-    "x_spike_7d": 1332.5,
-    "x_pts": 20,
-    "days": [
-      81,
-      220,
-      290,
-      308,
-      234,
-      225,
-      342,
-      240
-    ]
-  },
-  "spacex_datacenters_opposition": {
-    "query": "(SpaceX (\"data center\" OR \"data centers\" OR 数据中心 OR 算力) (residents OR opposition OR 居民 OR 反对)) -is:retweet",
-    "x_posts_7d": 133,
-    "x_spike_7d": 95.5,
-    "x_pts": 5,
-    "days": [
       5,
       6,
-      12,
-      17,
-      31,
-      30,
-      23,
-      9
-    ]
+      123,
+      255,
+      93,
+      36
+    ],
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 522,
+      "x_spike_7d": 515
+    },
+    "heat": 45
   },
-  "singapore_healthcare_breach": {
-    "query": "(Singapore (healthcare OR NHG OR Synapxe) (breach OR leak OR 泄露)) -is:retweet",
-    "x_posts_7d": 59,
-    "x_spike_7d": 59.0,
-    "x_pts": 5,
-    "days": [
+  "morn26-ali-happyshrimp2": {
+    "query": "(\"HappyShrimp\" OR \"HappyShrimp2.0\" OR \"HappyShrimp 2.0\") -is:retweet",
+    "counts": [
+      0,
       1,
       0,
       0,
       0,
+      4,
+      4,
+      67
+    ],
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 76,
+      "x_spike_7d": 76
+    },
+    "heat": 35
+  },
+  "morn26-ideogram-layerize": {
+    "query": "(Ideogram Layerize) -is:retweet",
+    "counts": [
       0,
       0,
-      30,
+      0,
+      0,
+      52,
+      72,
+      62,
+      41
+    ],
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 227,
+      "x_spike_7d": 227
+    },
+    "heat": 40
+  },
+  "morn26-deepmind-multiverse": {
+    "query": "(DeepMind MultiVerse) -is:retweet",
+    "counts": [
+      0,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
       28
-    ]
+    ],
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 31,
+      "x_spike_7d": 31
+    },
+    "heat": 30
   },
-  "wu_yonghui_seed": {
-    "query": "(\"Wu Yonghui\" OR 吴永辉 OR \"Yonghui Wu\") -is:retweet",
-    "x_posts_7d": 1277,
-    "x_spike_7d": 1209.5,
-    "x_pts": 20,
-    "days": [
-      23,
-      9,
-      34,
-      79,
-      191,
-      212,
-      416,
-      313
-    ]
-  },
-  "openai_transformation_academy": {
-    "query": "(OpenAI (academy OR 学院 OR \"transformation academy\")) -is:retweet",
-    "x_posts_7d": 404,
-    "x_spike_7d": 239.0,
-    "x_pts": 10,
-    "days": [
-      22,
-      46,
-      58,
-      63,
-      47,
-      59,
-      59,
-      50
-    ]
-  },
-  "maven_pet": {
-    "query": "(\"Maven Pet\" OR MavenPet) -is:retweet",
-    "x_posts_7d": 19,
-    "x_spike_7d": 19.0,
-    "x_pts": 0,
-    "days": [
+  "morn26-claude-bike-nyc": {
+    "query": "(\"Bike Around NYC\" OR (\"Anmol Tukrel\" Claude)) -is:retweet",
+    "counts": [
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      12,
-      7
-    ]
-  },
-  "things_mcp": {
-    "query": "(Things MCP (Cultured OR ChatGPT OR Claude OR 待办)) -is:retweet",
-    "x_posts_7d": 794,
-    "x_spike_7d": 336.5,
-    "x_pts": 10,
-    "days": [
-      61,
-      61,
-      63,
-      111,
-      122,
-      138,
-      141,
-      97
-    ]
-  },
-  "metareal_work_ban": {
-    "query": "((MetaReal OR Rozetta OR ロゼッタ) AI) -is:retweet",
-    "x_posts_7d": 137,
-    "x_spike_7d": 129.5,
-    "x_pts": 5,
-    "days": [
-      1,
-      7,
-      1,
-      1,
-      33,
-      24,
-      43,
-      27
-    ]
-  },
-  "rabbit_r1_os3": {
-    "query": "(Rabbit R1 (OS3 OR \"OS 3\")) -is:retweet",
-    "x_posts_7d": 108,
-    "x_spike_7d": 108.0,
-    "x_pts": 5,
-    "days": [
-      1,
-      0,
-      1,
       1,
       0,
       0,
-      40,
-      65
-    ]
-  },
-  "apple_homeview": {
-    "query": "(Apple HomeView) -is:retweet",
-    "x_posts_7d": 290,
-    "x_spike_7d": 35.0,
-    "x_pts": 0,
-    "days": [
-      34,
-      35,
-      21,
-      58,
-      41,
-      50,
-      38,
-      13
-    ]
-  },
-  "openai_eim1_report": {
-    "query": "(\"EIM-1\" OR EIM1 OR \"sonnet for another machine\") -is:retweet",
-    "x_posts_7d": 12435,
-    "x_spike_7d": 12435.0,
-    "x_pts": 30,
-    "days": [
-      0,
-      0,
-      216,
-      6334,
-      1776,
-      662,
-      2562,
-      885
-    ]
-  },
-  "fireworks_deepseek_v41_deepswe": {
-    "query": "(Fireworks \"DeepSeek V4.1 Flash\") OR (\"DeepSeek V4.1 Flash\" \"DeepSWE\") -is:retweet",
-    "x_posts_7d": 364,
-    "x_spike_7d": 281.5,
-    "x_pts": 10,
-    "days": [
+      20,
       11,
-      25,
-      23,
-      30,
-      45,
-      64,
-      100,
-      66
-    ]
-  },
-  "copilot_jetbrains_cron": {
-    "query": "(\"Copilot for JetBrains\" (\"cron\" OR \"Automations\" OR \"MCP elicitation\")) -is:retweet",
-    "x_posts_7d": 32,
-    "x_spike_7d": 32.0,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      12,
-      20
-    ]
-  },
-  "figure_the_loop_rl": {
-    "query": "(Figure \"The Loop\" (\"Figure 03\" OR \"Figure03\" OR robot OR robots OR 机器人)) -is:retweet",
-    "x_posts_7d": 682,
-    "x_spike_7d": 667.0,
-    "x_pts": 15,
-    "days": [
-      2,
-      2,
-      4,
       8,
-      156,
-      297,
-      178,
-      35
-    ]
-  },
-  "boris_cc_best_practices": {
-    "query": "(Boris \"Claude Code\" (\"best practices\" OR \"最佳实践\")) -is:retweet",
-    "x_posts_7d": 30,
-    "x_spike_7d": 22.5,
-    "x_pts": 0,
-    "days": [
-      1,
-      2,
-      2,
-      1,
-      4,
-      8,
-      11,
-      1
-    ]
-  },
-  "agent_eval_panorama": {
-    "query": "(\"Agent Eval\" \"全景图\") OR (\"Agent Eval\" \"12 条赛道\") -is:retweet",
-    "x_posts_7d": 4,
-    "x_spike_7d": 4.0,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      3,
-      1
-    ]
-  },
-  "anthropic_nextgen_product": {
-    "query": "(Anthropic (\"下一代模型\" OR \"next-generation\" OR \"build products\") (\"做产品\" OR \"product\")) -is:retweet",
-    "x_posts_7d": 169,
-    "x_spike_7d": 146.5,
-    "x_pts": 5,
-    "days": [
-      3,
-      16,
-      26,
-      40,
-      23,
-      28,
-      29,
-      4
-    ]
-  },
-  "minimax_bunny_harness": {
-    "query": "\"MiniMax Bunny\" -is:retweet",
-    "x_posts_7d": 25,
-    "x_spike_7d": 25.0,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      1,
-      5,
-      19
-    ]
-  },
-  "openai_ive_retail_store": {
-    "query": "(OpenAI (\"Jony Ive\" OR \"艾维\") (\"store\" OR \"stores\" OR \"retail\" OR \"experience space\" OR \"实体店\" OR \"体验空间\")) -is:retweet",
-    "x_posts_7d": 65,
-    "x_spike_7d": 65.0,
-    "x_pts": 5,
-    "days": [
-      0,
-      1,
-      0,
-      2,
-      0,
-      0,
-      47,
-      15
-    ]
-  },
-  "voice_local_agent_oss": {
-    "query": "(\"声控\" \"Agent\" 开源) -is:retweet",
-    "x_posts_7d": 317,
-    "x_spike_7d": 62.0,
-    "x_pts": 5,
-    "days": [
-      42,
-      34,
-      185,
-      40,
-      0,
-      1,
-      15,
-      0
-    ]
-  },
-  "gemini_neon_note_skill": {
-    "query": "(\"Gemini Neon\" Skill) OR (\"图文笔记\" \"Gemini Neon\") -is:retweet",
-    "x_posts_7d": 71,
-    "x_spike_7d": 63.5,
-    "x_pts": 5,
-    "days": [
-      1,
-      8,
-      13,
-      10,
-      13,
-      18,
-      5,
-      3
-    ]
-  },
-  "ai_anim_director_skill": {
-    "query": "(\"动画导演\" Skill) OR (\"AI动画\" Skill) -is:retweet",
-    "x_posts_7d": 45,
-    "x_spike_7d": 37.5,
-    "x_pts": 0,
-    "days": [
-      1,
-      1,
-      9,
-      8,
-      4,
-      2,
-      12,
-      8
-    ]
-  },
-  "hello_mona_chatgpt_mv": {
-    "query": "(\"Hello Mona\" ChatGPT) -is:retweet",
-    "x_posts_7d": 0,
-    "x_spike_7d": 0.0,
-    "x_pts": 0,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
-    ]
+      9
+    ],
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 49,
+      "x_spike_7d": 49
+    },
+    "heat": 30
   }
 }
