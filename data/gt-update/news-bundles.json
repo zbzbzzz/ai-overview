@@ -111712,5 +111712,250 @@
       "x_spike_7d": 53
     },
     "score": 49.2
+  },
+  {
+    "id": "morn27-github-secret-scanning-anthropic-baseten",
+    "title": "GitHub Secret Scanning 新增 Anthropic 与 Baseten 密钥检测，并默认开启 Anthropic OAuth 推送保护",
+    "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+    "date": "2026-12-26",
+    "meta": "",
+    "bullets": [
+      "GitHub 扩展 Secret Scanning 检测范围，新增 Anthropic OAuth 访问令牌/刷新令牌/客户端密钥、Baseten API Key 等密钥识别规则。",
+      "开启 Push Protection 后，包含 Anthropic OAuth 令牌与客户端密钥的提交将被默认拦截，减少凭据意外推送到仓库的风险。",
+      "公开仓库中一旦检出 Baseten API Key，GitHub 将通过合作计划直接通知 Baseten 触发撤销或轮换；更新面向公开仓库免费开放，私有与内部仓库需 GitHub Secret Protection。"
+    ],
+    "links": [
+      {
+        "label": "Official AI",
+        "title": "Secret scanning adds Anthropic and Baseten detectors",
+        "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+        "date": "2026-12-26",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 78,
+      "heat": 30,
+      "breadth": 76
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 10,
+      "x_spike_7d": 10
+    },
+    "score": 64.2
+  },
+  {
+    "id": "morn27-waytoagi-agent-rsi-gepa",
+    "title": "万字长文拆解 Agent RSI（Harness 自进化）：六层谱系、GEPA 完整推演与工程落地教程",
+    "url": "https://waytoagi.feishu.cn/wiki/KzV2w89IDiO6m6k09aJcsCeEn9g?from=from_copylink",
+    "date": "2026-12-27",
+    "meta": "",
+    "bullets": [
+      "系统梳理 Agent 递归自进化（Harness 自进化）的 6 层演进谱系，讨论如何在不更换或重训底座模型的前提下持续提升系统表现。",
+      "结合搜索出错的真实案例，完整推演 GEPA 方法如何让 Agent 自主分析失败记录、迭代改进提示词并在新任务上验证效果。",
+      "提供从错误归因到闭环验证的工程落地思路，适合正在搭建复杂 Agent 工作流的开发者参考。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "万字长文：一文读懂 Agent RSI（Harness 自进化）——六层谱系、GEPA 完整推演与工程落地教程",
+        "url": "https://waytoagi.feishu.cn/wiki/KzV2w89IDiO6m6k09aJcsCeEn9g?from=from_copylink",
+        "date": "2026-12-27",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 76,
+      "heat": 30,
+      "breadth": 60
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 31,
+      "x_spike_7d": 31
+    },
+    "score": 59.6
+  },
+  {
+    "id": "morn27-waytoagi-claude-memory-dream",
+    "title": "从零看懂 Claude 记忆机制：为什么 Agent 需要“做梦”？",
+    "url": "https://waytoagi.feishu.cn/wiki/NPsKwLFXMiFVliktocGcDC7cnRe?from=from_copylink",
+    "date": "2026-12-27",
+    "meta": "",
+    "bullets": [
+      "围绕同一项目新开会话后 Claude 仍能记住既有规范与历史踩坑的体验，拆解其跨会话记忆的底层设计逻辑。",
+      "重点解析类似人类“做梦”的离线记忆整理与压缩机制，说明 Agent 为何需要周期性提炼上下文而非无限堆叠原始记录。",
+      "适合希望为自有 Coding Agent 或长期助手设计记忆架构的工程团队参考。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "从零看懂 Claude 记忆：为什么需要“做梦”？",
+        "url": "https://waytoagi.feishu.cn/wiki/NPsKwLFXMiFVliktocGcDC7cnRe?from=from_copylink",
+        "date": "2026-12-27",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 66,
+      "heat": 35,
+      "breadth": 68
+    },
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 105,
+      "x_spike_7d": 105
+    },
+    "score": 56.8
+  },
+  {
+    "id": "morn27-waytoagi-persistent-agent-framework",
+    "title": "持久智能体执行框架拆解：架构、状态与控制",
+    "url": "https://waytoagi.feishu.cn/wiki/DtPywoMVpibtyqkzXcAc92q6nph?from=from_copylink",
+    "date": "2026-12-27",
+    "meta": "",
+    "bullets": [
+      "以跨天排查系统故障等真实场景为切入点，探讨智能体如何从一次性问答升级为可持续运行的持久执行体。",
+      "从整体架构、状态持久化与控制回路三个维度，拆解长期记忆、主动触发任务、权限边界约束以及崩溃后断点续跑的实现方案。",
+      "面向需要构建长周期自动化运维或后台执行 Agent 的研发团队。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "持久智能体的执行框架：架构、状态与控制",
+        "url": "https://waytoagi.feishu.cn/wiki/DtPywoMVpibtyqkzXcAc92q6nph?from=from_copylink",
+        "date": "2026-12-27",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 56,
+      "actionable": 70,
+      "heat": 30,
+      "breadth": 58
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 19,
+      "x_spike_7d": 19
+    },
+    "score": 55.2
+  },
+  {
+    "id": "morn27-waytoagi-agent-sandbox-infra",
+    "title": "下一代存算分离 Agent Sandbox Infra 架构思考：解决虚拟机空转与高算力成本难题",
+    "url": "https://waytoagi.feishu.cn/wiki/SJ6jwUEN0iYfiVkzBnjc4mwonbe?from=from_copylink",
+    "date": "2026-12-27",
+    "meta": "",
+    "bullets": [
+      "指出传统 Agent 沙箱在轻量文件读写时仍需唤醒整台虚拟机并伴随分钟级空转的隐形成本问题。",
+      "随着 Agent 承担视频生成、3D 渲染等高算力任务，文章提出存算分离的新一代 Sandbox Infra 方案，按需弹性调度计算与持久化存储。",
+      "同时梳理了该架构在冷启动延迟、状态一致性与安全隔离上的实际落地挑战。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "我视野里的下一代存算分离 Agent Sandbox Infra",
+        "url": "https://waytoagi.feishu.cn/wiki/SJ6jwUEN0iYfiVkzBnjc4mwonbe?from=from_copylink",
+        "date": "2026-12-27",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 62,
+      "heat": 30,
+      "breadth": 52
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3,
+      "x_spike_7d": 3
+    },
+    "score": 53.0
+  },
+  {
+    "id": "morn27-waytoagi-8-rag-architectures",
+    "title": "8 种核心 RAG 架构动态流程图解：附运行过程、适用场景与成本对比",
+    "url": "https://waytoagi.feishu.cn/wiki/Zk57wVCGniPjHYk0GYwccdJYn7e?from=from_copylink",
+    "date": "2026-12-27",
+    "meta": "",
+    "bullets": [
+      "针对 AI 知识库“30 分钟能搭完、3 个月难好用”的常见痛点，用动态流程图直观拆解 8 种主流 RAG 架构。",
+      "覆盖提问自动改写、有效信息筛选、跨文档多跳检索等关键环节，解释换种问法搜不到或召回过期资料的根因。",
+      "每种架构均给出实际运行链路、适用业务场景与成本对比，便于工程选型。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "8 种核心 RAG 架构：动态流程图解",
+        "url": "https://waytoagi.feishu.cn/wiki/Zk57wVCGniPjHYk0GYwccdJYn7e?from=from_copylink",
+        "date": "2026-12-27",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 46,
+      "actionable": 72,
+      "heat": 30,
+      "breadth": 66
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 10,
+      "x_spike_7d": 10
+    },
+    "score": 52.6
+  },
+  {
+    "id": "morn27-waytoagi-kling45-45s-animation",
+    "title": "45 秒 AI 动画短片《当世界不再刻薄》全流程复盘：6 款生图模型横评与可灵 4.5 一镜到底",
+    "url": "https://waytoagi.feishu.cn/wiki/FPHpw1RjmiyeiYkcIbhcsRsLnWb?from=from_copylink",
+    "date": "2026-12-27",
+    "meta": "",
+    "bullets": [
+      "作者复盘 45 秒爆款 AI 动画短片《当世界不再刻薄》从创意构思到成片的完整制作流程。",
+      "横向评测 6 款生图模型，拆解如何兼顾 3D 立体感与手绘质感的“三渲二”画风，并保持角色跨十余个场景的一致性。",
+      "详细分享使用可灵 4.5 实现丝滑一镜到底的提示词与运镜技巧，对 AI 视频与动画创作者具备直接参考价值。"
+    ],
+    "links": [
+      {
+        "label": "WayToAGI",
+        "title": "做了一支 45 秒 AI 动画短片，意外爆了：我是怎么做出「电影级三渲二」与丝滑一镜到底的？（全流程复盘）",
+        "url": "https://waytoagi.feishu.cn/wiki/FPHpw1RjmiyeiYkcIbhcsRsLnWb?from=from_copylink",
+        "date": "2026-12-27",
+        "same_event": true
+      }
+    ],
+    "score_parts": {
+      "industry": 44,
+      "actionable": 66,
+      "heat": 30,
+      "breadth": 54
+    },
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3,
+      "x_spike_7d": 3
+    },
+    "score": 48.8
   }
 ]
