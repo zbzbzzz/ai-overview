@@ -1,51 +1,218 @@
-{
-  "morn27-github-secret-scanning-anthropic-baseten": {
-    "heat": 30,
+[
+  {
+    "id": "morn28-deepmind-cryptanalysis",
+    "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
+    "score": 79.9,
+    "heat": 85,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 6,
+      "x_posts_7d": 329,
+      "x_spike_7d": 329
+    }
+  },
+  {
+    "id": "morn28-openai-bsd",
+    "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
+    "score": 78.6,
+    "heat": 67,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 813,
+      "x_spike_7d": 580.5
+    }
+  },
+  {
+    "id": "morn28-us-trace-act",
+    "title": "美国两党 TRACE 法案拟要求下载部分公开 AI 模型前进行身份核验，引发数字权利组织反对",
+    "score": 68.9,
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 251,
+      "x_spike_7d": 206
+    }
+  },
+  {
+    "id": "morn28-intel-gpu-d270",
+    "title": "Intel 公布 GPU D270 软件栈进展：面向大模型与智能体推理做好开源生态适配",
+    "score": 64.6,
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 78,
+      "x_spike_7d": 78
+    }
+  },
+  {
+    "id": "morn28-orlando-artex",
+    "title": "美国佛州医疗集团 Orlando Health 证实遭遇 AI 黑客工具 ARTEX 攻击，被迫下线部分 IT 系统",
+    "score": 64.6,
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 352,
+      "x_spike_7d": 352
+    }
+  },
+  {
+    "id": "morn28-epoch-nvidia-euv",
+    "title": "Epoch AI 测算：Nvidia AI 芯片已占用全球 EUV 光刻机产能的 6%–9%（2023 年仅约 1%）",
     "score": 64.2,
-    "x_score": 0,
-    "x_posts_7d": 44,
-    "x_spike_7d": 44
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 79,
+      "x_spike_7d": 71.5
+    }
   },
-  "morn27-waytoagi-agent-rsi-gepa": {
+  {
+    "id": "morn28-cloudsmith-skill",
+    "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表（AI Skill Registry）",
+    "score": 62.8,
     "heat": 30,
-    "score": 59.6,
-    "x_score": 0,
-    "x_posts_7d": 32,
-    "x_spike_7d": 24.5
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    }
   },
-  "morn27-waytoagi-claude-memory-dream": {
-    "heat": 30,
-    "score": 55.8,
-    "x_score": 0,
-    "x_posts_7d": 106,
-    "x_spike_7d": 38.5
+  {
+    "id": "morn28-tencent-hy-world-3",
+    "title": "腾讯混元 Hy World 3 获外媒聚焦：借助编码智能体将文生/图生 3D 世界转化为可编辑对象",
+    "score": 62,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 175,
+      "x_spike_7d": 175
+    }
   },
-  "morn27-waytoagi-persistent-agent-framework": {
-    "heat": 30,
-    "score": 55.2,
-    "x_score": 0,
-    "x_posts_7d": 19,
-    "x_spike_7d": 0
+  {
+    "id": "morn28-caixin-ai-payment",
+    "title": "财新报道：黑客利用 AI 工具攻击关联 50 余家中国第三方支付机构的结算账户",
+    "score": 60.8,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 131,
+      "x_spike_7d": 131
+    }
   },
-  "morn27-waytoagi-agent-sandbox-infra": {
+  {
+    "id": "morn28-poisonless-poisoning",
+    "title": "研究提出「无毒投毒（Poisonless Poisoning）」：仅微调训练提示词即可向 AI 模型植入后门",
+    "score": 60.6,
     "heat": 30,
-    "score": 53.0,
-    "x_score": 0,
-    "x_posts_7d": 4,
-    "x_spike_7d": 4
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 24,
+      "x_spike_7d": 16.5
+    }
   },
-  "morn27-waytoagi-8-rag-architectures": {
-    "heat": 30,
-    "score": 52.6,
-    "x_score": 0,
-    "x_posts_7d": 11,
-    "x_spike_7d": 11
+  {
+    "id": "morn28-codex-claude-compaction",
+    "title": "Context Engineering：从拆解 Codex 与 Claude Code 的上下文压缩（Compaction）讲起",
+    "score": 60.6,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 90,
+      "x_spike_7d": 90
+    }
   },
-  "morn27-waytoagi-kling45-45s-animation": {
+  {
+    "id": "morn28-openai-30k-lines",
+    "title": "OpenAI 内部工程实践曝光：用 GPT-6.3 Astra 持续模式一次删掉 3 万行冗余代码，关键审批仍由人把关",
+    "score": 58.6,
     "heat": 30,
-    "score": 48.8,
-    "x_score": 0,
-    "x_posts_7d": 4,
-    "x_spike_7d": 4
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2,
+      "x_spike_7d": 2
+    }
+  },
+  {
+    "id": "morn28-superintelligence-1",
+    "title": "CyberTofue 开源 72.9M 超小参数推理模型 Superintelligence 1（Apache-2.0，含完整训练配方）",
+    "score": 57,
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 49,
+      "x_spike_7d": 49
+    }
+  },
+  {
+    "id": "morn28-ft-ai-debt-cds",
+    "title": "金融时报（FT）：AI 债务违约保险成本飙升至历史新高",
+    "score": 56.4,
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 47,
+      "x_spike_7d": 24.5
+    }
+  },
+  {
+    "id": "morn28-arc-agi-3",
+    "title": "ARC-AGI-3 基准年度进展：AI 模型最高分自 3 月的 0.5% 大幅攀升",
+    "score": 56.4,
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 207,
+      "x_spike_7d": 207
+    }
+  },
+  {
+    "id": "morn28-hinton-chernobyl",
+    "title": "「AI 教父」Geoffrey Hinton 警告：若缺乏有效管控，AI 行业或在 2027 年迎来「切尔诺贝利时刻」",
+    "score": 55.6,
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 58,
+      "x_spike_7d": 58
+    }
+  },
+  {
+    "id": "morn28-nscale-anthropic",
+    "title": "州监管机构证实 Nscale 为 Anthropic 建设的数据中心工地发生结构坍塌",
+    "score": 49.6,
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 100,
+      "x_spike_7d": 100
+    }
+  },
+  {
+    "id": "morn28-japan-gyurareru",
+    "title": "日本 2026 年度词汇出炉：「gyurareru」指代因人工智能而失业",
+    "score": 45.2,
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 107,
+      "x_spike_7d": 107
+    }
   }
-}
+]

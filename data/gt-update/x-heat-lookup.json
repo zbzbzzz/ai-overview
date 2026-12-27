@@ -1,114 +1,200 @@
 {
-  "morn27-github-secret-scanning-anthropic-baseten": {
-    "query": "(\"secret scanning\" (Anthropic OR Baseten)) -is:retweet",
-    "counts": [
-      0,
-      1,
-      0,
-      0,
-      0,
-      2,
-      15,
-      26
-    ],
-    "total": 44,
-    "spike": 44,
-    "x_score": 0
+  "morn28-deepmind-cryptanalysis": {
+    "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
+    "query": "(\"cryptanalysis safeguards\" OR (Gemini cryptanalysis)) -is:retweet",
+    "heat": 85,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 6,
+      "x_posts_7d": 329,
+      "x_spike_7d": 329
+    }
   },
-  "morn27-waytoagi-agent-rsi-gepa": {
-    "query": "(\"Agent RSI\" OR (\"Harness\" \"GEPA\")) -is:retweet",
-    "counts": [
-      2,
-      1,
-      7,
-      5,
-      3,
-      5,
-      7,
-      2
-    ],
-    "total": 32,
-    "spike": 24.5,
-    "x_score": 0
+  "morn28-openai-bsd": {
+    "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
+    "query": "(OpenAI (\"BSD conjecture\" OR \"Birch and Swinnerton-Dyer\")) -is:retweet",
+    "heat": 67,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 813,
+      "x_spike_7d": 580.5
+    }
   },
-  "morn27-waytoagi-claude-memory-dream": {
-    "query": "(Claude (memory OR 记忆) (dream OR dreaming OR \"做梦\")) -is:retweet",
-    "counts": [
-      9,
-      25,
-      10,
-      11,
-      16,
-      10,
-      19,
-      6
-    ],
-    "total": 106,
-    "spike": 38.5,
-    "x_score": 0
+  "morn28-us-trace-act": {
+    "title": "美国两党 TRACE 法案拟要求下载部分公开 AI 模型前进行身份核验，引发数字权利组织反对",
+    "query": "(\"TRACE Act\" AI OR (\"identity checks\" \"AI models\")) -is:retweet",
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 251,
+      "x_spike_7d": 206
+    }
   },
-  "morn27-waytoagi-persistent-agent-framework": {
-    "query": "(\"持久智能体\" OR (\"persistent agent\" \"framework\")) -is:retweet",
-    "counts": [
-      3,
-      4,
-      1,
-      3,
-      3,
-      3,
-      1,
-      1
-    ],
-    "total": 19,
-    "spike": 0,
-    "x_score": 0
+  "morn28-intel-gpu-d270": {
+    "title": "Intel 公布 GPU D270 软件栈进展：面向大模型与智能体推理做好开源生态适配",
+    "query": "(\"Intel GPU D270\" OR \"GPU D270\") -is:retweet",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 78,
+      "x_spike_7d": 78
+    }
   },
-  "morn27-waytoagi-agent-sandbox-infra": {
-    "query": "(\"Agent Sandbox\" (\"存算分离\" OR \"sandbox infra\")) -is:retweet",
-    "counts": [
-      0,
-      0,
-      0,
-      1,
-      0,
-      1,
-      1,
-      1
-    ],
-    "total": 4,
-    "spike": 4,
-    "x_score": 0
+  "morn28-orlando-artex": {
+    "title": "美国佛州医疗集团 Orlando Health 证实遭遇 AI 黑客工具 ARTEX 攻击，被迫下线部分 IT 系统",
+    "query": "(\"Orlando Health\" ARTEX) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 352,
+      "x_spike_7d": 352
+    }
   },
-  "morn27-waytoagi-8-rag-architectures": {
-    "query": "(\"8 种核心 RAG\" OR \"8 RAG architectures\") -is:retweet",
-    "counts": [
-      0,
-      0,
-      2,
-      1,
-      1,
-      3,
-      3,
-      1
-    ],
-    "total": 11,
-    "spike": 11,
-    "x_score": 0
+  "morn28-epoch-nvidia-euv": {
+    "title": "Epoch AI 测算：Nvidia AI 芯片已占用全球 EUV 光刻机产能的 6%–9%（2023 年仅约 1%）",
+    "query": "(Nvidia EUV (\"Epoch AI\" OR \"6-9%\" OR \"6%\")) -is:retweet",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 79,
+      "x_spike_7d": 71.5
+    }
   },
-  "morn27-waytoagi-kling45-45s-animation": {
-    "query": "(\"当世界不再刻薄\" OR (\"可灵 4.5\" \"三渲二\")) -is:retweet",
-    "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      3,
-      1
-    ],
-    "total": 4,
-    "spike": 4,
-    "x_score": 0
+  "morn28-cloudsmith-skill": {
+    "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表（AI Skill Registry）",
+    "query": "(Cloudsmith (\"AI skill\" OR \"skill registry\")) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    }
+  },
+  "morn28-tencent-hy-world-3": {
+    "title": "腾讯混元 Hy World 3 获外媒聚焦：借助编码智能体将文生/图生 3D 世界转化为可编辑对象",
+    "query": "(\"Hy World 3\" Tencent) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 175,
+      "x_spike_7d": 175
+    }
+  },
+  "morn28-caixin-ai-payment": {
+    "title": "财新报道：黑客利用 AI 工具攻击关联 50 余家中国第三方支付机构的结算账户",
+    "query": "(Caixin \"third-party payment\" AI) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 131,
+      "x_spike_7d": 131
+    }
+  },
+  "morn28-poisonless-poisoning": {
+    "title": "研究提出「无毒投毒（Poisonless Poisoning）」：仅微调训练提示词即可向 AI 模型植入后门",
+    "query": "\"Poisonless Poisoning\" -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 24,
+      "x_spike_7d": 16.5
+    }
+  },
+  "morn28-codex-claude-compaction": {
+    "title": "Context Engineering：从拆解 Codex 与 Claude Code 的上下文压缩（Compaction）讲起",
+    "query": "(\"Claude Code\" compaction Codex) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 90,
+      "x_spike_7d": 90
+    }
+  },
+  "morn28-openai-30k-lines": {
+    "title": "OpenAI 内部工程实践曝光：用 GPT-6.3 Astra 持续模式一次删掉 3 万行冗余代码，关键审批仍由人把关",
+    "query": "(\"3万行代码\" OpenAI OR (\"30,000 lines\" OpenAI)) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2,
+      "x_spike_7d": 2
+    }
+  },
+  "morn28-superintelligence-1": {
+    "title": "CyberTofue 开源 72.9M 超小参数推理模型 Superintelligence 1（Apache-2.0，含完整训练配方）",
+    "query": "(\"Superintelligence 1\" (CyberTofue OR \"72.9M\")) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 49,
+      "x_spike_7d": 49
+    }
+  },
+  "morn28-ft-ai-debt-cds": {
+    "title": "金融时报（FT）：AI 债务违约保险成本飙升至历史新高",
+    "query": "(\"AI debt insurance\" OR (\"AI debt\" CDS)) -is:retweet",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 47,
+      "x_spike_7d": 24.5
+    }
+  },
+  "morn28-arc-agi-3": {
+    "title": "ARC-AGI-3 基准年度进展：AI 模型最高分自 3 月的 0.5% 大幅攀升",
+    "query": "\"ARC-AGI-3\" -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 207,
+      "x_spike_7d": 207
+    }
+  },
+  "morn28-hinton-chernobyl": {
+    "title": "「AI 教父」Geoffrey Hinton 警告：若缺乏有效管控，AI 行业或在 2027 年迎来「切尔诺贝利时刻」",
+    "query": "(\"Geoffrey Hinton\" (Chernobyl OR \"bleak future\")) -is:retweet",
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 58,
+      "x_spike_7d": 58
+    }
+  },
+  "morn28-nscale-anthropic": {
+    "title": "州监管机构证实 Nscale 为 Anthropic 建设的数据中心工地发生结构坍塌",
+    "query": "(Nscale Anthropic collapse) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 100,
+      "x_spike_7d": 100
+    }
+  },
+  "morn28-japan-gyurareru": {
+    "title": "日本 2026 年度词汇出炉：「gyurareru」指代因人工智能而失业",
+    "query": "(gyurareru AI) -is:retweet",
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 107,
+      "x_spike_7d": 107
+    }
   }
 }
