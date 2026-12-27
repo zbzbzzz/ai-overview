@@ -3,64 +3,64 @@
     "query": "(\"secret scanning\" (Anthropic OR Baseten)) -is:retweet",
     "counts": [
       0,
-      0,
       1,
       0,
       0,
       0,
       2,
-      7
+      15,
+      26
     ],
-    "total": 10,
-    "spike": 10,
+    "total": 44,
+    "spike": 44,
     "x_score": 0
   },
   "morn27-waytoagi-agent-rsi-gepa": {
     "query": "(\"Agent RSI\" OR (\"Harness\" \"GEPA\")) -is:retweet",
     "counts": [
-      0,
-      5,
+      2,
       1,
       7,
       5,
       3,
       5,
-      5
+      7,
+      2
     ],
-    "total": 31,
-    "spike": 31,
+    "total": 32,
+    "spike": 24.5,
     "x_score": 0
   },
   "morn27-waytoagi-claude-memory-dream": {
     "query": "(Claude (memory OR 记忆) (dream OR dreaming OR \"做梦\")) -is:retweet",
     "counts": [
-      0,
-      16,
+      9,
       25,
       10,
       11,
       16,
       10,
-      17
+      19,
+      6
     ],
-    "total": 105,
-    "spike": 105,
-    "x_score": 5
+    "total": 106,
+    "spike": 38.5,
+    "x_score": 0
   },
   "morn27-waytoagi-persistent-agent-framework": {
     "query": "(\"持久智能体\" OR (\"persistent agent\" \"framework\")) -is:retweet",
     "counts": [
-      0,
-      4,
+      3,
       4,
       1,
       3,
       3,
       3,
+      1,
       1
     ],
     "total": 19,
-    "spike": 19,
+    "spike": 0,
     "x_score": 0
   },
   "morn27-waytoagi-agent-sandbox-infra": {
@@ -69,14 +69,14 @@
       0,
       0,
       0,
-      0,
       1,
       0,
+      1,
       1,
       1
     ],
-    "total": 3,
-    "spike": 3,
+    "total": 4,
+    "spike": 4,
     "x_score": 0
   },
   "morn27-waytoagi-8-rag-architectures": {
@@ -84,15 +84,15 @@
     "counts": [
       0,
       0,
-      0,
       2,
       1,
       1,
       3,
-      3
+      3,
+      1
     ],
-    "total": 10,
-    "spike": 10,
+    "total": 11,
+    "spike": 11,
     "x_score": 0
   },
   "morn27-waytoagi-kling45-45s-animation": {
@@ -104,11 +104,11 @@
       0,
       0,
       0,
-      0,
-      3
+      3,
+      1
     ],
-    "total": 3,
-    "spike": 3,
+    "total": 4,
+    "spike": 4,
     "x_score": 0
   }
 }
