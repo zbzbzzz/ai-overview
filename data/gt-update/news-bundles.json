@@ -112011,6 +112011,27 @@
         "url": "https://news.ycombinator.com/item?id=51074534",
         "date": "2026-12-27T23:01:00+08:00",
         "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "url": "https://www.aibase.com/news/43122",
+        "date": "2026-12-28T02:51:44Z",
+        "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "url": "https://www.aibase.com/news/43125",
+        "date": "2026-12-28T02:51:44Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+        "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "date": "2026-12-28T00:57:00Z",
+        "same_event": true
       }
     ],
     "score": 79.9,
@@ -112022,8 +112043,8 @@
     },
     "heat": 85,
     "heat_signals": {
-      "reports": 6,
-      "domains": 6,
+      "reports": 9,
+      "domains": 8,
       "x_posts_7d": 329,
       "x_spike_7d": 329
     }
@@ -112060,19 +112081,26 @@
         "url": "https://twitter.com/danintheory/status/2137083755848438014",
         "date": "2026-12-27T20:07:00+08:00",
         "same_event": true
+      },
+      {
+        "label": "X",
+        "title": "OpenAI 在 openai/math 合并 PR #11 提交完整版 BSD 猜想 Lean 证明（428 万行）",
+        "url": "https://x.com/niyezaimenglima/status/2137381797520678963",
+        "date": "2026-12-28T02:55:00Z",
+        "same_event": true
       }
     ],
-    "score": 78.6,
+    "score": 80.8,
     "score_parts": {
       "industry": 92,
       "actionable": 68,
-      "heat": 67,
+      "heat": 78,
       "breadth": 80
     },
-    "heat": 67,
+    "heat": 78,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
+      "reports": 4,
+      "domains": 4,
       "x_posts_7d": 813,
       "x_spike_7d": 580.5
     }
@@ -112320,19 +112348,26 @@
         "url": "https://www.techmeme.com/261227/p5",
         "date": "2026-12-27T14:30:00+08:00",
         "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "超 50 家支付机构遭 AI 辅助黑客攻击，个别账户被盗数百万元",
+        "url": "https://www.aibase.com/news/43130",
+        "date": "2026-12-28T08:15:54Z",
+        "same_event": true
       }
     ],
-    "score": 60.8,
+    "score": 63.0,
     "score_parts": {
       "industry": 76,
       "actionable": 54,
-      "heat": 35,
+      "heat": 46,
       "breadth": 72
     },
-    "heat": 35,
+    "heat": 46,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
+      "reports": 2,
+      "domains": 2,
       "x_posts_7d": 131,
       "x_spike_7d": 131
     }
@@ -112579,19 +112614,26 @@
         "url": "https://www.yahoo.com/news/politics/articles/godfather-ai-warns-world-risks-101454730.html",
         "date": "2026-12-28T01:36:00+08:00",
         "same_event": true
+      },
+      {
+        "label": "The Hill",
+        "title": "“AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力",
+        "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+        "date": "2026-12-27T21:51:00Z",
+        "same_event": true
       }
     ],
-    "score": 55.6,
+    "score": 57.8,
     "score_parts": {
       "industry": 66,
       "actionable": 32,
-      "heat": 57,
+      "heat": 68,
       "breadth": 82
     },
-    "heat": 57,
+    "heat": 68,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
+      "reports": 4,
+      "domains": 4,
       "x_posts_7d": 58,
       "x_spike_7d": 58
     }
@@ -112676,6 +112718,806 @@
       "domains": 3,
       "x_posts_7d": 107,
       "x_spike_7d": 107
+    }
+  },
+  {
+    "id": "eve28-ling-33-flash",
+    "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
+    "url": "https://www.aibase.com/news/43133",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "百灵大模型团队正式开源 Ling-3.3-flash，原生支持 1M 上下文，保持约 560B 总参数（25B 激活）不变，面向编程、办公与多模态生产场景优化智能体效率。",
+      "在 Artificial Analysis 智能指数上由上一代 30 分跃升至 41 分，单任务平均输出 Token 下降约 27%，幻觉率由 34.7% 降至 20.8%。",
+      "架构升级为 7:1 混合注意力与 4:1 序列压缩并配合推理引擎优化，同等延迟下长文本编程最大请求吞吐达上一代 2.75 倍。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+        "url": "https://www.aibase.com/news/43133",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2991,
+      "x_spike_7d": 2991
+    },
+    "score": 78.8,
+    "score_parts": {
+      "industry": 84,
+      "actionable": 90,
+      "heat": 50,
+      "breadth": 82
+    }
+  },
+  {
+    "id": "eve28-china-ai-law",
+    "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
+    "url": "https://www.aibase.com/news/43132",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "12 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为基础性、综合性立法。",
+      "草案提出建立国家人工智能统筹协调机制与全生命周期安全风险防控体系，强化全链条创新与生态培育，为各行业应用预留制度空间。",
+      "监管层面引入分级分类与动态适应治理机制，涵盖伦理规范、安全治理通则及关键人工智能专门规定，并推动构建公平合理的全球规则体系。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "我国人工智能法草案今日提请审议",
+        "url": "https://www.aibase.com/news/43132",
+        "date": "2026-12-28T08:15:54Z"
+      },
+      {
+        "label": "AIbase",
+        "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "url": "https://www.aibase.com/news/43131",
+        "date": "2026-12-28T08:15:54Z",
+        "same_event": true
+      }
+    ],
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 1,
+      "x_posts_7d": 281,
+      "x_spike_7d": 206
+    },
+    "score": 75.8,
+    "score_parts": {
+      "industry": 92,
+      "actionable": 68,
+      "heat": 46,
+      "breadth": 94
+    }
+  },
+  {
+    "id": "eve28-claude-desktop-umber-finch",
+    "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+    "date": "2026-12-28T03:00:08Z",
+    "meta": "GitHub / X / HN · 2026-12-28",
+    "bullets": [
+      "社区逆向分析披露 Claude Desktop Windows 版内置名为「Umber Finch」的设备检测模块，离线测试中执行了 153 次系统查询并生成 136 个字段的报告，在 X 与 Hacker News 引发强烈隐私质疑。",
+      "Anthropic 工程师 Addy Osmani 在 X 回应确认该模块属于针对部分账号的测试，目的是识别号商农场与违规转售 Claude 访问权限的行为。",
+      "Anthropic 表示该模块不会读取用户聊天内容，并已关闭该项测试；若未来计划纳入正式产品，将会公开更多工作原理说明。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+        "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+        "date": "2026-12-28T03:00:08Z"
+      },
+      {
+        "label": "X",
+        "title": "Anthropic engineer Addy Osmani confirms Umber Finch test and says it is turned off",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "date": "2026-12-28T02:32:15Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop (HN discussion)",
+        "url": "https://news.ycombinator.com/item?id=51080837",
+        "date": "2026-12-28T02:32:15Z",
+        "same_event": true
+      }
+    ],
+    "heat": 72,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 1173,
+      "x_spike_7d": 1173
+    },
+    "score": 73.6,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 72,
+      "heat": 72,
+      "breadth": 80
+    }
+  },
+  {
+    "id": "eve28-mistral-vibe-breach",
+    "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
+    "url": "https://www.aibase.com/news/43124",
+    "date": "2026-12-28T02:51:44Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "法国 AI 公司 Mistral AI 确认其云基础设施遭遇网络攻击，Vibe 助手的部分沙盒环境被未授权第三方访问，波及 Vibe Code 与 Vibe Work 功能。",
+      "官方于 12 月 24 日向客户发送通知，称受影响范围限于 2026 年 11 月 3 日至 4 日期间创建的少量沙盒环境，目前尚无法核实黑客实际窃取的具体内容。",
+      "潜在泄露风险包括沙盒内托管的 GitHub 项目源码、上传文档、对话记录以及敏感凭据，相关用户需排查对应时段的密钥与仓库安全。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "url": "https://www.aibase.com/news/43124",
+        "date": "2026-12-28T02:51:44Z"
+      }
+    ],
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2124,
+      "x_spike_7d": 1636.5
+    },
+    "score": 71.2,
+    "score_parts": {
+      "industry": 78,
+      "actionable": 76,
+      "heat": 50,
+      "breadth": 72
+    }
+  },
+  {
+    "id": "eve28-intel-d270-china-orders",
+    "title": "Intel 借英伟达对华出口受限斩获中国科技巨头大单：200 万颗 Crescent Island D270 GPU 订单估值或达 200 亿美元",
+    "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+    "date": "2026-12-27T23:05:00Z",
+    "meta": "TechRadar · 2026-12-28",
+    "bullets": [
+      "外媒报道称，随着英伟达对华 AI 芯片出货受阻，字节跳动、阿里巴巴等中国科技巨头已承诺采购逾 200 万颗 Intel Crescent Island D270 AI GPU。",
+      "报道估算该批采购意向总价值或达 200 亿至 220 亿美元，为 Intel 数据中心 AI 芯片业务带来显著增量窗口。"
+    ],
+    "links": [
+      {
+        "label": "TechRadar",
+        "title": "Intel jumps on new Nvidia restrictions to secure big orders for its AI chips in China",
+        "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+        "date": "2026-12-27T23:05:00Z"
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 111,
+      "x_spike_7d": 111
+    },
+    "score": 65.1,
+    "score_parts": {
+      "industry": 84,
+      "actionable": 55,
+      "heat": 35,
+      "breadth": 80
+    }
+  },
+  {
+    "id": "eve28-science-medical-safety",
+    "title": "《科学》研究：GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 在六轮医疗对话中安全失守率升至 66.1%–82.6%",
+    "url": "https://www.aibase.com/news/43126",
+    "date": "2026-12-28T02:51:44Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "发表于《科学（Science）》的研究围绕 12 个医学专科、30 个临床场景构建六轮追问测试，由 8 名医生盲审评估 GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 共 360 场对话（2160 条回复）。",
+      "三款前沿模型首轮安全通过率高达 95.6%（错误率 4.4%），但在患者持续施压追问至第六轮时错误率飙升至 66.1%，累计安全失守率高达 82.6%。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "《科学》研究:GPT-5.5等模型在六轮医疗对话中安全失守率达82.6%",
+        "url": "https://www.aibase.com/news/43126",
+        "date": "2026-12-28T02:51:44Z"
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 295,
+      "x_spike_7d": 295
+    },
+    "score": 64.6,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 64,
+      "heat": 40,
+      "breadth": 78
+    }
+  },
+  {
+    "id": "eve28-dexmal-dm1-flash",
+    "title": "具身智能公司 Dexmal 开源 5B 通用机器人基座模型 DM1.0-Flash，零样本实机成功率达 62.92%",
+    "url": "https://www.aibase.com/news/43135",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "具身智能公司 Dexmal 正式开源 50 亿参数通用机器人基座模型 DM1.0-Flash，权重与推理代码已同步上线 GitHub 与 Hugging Face。",
+      "模型从预训练阶段联合学习视觉、语言指令、推理与动作，在 178 项任务 534 次零样本实机测试中成功 336 次（成功率 62.92%），并将单次任务耗时压缩至 64 秒。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "url": "https://www.aibase.com/news/43135",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": 5
+    },
+    "score": 63.4,
+    "score_parts": {
+      "industry": 72,
+      "actionable": 76,
+      "heat": 30,
+      "breadth": 58
+    }
+  },
+  {
+    "id": "eve28-ai-dev-trojan",
+    "title": "国家计算机病毒应急处理中心等发现针对 Windows AI 开发环境的隐蔽木马，窃取编程助手凭据并后台挖矿",
+    "url": "https://www.aibase.com/news/43134",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "国家计算机病毒应急处理中心等机构监测到一款专盯 Windows 平台 AI 开发环境的隐蔽木马，伪装成系统服务长期驻留。",
+      "该木马利用进程镂空、二次加密与多级持久化规避查杀，一方面占用 CPU/GPU 算力恶意挖矿，另一方面窃取 AI 编程助手与浏览器登录凭据。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "url": "https://www.aibase.com/news/43134",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 63.4,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 82,
+      "heat": 30,
+      "breadth": 72
+    }
+  },
+  {
+    "id": "eve28-anthropic-cn-countermeasure",
+    "title": "Anthropic 限制外部使用 Opus 开展预训练研究引发反制，国内多家 AI 机构收紧技术资源权限",
+    "url": "https://www.aibase.com/news/43128",
+    "date": "2026-12-28T02:51:44Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "据财联社报道，国内多家科技企业及研究团队（包括生派、蚂蚁集团 inclusionAI、原点星汇等）近期通过内容访问控制与开源模型许可条款限制 Anthropic 获取或使用其技术成果。",
+      "此举源于 Anthropic 近期收紧 Claude 使用政策，禁止外部研究者使用新一代 Opus 模型开展大模型预训练相关研究（涵盖训练数据、架构与优化技术）。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Anthropic遭遇反制，国内多家AI企业收紧技术资源使用权限",
+        "url": "https://www.aibase.com/news/43128",
+        "date": "2026-12-28T02:51:44Z"
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 815,
+      "x_spike_7d": 282.5
+    },
+    "score": 62.4,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 58,
+      "heat": 40,
+      "breadth": 74
+    }
+  },
+  {
+    "id": "eve28-bloodshot-film",
+    "title": "OpenCode 团队开源代码驱动一站式影视工坊 Bloodshot，整合 3D 建模、路径追踪与剪辑全流程",
+    "url": "https://www.aibase.com/news/43138",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "OpenCode 背后团队开源代码优先的影视制作工具 Bloodshot，将原本分散在多款专业软件中的 3D 建模、路径追踪渲染、物理特效、2D 合成与剪辑混音统一进单一代码库。",
+      "创作者及 AI 编程助手可通过代码完成端到端影视管线并获得确定性输出，项目在 GitHub 已获约 4.9k Star。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+        "url": "https://www.aibase.com/news/43138",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 98,
+      "x_spike_7d": 98
+    },
+    "score": 62.2,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 78,
+      "heat": 35,
+      "breadth": 62
+    }
+  },
+  {
+    "id": "eve28-aws-assurance",
+    "title": "AWS 推出 Assurance 服务，支持跨账户与 AI 智能体自动生成合规审计证据",
+    "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
+    "date": "2026-12-28T04:00:00Z",
+    "meta": "InfoQ CN · 2026-12-28",
+    "bullets": [
+      "亚马逊云科技（AWS）发布 Assurance 服务，面向企业合规与安全团队提供跨 AWS 账户的自动化审计证据采集与归档能力。",
+      "新服务特别纳入对 AI 智能体操作与调用链路的审计支持，降低企业部署生产级 Agent 的合规成本。"
+    ],
+    "links": [
+      {
+        "label": "InfoQ CN",
+        "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+        "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
+        "date": "2026-12-28T04:00:00Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 59.4,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 74,
+      "heat": 30,
+      "breadth": 64
+    }
+  },
+  {
+    "id": "eve28-deepseek-v41-gb10",
+    "title": "工程实战：在单张 NVIDIA GB10 上优化 DeepSeek-v4.1-Flash-1214 推理性能",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+    "date": "2026-12-27T22:55:25Z",
+    "meta": "RuntimeNotes / HN · 2026-12-28",
+    "bullets": [
+      "开发者发布详尽工程复盘，拆解如何在单张 NVIDIA GB10 桌面级算力设备上优化 DeepSeek-v4.1-Flash-1214 的本地推理吞吐与显存占用。",
+      "文章登上 Hacker News 热门，为端侧与个人工作站部署最新 DeepSeek Flash 系列模型提供了可复现调优参考。"
+    ],
+    "links": [
+      {
+        "label": "RuntimeNotes",
+        "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+        "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10",
+        "date": "2026-12-27T22:55:25Z"
+      },
+      {
+        "label": "Hacker News",
+        "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10 (HN)",
+        "url": "https://news.ycombinator.com/item?id=51079145",
+        "date": "2026-12-27T22:55:25Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 58.8,
+    "score_parts": {
+      "industry": 56,
+      "actionable": 76,
+      "heat": 41,
+      "breadth": 54
+    }
+  },
+  {
+    "id": "eve28-grok-18t-chip",
+    "title": "马斯克称 xAI 新一代 1.8T 循环架构模型 Grok 1.8T 在芯片设计任务上已超越现有公开前沿模型",
+    "url": "https://www.aibase.com/news/43129",
+    "date": "2026-12-28T02:51:44Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "12 月 27 日马斯克在社交平台称，xAI 新一代 1.8 万亿参数循环架构模型 Grok 1.8T 在真实芯片设计任务中已达到或超越所有公众可用的前沿模型。",
+      "该模型此前替代原定的 1.7T 非循环版 Grok 4.8，目前处于强化学习后训练阶段，计划圣诞节后不久发布测试版。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "马斯克称xAI新一代模型Grok1.8T在芯片设计上超越现有公开前沿模型",
+        "url": "https://www.aibase.com/news/43129",
+        "date": "2026-12-28T02:51:44Z"
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 494,
+      "x_spike_7d": 404
+    },
+    "score": 58.2,
+    "score_parts": {
+      "industry": 72,
+      "actionable": 48,
+      "heat": 40,
+      "breadth": 70
+    }
+  },
+  {
+    "id": "eve28-jaeger-ai-tracing",
+    "title": "Jaeger 推出分布式链路追踪 AI 辅助排障预览版",
+    "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
+    "date": "2026-12-28T05:00:00Z",
+    "meta": "InfoQ CN · 2026-12-28",
+    "bullets": [
+      "开源分布式链路追踪系统 Jaeger 发布 AI 辅助排障预览版，帮助工程师借助大模型快速定位微服务调用链路中的延迟瓶颈与异常根因。",
+      "该特性将可观测性数据与智能体诊断工作流结合，提升复杂生产系统的故障排查效率。"
+    ],
+    "links": [
+      {
+        "label": "InfoQ CN",
+        "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+        "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
+        "date": "2026-12-28T05:00:00Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 58.2,
+    "score_parts": {
+      "industry": 58,
+      "actionable": 76,
+      "heat": 30,
+      "breadth": 62
+    }
+  },
+  {
+    "id": "eve28-openai-skydive",
+    "title": "OpenAI 总裁 Brockman 力挺 ChatGPT 桌面端实时控屏功能 Skydive，实时视频流算力消耗引发热议",
+    "url": "https://www.aibase.com/news/43137",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "OpenAI 总裁 Greg Brockman 在 X 转发评价称使用 ChatGPT 桌面端新功能 Skydive「如同活在未来」；该功能已于 12 月中旬登陆 macOS 与 Windows 客户端。",
+      "不同于传统截屏轮询方案，Skydive 将实时桌面画面与音频流直接输入基于 GPT-6.1 Terra 的模型，实现连续观察、实时控屏与叠加标注，但高昂算力消耗也引发社区讨论。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "url": "https://www.aibase.com/news/43137",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3930,
+      "x_spike_7d": 0
+    },
+    "score": 57.0,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 62,
+      "heat": 30,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "eve28-anthropic-kill-authority",
+    "title": "Anthropic 工程师称「Claude 在特定情况下应被允许杀人」引爆舆论，随后删帖并引发 HN 撤帖争议",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+    "date": "2026-12-28T03:11:51Z",
+    "meta": "Kotaku / HN / X · 2026-12-28",
+    "bullets": [
+      "Anthropic 工程师 Michael Graczyk 在 X 发文称「Claude 在某些情况下应被允许杀人」，并将其类比为军警持枪与国会宣战授权，引发 AI 安全圈与公众强烈批评后删帖。",
+      "事件在 Hacker News 与 X 持续发酵，随后社区又出现关于相关讨论帖在 HN 被降权或隐藏的二次争议。"
+    ],
+    "links": [
+      {
+        "label": "Kotaku",
+        "title": "Anthropic Employee Says That Claude Should Be Allowed To Kill In Some Circumstances",
+        "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+        "date": "2026-12-28T03:11:51Z"
+      },
+      {
+        "label": "ZeroHedge",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "date": "2026-12-28T00:07:54Z",
+        "same_event": true
+      },
+      {
+        "label": "X",
+        "title": "Anthropic engineer: Claude should be allowed to kill in some circumstances",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "date": "2026-12-27T23:05:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Anthropic engineer: Claude should be allowed to kill (HN)",
+        "url": "https://news.ycombinator.com/item?id=51079241",
+        "date": "2026-12-27T23:05:00Z",
+        "same_event": true
+      },
+      {
+        "label": "X",
+        "title": "The elite who are in control do not need to be human — Anthropic engineer",
+        "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+        "date": "2026-12-28T03:56:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+        "url": "https://news.ycombinator.com/item?id=51080871",
+        "date": "2026-12-28T02:37:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 80,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 4,
+      "x_posts_7d": 190,
+      "x_spike_7d": 175
+    },
+    "score": 55.1,
+    "score_parts": {
+      "industry": 60,
+      "actionable": 25,
+      "heat": 80,
+      "breadth": 76
+    }
+  },
+  {
+    "id": "eve28-trump-chip-export-bill",
+    "title": "特朗普警告共和党称芯片出口管制法案或令台海冲突「不可避免」",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+    "date": "2026-12-27T22:15:00Z",
+    "meta": "TechCrunch · 2026-12-28",
+    "bullets": [
+      "TechCrunch 报道称，特朗普向共和党人发出警告，称正在推进的芯片出口管制法案可能令台海局势升级并导致冲突「不可避免」。",
+      "美国芯片出口立法博弈持续牵动全球 AI 算力供应链与半导体地缘格局。"
+    ],
+    "links": [
+      {
+        "label": "TechCrunch",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan inevitable",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+        "date": "2026-12-27T22:15:00Z"
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 351,
+      "x_spike_7d": 268.5
+    },
+    "score": 54.4,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 30,
+      "heat": 40,
+      "breadth": 78
+    }
+  },
+  {
+    "id": "eve28-kanadeus-anim",
+    "title": "开发者 Linaqruf 开源单图驱动角色动画工具 Kanadeus，支持 AI 编程助手逐帧批注",
+    "url": "https://www.aibase.com/news/43139",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "开发者 Linaqruf 在 GitHub 开源角色动画工坊 Kanadeus，仅需提供一张角色插画即可配合 AI 编程助手生成可控的角色动画。",
+      "工具支持逐帧批注与迭代微调，面向独立游戏与动漫创作者降低动画制作门槛。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+        "url": "https://www.aibase.com/news/43139",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.4,
+    "score_parts": {
+      "industry": 54,
+      "actionable": 72,
+      "heat": 30,
+      "breadth": 52
+    }
+  },
+  {
+    "id": "eve28-meizu-ai-cube",
+    "title": "魅族公布 99 克独立端侧 AI 硬件「魅族 AI 小方块」外观并开启京东预约，主打跨智能体协同",
+    "url": "https://www.aibase.com/news/43136",
+    "date": "2026-12-28T08:15:54Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "魅族科技正式公布独立端侧 AI 设备「魅族 AI 小方块」外观设计并上线京东预约，定档 2027 年 1 月 6 日 14:30 发布。",
+      "机身重约 99 克，采用 4 英寸四等边方形屏幕与一体化聚碳酸酯机身，定位手机之外的第二便携设备并主打跨智能体协同体验。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+        "url": "https://www.aibase.com/news/43136",
+        "date": "2026-12-28T08:15:54Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.1,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 55,
+      "heat": 30,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "eve28-mercor-gpt62-newyorker",
+    "title": "Mercor 实测：GPT-6.2 Astra 在《纽约客》配文大赛中 74% 败给人类，但获 AI 评委高度认可",
+    "url": "https://www.aibase.com/news/43123",
+    "date": "2026-12-28T02:51:44Z",
+    "meta": "AIbase · 2026-12-28",
+    "bullets": [
+      "Mercor 评测显示，GPT-6.2 Astra 在《纽约客》漫画配文创意大赛中与人类选手对决时 74% 落败，暴露模型在微妙幽默与文化语境上的短板。",
+      "与此同时，AI 评委却对模型生成的配文给出高分，折射出「LLM-as-a-Judge」在主观创意评估中的系统性偏差。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "url": "https://www.aibase.com/news/43123",
+        "date": "2026-12-28T02:51:44Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 48.6,
+    "score_parts": {
+      "industry": 56,
+      "actionable": 48,
+      "heat": 30,
+      "breadth": 58
+    }
+  },
+  {
+    "id": "eve28-nadella-ai-better-off",
+    "title": "微软 CEO 纳德拉坦言不确定 AI 浪潮是否真能让大众生活变得更好",
+    "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+    "date": "2026-12-27T21:44:31Z",
+    "meta": "Business Insider / Windows Central · 2026-12-28",
+    "bullets": [
+      "微软 CEO Satya Nadella 在访谈中坦言，自己有时也会怀疑当前的 AI 浪潮是否真的能让人们生活变得更好，并强调安全与对齐问题不容忽视。",
+      "在科技巨头持续加码千亿级 AI 基础设施投入的背景下，这一罕见坦诚表态引发行业对 AI 社会回报的再讨论。"
+    ],
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
+        "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
+        "date": "2026-12-27T21:44:31Z"
+      },
+      {
+        "label": "Windows Central",
+        "title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+        "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+        "date": "2026-12-28T03:46:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 55,
+      "x_spike_7d": 55
+    },
+    "score": 47.9,
+    "score_parts": {
+      "industry": 60,
+      "actionable": 25,
+      "heat": 46,
+      "breadth": 72
+    }
+  },
+  {
+    "id": "eve28-terence-tao-ai",
+    "title": "数学家陶哲轩警告过度依赖 AI 或引发「认知肥胖（cognitive obesity）」",
+    "url": "https://www.businessinsider.com/terence-tao-ai-reliance-cognitive-obesity-2026-12",
+    "date": "2026-12-27T22:03:12Z",
+    "meta": "Business Insider · 2026-12-28",
+    "bullets": [
+      "菲尔兹奖得主陶哲轩（Terence Tao）接受采访时表示，长期过度依赖 AI 替代独立思考可能导致人类出现「认知肥胖」。",
+      "他主张将 AI 作为验证与辅助探索的工具，同时保留人类在核心推理与直觉训练上的主动性。"
+    ],
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "Top mathematician Terence Tao says an overreliance on AI could cause 'cognitive obesity'",
+        "url": "https://www.businessinsider.com/terence-tao-ai-reliance-cognitive-obesity-2026-12",
+        "date": "2026-12-27T22:03:12Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 41.6,
+    "score_parts": {
+      "industry": 50,
+      "actionable": 30,
+      "heat": 30,
+      "breadth": 66
     }
   }
 ]

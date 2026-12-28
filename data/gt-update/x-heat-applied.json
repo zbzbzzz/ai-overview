@@ -1,218 +1,156 @@
-[
-  {
-    "id": "morn28-deepmind-cryptanalysis",
-    "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
-    "score": 79.9,
-    "heat": 85,
+{
+  "eve28-ling-33-flash": {
+    "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
+    "query": "\"Ling-3.3-flash\" -is:retweet",
+    "heat": 50,
     "heat_signals": {
-      "reports": 6,
-      "domains": 6,
-      "x_posts_7d": 329,
-      "x_spike_7d": 329
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2991,
+      "x_spike_7d": 2991
     }
   },
-  {
-    "id": "morn28-openai-bsd",
-    "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
-    "score": 78.6,
-    "heat": 67,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 813,
-      "x_spike_7d": 580.5
-    }
-  },
-  {
-    "id": "morn28-us-trace-act",
-    "title": "美国两党 TRACE 法案拟要求下载部分公开 AI 模型前进行身份核验，引发数字权利组织反对",
-    "score": 68.9,
-    "heat": 51,
+  "eve28-china-ai-law": {
+    "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
+    "query": "(\"人工智能法\" OR (\"Artificial Intelligence Law\" China)) -is:retweet",
+    "heat": 46,
     "heat_signals": {
       "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 251,
+      "domains": 1,
+      "x_posts_7d": 281,
       "x_spike_7d": 206
     }
   },
-  {
-    "id": "morn28-intel-gpu-d270",
-    "title": "Intel 公布 GPU D270 软件栈进展：面向大模型与智能体推理做好开源生态适配",
-    "score": 64.6,
-    "heat": 46,
+  "eve28-claude-desktop-umber-finch": {
+    "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
+    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" trojan)) -is:retweet",
+    "heat": 72,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 78,
-      "x_spike_7d": 78
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 1173,
+      "x_spike_7d": 1173
     }
   },
-  {
-    "id": "morn28-orlando-artex",
-    "title": "美国佛州医疗集团 Orlando Health 证实遭遇 AI 黑客工具 ARTEX 攻击，被迫下线部分 IT 系统",
-    "score": 64.6,
-    "heat": 40,
+  "eve28-mistral-vibe-breach": {
+    "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
+    "query": "(Mistral (Vibe OR cyberattack OR breach)) -is:retweet",
+    "heat": 50,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 352,
-      "x_spike_7d": 352
+      "x_posts_7d": 2124,
+      "x_spike_7d": 1636.5
     }
   },
-  {
-    "id": "morn28-epoch-nvidia-euv",
-    "title": "Epoch AI 测算：Nvidia AI 芯片已占用全球 EUV 光刻机产能的 6%–9%（2023 年仅约 1%）",
-    "score": 64.2,
-    "heat": 46,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 79,
-      "x_spike_7d": 71.5
-    }
-  },
-  {
-    "id": "morn28-cloudsmith-skill",
-    "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表（AI Skill Registry）",
-    "score": 62.8,
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 1,
-      "x_spike_7d": 1
-    }
-  },
-  {
-    "id": "morn28-tencent-hy-world-3",
-    "title": "腾讯混元 Hy World 3 获外媒聚焦：借助编码智能体将文生/图生 3D 世界转化为可编辑对象",
-    "score": 62,
+  "eve28-intel-d270-china-orders": {
+    "title": "Intel 借英伟达对华出口受限斩获中国科技巨头大单：200 万颗 Crescent Island D270 GPU 订单估值或达 200 亿美元",
+    "query": "(\"Crescent Island\" D270 OR (Intel D270 China)) -is:retweet",
     "heat": 35,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 175,
+      "x_posts_7d": 111,
+      "x_spike_7d": 111
+    }
+  },
+  "eve28-science-medical-safety": {
+    "title": "《科学》研究：GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 在六轮医疗对话中安全失守率升至 66.1%–82.6%",
+    "query": "((\"GPT-5.5\" medical) OR (Science \"82.6%\" AI medical)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 295,
+      "x_spike_7d": 295
+    }
+  },
+  "eve28-dexmal-dm1-flash": {
+    "title": "具身智能公司 Dexmal 开源 5B 通用机器人基座模型 DM1.0-Flash，零样本实机成功率达 62.92%",
+    "query": "(\"DM1.0-Flash\" OR (Dexmal \"DM1.0\")) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": 5
+    }
+  },
+  "eve28-anthropic-cn-countermeasure": {
+    "title": "Anthropic 限制外部使用 Opus 开展预训练研究引发反制，国内多家 AI 机构收紧技术资源权限",
+    "query": "(Anthropic (反制 OR 收紧)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 815,
+      "x_spike_7d": 282.5
+    }
+  },
+  "eve28-bloodshot-film": {
+    "title": "OpenCode 团队开源代码驱动一站式影视工坊 Bloodshot，整合 3D 建模、路径追踪与剪辑全流程",
+    "query": "(Bloodshot OpenCode) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 98,
+      "x_spike_7d": 98
+    }
+  },
+  "eve28-grok-18t-chip": {
+    "title": "马斯克称 xAI 新一代 1.8T 循环架构模型 Grok 1.8T 在芯片设计任务上已超越现有公开前沿模型",
+    "query": "(\"Grok 1.8T\" OR \"Grok1.8T\" OR (Grok \"chip design\")) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 494,
+      "x_spike_7d": 404
+    }
+  },
+  "eve28-openai-skydive": {
+    "title": "OpenAI 总裁 Brockman 力挺 ChatGPT 桌面端实时控屏功能 Skydive，实时视频流算力消耗引发热议",
+    "query": "((OpenAI Skydive) OR (Brockman Skydive)) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3930,
+      "x_spike_7d": 0
+    }
+  },
+  "eve28-anthropic-kill-authority": {
+    "title": "Anthropic 工程师称「Claude 在特定情况下应被允许杀人」引爆舆论，随后删帖并引发 HN 撤帖争议",
+    "query": "(Anthropic Claude (\"allowed to kill\" OR \"kill authority\")) -is:retweet",
+    "heat": 80,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 4,
+      "x_posts_7d": 190,
       "x_spike_7d": 175
     }
   },
-  {
-    "id": "morn28-caixin-ai-payment",
-    "title": "财新报道：黑客利用 AI 工具攻击关联 50 余家中国第三方支付机构的结算账户",
-    "score": 60.8,
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 131,
-      "x_spike_7d": 131
-    }
-  },
-  {
-    "id": "morn28-poisonless-poisoning",
-    "title": "研究提出「无毒投毒（Poisonless Poisoning）」：仅微调训练提示词即可向 AI 模型植入后门",
-    "score": 60.6,
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 24,
-      "x_spike_7d": 16.5
-    }
-  },
-  {
-    "id": "morn28-codex-claude-compaction",
-    "title": "Context Engineering：从拆解 Codex 与 Claude Code 的上下文压缩（Compaction）讲起",
-    "score": 60.6,
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 90,
-      "x_spike_7d": 90
-    }
-  },
-  {
-    "id": "morn28-openai-30k-lines",
-    "title": "OpenAI 内部工程实践曝光：用 GPT-6.3 Astra 持续模式一次删掉 3 万行冗余代码，关键审批仍由人把关",
-    "score": 58.6,
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 2,
-      "x_spike_7d": 2
-    }
-  },
-  {
-    "id": "morn28-superintelligence-1",
-    "title": "CyberTofue 开源 72.9M 超小参数推理模型 Superintelligence 1（Apache-2.0，含完整训练配方）",
-    "score": 57,
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 49,
-      "x_spike_7d": 49
-    }
-  },
-  {
-    "id": "morn28-ft-ai-debt-cds",
-    "title": "金融时报（FT）：AI 债务违约保险成本飙升至历史新高",
-    "score": 56.4,
-    "heat": 41,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 47,
-      "x_spike_7d": 24.5
-    }
-  },
-  {
-    "id": "morn28-arc-agi-3",
-    "title": "ARC-AGI-3 基准年度进展：AI 模型最高分自 3 月的 0.5% 大幅攀升",
-    "score": 56.4,
+  "eve28-trump-chip-export-bill": {
+    "title": "特朗普警告共和党称芯片出口管制法案或令台海冲突「不可避免」",
+    "query": "(Trump \"chip export\" Taiwan) -is:retweet",
     "heat": 40,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 207,
-      "x_spike_7d": 207
+      "x_posts_7d": 351,
+      "x_spike_7d": 268.5
     }
   },
-  {
-    "id": "morn28-hinton-chernobyl",
-    "title": "「AI 教父」Geoffrey Hinton 警告：若缺乏有效管控，AI 行业或在 2027 年迎来「切尔诺贝利时刻」",
-    "score": 55.6,
-    "heat": 57,
+  "eve28-nadella-ai-better-off": {
+    "title": "微软 CEO 纳德拉坦言不确定 AI 浪潮是否真能让大众生活变得更好",
+    "query": "(Nadella (\"better off\" OR \"improving people's lives\") AI) -is:retweet",
+    "heat": 46,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 58,
-      "x_spike_7d": 58
-    }
-  },
-  {
-    "id": "morn28-nscale-anthropic",
-    "title": "州监管机构证实 Nscale 为 Anthropic 建设的数据中心工地发生结构坍塌",
-    "score": 49.6,
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 100,
-      "x_spike_7d": 100
-    }
-  },
-  {
-    "id": "morn28-japan-gyurareru",
-    "title": "日本 2026 年度词汇出炉：「gyurareru」指代因人工智能而失业",
-    "score": 45.2,
-    "heat": 57,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 107,
-      "x_spike_7d": 107
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 55,
+      "x_spike_7d": 55
     }
   }
-]
+}

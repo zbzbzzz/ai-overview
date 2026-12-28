@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 659,
+  "pool": 666,
   "news": 10,
-  "news_window": "近 7 天（2026-12-22 ~ 2026-12-28）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 162 · 资讯束",
+  "news_window": "近 7 天（2026-12-22 ~ 2026-12-28）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 186 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,43 +79,101 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-27 06:10 ~ 12-28 06:10）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 23 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-27 19:08 ~ 12-28 19:08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 45 束 · 资讯束",
   "top_news_24h": [
-    {
-      "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "score": 79.9,
-      "newest": "2026-12-28T03:34:25+08:00",
-      "bullets": [
-        "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
-        "DeepMind 指出 AI 驱动的密码分析正加速威胁现有加密安全；此举紧随本月 NSA、CISA 与 ONCD 联合发布的加速迁移后量子加密（PQC）安全警示。",
-        "随着本次更新，Google 成为继 Anthropic 与 OpenAI 之后，又一家对前沿模型密码学研究能力加装专项护栏的主流实验室。"
-      ],
-      "sources": 6
-    },
     {
       "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
       "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-      "score": 78.6,
-      "newest": "2026-12-27T20:07:35+08:00",
+      "score": 80.8,
+      "newest": "2026-12-28T10:55:05+08:00",
       "bullets": [
         "OpenAI 在 GitHub（openai/math）发布最新数学证明，宣称其 AI 已攻克七大千禧年大奖难题之一——Birch 与 Swinnerton-Dyer（BSD）猜想的完整强版本（含非秩部分）。",
         "就在 12 月 19 日 OpenAI 刚提出该猜想弱版本证明，仅隔 6 天便推进至强版本，期间模型还提出了两项新的数学方法；两份证明目前均尚待数学界独立同行评审与验证。",
         "伦敦数学教授 Abhishek Saha 评价其推进速度令人震惊，称这是 OpenAI 内部可能出现类递归自我改进（RSI）信号的最清晰迹象。"
       ],
+      "sources": 4
+    },
+    {
+      "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "score": 79.9,
+      "newest": "2026-12-28T10:51:44.360550+08:00",
+      "bullets": [
+        "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
+        "DeepMind 指出 AI 驱动的密码分析正加速威胁现有加密安全；此举紧随本月 NSA、CISA 与 ONCD 联合发布的加速迁移后量子加密（PQC）安全警示。",
+        "随着本次更新，Google 成为继 Anthropic 与 OpenAI 之后，又一家对前沿模型密码学研究能力加装专项护栏的主流实验室。"
+      ],
+      "sources": 9
+    },
+    {
+      "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
+      "url": "https://www.aibase.com/news/43133",
+      "score": 78.8,
+      "newest": "2026-12-28T16:15:54.000682+08:00",
+      "bullets": [
+        "百灵大模型团队正式开源 Ling-3.3-flash，原生支持 1M 上下文，保持约 560B 总参数（25B 激活）不变，面向编程、办公与多模态生产场景优化智能体效率。",
+        "在 Artificial Analysis 智能指数上由上一代 30 分跃升至 41 分，单任务平均输出 Token 下降约 27%，幻觉率由 34.7% 降至 20.8%。",
+        "架构升级为 7:1 混合注意力与 4:1 序列压缩并配合推理引擎优化，同等延迟下长文本编程最大请求吞吐达上一代 2.75 倍。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
+      "url": "https://www.aibase.com/news/43132",
+      "score": 75.8,
+      "newest": "2026-12-28T16:15:54.000682+08:00",
+      "bullets": [
+        "12 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为基础性、综合性立法。",
+        "草案提出建立国家人工智能统筹协调机制与全生命周期安全风险防控体系，强化全链条创新与生态培育，为各行业应用预留制度空间。",
+        "监管层面引入分级分类与动态适应治理机制，涵盖伦理规范、安全治理通则及关键人工智能专门规定，并推动构建公平合理的全球规则体系。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "score": 73.6,
+      "newest": "2026-12-28T11:00:08+08:00",
+      "bullets": [
+        "社区逆向分析披露 Claude Desktop Windows 版内置名为「Umber Finch」的设备检测模块，离线测试中执行了 153 次系统查询并生成 136 个字段的报告，在 X 与 Hacker News 引发强烈隐私质疑。",
+        "Anthropic 工程师 Addy Osmani 在 X 回应确认该模块属于针对部分账号的测试，目的是识别号商农场与违规转售 Claude 访问权限的行为。",
+        "Anthropic 表示该模块不会读取用户聊天内容，并已关闭该项测试；若未来计划纳入正式产品，将会公开更多工作原理说明。"
+      ],
       "sources": 3
     },
     {
-      "title": "美国两党 TRACE 法案拟要求下载部分公开 AI 模型前进行身份核验，引发数字权利组织反对",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "score": 68.9,
-      "newest": "2026-12-27T07:38:35+08:00",
+      "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
+      "url": "https://www.aibase.com/news/43124",
+      "score": 71.2,
+      "newest": "2026-12-28T10:51:44.360550+08:00",
       "bullets": [
-        "美国众议院两党议员提出 TRACE 法案，拟要求 Hugging Face、GitHub 等平台收集并留存上传或下载特定公开 AI 模型用户的个人身份信息，相当于将 KYC 规则延伸至开源模型分发。",
-        "该法案已引发两项数字权利倡导组织的反对运动，批评者认为强制实名会形成敏感个人信息库、破坏匿名安全研究，并变相赋予闭源商业 AI 厂商竞争优势。",
-        "该消息在 Hacker News 引发开发者社区广泛热议，开源生态合规边界成为关注焦点。"
+        "法国 AI 公司 Mistral AI 确认其云基础设施遭遇网络攻击，Vibe 助手的部分沙盒环境被未授权第三方访问，波及 Vibe Code 与 Vibe Work 功能。",
+        "官方于 12 月 24 日向客户发送通知，称受影响范围限于 2026 年 11 月 3 日至 4 日期间创建的少量沙盒环境，目前尚无法核实黑客实际窃取的具体内容。",
+        "潜在泄露风险包括沙盒内托管的 GitHub 项目源码、上传文档、对话记录以及敏感凭据，相关用户需排查对应时段的密钥与仓库安全。"
       ],
-      "sources": 2
+      "sources": 1
+    },
+    {
+      "title": "Intel 借英伟达对华出口受限斩获中国科技巨头大单：200 万颗 Crescent Island D270 GPU 订单估值或达 200 亿美元",
+      "url": "https://www.techradar.com/pro/intel-jumps-on-new-nvidia-restrictions-to-secure-big-orders-for-its-ai-chips-in-china-two-million-crescent-island-d270-gpus-could-be-worth-usd20-billion",
+      "score": 65.1,
+      "newest": "2026-12-28T07:05:00+08:00",
+      "bullets": [
+        "外媒报道称，随着英伟达对华 AI 芯片出货受阻，字节跳动、阿里巴巴等中国科技巨头已承诺采购逾 200 万颗 Intel Crescent Island D270 AI GPU。",
+        "报道估算该批采购意向总价值或达 200 亿至 220 亿美元，为 Intel 数据中心 AI 芯片业务带来显著增量窗口。"
+      ],
+      "sources": 1
+    },
+    {
+      "title": "《科学》研究：GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 在六轮医疗对话中安全失守率升至 66.1%–82.6%",
+      "url": "https://www.aibase.com/news/43126",
+      "score": 64.6,
+      "newest": "2026-12-28T10:51:44.360550+08:00",
+      "bullets": [
+        "发表于《科学（Science）》的研究围绕 12 个医学专科、30 个临床场景构建六轮追问测试，由 8 名医生盲审评估 GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 共 360 场对话（2160 条回复）。",
+        "三款前沿模型首轮安全通过率高达 95.6%（错误率 4.4%），但在患者持续施压追问至第六轮时错误率飙升至 66.1%，累计安全失守率高达 82.6%。"
+      ],
+      "sources": 1
     },
     {
       "title": "美国佛州医疗集团 Orlando Health 证实遭遇 AI 黑客工具 ARTEX 攻击，被迫下线部分 IT 系统",
@@ -129,17 +187,6 @@
       "sources": 1
     },
     {
-      "title": "Intel 公布 GPU D270 软件栈进展：面向大模型与智能体推理做好开源生态适配",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "score": 64.6,
-      "newest": "2026-12-27T12:46:00+08:00",
-      "bullets": [
-        "Intel 发布技术博客介绍即将推出的 Intel GPU D270 及其软件生态布局，强调针对大参数模型、长上下文窗口与复杂智能体工作负载的推理优化。",
-        "Intel 表示已通过开发者常用的开源推理工具链实现新模型架构的快速适配与性能释放，试图以软硬协同和开放生态降低客户切换门槛。"
-      ],
-      "sources": 2
-    },
-    {
       "title": "Epoch AI 测算：Nvidia AI 芯片已占用全球 EUV 光刻机产能的 6%–9%（2023 年仅约 1%）",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "score": 64.2,
@@ -149,53 +196,45 @@
         "报告指出，随着 AI 芯片在全球 EUV 产能中的占比持续扩大，未来 AI 算力供给增速将越来越直接受制于全球 EUV 装机与晶圆制造产能的扩张速度。"
       ],
       "sources": 2
-    },
-    {
-      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表（AI Skill Registry）",
-      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
-      "score": 62.8,
-      "newest": "2026-12-27T19:00:00+08:00",
-      "bullets": [
-        "Cloudsmith 推出 AI Skills 注册表，以企业级软件包范式托管、缓存并治理智能体技能（SKILL.md）与 Claude 插件。",
-        "支持语义化版本与 SHA-256 校验防篡改、公私 GitHub 仓库上游代理自动同步，以及按名称/版本屏蔽和统一工件审计链路，方便平台与 DevSecOps 团队落地合规治理。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "腾讯混元 Hy World 3 获外媒聚焦：借助编码智能体将文生/图生 3D 世界转化为可编辑对象",
-      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
-      "score": 62.0,
-      "newest": "2026-12-27T17:54:10+08:00",
-      "bullets": [
-        "腾讯 Hy World 3 可根据文本或图像生成 3D 世界，并通过内置编码智能体将场景中的独立物体转化为可移动、可替换的 3D 模型，突破传统生成场景只能漫游、难以编辑的局限。",
-        "在腾讯公布的对比评测中 Hy World 3 领先同类对手，但官方也坦言其在几何精度上尚未完全达到内部目标标准。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "财新报道：黑客利用 AI 工具攻击关联 50 余家中国第三方支付机构的结算账户",
-      "url": "https://www.techmeme.com/261227/p5",
-      "score": 60.8,
-      "newest": "2026-12-27T14:30:45+08:00",
-      "bullets": [
-        "据财新报道，黑客团伙利用 AI 工具对关联 50 余家中国第三方支付机构的结算账户发起批量攻击。",
-        "该事件凸显金融支付与结算基础设施正面临自动化 AI 攻击带来的新型风控与安全防线考验。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Context Engineering：从拆解 Codex 与 Claude Code 的上下文压缩（Compaction）讲起",
-      "url": "https://waytoagi.feishu.cn/wiki/Ich1wOyjCifhtvk3WX7cG0Pxn1b?from=from_copylink",
-      "score": 60.6,
-      "newest": "2026-12-28T02:52:25.891282+08:00",
-      "bullets": [
-        "文章拆解 Codex 与 Claude Code 在长周期编程任务中的上下文压缩（Compaction）机制，分析为何 AI 在一次压缩后会遗忘早已否决的方案。",
-        "核心观点指出，与其一味追求让模型记住全部历史，不如在 Context Engineering 中设计可靠的遗忘信息召回与状态锚定机制。"
-      ],
-      "sources": 1
     }
   ],
   "focus_24h": [
+    {
+      "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
+      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+      "score": 80.8,
+      "bullets": [
+        "OpenAI 在 GitHub（openai/math）发布最新数学证明，宣称其 AI 已攻克七大千禧年大奖难题之一——Birch 与 Swinnerton-Dyer（BSD）猜想的完整强版本（含非秩部分）。",
+        "就在 12 月 19 日 OpenAI 刚提出该猜想弱版本证明，仅隔 6 天便推进至强版本，期间模型还提出了两项新的数学方法；两份证明目前均尚待数学界独立同行评审与验证。",
+        "伦敦数学教授 Abhishek Saha 评价其推进速度令人震惊，称这是 OpenAI 内部可能出现类递归自我改进（RSI）信号的最清晰迹象。"
+      ],
+      "links": [
+        {
+          "label": "OpenAI GitHub",
+          "title": "OpenAI proves the non-rank part of BSD as well",
+          "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
+          "date": "2026-12-27T15:32:00+08:00"
+        },
+        {
+          "label": "The Decoder",
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+          "date": "2026-12-27T18:45:00+08:00"
+        },
+        {
+          "label": "X · Dan",
+          "title": "OpenAI announces proof of full BSD conjecture",
+          "url": "https://twitter.com/danintheory/status/2137083755848438014",
+          "date": "2026-12-27T20:07:00+08:00"
+        },
+        {
+          "label": "X",
+          "title": "OpenAI 在 openai/math 合并 PR #11 提交完整版 BSD 猜想 Lean 证明（428 万行）",
+          "url": "https://x.com/niyezaimenglima/status/2137381797520678963",
+          "date": "2026-12-28T02:55:00Z"
+        }
+      ]
+    },
     {
       "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -241,60 +280,42 @@
           "title": "Dedicated Cryptanalysis Safeguards for Gemini",
           "url": "https://news.ycombinator.com/item?id=51074534",
           "date": "2026-12-27T23:01:00+08:00"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "url": "https://www.aibase.com/news/43122",
+          "date": "2026-12-28T02:51:44Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "url": "https://www.aibase.com/news/43125",
+          "date": "2026-12-28T02:51:44Z"
+        },
+        {
+          "label": "Slashdot",
+          "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "date": "2026-12-28T00:57:00Z"
         }
       ]
     },
     {
-      "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
-      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-      "score": 78.6,
+      "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
+      "url": "https://www.aibase.com/news/43133",
+      "score": 78.8,
       "bullets": [
-        "OpenAI 在 GitHub（openai/math）发布最新数学证明，宣称其 AI 已攻克七大千禧年大奖难题之一——Birch 与 Swinnerton-Dyer（BSD）猜想的完整强版本（含非秩部分）。",
-        "就在 12 月 19 日 OpenAI 刚提出该猜想弱版本证明，仅隔 6 天便推进至强版本，期间模型还提出了两项新的数学方法；两份证明目前均尚待数学界独立同行评审与验证。",
-        "伦敦数学教授 Abhishek Saha 评价其推进速度令人震惊，称这是 OpenAI 内部可能出现类递归自我改进（RSI）信号的最清晰迹象。"
+        "百灵大模型团队正式开源 Ling-3.3-flash，原生支持 1M 上下文，保持约 560B 总参数（25B 激活）不变，面向编程、办公与多模态生产场景优化智能体效率。",
+        "在 Artificial Analysis 智能指数上由上一代 30 分跃升至 41 分，单任务平均输出 Token 下降约 27%，幻觉率由 34.7% 降至 20.8%。",
+        "架构升级为 7:1 混合注意力与 4:1 序列压缩并配合推理引擎优化，同等延迟下长文本编程最大请求吞吐达上一代 2.75 倍。"
       ],
       "links": [
         {
-          "label": "OpenAI GitHub",
-          "title": "OpenAI proves the non-rank part of BSD as well",
-          "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-          "date": "2026-12-27T15:32:00+08:00"
-        },
-        {
-          "label": "The Decoder",
-          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
-          "date": "2026-12-27T18:45:00+08:00"
-        },
-        {
-          "label": "X · Dan",
-          "title": "OpenAI announces proof of full BSD conjecture",
-          "url": "https://twitter.com/danintheory/status/2137083755848438014",
-          "date": "2026-12-27T20:07:00+08:00"
-        }
-      ]
-    },
-    {
-      "title": "美国两党 TRACE 法案拟要求下载部分公开 AI 模型前进行身份核验，引发数字权利组织反对",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "score": 68.9,
-      "bullets": [
-        "美国众议院两党议员提出 TRACE 法案，拟要求 Hugging Face、GitHub 等平台收集并留存上传或下载特定公开 AI 模型用户的个人身份信息，相当于将 KYC 规则延伸至开源模型分发。",
-        "该法案已引发两项数字权利倡导组织的反对运动，批评者认为强制实名会形成敏感个人信息库、破坏匿名安全研究，并变相赋予闭源商业 AI 厂商竞争优势。",
-        "该消息在 Hacker News 引发开发者社区广泛热议，开源生态合规边界成为关注焦点。"
-      ],
-      "links": [
-        {
-          "label": "Biometric Update",
-          "title": "US bill would require identity checks to download certain AI models",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "date": "2026-12-27T07:38:00+08:00"
-        },
-        {
-          "label": "Hacker News",
-          "title": "US bill would require identity checks to download certain AI models",
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "date": "2026-12-27T07:38:00+08:00"
+          "label": "AIbase",
+          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
+          "url": "https://www.aibase.com/news/43133",
+          "date": "2026-12-28T08:15:54Z"
         }
       ]
     }
@@ -911,39 +932,39 @@
   "repo_names_overall": [
     "stablyai/orca",
     "Leonxlnx/cinetic",
-    "google/GNM",
     "nextlevelbuilder/ui-ux-pro-max-skill",
     "kalil0321/reverse-api-engineer",
+    "google/GNM",
     "heygen-com/hyperframes",
     "debpalash/VoiceStudio",
-    "mattpocock/skills",
     "DietrichGebert/ponytail",
-    "Niko1221/Strata"
+    "BitterSecurity/Decepticon",
+    "Panniantong/Agent-Reach"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
       "Leonxlnx/cinetic",
-      "google/GNM",
       "nextlevelbuilder/ui-ux-pro-max-skill",
       "kalil0321/reverse-api-engineer",
+      "google/GNM",
       "heygen-com/hyperframes",
       "debpalash/VoiceStudio",
-      "mattpocock/skills",
       "DietrichGebert/ponytail",
-      "Niko1221/Strata"
+      "BitterSecurity/Decepticon",
+      "Panniantong/Agent-Reach"
     ],
     "Skill": [
       "Leonxlnx/cinetic",
       "nextlevelbuilder/ui-ux-pro-max-skill",
-      "mattpocock/skills",
       "DietrichGebert/ponytail",
-      "HKUDS/Vibe-Trading",
-      "sickn33/agentic-awesome-skills",
+      "Panniantong/Agent-Reach",
+      "mattpocock/skills",
       "tt-a1i/archify",
-      "mksglu/context-mode",
+      "HKUDS/Vibe-Trading",
       "google-gemini/demolab",
-      "ruvnet/RuView"
+      "sickn33/agentic-awesome-skills",
+      "mksglu/context-mode"
     ],
     "Agent": [
       "stablyai/orca",
@@ -952,9 +973,9 @@
       "heygen-com/hyperframes",
       "DietrichGebert/ponytail",
       "BitterSecurity/Decepticon",
+      "Panniantong/Agent-Reach",
+      "Thysrael/Horizon",
       "openhackai/OpenHack",
-      "HKUDS/Vibe-Trading",
-      "sickn33/agentic-awesome-skills",
       "tt-a1i/archify"
     ],
     "模型与推理": [
@@ -963,47 +984,47 @@
       "magnitudedev/magnitude",
       "HKUDS/Vibe-Trading",
       "NousResearch/hermes-agent",
+      "opendatalab/MinerU",
       "earendil-works/pi",
       "deepseek-ai/3FS",
       "langbot-app/LangBot",
-      "jesdga95/basalt",
-      "commaai/openpilot"
+      "jesdga95/basalt"
     ],
     "应用与产品": [
       "Leonxlnx/cinetic",
       "heygen-com/hyperframes",
       "debpalash/VoiceStudio",
-      "Niko1221/Strata",
       "BitterSecurity/Decepticon",
+      "Niko1221/Strata",
+      "Thysrael/Horizon",
       "openhackai/OpenHack",
       "NousResearch/hermes-agent",
       "ruvnet/RuView",
-      "Thysrael/Horizon",
       "langbot-app/LangBot"
     ],
     "开发工具链": [
       "nextlevelbuilder/ui-ux-pro-max-skill",
       "kalil0321/reverse-api-engineer",
       "DietrichGebert/ponytail",
+      "Panniantong/Agent-Reach",
       "Niko1221/Strata",
-      "fastrepl/anarlog",
-      "openhackai/OpenHack",
       "magnitudedev/magnitude",
-      "sickn33/agentic-awesome-skills",
+      "openhackai/OpenHack",
+      "fastrepl/anarlog",
       "google-research/harness2",
       "google-gemini/demolab"
     ],
     "数据与评测": [
+      "Panniantong/Agent-Reach",
       "sickn33/agentic-awesome-skills",
+      "NVIDIA/garak",
       "ruvnet/RuView",
       "Ikaleio/dubias",
-      "NVIDIA/garak",
       "mlflow/mlflow",
       "future-agi/future-agi",
       "open-webui/open-webui",
       "openai/openai-cookbook",
-      "elder-plinius/T3MP3ST",
-      "unitycatalog/unitycatalog"
+      "elder-plinius/T3MP3ST"
     ]
   }
 }

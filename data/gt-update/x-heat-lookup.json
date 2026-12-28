@@ -196,5 +196,159 @@
       "x_posts_7d": 107,
       "x_spike_7d": 107
     }
+  },
+  "eve28-ling-33-flash": {
+    "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
+    "query": "\"Ling-3.3-flash\" -is:retweet",
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2991,
+      "x_spike_7d": 2991
+    }
+  },
+  "eve28-china-ai-law": {
+    "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
+    "query": "(\"人工智能法\" OR (\"Artificial Intelligence Law\" China)) -is:retweet",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 1,
+      "x_posts_7d": 281,
+      "x_spike_7d": 206
+    }
+  },
+  "eve28-claude-desktop-umber-finch": {
+    "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
+    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" trojan)) -is:retweet",
+    "heat": 72,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 1173,
+      "x_spike_7d": 1173
+    }
+  },
+  "eve28-mistral-vibe-breach": {
+    "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
+    "query": "(Mistral (Vibe OR cyberattack OR breach)) -is:retweet",
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2124,
+      "x_spike_7d": 1636.5
+    }
+  },
+  "eve28-intel-d270-china-orders": {
+    "title": "Intel 借英伟达对华出口受限斩获中国科技巨头大单：200 万颗 Crescent Island D270 GPU 订单估值或达 200 亿美元",
+    "query": "(\"Crescent Island\" D270 OR (Intel D270 China)) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 111,
+      "x_spike_7d": 111
+    }
+  },
+  "eve28-science-medical-safety": {
+    "title": "《科学》研究：GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 在六轮医疗对话中安全失守率升至 66.1%–82.6%",
+    "query": "((\"GPT-5.5\" medical) OR (Science \"82.6%\" AI medical)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 295,
+      "x_spike_7d": 295
+    }
+  },
+  "eve28-dexmal-dm1-flash": {
+    "title": "具身智能公司 Dexmal 开源 5B 通用机器人基座模型 DM1.0-Flash，零样本实机成功率达 62.92%",
+    "query": "(\"DM1.0-Flash\" OR (Dexmal \"DM1.0\")) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": 5
+    }
+  },
+  "eve28-anthropic-cn-countermeasure": {
+    "title": "Anthropic 限制外部使用 Opus 开展预训练研究引发反制，国内多家 AI 机构收紧技术资源权限",
+    "query": "(Anthropic (反制 OR 收紧)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 815,
+      "x_spike_7d": 282.5
+    }
+  },
+  "eve28-bloodshot-film": {
+    "title": "OpenCode 团队开源代码驱动一站式影视工坊 Bloodshot，整合 3D 建模、路径追踪与剪辑全流程",
+    "query": "(Bloodshot OpenCode) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 98,
+      "x_spike_7d": 98
+    }
+  },
+  "eve28-grok-18t-chip": {
+    "title": "马斯克称 xAI 新一代 1.8T 循环架构模型 Grok 1.8T 在芯片设计任务上已超越现有公开前沿模型",
+    "query": "(\"Grok 1.8T\" OR \"Grok1.8T\" OR (Grok \"chip design\")) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 494,
+      "x_spike_7d": 404
+    }
+  },
+  "eve28-openai-skydive": {
+    "title": "OpenAI 总裁 Brockman 力挺 ChatGPT 桌面端实时控屏功能 Skydive，实时视频流算力消耗引发热议",
+    "query": "((OpenAI Skydive) OR (Brockman Skydive)) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3930,
+      "x_spike_7d": 0
+    }
+  },
+  "eve28-anthropic-kill-authority": {
+    "title": "Anthropic 工程师称「Claude 在特定情况下应被允许杀人」引爆舆论，随后删帖并引发 HN 撤帖争议",
+    "query": "(Anthropic Claude (\"allowed to kill\" OR \"kill authority\")) -is:retweet",
+    "heat": 80,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 4,
+      "x_posts_7d": 190,
+      "x_spike_7d": 175
+    }
+  },
+  "eve28-trump-chip-export-bill": {
+    "title": "特朗普警告共和党称芯片出口管制法案或令台海冲突「不可避免」",
+    "query": "(Trump \"chip export\" Taiwan) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 351,
+      "x_spike_7d": 268.5
+    }
+  },
+  "eve28-nadella-ai-better-off": {
+    "title": "微软 CEO 纳德拉坦言不确定 AI 浪潮是否真能让大众生活变得更好",
+    "query": "(Nadella (\"better off\" OR \"improving people's lives\") AI) -is:retweet",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 55,
+      "x_spike_7d": 55
+    }
   }
 }

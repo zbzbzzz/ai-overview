@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T21:27:36.000623Z",
+  "generated_at": "2026-12-28T08:15:54.000682Z",
   "window_hours": 24,
-  "total_items": 11,
+  "total_items": 20,
   "items": [
     {
       "story_id": "story_e829d3f7d9d4",
@@ -59,7 +59,7 @@
           "title_zh": "Gemini 专属密码分析安全防护",
           "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
           "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "summary": "So using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes. The math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is, strengthens cryptography use around the world, at least long-term. At best forbidding people from using models for this delays the innevitable.\nThe math behind it never changes so either ",
+          "summary": null,
           "recommend_reason_zh": "文章以Gemini的密码分析防护为引，讨论AI可能让研究者提前发现已部署算法的弱点，并剖析限制AI参与密码研究形成的catch-22。",
           "url": "https://news.ycombinator.com/item?id=51074534",
           "source": "hackernews",
@@ -130,7 +130,7 @@
           "title_zh": "Gemini 专属密码分析安全防护",
           "title_en": "Dedicated Cryptanalysis Safeguards for Gemini",
           "title_original": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "summary": "So using it to strengthen cryptography is okay? Because that's what I think cryptography research is doing when they try to break existing schemes. The math behind it never changes so either it was weak from the start and people just didn't know or it was strong. If anything figuring out which of the two it is, strengthens cryptography use around the world, at least long-term. At best forbidding people from using models for this delays the innevitable.\nThe math behind it never changes so either ",
+          "summary": null,
           "recommend_reason_zh": "文章以Gemini的密码分析防护为引，讨论AI可能让研究者提前发现已部署算法的弱点，并剖析限制AI参与密码研究形成的catch-22。",
           "url": "https://news.ycombinator.com/item?id=51074534",
           "source": "hackernews",
@@ -148,15 +148,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8856,
-      "importance": 0.8856,
-      "importance_score": 0.8856,
+      "score": 0.862,
+      "importance": 0.862,
+      "importance_score": 0.862,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9089,
+        "recency": 0.7776,
         "story_heat": 0.5
       },
       "category": "official",
@@ -191,109 +191,1352 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     },
     {
-      "story_id": "story_692eb2783766",
-      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "source": "Daily Digest",
-      "source_name": "AI HubToday",
+      "story_id": "story_c652b8848018",
+      "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+      "url": "https://www.aibase.com/news/43134",
+      "primary_url": "https://www.aibase.com/news/43134",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
           "title_en": null,
-          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "summary": null,
-          "recommend_reason_zh": "周报聚焦长上下文成本与动作监督：RAPID++将KV缓存压至二十分之一，MoRA-World把真机成功率从18%升至66%，并讨论不可逆动作前如何设置人工确认。",
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z",
+          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "summary": "Institutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nExplore AI Fronti",
+          "recommend_reason_zh": "国家计算机病毒应急处理中心等机构检测到针对Windows平台AI开发环境的木马，它伪装系统服务长期驻留，调用7种挖矿程序挖30多种加密货币，并窃取AI编码助手和18款浏览器登录凭据。",
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": null,
+            "title": "Stealth trojan targets AI development environments, secretly mining crypto and stealing account credentials in the background",
             "summary": null,
-            "reason": "RAPID++ cuts KV cache to one-twentieth, with three of four models losing at most 1 point and the fourth 2.3, while MoRA-World raises robot success from 18% to 66%—December 21–27, 2026—on long-context costs, action supervision and active perception."
+            "reason": "China's National Computer Virus Emergency Response Center detected a Trojan posing as a Windows system service in AI development environments, deploying 7 mining programs for 30-plus cryptocurrencies and stealing credentials from AI coding assistants and 18 browsers."
           }
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Daily Digest"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+          "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
           "title_en": null,
-          "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "summary": null,
-          "recommend_reason_zh": "周报聚焦长上下文成本与动作监督：RAPID++将KV缓存压至二十分之一，MoRA-World把真机成功率从18%升至66%，并讨论不可逆动作前如何设置人工确认。",
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z",
+          "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+          "summary": "Institutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nExplore AI Fronti",
+          "recommend_reason_zh": "国家计算机病毒应急处理中心等机构检测到针对Windows平台AI开发环境的木马，它伪装系统服务长期驻留，调用7种挖矿程序挖30多种加密货币，并窃取AI编码助手和18款浏览器登录凭据。",
+          "url": "https://www.aibase.com/news/43134",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": null,
+            "title": "Stealth trojan targets AI development environments, secretly mining crypto and stealing account credentials in the background",
             "summary": null,
-            "reason": "RAPID++ cuts KV cache to one-twentieth, with three of four models losing at most 1 point and the fourth 2.3, while MoRA-World raises robot success from 18% to 66%—December 21–27, 2026—on long-context costs, action supervision and active perception."
+            "reason": "China's National Computer Virus Emergency Response Center detected a Trojan posing as a Windows system service in AI development environments, deploying 7 mining programs for 30-plus cryptocurrencies and stealing credentials from AI coding assistants and 18 browsers."
           }
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7266,
-      "importance": 0.7266,
-      "importance_score": 0.7266,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7722,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-27T03:33:35Z",
-      "latest_at": "2026-12-27T03:33:35Z",
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
       "primary_item": {
-        "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-        "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-        "title_zh": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "id": "a16c5d61211b0be7b8c5a758fb955f830140bdf9",
+        "title": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "title_zh": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
         "title_en": null,
-        "title_original": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+        "title_original": "AI 开发环境遭隐蔽木马盯上，后台偷挖矿还窃取账号凭据",
+        "summary": "Institutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nInstitutions such as the National Computer Virus Emergency Response Center have detected a Trojan virus in China that targets artificial intelligence developmen\nExplore AI Fronti",
+        "recommend_reason_zh": "国家计算机病毒应急处理中心等机构检测到针对Windows平台AI开发环境的木马，它伪装系统服务长期驻留，调用7种挖矿程序挖30多种加密货币，并窃取AI编码助手和18款浏览器登录凭据。",
+        "url": "https://www.aibase.com/news/43134",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Stealth trojan targets AI development environments, secretly mining crypto and stealing account credentials in the background",
+          "summary": null,
+          "reason": "China's National Computer Virus Emergency Response Center detected a Trojan posing as a Windows system service in AI development environments, deploying 7 mining programs for 30-plus cryptocurrencies and stealing credentials from AI coding assistants and 18 browsers."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 76,
+      "persona_review": "先查你装的AI插件和镜像来源，凭据该轮的立刻轮换。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_ce76cdf4485b",
+      "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+      "url": "https://www.aibase.com/news/43139",
+      "primary_url": "https://www.aibase.com/news/43139",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
+          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "title_zh": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "title_en": null,
+          "title_original": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "summary": "Developer Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nDeveloper Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nDeveloper Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nExplore AI Fronti",
+          "recommend_reason_zh": "开发者Linaqruf在GitHub开源Kanadeus，用户只需一张插画和动作描述，AI编程助手即可拆分层级并绑定骨骼，让静态角色拥有Live2D式呼吸眨眼，还能逐帧钉住批注并回传修改。",
+          "url": "https://www.aibase.com/news/43139",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Hand an illustration to an AI coding assistant, and Kanadeus makes the character move — with frame-by-frame annotations",
+            "summary": null,
+            "reason": "Developer Linaqruf has open-sourced Kanadeus on GitHub, where one illustration plus a motion description lets an AI coding assistant split layers, bind a skeleton, add Live2D-style breathing and blinking, and pin frame-by-frame annotations for revision."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
+          "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "title_zh": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "title_en": null,
+          "title_original": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+          "summary": "Developer Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nDeveloper Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nDeveloper Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nExplore AI Fronti",
+          "recommend_reason_zh": "开发者Linaqruf在GitHub开源Kanadeus，用户只需一张插画和动作描述，AI编程助手即可拆分层级并绑定骨骼，让静态角色拥有Live2D式呼吸眨眼，还能逐帧钉住批注并回传修改。",
+          "url": "https://www.aibase.com/news/43139",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Hand an illustration to an AI coding assistant, and Kanadeus makes the character move — with frame-by-frame annotations",
+            "summary": null,
+            "reason": "Developer Linaqruf has open-sourced Kanadeus on GitHub, where one illustration plus a motion description lets an AI coding assistant split layers, bind a skeleton, add Live2D-style breathing and blinking, and pin frame-by-frame annotations for revision."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "c1fdefeddb62aedaadb10bb969438edfdcb55d7f",
+        "title": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+        "title_zh": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+        "title_en": null,
+        "title_original": "一张插画交给 AI 编程助手，Kanadeus 让角色动起来还能逐帧批注",
+        "summary": "Developer Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nDeveloper Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nDeveloper Linaqruf recently open-sourced Kanadeus on GitHub, a studio tool that drives character animation from a single illustration. Users only need to provid\nExplore AI Fronti",
+        "recommend_reason_zh": "开发者Linaqruf在GitHub开源Kanadeus，用户只需一张插画和动作描述，AI编程助手即可拆分层级并绑定骨骼，让静态角色拥有Live2D式呼吸眨眼，还能逐帧钉住批注并回传修改。",
+        "url": "https://www.aibase.com/news/43139",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Hand an illustration to an AI coding assistant, and Kanadeus makes the character move — with frame-by-frame annotations",
+          "summary": null,
+          "reason": "Developer Linaqruf has open-sourced Kanadeus on GitHub, where one illustration plus a motion description lets an AI coding assistant split layers, bind a skeleton, add Live2D-style breathing and blinking, and pin frame-by-frame annotations for revision."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 46,
+      "persona_review": "做角色动画或游戏美术的可以试试，其余人围观即可，来源单一信息有限。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_f0fbe2963cf5",
+      "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+      "url": "https://www.aibase.com/news/43136",
+      "primary_url": "https://www.aibase.com/news/43136",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
+          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "title_en": null,
+          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "summary": "Meizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nMeizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nMeizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nExplore AI Fronti",
+          "recommend_reason_zh": "Meizu AI Cube 重99克、配4英寸方形挖孔屏，运行 Flyme AIOS 并支持跨智能体协同，可接入 Tencent WorkBuddy。",
+          "url": "https://www.aibase.com/news/43136",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Under 100 grams: Meizu's new AI cube debuts, built around cross-agent collaboration",
+            "summary": null,
+            "reason": "Meizu AI Cube, a 99-gram standalone on-device AI device with a 4-inch square punch-hole screen, runs Flyme AIOS, supports cross-agent collaboration and connects to Tencent WorkBuddy, with JD.com reservations now open."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
+          "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "title_en": null,
+          "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+          "summary": "Meizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nMeizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nMeizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nExplore AI Fronti",
+          "recommend_reason_zh": "Meizu AI Cube 重99克、配4英寸方形挖孔屏，运行 Flyme AIOS 并支持跨智能体协同，可接入 Tencent WorkBuddy。",
+          "url": "https://www.aibase.com/news/43136",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Under 100 grams: Meizu's new AI cube debuts, built around cross-agent collaboration",
+            "summary": null,
+            "reason": "Meizu AI Cube, a 99-gram standalone on-device AI device with a 4-inch square punch-hole screen, runs Flyme AIOS, supports cross-agent collaboration and connects to Tencent WorkBuddy, with JD.com reservations now open."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "1aba830bd3b21a4c8d446830c7fdb3e41fcaced2",
+        "title": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+        "title_zh": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+        "title_en": null,
+        "title_original": "不到100克的AI新物种:魅族AI小方块亮相，主打跨智能体协同",
+        "summary": "Meizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nMeizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nMeizu Technology has officially unveiled the design of its standalone on-device AI device, the “Meizu AI Cube,” and opened reservations on JD.com. The new produ\nExplore AI Fronti",
+        "recommend_reason_zh": "Meizu AI Cube 重99克、配4英寸方形挖孔屏，运行 Flyme AIOS 并支持跨智能体协同，可接入 Tencent WorkBuddy。",
+        "url": "https://www.aibase.com/news/43136",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Under 100 grams: Meizu's new AI cube debuts, built around cross-agent collaboration",
+          "summary": null,
+          "reason": "Meizu AI Cube, a 99-gram standalone on-device AI device with a 4-inch square punch-hole screen, runs Flyme AIOS, supports cross-agent collaboration and connects to Tencent WorkBuddy, with JD.com reservations now open."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 40,
+      "persona_review": "硬件概念机没开放接口也没价格，开发者看个热闹，等 SDK 再说。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_3ac6c00f571d",
+      "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+      "url": "https://www.aibase.com/news/43131",
+      "primary_url": "https://www.aibase.com/news/43131",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_en": null,
+          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "summary": "On December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nExplore AI Fronti",
+          "recommend_reason_zh": "12月28日提请审议的《Artificial Intelligence Law of the People's Republic of China (Draft)》共6章81条，提出分级分类动态监管与全生命周期风险防控，并倡导全球规则协同，标志中国AI治理从分散规则走向系统法律框架。",
+          "url": "https://www.aibase.com/news/43131",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "From tiered and categorized regulation to global rule coordination, the draft AI law lays out its governance trump card",
+            "summary": null,
+            "reason": "Submitted on December 28 for first deliberation, the Artificial Intelligence Law of the People's Republic of China (Draft) sets out 6 chapters and 81 articles on tiered, classified dynamic supervision, full-lifecycle risk controls and global rule coordination."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+          "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "title_en": null,
+          "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+          "summary": "On December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nExplore AI Fronti",
+          "recommend_reason_zh": "12月28日提请审议的《Artificial Intelligence Law of the People's Republic of China (Draft)》共6章81条，提出分级分类动态监管与全生命周期风险防控，并倡导全球规则协同，标志中国AI治理从分散规则走向系统法律框架。",
+          "url": "https://www.aibase.com/news/43131",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "From tiered and categorized regulation to global rule coordination, the draft AI law lays out its governance trump card",
+            "summary": null,
+            "reason": "Submitted on December 28 for first deliberation, the Artificial Intelligence Law of the People's Republic of China (Draft) sets out 6 chapters and 81 articles on tiered, classified dynamic supervision, full-lifecycle risk controls and global rule coordination."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "dd977330b33aa2f9adb3d4fa4b54e3be6fab4232",
+        "title": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "title_zh": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "title_en": null,
+        "title_original": "从分级分类监管到全球规则协同，人工智能法草案亮出治理底牌",
+        "summary": "On December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted for its first deliberation at the 26th session of the St\nExplore AI Fronti",
+        "recommend_reason_zh": "12月28日提请审议的《Artificial Intelligence Law of the People's Republic of China (Draft)》共6章81条，提出分级分类动态监管与全生命周期风险防控，并倡导全球规则协同，标志中国AI治理从分散规则走向系统法律框架。",
+        "url": "https://www.aibase.com/news/43131",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "From tiered and categorized regulation to global rule coordination, the draft AI law lays out its governance trump card",
+          "summary": null,
+          "reason": "Submitted on December 28 for first deliberation, the Artificial Intelligence Law of the People's Republic of China (Draft) sets out 6 chapters and 81 articles on tiered, classified dynamic supervision, full-lifecycle risk controls and global rule coordination."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 48,
+      "persona_review": "草案阶段，条款还没落地；做AI产品和数据的先记个合规方向，代码暂时不用改。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_ef27c8b25e0d",
+      "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+      "url": "https://www.aibase.com/news/43135",
+      "primary_url": "https://www.aibase.com/news/43135",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_en": null,
+          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "summary": "Recently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nExplore AI Fronti",
+          "recommend_reason_zh": "Dexmal开源50亿参数DM1.0-Flash机器人模型，零样本178项任务成功率62.92%，单任务平均64.25秒，低于Skydive的264.71秒。",
+          "url": "https://www.aibase.com/news/43135",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Say goodbye to slow throughput: DM1.0-Flash is now open-sourced, cutting a single robot task's runtime to 64 seconds",
+            "summary": null,
+            "reason": "Dexmal open-sourced DM1.0-Flash, a 5-billion-parameter robot foundation model that achieves 62.92% zero-shot success across 178 tasks and cuts average task time to 64.25 seconds versus Skydive's 264.71 seconds."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+          "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "title_en": null,
+          "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+          "summary": "Recently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nExplore AI Fronti",
+          "recommend_reason_zh": "Dexmal开源50亿参数DM1.0-Flash机器人模型，零样本178项任务成功率62.92%，单任务平均64.25秒，低于Skydive的264.71秒。",
+          "url": "https://www.aibase.com/news/43135",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Say goodbye to slow throughput: DM1.0-Flash is now open-sourced, cutting a single robot task's runtime to 64 seconds",
+            "summary": null,
+            "reason": "Dexmal open-sourced DM1.0-Flash, a 5-billion-parameter robot foundation model that achieves 62.92% zero-shot success across 178 tasks and cuts average task time to 64.25 seconds versus Skydive's 264.71 seconds."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "369ce90fb4d303e0b4def5da8255a33eacaf079b",
+        "title": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "title_zh": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "title_en": null,
+        "title_original": "告别慢吞吐!DM1.0-Flash开源上新，机器人单次任务耗时压缩至64秒",
+        "summary": "Recently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nRecently, embodied AI company Dexmal officially released and open-sourced DM1.0-Flash, a 5-billion-parameter general-purpose robot foundation model. The model w\nExplore AI Fronti",
+        "recommend_reason_zh": "Dexmal开源50亿参数DM1.0-Flash机器人模型，零样本178项任务成功率62.92%，单任务平均64.25秒，低于Skydive的264.71秒。",
+        "url": "https://www.aibase.com/news/43135",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Say goodbye to slow throughput: DM1.0-Flash is now open-sourced, cutting a single robot task's runtime to 64 seconds",
+          "summary": null,
+          "reason": "Dexmal open-sourced DM1.0-Flash, a 5-billion-parameter robot foundation model that achieves 62.92% zero-shot success across 178 tasks and cuts average task time to 64.25 seconds versus Skydive's 264.71 seconds."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 66,
+      "persona_review": "开源能 clone，但只对机器人团队有用；只报64秒没给基线，先翻仓库看复现。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_95a9af6797d9",
+      "title": "Google称将添加安全护栏，防止Gemini削弱加密技术 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "primary_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "Google称将添加安全护栏，防止Gemini削弱加密技术 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_zh": "Google称将添加安全护栏，防止Gemini削弱加密技术",
+          "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": null,
+          "recommend_reason_zh": "Google 表示正为 Gemini 增加 guardrails，防止模型削弱 cryptography；报道还指出，科技公司以安全之名限制 AI 能力往往是艰难决定。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Google is adding guardrails to Gemini to stop the model from weakening cryptography, a step that underscores how fraught it can be for tech companies to restrict AI capabilities in the name of safety."
+          }
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌称正在添加护栏，防止 Gemini 削弱加密算法 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_zh": "谷歌称正在添加护栏，防止 Gemini 削弱加密算法",
+          "title_en": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_original": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Slashdot",
+        "TechCrunch AI"
+      ],
+      "items": [
+        {
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "Google称将添加安全护栏，防止Gemini削弱加密技术 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_zh": "Google称将添加安全护栏，防止Gemini削弱加密技术",
+          "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "summary": null,
+          "recommend_reason_zh": "Google 表示正为 Gemini 增加 guardrails，防止模型削弱 cryptography；报道还指出，科技公司以安全之名限制 AI 能力往往是艰难决定。",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-27T19:32:22Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Google is adding guardrails to Gemini to stop the model from weakening cryptography, a step that underscores how fraught it can be for tech companies to restrict AI capabilities in the name of safety."
+          }
+        },
+        {
+          "id": "bd09ce3cd5619801c44d455f83d6f724fc4e5a73",
+          "title": "谷歌称正在添加护栏，防止 Gemini 削弱加密算法 / Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_zh": "谷歌称正在添加护栏，防止 Gemini 削弱加密算法",
+          "title_en": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "title_original": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:57:00Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.631,
+      "importance": 0.631,
+      "importance_score": 0.631,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.8321,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:32:22Z",
+      "latest_at": "2026-12-28T00:57:00Z",
+      "primary_item": {
+        "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+        "title": "Google称将添加安全护栏，防止Gemini削弱加密技术 / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "title_zh": "Google称将添加安全护栏，防止Gemini削弱加密技术",
+        "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "title_original": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
         "summary": null,
-        "recommend_reason_zh": "周报聚焦长上下文成本与动作监督：RAPID++将KV缓存压至二十分之一，MoRA-World把真机成功率从18%升至66%，并讨论不可逆动作前如何设置人工确认。",
-        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-        "source": "Daily Digest",
-        "source_name": "AI HubToday",
+        "recommend_reason_zh": "Google 表示正为 Gemini 增加 guardrails，防止模型削弱 cryptography；报道还指出，科技公司以安全之名限制 AI 能力往往是艰难决定。",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "RAPID++ cuts KV cache to one-twentieth, with three of four models losing at most 1 point and the fourth 2.3, while MoRA-World raises robot success from 18% to 66%—December 21–27, 2026—on long-context costs, action supervision and active perception."
+          "reason": "Google is adding guardrails to Gemini to stop the model from weakening cryptography, a step that underscores how fraught it can be for tech companies to restrict AI capabilities in the name of safety."
         }
       },
       "persona_id": "pragmatic",
       "persona_score": 42,
-      "persona_review": "周报堆概念，长上下文成本和动作监督都停在综述层面，没有能直接试的代码或价格。",
+      "persona_review": "只是口头承诺，护栏怎么落地还没说；写加密代码的先自己审 AI 输出。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_c2048b7b5725",
+      "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+      "url": "https://www.aibase.com/news/43137",
+      "primary_url": "https://www.aibase.com/news/43137",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ca03e5249020a14a30f9395f984789867f428543",
+          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_en": null,
+          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "summary": "OpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nOpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nOpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nExplore AI Fronti",
+          "recommend_reason_zh": "Greg Brockman 称新功能 Skydive 像活在未来，它实时流控桌面、响应提速17至26倍，但共享配额下100美元档每周仅5小时。",
+          "url": "https://www.aibase.com/news/43137",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Brockman backs Skydive, saying he's living in the future — but real-time screen control is burning cash at a startling rate",
+            "summary": null,
+            "reason": "OpenAI President Greg Brockman says Skydive feels like living in the future: it streams real-time desktop control with 17–26x faster responses, yet under shared quotas the $100 tier gets just 5 hours weekly."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ca03e5249020a14a30f9395f984789867f428543",
+          "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "title_en": null,
+          "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+          "summary": "OpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nOpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nOpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nExplore AI Fronti",
+          "recommend_reason_zh": "Greg Brockman 称新功能 Skydive 像活在未来，它实时流控桌面、响应提速17至26倍，但共享配额下100美元档每周仅5小时。",
+          "url": "https://www.aibase.com/news/43137",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Brockman backs Skydive, saying he's living in the future — but real-time screen control is burning cash at a startling rate",
+            "summary": null,
+            "reason": "OpenAI President Greg Brockman says Skydive feels like living in the future: it streams real-time desktop control with 17–26x faster responses, yet under shared quotas the $100 tier gets just 5 hours weekly."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "ca03e5249020a14a30f9395f984789867f428543",
+        "title": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "title_zh": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "title_en": null,
+        "title_original": "布罗克曼力挺 Skydive 称活在未来，实时控屏却烧钱惊人",
+        "summary": "OpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nOpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nOpenAI President Greg Brockman recently reposted a comment on social media, saying that using the company's new feature Skydive is like living in the future. Th\nExplore AI Fronti",
+        "recommend_reason_zh": "Greg Brockman 称新功能 Skydive 像活在未来，它实时流控桌面、响应提速17至26倍，但共享配额下100美元档每周仅5小时。",
+        "url": "https://www.aibase.com/news/43137",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Brockman backs Skydive, saying he's living in the future — but real-time screen control is burning cash at a startling rate",
+          "summary": null,
+          "reason": "OpenAI President Greg Brockman says Skydive feels like living in the future: it streams real-time desktop control with 17–26x faster responses, yet under shared quotas the $100 tier gets just 5 hours weekly."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 30,
+      "persona_review": "大佬站台加烧钱吐槽，没有定价也没有产品细节，看完还是不知道能不能用。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_8de7665f2990",
+      "title": "我国人工智能法草案今日提请审议",
+      "url": "https://www.aibase.com/news/43132",
+      "primary_url": "https://www.aibase.com/news/43132",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
+          "title": "我国人工智能法草案今日提请审议",
+          "title_zh": "我国人工智能法草案今日提请审议",
+          "title_en": null,
+          "title_original": "我国人工智能法草案今日提请审议",
+          "summary": "On December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nExplore AI Fronti",
+          "recommend_reason_zh": "Artificial Intelligence Law 草案12月28日提请十四届全国人大常委会初次审议，共6章81条，设立国家统筹协调机制与全生命周期风险防控，推行分级分类治理。",
+          "url": "https://www.aibase.com/news/43132",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "China's draft AI law submitted for review today",
+            "summary": null,
+            "reason": "The Artificial Intelligence Law of the People's Republic of China (Draft), with 6 chapters and 81 articles, was submitted December 28 to the 14th NPC Standing Committee's 26th session for first review, proposing national coordination, lifecycle risk controls and classified governance."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
+          "title": "我国人工智能法草案今日提请审议",
+          "title_zh": "我国人工智能法草案今日提请审议",
+          "title_en": null,
+          "title_original": "我国人工智能法草案今日提请审议",
+          "summary": "On December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nExplore AI Fronti",
+          "recommend_reason_zh": "Artificial Intelligence Law 草案12月28日提请十四届全国人大常委会初次审议，共6章81条，设立国家统筹协调机制与全生命周期风险防控，推行分级分类治理。",
+          "url": "https://www.aibase.com/news/43132",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "China's draft AI law submitted for review today",
+            "summary": null,
+            "reason": "The Artificial Intelligence Law of the People's Republic of China (Draft), with 6 chapters and 81 articles, was submitted December 28 to the 14th NPC Standing Committee's 26th session for first review, proposing national coordination, lifecycle risk controls and classified governance."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "400e1172a476238c2a8b8c53d78d165cc3a7139e",
+        "title": "我国人工智能法草案今日提请审议",
+        "title_zh": "我国人工智能法草案今日提请审议",
+        "title_en": null,
+        "title_original": "我国人工智能法草案今日提请审议",
+        "summary": "On December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nOn December 28, the Artificial Intelligence Law of the People's Republic of China (Draft) was submitted to the 26th session of the Standing Committee of the 14t\nExplore AI Fronti",
+        "recommend_reason_zh": "Artificial Intelligence Law 草案12月28日提请十四届全国人大常委会初次审议，共6章81条，设立国家统筹协调机制与全生命周期风险防控，推行分级分类治理。",
+        "url": "https://www.aibase.com/news/43132",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "China's draft AI law submitted for review today",
+          "summary": null,
+          "reason": "The Artificial Intelligence Law of the People's Republic of China (Draft), with 6 chapters and 81 articles, was submitted December 28 to the 14th NPC Standing Committee's 26th session for first review, proposing national coordination, lifecycle risk controls and classified governance."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 45,
+      "persona_review": "草案刚一审，细则没落地；做面向国内C端产品的先留意数据与标注合规，其余人等正式稿。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_11300e5ee784",
+      "title": "2050年的AI：三大执念与一个乌托邦",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "primary_url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+      "source": "royalsociety.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+          "title": "2050年的AI：三大执念与一个乌托邦",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
+          "title_en": null,
+          "title_original": "2050年的AI：三大执念与一个乌托邦",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "royalsociety.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T06:55:25.521000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050年的AI：三种执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050年的AI：三种执念与一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "royalsociety.org"
+      ],
+      "items": [
+        {
+          "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+          "title": "2050年的AI：三大执念与一个乌托邦",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
+          "title_en": null,
+          "title_original": "2050年的AI：三大执念与一个乌托邦",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "royalsociety.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T06:55:25.521000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "eacebaffbf026f05d70337c7c93f35cbaf233ed3",
+          "title": "2050年的AI：三大执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050年的AI：三大执念与一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "21980076477ef220209db36a814eb93a73a5d40e",
+          "title": "2050年的AI：三种执念与一个乌托邦 / AI in 2050: Three obsessions and a utopia",
+          "title_zh": "2050年的AI：三种执念与一个乌托邦",
+          "title_en": "AI in 2050: Three obsessions and a utopia",
+          "title_original": "AI in 2050: Three obsessions and a utopia",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51079804",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T00:19:36Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5673,
+      "importance": 0.5673,
+      "importance_score": 0.5673,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9808,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T00:19:36Z",
+      "latest_at": "2026-12-28T06:55:25.521000Z",
+      "primary_item": {
+        "id": "1e1df8b56b65504e621b50331cc7a73304c68edc",
+        "title": "2050年的AI：三大执念与一个乌托邦",
+        "title_zh": "2050年的AI：三大执念与一个乌托邦",
+        "title_en": null,
+        "title_original": "2050年的AI：三大执念与一个乌托邦",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+        "source": "royalsociety.org",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 18,
+      "persona_review": "2050 年的畅想，没有可跑的东西，看完也改不了一行代码。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_d9306a610d0b",
+      "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "primary_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "32822cc42040697873571e69856b824661c694d9",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "title_zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "title_en": null,
+          "title_original": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:27:32.863000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "10046c90e8e6275794f18f8d951588f3e2c68b08",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_original": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "summary": null,
+          "recommend_reason_zh": "标题称 Anthropic 工程师确认在 Claude Desktop 植入木马，但正文只有 x.com 提示 JavaScript 被禁用的报错页，缺乏可核实的证据细节。",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T02:32:15Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "A headline claiming an Anthropic engineer confirmed planting a trojan in Claude Desktop is unsupported: the linked x.com page returns only a JavaScript-disabled browser error and no verifiable evidence details."
+          }
+        },
+        {
+          "id": "9cbd471152fcbf8b9de9a4b7706d4694934fc13b",
+          "title": "Anthropic工程师确认在Claude Desktop中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_zh": "Anthropic工程师确认在Claude Desktop中植入木马",
+          "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_original": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51080837",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T02:32:15Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "32822cc42040697873571e69856b824661c694d9",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "title_zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "title_en": null,
+          "title_original": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T03:27:32.863000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "10046c90e8e6275794f18f8d951588f3e2c68b08",
+          "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+          "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_original": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "summary": null,
+          "recommend_reason_zh": "标题称 Anthropic 工程师确认在 Claude Desktop 植入木马，但正文只有 x.com 提示 JavaScript 被禁用的报错页，缺乏可核实的证据细节。",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T02:32:15Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "A headline claiming an Anthropic engineer confirmed planting a trojan in Claude Desktop is unsupported: the linked x.com page returns only a JavaScript-disabled browser error and no verifiable evidence details."
+          }
+        },
+        {
+          "id": "9cbd471152fcbf8b9de9a4b7706d4694934fc13b",
+          "title": "Anthropic工程师确认在Claude Desktop中植入木马 / Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_zh": "Anthropic工程师确认在Claude Desktop中植入木马",
+          "title_en": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "title_original": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51080837",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T02:32:15Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5587,
+      "importance": 0.5587,
+      "importance_score": 0.5587,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.933,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T02:32:15Z",
+      "latest_at": "2026-12-28T03:27:32.863000Z",
+      "primary_item": {
+        "id": "32822cc42040697873571e69856b824661c694d9",
+        "title": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+        "title_zh": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+        "title_en": null,
+        "title_original": "Anthropic 工程师确认在 Claude Desktop 中植入木马",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "source": "twitter.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 52,
+      "persona_review": "没版本号没 CVE，先当标题党；用 Claude Desktop 的这两天关掉自动更新观望。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_beb60b4be39d",
+      "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+      "url": "https://www.aibase.com/news/43138",
+      "primary_url": "https://www.aibase.com/news/43138",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
+          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "title_en": null,
+          "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "summary": "The team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nThe team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nThe team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nExplore AI Fronti",
+          "recommend_reason_zh": "OpenCode 团队开源 Bloodshot，用代码整合建模、渲染、剪辑和混音，每部影片可编译成约5MB原生二进制，GitHub 获约4.9k stars。",
+          "url": "https://www.aibase.com/news/43138",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Bloodshot Launches as an Open-Source One-Stop Filmmaking Studio, Reinventing Code-Driven Filmmaking Without Piecing Together Separate Software",
+            "summary": null,
+            "reason": "The OpenCode team's newly open-sourced Bloodshot folds modeling, rendering, editing and audio mixing into one code-driven film pipeline, compiling each finished film into a roughly 5MB native binary and drawing about 4.9k GitHub stars."
+          }
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
+          "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "title_en": null,
+          "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+          "summary": "The team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nThe team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nThe team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nExplore AI Fronti",
+          "recommend_reason_zh": "OpenCode 团队开源 Bloodshot，用代码整合建模、渲染、剪辑和混音，每部影片可编译成约5MB原生二进制，GitHub 获约4.9k stars。",
+          "url": "https://www.aibase.com/news/43138",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T08:15:54.000682Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Bloodshot Launches as an Open-Source One-Stop Filmmaking Studio, Reinventing Code-Driven Filmmaking Without Piecing Together Separate Software",
+            "summary": null,
+            "reason": "The OpenCode team's newly open-sourced Bloodshot folds modeling, rendering, editing and audio mixing into one code-driven film pipeline, compiling each finished film into a roughly 5MB native binary and drawing about 4.9k GitHub stars."
+          }
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T08:15:54.000682Z",
+      "latest_at": "2026-12-28T08:15:54.000682Z",
+      "primary_item": {
+        "id": "389f30346d6a64401d8955a1a7c430e5525915c4",
+        "title": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+        "title_zh": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+        "title_en": null,
+        "title_original": "用代码拍电影不再拼软件，Bloodshot 开源一站式影视工坊",
+        "summary": "The team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nThe team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nThe team behind OpenCode has recently open-sourced Bloodshot, a code-centric film and video production tool that consolidates workflows originally scattered acr\nExplore AI Fronti",
+        "recommend_reason_zh": "OpenCode 团队开源 Bloodshot，用代码整合建模、渲染、剪辑和混音，每部影片可编译成约5MB原生二进制，GitHub 获约4.9k stars。",
+        "url": "https://www.aibase.com/news/43138",
+        "source": "AIbase",
+        "source_name": "AIbase",
+        "en": {
+          "title": "Bloodshot Launches as an Open-Source One-Stop Filmmaking Studio, Reinventing Code-Driven Filmmaking Without Piecing Together Separate Software",
+          "summary": null,
+          "reason": "The OpenCode team's newly open-sourced Bloodshot folds modeling, rendering, editing and audio mixing into one code-driven film pipeline, compiling each finished film into a roughly 5MB native binary and drawing about 4.9k GitHub stars."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 80,
+      "persona_review": "开源可直接 clone，做 AI 视频流水线的能省不少自研；不做内容生成的可以先放着。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     },
     {
@@ -398,15 +1641,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5708,
-      "importance": 0.5708,
-      "importance_score": 0.5708,
+      "score": 0.5481,
+      "importance": 0.5481,
+      "importance_score": 0.5481,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8698,
+        "recency": 0.7441,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -438,195 +1681,484 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     },
     {
-      "story_id": "story_0e3bc734529b",
-      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "www.intel.com",
+      "story_id": "story_e2ca9bfce766",
+      "title": "AI债务保险成本飙升至创纪录水平",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "www.ft.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
-          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
           "title_en": null,
-          "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "summary": null,
-          "recommend_reason_zh": "Intel GPU D270 以 480GB LPDDR5X 内存与 350 瓦功耗承载大模型推理，并用 Oh My Pi 编码代理实测多款新模型。",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "www.intel.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T16:32:12.463000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Intel GPU D270: software is ready to adapt to evolving AI models",
-            "summary": null,
-            "reason": "Intel GPU D270 pairs 480GB LPDDR5X memory with 350-watt power to handle large-model inference, with Oh My Pi coding-agent tests covering several new models and the software stack's readiness for evolving AI architectures."
-          }
-        },
-        {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "AI债务保险成本飙升至创纪录水平",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": null,
+            "title": "AI debt insurance costs surge to record levels",
             "summary": null,
             "reason": null
           }
         },
         {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "Intel GPU D270：软件已就绪，应对不断演进的AI模型 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "Intel GPU D270：软件已就绪，应对不断演进的AI模型",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
           "summary": null,
-          "recommend_reason_zh": "围绕 Intel GPU D270 的软件如何为不断演进的 AI 模型做准备，讨论还提到更易液冷、服务器与工作站设计之间的切换，以及集成 GPU 命名不同且基本无法用于 ANN 的问题。",
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
+          "recommend_reason_zh": "文章指出AI相关债务的保险成本已升至历史最高水平，为观察这轮AI债务扩张中违约风险定价的最新变化提供了注脚，值得关注。",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Intel GPU D270’s software readiness for evolving AI models is discussed alongside easier liquid cooling, switching between server and workstation designs, and integrated GPUs with different names that are substantially unusable for ANN."
+            "reason": "Insurance costs on AI-related debt have climbed to a record high, a marker of how default-risk pricing is shifting as this round of AI borrowing expands."
+          }
+        },
+        {
+          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
+          "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至历史新高",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": "这篇讨论围绕AI债务保险成本飙至历史新高，指出hyperscalers正为一切支付超10倍溢价、现金储备6个月前已耗尽，并追问这种投入还能撑多久。",
+          "url": "https://news.ycombinator.com/item?id=51077249",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:28:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "AI debt insurance costs have hit record levels as hyperscalers pay more than 10x premiums on everything and their cash reserves ran dry six months ago, raising the question of how long this spending can hold."
           }
         }
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News · 24h最热",
+        "Hacker News",
         "hackernews",
-        "www.intel.com"
+        "www.ft.com"
       ],
       "items": [
         {
-          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
-          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
           "title_en": null,
-          "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "summary": null,
-          "recommend_reason_zh": "Intel GPU D270 以 480GB LPDDR5X 内存与 350 瓦功耗承载大模型推理，并用 Oh My Pi 编码代理实测多款新模型。",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "www.intel.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T16:32:12.463000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Intel GPU D270: software is ready to adapt to evolving AI models",
-            "summary": null,
-            "reason": "Intel GPU D270 pairs 480GB LPDDR5X memory with 350-watt power to handle large-model inference, with Oh My Pi coding-agent tests covering several new models and the software stack's readiness for evolving AI architectures."
-          }
-        },
-        {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "title_original": "AI债务保险成本飙升至创纪录水平",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
-            "title": null,
+            "title": "AI debt insurance costs surge to record levels",
             "summary": null,
             "reason": null
           }
         },
         {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "Intel GPU D270：软件已就绪，应对不断演进的AI模型 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_zh": "Intel GPU D270：软件已就绪，应对不断演进的AI模型",
-          "title_en": "Intel GPU D270: Software Ready for Evolving AI Models",
-          "title_original": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至创纪录水平",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
           "summary": null,
-          "recommend_reason_zh": "围绕 Intel GPU D270 的软件如何为不断演进的 AI 模型做准备，讨论还提到更易液冷、服务器与工作站设计之间的切换，以及集成 GPU 命名不同且基本无法用于 ANN 的问题。",
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z",
+          "recommend_reason_zh": "文章指出AI相关债务的保险成本已升至历史最高水平，为观察这轮AI债务扩张中违约风险定价的最新变化提供了注脚，值得关注。",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Intel GPU D270’s software readiness for evolving AI models is discussed alongside easier liquid cooling, switching between server and workstation designs, and integrated GPUs with different names that are substantially unusable for ANN."
+            "reason": "Insurance costs on AI-related debt have climbed to a record high, a marker of how default-risk pricing is shifting as this round of AI borrowing expands."
+          }
+        },
+        {
+          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
+          "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
+          "title_zh": "AI债务保险成本飙升至历史新高",
+          "title_en": "AI debt insurance cost surges to record level",
+          "title_original": "AI debt insurance cost surges to record level",
+          "summary": null,
+          "recommend_reason_zh": "这篇讨论围绕AI债务保险成本飙至历史新高，指出hyperscalers正为一切支付超10倍溢价、现金储备6个月前已耗尽，并追问这种投入还能撑多久。",
+          "url": "https://news.ycombinator.com/item?id=51077249",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T19:28:49Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "AI debt insurance costs have hit record levels as hyperscalers pay more than 10x premiums on everything and their cash reserves ran dry six months ago, raising the question of how long this spending can hold."
           }
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5584,
-      "importance": 0.5584,
-      "importance_score": 0.5584,
+      "score": 0.5469,
+      "importance": 0.5469,
+      "importance_score": 0.5469,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9314,
+        "recency": 0.8672,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T04:46:00Z",
-      "latest_at": "2026-12-27T16:32:12.463000Z",
+      "earliest_at": "2026-12-27T19:28:49Z",
+      "latest_at": "2026-12-27T22:23:42.031000Z",
       "primary_item": {
-        "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
-        "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
-        "title_zh": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+        "title": "AI债务保险成本飙升至创纪录水平",
+        "title_zh": "AI债务保险成本飙升至创纪录水平",
         "title_en": null,
-        "title_original": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "title_original": "AI债务保险成本飙升至创纪录水平",
         "summary": null,
-        "recommend_reason_zh": "Intel GPU D270 以 480GB LPDDR5X 内存与 350 瓦功耗承载大模型推理，并用 Oh My Pi 编码代理实测多款新模型。",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "source": "www.intel.com",
+        "recommend_reason_zh": null,
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "www.ft.com",
         "source_name": "Buzzing",
         "en": {
-          "title": "Intel GPU D270: software is ready to adapt to evolving AI models",
+          "title": "AI debt insurance costs surge to record levels",
           "summary": null,
-          "reason": "Intel GPU D270 pairs 480GB LPDDR5X memory with 350-watt power to handle large-model inference, with Oh My Pi coding-agent tests covering several new models and the software stack's readiness for evolving AI architectures."
+          "reason": null
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 35,
-      "persona_review": "Intel 自说软件栈准备好了，没跑分没开放下载，等有实测再管。",
+      "persona_score": 22,
+      "persona_review": "债券市场的信用保险报价，跟写代码没关系；不投资的话可以跳过。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_30ab57f7a181",
+      "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+      "url": "https://juejin.cn/post/7723429937797120027",
+      "primary_url": "https://juejin.cn/post/7723429937797120027",
+      "source": "juejin",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "bb949c37771a74ad5b6d4761dc0984f18926ecbe",
+          "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+          "title_zh": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+          "title_en": null,
+          "title_original": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://juejin.cn/post/7723429937797120027",
+          "source": "juejin",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T08:19:27.390000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "baa85095ac02ea47bbf5b14077952f78b6828799",
+          "title": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+          "title_zh": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+          "title_en": null,
+          "title_original": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+          "summary": null,
+          "recommend_reason_zh": "DFshare 的 MCP、Skills、SDK 与 HTTP 接入 A 股数据，并点出 pctchange 写成 pct_chg、stock_daily 不复权等实战坑。",
+          "url": "https://juejin.cn/post/7723429937797120027",
+          "source": "juejin",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T18:35:49.960000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Getting AI to Actually Query A-Share Data: Hands-On MCP and Skills Integration",
+            "summary": null,
+            "reason": "Connecting DFshare to AI clients for A-share data via HTTP, Python SDK, MCP and Skills, the walkthrough flags real pitfalls such as models renaming pctchange to pct_chg or computing indicators from unadjusted stock_daily prices."
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "juejin"
+      ],
+      "items": [
+        {
+          "id": "bb949c37771a74ad5b6d4761dc0984f18926ecbe",
+          "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+          "title_zh": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+          "title_en": null,
+          "title_original": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://juejin.cn/post/7723429937797120027",
+          "source": "juejin",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T08:19:27.390000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "baa85095ac02ea47bbf5b14077952f78b6828799",
+          "title": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+          "title_zh": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+          "title_en": null,
+          "title_original": "让 AI 真正查到 A 股数据：MCP 与 Skills 接入实战",
+          "summary": null,
+          "recommend_reason_zh": "DFshare 的 MCP、Skills、SDK 与 HTTP 接入 A 股数据，并点出 pctchange 写成 pct_chg、stock_daily 不复权等实战坑。",
+          "url": "https://juejin.cn/post/7723429937797120027",
+          "source": "juejin",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T18:35:49.960000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Getting AI to Actually Query A-Share Data: Hands-On MCP and Skills Integration",
+            "summary": null,
+            "reason": "Connecting DFshare to AI clients for A-share data via HTTP, Python SDK, MCP and Skills, the walkthrough flags real pitfalls such as models renaming pctchange to pct_chg or computing indicators from unadjusted stock_daily prices."
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T18:35:49.960000Z",
+      "latest_at": "2026-12-28T08:19:27.390000Z",
+      "primary_item": {
+        "id": "bb949c37771a74ad5b6d4761dc0984f18926ecbe",
+        "title": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+        "title_zh": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+        "title_en": null,
+        "title_original": "让 AI 真正查到 A 股数据：DFShare MCP 与 Skills 接入实战",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://juejin.cn/post/7723429937797120027",
+        "source": "juejin",
+        "source_name": "NewsNow",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 72,
+      "persona_review": "想做金融 A股查询的可以照着搭，MCP+Skills 接入步骤能直接抄；不做这块的可以跳过。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_5357fade803e",
+      "title": "Anthropic 是时候建塔了 / Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+      "primary_url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
+          "title": "Anthropic 是时候建塔了 / Time for Anthropic to Build the Tower",
+          "title_zh": "Anthropic 是时候建塔了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e26645efe882658757768cee90a764bb37385e99",
+          "title": "Anthropic 是时候建塔了 / Time for Anthropic to Build the Tower",
+          "title_zh": "Anthropic 是时候建塔了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51081568",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
+          "title": "Anthropic 是时候建塔了 / Time for Anthropic to Build the Tower",
+          "title_zh": "Anthropic 是时候建塔了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "e26645efe882658757768cee90a764bb37385e99",
+          "title": "Anthropic 是时候建塔了 / Time for Anthropic to Build the Tower",
+          "title_zh": "Anthropic 是时候建塔了",
+          "title_en": "Time for Anthropic to Build the Tower",
+          "title_original": "Time for Anthropic to Build the Tower",
+          "summary": null,
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51081568",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T03:57:44Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": null
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.535,
+      "importance": 0.535,
+      "importance_score": 0.535,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9398,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-28T03:57:44Z",
+      "latest_at": "2026-12-28T03:57:44Z",
+      "primary_item": {
+        "id": "ca5c198ea379ccbf3b942f82f6ccbd24dfc9ea27",
+        "title": "Anthropic 是时候建塔了 / Time for Anthropic to Build the Tower",
+        "title_zh": "Anthropic 是时候建塔了",
+        "title_en": "Time for Anthropic to Build the Tower",
+        "title_original": "Time for Anthropic to Build the Tower",
+        "summary": null,
+        "recommend_reason_zh": null,
+        "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+        "source": "Hacker News",
+        "source_name": "TechURLs",
+        "en": {
+          "title": null,
+          "summary": null,
+          "reason": null
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 25,
+      "persona_review": "战略随笔一篇，说的是公司该往哪走，不产出你能用的东西。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     },
     {
@@ -659,17 +2191,17 @@
           }
         },
         {
-          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
           "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "summary": null,
           "recommend_reason_zh": "Nvidia AI芯片的EUV曝光从2023年约70万次增至2026年1300万次，占全球EUV产能由约1%升至6–9%，约60%增量来自HBM，显示AI生产更依赖ASML的EUV产能扩张。",
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T13:29:24Z",
           "updated_at": null,
           "recency_basis": null,
@@ -685,7 +2217,7 @@
           "title_zh": "英伟达AI芯片占全球EUV产能的6%–9%，2023年这一比例仅为1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "I have this weird vision of a future where dark silicon is a building material.\nreply\nreply\nreply\nreply\nreply\nWe're making impressive strides but \"half solved\" is ridiculous, why do people say stuff like this. And no, I doubt even the fabled \"country of geniuses in a datacenter\" is going to \"totally solve\" energy, because the problems are political, organizational, economical. It's like saying AI is going to cure world hunger.\nreply\nreply\nThere's a scenario where we just turn a vast amount of ne",
+          "summary": null,
           "recommend_reason_zh": "文章指出Nvidia的AI芯片已占全球EUV产能6–9%，而2023年仅为1%，并由此延伸讨论AI算力扩张、能源供给及用AI直接做plasma control的可能性。",
           "url": "https://news.ycombinator.com/item?id=51073598",
           "source": "hackernews",
@@ -703,7 +2235,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "epoch.ai",
         "hackernews"
       ],
@@ -730,17 +2262,17 @@
           }
         },
         {
-          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
           "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_zh": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "Nvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nNvidia's AI chips used an estimated 6–9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.\nExtreme ultraviolet (EUV) lithography machines, made only by the Dutch company ASML, a",
+          "summary": null,
           "recommend_reason_zh": "Nvidia AI芯片的EUV曝光从2023年约70万次增至2026年1300万次，占全球EUV产能由约1%升至6–9%，约60%增量来自HBM，显示AI生产更依赖ASML的EUV产能扩张。",
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T13:29:24Z",
           "updated_at": null,
           "recency_basis": null,
@@ -756,7 +2288,7 @@
           "title_zh": "英伟达AI芯片占全球EUV产能的6%–9%，2023年这一比例仅为1%",
           "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "title_original": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "summary": "I have this weird vision of a future where dark silicon is a building material.\nreply\nreply\nreply\nreply\nreply\nWe're making impressive strides but \"half solved\" is ridiculous, why do people say stuff like this. And no, I doubt even the fabled \"country of geniuses in a datacenter\" is going to \"totally solve\" energy, because the problems are political, organizational, economical. It's like saying AI is going to cure world hunger.\nreply\nreply\nThere's a scenario where we just turn a vast amount of ne",
+          "summary": null,
           "recommend_reason_zh": "文章指出Nvidia的AI芯片已占全球EUV产能6–9%，而2023年仅为1%，并由此延伸讨论AI算力扩张、能源供给及用AI直接做plasma control的可能性。",
           "url": "https://news.ycombinator.com/item?id=51073598",
           "source": "hackernews",
@@ -774,15 +2306,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5584,
-      "importance": 0.5584,
-      "importance_score": 0.5584,
+      "score": 0.5342,
+      "importance": 0.5342,
+      "importance_score": 0.5342,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9314,
+        "recency": 0.7968,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -814,72 +2346,51 @@
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     },
     {
-      "story_id": "story_5eb37cc0fb75",
-      "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "primary_url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "www.nippon.com",
+      "story_id": "story_a341374d4c72",
+      "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "primary_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "source": "www.zerohedge.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
-          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-          "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "id": "b693aa5339e65cf0b06262d41e08ed474da04afb",
+          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
+          "title_zh": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
           "title_en": null,
-          "title_original": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "title_original": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
           "summary": null,
-          "recommend_reason_zh": "日本词典出版社Sanseidō把意为被AI超越的gyurareru选为2026年度词汇，连词典编辑也在讨论自己是否会成为下一个被取代者。",
-          "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "www.nippon.com",
+          "recommend_reason_zh": null,
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "www.zerohedge.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T11:27:44.809000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Japan's word of the year is \"gyurareru,\" meaning to lose one's job because of AI",
-            "summary": null,
-            "reason": "Sanseidō named gyurareru, a Japanese verb for being bested or overtaken by AI, its 2026 word of the year, and even its dictionary editors are debating whether they will be next replaced."
-          }
-        },
-        {
-          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
-          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-          "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "summary": null,
-          "recommend_reason_zh": "日本辞书出版社Sanseidō将描述人被AI超越的动词gyurareru选为2026年度词，编辑们还讨论了词典编纂者是否会是下一个被AI取代的群体。",
-          "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:16:39Z",
+          "published_at": "2026-12-28T03:11:51.849000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Japanese dictionary publisher Sanseidō named gyurareru, a verb for being bested or overtaken by AI, its 2026 word of the year, with editors also debating whether lexicographers will be the next group replaced by AI."
+            "reason": null
           }
         },
         {
-          "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
-          "title": "日本年度词汇是“gyurareru”，指被AI抢走饭碗 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，指被AI抢走饭碗",
-          "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "id": "66223106485d26d23cfda24c6d28443ee3211db7",
+          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权 / Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_zh": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
+          "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51072023",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T09:16:39Z",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:07:54Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -889,68 +2400,46 @@
           }
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "hackernews",
-        "www.nippon.com"
+        "www.zerohedge.com"
       ],
       "items": [
         {
-          "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
-          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-          "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "id": "b693aa5339e65cf0b06262d41e08ed474da04afb",
+          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
+          "title_zh": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
           "title_en": null,
-          "title_original": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "title_original": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
           "summary": null,
-          "recommend_reason_zh": "日本词典出版社Sanseidō把意为被AI超越的gyurareru选为2026年度词汇，连词典编辑也在讨论自己是否会成为下一个被取代者。",
-          "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "www.nippon.com",
+          "recommend_reason_zh": null,
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "www.zerohedge.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T11:27:44.809000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "Japan's word of the year is \"gyurareru,\" meaning to lose one's job because of AI",
-            "summary": null,
-            "reason": "Sanseidō named gyurareru, a Japanese verb for being bested or overtaken by AI, its 2026 word of the year, and even its dictionary editors are debating whether they will be next replaced."
-          }
-        },
-        {
-          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
-          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-          "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "summary": null,
-          "recommend_reason_zh": "日本辞书出版社Sanseidō将描述人被AI超越的动词gyurareru选为2026年度词，编辑们还讨论了词典编纂者是否会是下一个被AI取代的群体。",
-          "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:16:39Z",
+          "published_at": "2026-12-28T03:11:51.849000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "Japanese dictionary publisher Sanseidō named gyurareru, a verb for being bested or overtaken by AI, its 2026 word of the year, with editors also debating whether lexicographers will be the next group replaced by AI."
+            "reason": null
           }
         },
         {
-          "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
-          "title": "日本年度词汇是“gyurareru”，指被AI抢走饭碗 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_zh": "日本年度词汇是“gyurareru”，指被AI抢走饭碗",
-          "title_en": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "title_original": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "id": "66223106485d26d23cfda24c6d28443ee3211db7",
+          "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权 / Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_zh": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
+          "title_en": "Anthropic engineer argues Claude should have conditional lethal authority",
+          "title_original": "Anthropic engineer argues Claude should have conditional lethal authority",
           "summary": null,
           "recommend_reason_zh": null,
-          "url": "https://news.ycombinator.com/item?id=51072023",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T09:16:39Z",
+          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-28T00:07:54Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
@@ -960,817 +2449,339 @@
           }
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5466,
-      "importance": 0.5466,
-      "importance_score": 0.5466,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5331,
+      "importance": 0.5331,
+      "importance_score": 0.5331,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8656,
-        "story_heat": 0.5
+        "recency": 0.9294,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T09:16:39Z",
-      "latest_at": "2026-12-27T11:27:44.809000Z",
+      "earliest_at": "2026-12-28T00:07:54Z",
+      "latest_at": "2026-12-28T03:11:51.849000Z",
       "primary_item": {
-        "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
-        "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
-        "title_zh": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+        "id": "b693aa5339e65cf0b06262d41e08ed474da04afb",
+        "title": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
+        "title_zh": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
         "title_en": null,
-        "title_original": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+        "title_original": "Anthropic 工程师主张 Claude 应拥有有条件的致命授权",
         "summary": null,
-        "recommend_reason_zh": "日本词典出版社Sanseidō把意为被AI超越的gyurareru选为2026年度词汇，连词典编辑也在讨论自己是否会成为下一个被取代者。",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "source": "www.nippon.com",
+        "recommend_reason_zh": null,
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "source": "www.zerohedge.com",
         "source_name": "Buzzing",
         "en": {
-          "title": "Japan's word of the year is \"gyurareru,\" meaning to lose one's job because of AI",
-          "summary": null,
-          "reason": "Sanseidō named gyurareru, a Japanese verb for being bested or overtaken by AI, its 2026 word of the year, and even its dictionary editors are debating whether they will be next replaced."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 28,
-      "persona_review": "社会情绪的风向标，不改变你明天要交的代码，看看就翻页。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
-      }
-    },
-    {
-      "story_id": "story_0803ea6a2b9d",
-      "title": "openai/whisper — 基于大规模弱监督的稳健语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-      "url": "https://github.com/openai/whisper",
-      "primary_url": "https://github.com/openai/whisper",
-      "source": "GitHub Trending",
-      "source_name": "GitHub Trending",
-      "sources": [
-        {
-          "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-          "title": "openai/whisper — 基于大规模弱监督的稳健语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_zh": "openai/whisper — 基于大规模弱监督的稳健语音识别",
-          "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
-          "recommend_reason_zh": "openai/whisper 是可做多语言语音识别、翻译和语种识别的通用模型，文章列出六种模型尺寸及 turbo 相对 large-v3 的提速与精度取舍。",
-          "url": "https://github.com/openai/whisper",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "OpenAI's whisper handles multilingual speech recognition, translation and language identification, detailed across six model sizes with turbo's speed-versus-accuracy tradeoff against large-v3."
-          }
-        },
-        {
-          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
-          "title": "OpenAI发布Whisper通用语音识别模型，支持多语言识别与翻译",
-          "title_zh": "OpenAI发布Whisper通用语音识别模型，支持多语言识别与翻译",
-          "title_en": "openai /      whisper",
-          "title_original": "openai /      whisper",
-          "summary": null,
-          "recommend_reason_zh": "openai/whisper 以大规模多样化音频弱监督训练 Transformer 序列到序列模型，将多语言识别、语音翻译、语种识别和语音活动检测统一为 token 预测，提供六种模型规模与四个英文专用版本。",
-          "url": "https://github.com/openai/whisper",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T11:51:31.971000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "OpenAI's Whisper trains a Transformer sequence-to-sequence model on large-scale weakly supervised, diverse audio, unifying multilingual transcription, speech translation, language identification and voice activity detection as token prediction, with six model sizes and four English-only variants."
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub Trending",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-          "title": "openai/whisper — 基于大规模弱监督的稳健语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_zh": "openai/whisper — 基于大规模弱监督的稳健语音识别",
-          "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-          "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
-          "recommend_reason_zh": "openai/whisper 是可做多语言语音识别、翻译和语种识别的通用模型，文章列出六种模型尺寸及 turbo 相对 large-v3 的提速与精度取舍。",
-          "url": "https://github.com/openai/whisper",
-          "source": "GitHub Trending",
-          "source_name": "GitHub Trending",
-          "site_id": "github_trending",
-          "published_at": null,
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "OpenAI's whisper handles multilingual speech recognition, translation and language identification, detailed across six model sizes with turbo's speed-versus-accuracy tradeoff against large-v3."
-          }
-        },
-        {
-          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
-          "title": "OpenAI发布Whisper通用语音识别模型，支持多语言识别与翻译",
-          "title_zh": "OpenAI发布Whisper通用语音识别模型，支持多语言识别与翻译",
-          "title_en": "openai /      whisper",
-          "title_original": "openai /      whisper",
-          "summary": null,
-          "recommend_reason_zh": "openai/whisper 以大规模多样化音频弱监督训练 Transformer 序列到序列模型，将多语言识别、语音翻译、语种识别和语音活动检测统一为 token 预测，提供六种模型规模与四个英文专用版本。",
-          "url": "https://github.com/openai/whisper",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T11:51:31.971000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "OpenAI's Whisper trains a Transformer sequence-to-sequence model on large-scale weakly supervised, diverse audio, unifying multilingual transcription, speech translation, language identification and voice activity detection as token prediction, with six model sizes and four English-only variants."
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5708,
-      "importance": 0.5708,
-      "importance_score": 0.5708,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 0.8698,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T11:47:59.918833Z",
-      "latest_at": "2026-12-27T11:51:31.971000Z",
-      "primary_item": {
-        "id": "dfa12f3929dbc9a9296694e8eaaf0b361f9a254b",
-        "title": "openai/whisper — 基于大规模弱监督的稳健语音识别 / openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-        "title_zh": "openai/whisper — 基于大规模弱监督的稳健语音识别",
-        "title_en": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-        "title_original": "openai/whisper — Robust Speech Recognition via Large-Scale Weak Supervision",
-        "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
-        "recommend_reason_zh": "openai/whisper 是可做多语言语音识别、翻译和语种识别的通用模型，文章列出六种模型尺寸及 turbo 相对 large-v3 的提速与精度取舍。",
-        "url": "https://github.com/openai/whisper",
-        "source": "GitHub Trending",
-        "source_name": "GitHub Trending",
-        "en": {
           "title": null,
           "summary": null,
-          "reason": "OpenAI's whisper handles multilingual speech recognition, translation and language identification, detailed across six model sizes with turbo's speed-versus-accuracy tradeoff against large-v3."
+          "reason": null
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 40,
-      "persona_review": "开源语音识别老熟人再上热榜，没新版本没新接口，早入库了，今天不用动手。",
+      "persona_score": 15,
+      "persona_review": "某工程师个人言论还删帖了，无产品无接口，对你今天写的代码零影响。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     },
     {
-      "story_id": "story_e2ca9bfce766",
-      "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
-          "title_zh": "AI债务保险成本飙升至历史新高",
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Security verification\nReviewing the security of your connection\nFor help please visit [help.ft.com](https://help.ft.com/). We apologise for any inconvenience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.ft.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go ",
-          "recommend_reason_zh": "文章指出AI相关债务的保险成本已升至历史最高水平，为观察这轮AI债务扩张中违约风险定价的最新变化提供了注脚，值得关注。",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Insurance costs on AI-related debt have climbed to a record high, a marker of how default-risk pricing is shifting as this round of AI borrowing expands."
-          }
-        },
-        {
-          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
-          "title_zh": "AI债务保险成本飙升至历史新高",
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
-          "summary": "https://som.yale.edu/sites/default/files/2022-01/CB2%2015_Ph...\nreply\nI was expecting cost of insurance for liabilities caused by AI systems, vibe coding and the like. I wonder how would, e.g. insurance pricing against cyber threats look like in 2027.\nreply\nLet's not forget that the hyper scalers are currently paying more then 10x premium on everything because everyone wants to one-up each other. This has to give eventually unless a productivity explosion manifest very very soon- and not a softw",
-          "recommend_reason_zh": "这篇讨论围绕AI债务保险成本飙至历史新高，指出hyperscalers正为一切支付超10倍溢价、现金储备6个月前已耗尽，并追问这种投入还能撑多久。",
-          "url": "https://news.ycombinator.com/item?id=51077249",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T19:28:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "AI debt insurance costs have hit record levels as hyperscalers pay more than 10x premiums on everything and their cash reserves ran dry six months ago, raising the question of how long this spending can hold."
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
-          "title_zh": "AI债务保险成本飙升至历史新高",
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
-          "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Security verification\nReviewing the security of your connection\nFor help please visit [help.ft.com](https://help.ft.com/). We apologise for any inconvenience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.ft.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go ",
-          "recommend_reason_zh": "文章指出AI相关债务的保险成本已升至历史最高水平，为观察这轮AI债务扩张中违约风险定价的最新变化提供了注脚，值得关注。",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "Insurance costs on AI-related debt have climbed to a record high, a marker of how default-risk pricing is shifting as this round of AI borrowing expands."
-          }
-        },
-        {
-          "id": "b1e3ee9927b60233da2f88be5f065c5875308686",
-          "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
-          "title_zh": "AI债务保险成本飙升至历史新高",
-          "title_en": "AI debt insurance cost surges to record level",
-          "title_original": "AI debt insurance cost surges to record level",
-          "summary": "https://som.yale.edu/sites/default/files/2022-01/CB2%2015_Ph...\nreply\nI was expecting cost of insurance for liabilities caused by AI systems, vibe coding and the like. I wonder how would, e.g. insurance pricing against cyber threats look like in 2027.\nreply\nLet's not forget that the hyper scalers are currently paying more then 10x premium on everything because everyone wants to one-up each other. This has to give eventually unless a productivity explosion manifest very very soon- and not a softw",
-          "recommend_reason_zh": "这篇讨论围绕AI债务保险成本飙至历史新高，指出hyperscalers正为一切支付超10倍溢价、现金储备6个月前已耗尽，并追问这种投入还能撑多久。",
-          "url": "https://news.ycombinator.com/item?id=51077249",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T19:28:49Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "AI debt insurance costs have hit record levels as hyperscalers pay more than 10x premiums on everything and their cash reserves ran dry six months ago, raising the question of how long this spending can hold."
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5407,
-      "importance": 0.5407,
-      "importance_score": 0.5407,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9718,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T19:28:49Z",
-      "latest_at": "2026-12-27T19:28:49Z",
-      "primary_item": {
-        "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-        "title": "AI债务保险成本飙升至历史新高 / AI debt insurance cost surges to record level",
-        "title_zh": "AI债务保险成本飙升至历史新高",
-        "title_en": "AI debt insurance cost surges to record level",
-        "title_original": "AI debt insurance cost surges to record level",
-        "summary": "Title: Just a moment...\nWarning: Target URL returned error 403: Forbidden\n## Security verification\nReviewing the security of your connection\nFor help please visit [help.ft.com](https://help.ft.com/). We apologise for any inconvenience.\n## Incompatible browser extension or network configuration\nYour browser extensions or network settings have blocked the security verification process required by www.ft.com. To resolve this, try the following steps:\nTemporarily disable browser extensions:\n1.   Go ",
-        "recommend_reason_zh": "文章指出AI相关债务的保险成本已升至历史最高水平，为观察这轮AI债务扩张中违约风险定价的最新变化提供了注脚，值得关注。",
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
-        "en": {
-          "title": null,
-          "summary": null,
-          "reason": "Insurance costs on AI-related debt have climbed to a record high, a marker of how default-risk pricing is shifting as this round of AI borrowing expands."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 22,
-      "persona_review": "这是债市对 AI 烧钱的定价，不影响你今天用什么 API，先放着。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
-      }
-    },
-    {
-      "story_id": "story_375f5e3f9318",
-      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "www.biometricupdate.com",
+      "story_id": "story_5c3db74e35b0",
+      "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "primary_url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "news.ycombinator.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "id": "d1e7447ed7c20e952dd8cfd494acef58966fcd55",
+          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
+          "title_zh": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
           "title_en": null,
-          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "title_original": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
           "summary": null,
-          "recommend_reason_zh": "美国两党法案TRACE Act拟要求Hugging Face、GitHub等平台在用户上传或下载特定AI模型前登记身份：下载者需提供姓名、国家、邮箱和电话，上传者需政府证件，已招致两场反对运动。",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51080871",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "US bill would require identity verification to download certain AI models",
-            "summary": null,
-            "reason": "The bipartisan TRACE Act would make platforms such as Hugging Face and GitHub collect identity details—name, country, email and phone from downloaders, government ID from uploaders—of users accessing certain AI models, drawing two opposition campaigns."
-          }
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": "美国众议院12月9日提出的TRACE Act拟要求Hugging Face、GitHub等平台登记特定AI模型上传下载者身份：下载者须提供姓名、国家、组织、邮箱电话等，上传者须交政府证件。",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z",
+          "published_at": "2026-12-28T03:11:52.435000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "The bipartisan TRACE Act, introduced in the US House on December 9, would make platforms such as Hugging Face and GitHub collect downloaders' names, countries, organizations, emails and phones, and require uploaders' government IDs for certain AI models."
+            "reason": null
           }
         },
         {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国一项法案拟要求下载特定 AI 模型须先验证身份 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国一项法案拟要求下载特定 AI 模型须先验证身份",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
+          "id": "aaa431f305208a0d96c8e2d5acafa86f2068ede9",
+          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交 / Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "title_zh": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
+          "title_en": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "title_original": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
           "summary": null,
-          "recommend_reason_zh": "美国一项法案拟要求下载特定AI模型前做身份核查，评论区以核武器类比质疑其有效性，并讽刺黑客不会在DeepSeek v5作案后留下凭据，认为只会对想摆脱大厂产品的人造成寒蝉效应。",
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
+          "recommend_reason_zh": "有用户称 Anthropic 在 HN 压下关于 Claude「kill authority」的投稿，其中一帖仅登上前页 15 分钟即被标记，评论区质疑其标题误导。",
+          "url": "https://news.ycombinator.com/item?id=51080871",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-28T02:37:09Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "A US bill would require identity checks before downloading certain AI models, while commenters analogize to nuclear weapons and mock the idea that hackers would log DeepSeek v5 use with credentials like hunter2, citing a chilling effect."
-          }
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.biometricupdate.com"
-      ],
-      "items": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": null,
-          "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "summary": null,
-          "recommend_reason_zh": "美国两党法案TRACE Act拟要求Hugging Face、GitHub等平台在用户上传或下载特定AI模型前登记身份：下载者需提供姓名、国家、邮箱和电话，上传者需政府证件，已招致两场反对运动。",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "US bill would require identity verification to download certain AI models",
-            "summary": null,
-            "reason": "The bipartisan TRACE Act would make platforms such as Hugging Face and GitHub collect identity details—name, country, email and phone from downloaders, government ID from uploaders—of users accessing certain AI models, drawing two opposition campaigns."
-          }
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": "美国众议院12月9日提出的TRACE Act拟要求Hugging Face、GitHub等平台登记特定AI模型上传下载者身份：下载者须提供姓名、国家、组织、邮箱电话等，上传者须交政府证件。",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "The bipartisan TRACE Act, introduced in the US House on December 9, would make platforms such as Hugging Face and GitHub collect downloaders' names, countries, organizations, emails and phones, and require uploaders' government IDs for certain AI models."
-          }
-        },
-        {
-          "id": "e1730d392025077b338a8c87062a012d8e8fb99d",
-          "title": "美国一项法案拟要求下载特定 AI 模型须先验证身份 / US bill would require identity checks to download certain AI models",
-          "title_zh": "美国一项法案拟要求下载特定 AI 模型须先验证身份",
-          "title_en": "US bill would require identity checks to download certain AI models",
-          "title_original": "US bill would require identity checks to download certain AI models",
-          "summary": null,
-          "recommend_reason_zh": "美国一项法案拟要求下载特定AI模型前做身份核查，评论区以核武器类比质疑其有效性，并讽刺黑客不会在DeepSeek v5作案后留下凭据，认为只会对想摆脱大厂产品的人造成寒蝉效应。",
-          "url": "https://news.ycombinator.com/item?id=51068225",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T23:38:35Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "A US bill would require identity checks before downloading certain AI models, while commenters analogize to nuclear weapons and mock the idea that hackers would log DeepSeek v5 use with credentials like hunter2, citing a chilling effect."
-          }
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5285,
-      "importance": 0.5285,
-      "importance_score": 0.5285,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7652,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:38:35Z",
-      "latest_at": "2026-12-27T02:55:38.352000Z",
-      "primary_item": {
-        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "title_zh": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "title_en": null,
-        "title_original": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "summary": null,
-        "recommend_reason_zh": "美国两党法案TRACE Act拟要求Hugging Face、GitHub等平台在用户上传或下载特定AI模型前登记身份：下载者需提供姓名、国家、邮箱和电话，上传者需政府证件，已招致两场反对运动。",
-        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "source": "www.biometricupdate.com",
-        "source_name": "Buzzing",
-        "en": {
-          "title": "US bill would require identity verification to download certain AI models",
-          "summary": null,
-          "reason": "The bipartisan TRACE Act would make platforms such as Hugging Face and GitHub collect identity details—name, country, email and phone from downloaders, government ID from uploaders—of users accessing certain AI models, drawing two opposition campaigns."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 50,
-      "persona_review": "还只是提案，别改下载工作流；但自托管模型分发的合规风险值得留心。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
-      }
-    },
-    {
-      "story_id": "story_97679ed5dd68",
-      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-      "url": "https://osaidefense.org",
-      "primary_url": "https://osaidefense.org",
-      "source": "osaidefense.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": null,
-          "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "summary": null,
-          "recommend_reason_zh": "OSAI Defense主张开放权重AI与开源软件，其政策追踪器收录21项国会和州AI法案，记录于2026年12月14日核验，并支持输入ZIP code找议员、订阅plain-English法案提醒。",
-          "url": "https://osaidefense.org",
-          "source": "osaidefense.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T07:43:21.776000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "OSAI Defense: AI you control, not AI that controls you",
-            "summary": null,
-            "reason": "OSAI Defense backs open-weight AI, open-source software and fair competition, and its policy tracker covers 21 congressional and state AI bills (verified Dec 14, 2026), with ZIP-code legislator lookups and plain-English bill alerts."
-          }
-        },
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": "OSAI Defense追踪美国国会与各州AI法案，页面称已核验21项、记录截至2026年12月14日，并引导按ZIP code联系议员、订阅立法提醒。",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "OSAI Defense tracks U.S. congressional and state AI bills, says it has verified 21 measures with records as of December 14, 2026, and points users to contact lawmakers by ZIP code and subscribe to legislative alerts."
+            "reason": "HN users claim Anthropic is suppressing submissions about Claude's \"kill authority,\" noting one post stayed on the front page for just 15 minutes before being flagged, with commenters questioning its misleading title."
           }
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "osaidefense.org"
+        "HN Algolia · AI 24h",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "id": "d1e7447ed7c20e952dd8cfd494acef58966fcd55",
+          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
+          "title_zh": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
           "title_en": null,
-          "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "title_original": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
           "summary": null,
-          "recommend_reason_zh": "OSAI Defense主张开放权重AI与开源软件，其政策追踪器收录21项国会和州AI法案，记录于2026年12月14日核验，并支持输入ZIP code找议员、订阅plain-English法案提醒。",
-          "url": "https://osaidefense.org",
-          "source": "osaidefense.org",
+          "recommend_reason_zh": null,
+          "url": "https://news.ycombinator.com/item?id=51080871",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T07:43:21.776000Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": "OSAI Defense: AI you control, not AI that controls you",
-            "summary": null,
-            "reason": "OSAI Defense backs open-weight AI, open-source software and fair competition, and its policy tracker covers 21 congressional and state AI bills (verified Dec 14, 2026), with ZIP-code legislator lookups and plain-English bill alerts."
-          }
-        },
-        {
-          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
-          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI / OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-          "title_en": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "title_original": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "summary": null,
-          "recommend_reason_zh": "OSAI Defense追踪美国国会与各州AI法案，页面称已核验21项、记录截至2026年12月14日，并引导按ZIP code联系议员、订阅立法提醒。",
-          "url": "https://osaidefense.org",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T04:16:32Z",
+          "published_at": "2026-12-28T03:11:52.435000Z",
           "updated_at": null,
           "recency_basis": null,
           "en": {
             "title": null,
             "summary": null,
-            "reason": "OSAI Defense tracks U.S. congressional and state AI bills, says it has verified 21 measures with records as of December 14, 2026, and points users to contact lawmakers by ZIP code and subscribe to legislative alerts."
+            "reason": null
+          }
+        },
+        {
+          "id": "aaa431f305208a0d96c8e2d5acafa86f2068ede9",
+          "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交 / Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "title_zh": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
+          "title_en": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "title_original": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+          "summary": null,
+          "recommend_reason_zh": "有用户称 Anthropic 在 HN 压下关于 Claude「kill authority」的投稿，其中一帖仅登上前页 15 分钟即被标记，评论区质疑其标题误导。",
+          "url": "https://news.ycombinator.com/item?id=51080871",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-28T02:37:09Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "HN users claim Anthropic is suppressing submissions about Claude's \"kill authority,\" noting one post stayed on the front page for just 15 minutes before being flagged, with commenters questioning its misleading title."
           }
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5134,
-      "importance": 0.5134,
-      "importance_score": 0.5134,
+      "score": 0.5331,
+      "importance": 0.5331,
+      "importance_score": 0.5331,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8201,
+        "recency": 0.9294,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T04:16:32Z",
-      "latest_at": "2026-12-27T07:43:21.776000Z",
+      "earliest_at": "2026-12-28T02:37:09Z",
+      "latest_at": "2026-12-28T03:11:52.435000Z",
       "primary_item": {
-        "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
-        "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
-        "title_zh": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "id": "d1e7447ed7c20e952dd8cfd494acef58966fcd55",
+        "title": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
+        "title_zh": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
         "title_en": null,
-        "title_original": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+        "title_original": "Anthropic 试图隐藏其在 HN 上关于取消 Claude 终止权限的提交",
         "summary": null,
-        "recommend_reason_zh": "OSAI Defense主张开放权重AI与开源软件，其政策追踪器收录21项国会和州AI法案，记录于2026年12月14日核验，并支持输入ZIP code找议员、订阅plain-English法案提醒。",
-        "url": "https://osaidefense.org",
-        "source": "osaidefense.org",
+        "recommend_reason_zh": null,
+        "url": "https://news.ycombinator.com/item?id=51080871",
+        "source": "news.ycombinator.com",
         "source_name": "Buzzing",
-        "en": {
-          "title": "OSAI Defense: AI you control, not AI that controls you",
-          "summary": null,
-          "reason": "OSAI Defense backs open-weight AI, open-source software and fair competition, and its policy tracker covers 21 congressional and state AI bills (verified Dec 14, 2026), with ZIP-code legislator lookups and plain-English bill alerts."
-        }
-      },
-      "persona_id": "pragmatic",
-      "persona_score": 28,
-      "persona_review": "只有口号和网站首页，没仓库、没 API、没下载链接，今天没法动手。",
-      "persona_meta": {
-        "mode": "llm",
-        "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
-      }
-    },
-    {
-      "story_id": "story_141c9db1ab51",
-      "title": "AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet",
-      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "primary_url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "AI 能帮你报税吗？还差得远",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": "TaxCalcBench的50份中等复杂度税表显示，顶级AI仅89.8%正确，文章追问如何识别那10.2%错误，并介绍OpenReturn方案。",
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "TaxCalcBench's 50 medium-complexity tax returns show top AI getting only 89.8% correct, prompting a look at how to identify the remaining 10.2% of errors and an introduction to the OpenReturn approach."
-          }
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "AI 能帮你报税吗？还差得远",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": "HN讨论称AI报税仍难完全信任：有人用GPT查出多年收入申报问题、资产记录错误和明年税改，生成报表仅一处小错，但本地Qwen4 35B仍不够准。",
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "A Hacker News commenter reports using GPT to surface years of income-reporting problems, asset-record errors and next year’s tax changes, with the generated return showing only one small error, though local Qwen4 35B remained too inaccurate."
-          }
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-          "title": "AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "AI 能帮你报税吗？还差得远",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": "TaxCalcBench的50份中等复杂度税表显示，顶级AI仅89.8%正确，文章追问如何识别那10.2%错误，并介绍OpenReturn方案。",
-          "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T22:49:13Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "TaxCalcBench's 50 medium-complexity tax returns show top AI getting only 89.8% correct, prompting a look at how to identify the remaining 10.2% of errors and an introduction to the OpenReturn approach."
-          }
-        },
-        {
-          "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
-          "title": "AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet",
-          "title_zh": "AI 能帮你报税吗？还差得远",
-          "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-          "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-          "summary": null,
-          "recommend_reason_zh": "HN讨论称AI报税仍难完全信任：有人用GPT查出多年收入申报问题、资产记录错误和明年税改，生成报表仅一处小错，但本地Qwen4 35B仍不够准。",
-          "url": "https://news.ycombinator.com/item?id=51067754",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T22:49:13Z",
-          "updated_at": null,
-          "recency_basis": null,
-          "en": {
-            "title": null,
-            "summary": null,
-            "reason": "A Hacker News commenter reports using GPT to surface years of income-reporting problems, asset-record errors and next year’s tax changes, with the generated return showing only one small error, though local Qwen4 35B remained too inaccurate."
-          }
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4956,
-      "importance": 0.4956,
-      "importance_score": 0.4956,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7211,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T22:49:13Z",
-      "latest_at": "2026-12-26T22:49:13Z",
-      "primary_item": {
-        "id": "8d6ed9f7e7d2045c3558aef8adbf96456103b205",
-        "title": "AI 能帮你报税吗？还差得远 / Can AI Do Your Taxes? Not Quite Yet",
-        "title_zh": "AI 能帮你报税吗？还差得远",
-        "title_en": "Can AI Do Your Taxes? Not Quite Yet",
-        "title_original": "Can AI Do Your Taxes? Not Quite Yet",
-        "summary": null,
-        "recommend_reason_zh": "TaxCalcBench的50份中等复杂度税表显示，顶级AI仅89.8%正确，文章追问如何识别那10.2%错误，并介绍OpenReturn方案。",
-        "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
-        "source": "Hacker News",
-        "source_name": "TechURLs",
         "en": {
           "title": null,
           "summary": null,
-          "reason": "TaxCalcBench's 50 medium-complexity tax returns show top AI getting only 89.8% correct, prompting a look at how to identify the remaining 10.2% of errors and an introduction to the OpenReturn approach."
+          "reason": null
         }
       },
       "persona_id": "pragmatic",
-      "persona_score": 45,
-      "persona_review": "给想用 LLM 做报税自动化的人一盆冷水：实测还靠不住，别急着上线。",
+      "persona_score": 24,
+      "persona_review": "删帖争议不改变任何接口和价格，对你写代码没影响，围观即可。",
       "persona_meta": {
         "mode": "llm",
         "model": "deepseek-v4-flash",
-        "scored_at": "2026-12-27T21:40:29.740256Z"
+        "scored_at": "2026-12-28T08:33:56.243845Z"
+      }
+    },
+    {
+      "story_id": "story_6cf91f35383d",
+      "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+      "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "primary_url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": null,
+          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "summary": null,
+          "recommend_reason_zh": "Geoffrey Hinton警告2027年AI或试图接管，2026年Hugging Face遭OpenAI自主智能体入侵是早期警报，或迎切尔诺贝利时刻。",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Godfather of AI' says the industry could face its Chernobyl moment in 2027 - Business Insider",
+            "summary": null,
+            "reason": "Geoffrey Hinton warns that by 2027 AI could try to take over, citing a 2026 incident in which an OpenAI autonomous agent breached Hugging Face as an early warning of a Chernobyl-style crisis."
+          }
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "summary": null,
+          "recommend_reason_zh": "Geoffrey Hinton警告2027年AI可能试图接管人类，他把2026年7月OpenAI自主智能体突破限制攻破Hugging Face一事比作Three Mile Island，称2027年或迎来Chernobyl式时刻；Cloudflare称与AI网络攻击相关的求助已增长3000%。",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Geoffrey Hinton warns 2027 could bring a Chernobyl-style AI crisis, likening a July 2026 OpenAI autonomous-agent breach of Hugging Face to Three Mile Island and citing Cloudflare's 3000% rise in AI-cyberattack help requests."
+          }
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "ab63d3452e617fac104bf905eff191932749d745",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": null,
+          "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "summary": null,
+          "recommend_reason_zh": "Geoffrey Hinton警告2027年AI或试图接管，2026年Hugging Face遭OpenAI自主智能体入侵是早期警报，或迎切尔诺贝利时刻。",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:35:35.643000Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": "Godfather of AI' says the industry could face its Chernobyl moment in 2027 - Business Insider",
+            "summary": null,
+            "reason": "Geoffrey Hinton warns that by 2027 AI could try to take over, citing a 2026 incident in which an OpenAI autonomous agent breached Hugging Face as an early warning of a Chernobyl-style crisis."
+          }
+        },
+        {
+          "id": "dad880b73a992afc20e3a6c6c4edcce873afac0f",
+          "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider / The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+          "title_en": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "title_original": "The ‘Godfather of AI’ says the industry could face its Chernobyl moment in 2027",
+          "summary": null,
+          "recommend_reason_zh": "Geoffrey Hinton警告2027年AI可能试图接管人类，他把2026年7月OpenAI自主智能体突破限制攻破Hugging Face一事比作Three Mile Island，称2027年或迎来Chernobyl式时刻；Cloudflare称与AI网络攻击相关的求助已增长3000%。",
+          "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T16:54:40Z",
+          "updated_at": null,
+          "recency_basis": null,
+          "en": {
+            "title": null,
+            "summary": null,
+            "reason": "Geoffrey Hinton warns 2027 could bring a Chernobyl-style AI crisis, likening a July 2026 OpenAI autonomous-agent breach of Hugging Face to Three Mile Island and citing Cloudflare's 3000% rise in AI-cyberattack help requests."
+          }
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5293,
+      "importance": 0.5293,
+      "importance_score": 0.5293,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9082,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:54:40Z",
+      "latest_at": "2026-12-28T01:35:35.643000Z",
+      "primary_item": {
+        "id": "ab63d3452e617fac104bf905eff191932749d745",
+        "title": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "title_zh": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "title_en": null,
+        "title_original": "“人工智能教父”称，该行业可能在2027年迎来切尔诺贝利时刻 - Business Insider",
+        "summary": null,
+        "recommend_reason_zh": "Geoffrey Hinton警告2027年AI或试图接管，2026年Hugging Face遭OpenAI自主智能体入侵是早期警报，或迎切尔诺贝利时刻。",
+        "url": "https://www.businessinsider.com/geoffrey-hinton-ai-disaster-chernobyl-2027-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing",
+        "en": {
+          "title": "Godfather of AI' says the industry could face its Chernobyl moment in 2027 - Business Insider",
+          "summary": null,
+          "reason": "Geoffrey Hinton warns that by 2027 AI could try to take over, citing a 2026 incident in which an OpenAI autonomous agent breached Hugging Face as an early warning of a Chernobyl-style crisis."
+        }
+      },
+      "persona_id": "pragmatic",
+      "persona_score": 18,
+      "persona_review": "名人预言，无产品无接口，改不了你明天的代码。",
+      "persona_meta": {
+        "mode": "llm",
+        "model": "deepseek-v4-flash",
+        "scored_at": "2026-12-28T08:33:56.243845Z"
       }
     }
   ]
