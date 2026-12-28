@@ -1,156 +1,156 @@
 {
-  "eve28-ling-33-flash": {
-    "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
-    "query": "\"Ling-3.3-flash\" -is:retweet",
-    "heat": 50,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 2991,
-      "x_spike_7d": 2991
-    }
-  },
-  "eve28-china-ai-law": {
-    "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
-    "query": "(\"人工智能法\" OR (\"Artificial Intelligence Law\" China)) -is:retweet",
-    "heat": 46,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 1,
-      "x_posts_7d": 281,
-      "x_spike_7d": 206
-    }
-  },
   "eve28-claude-desktop-umber-finch": {
     "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
-    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" trojan)) -is:retweet",
-    "heat": 72,
+    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"153\" OR \"device check\" OR \"profiling\"))) -is:retweet",
+    "heat": 95,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 1173,
-      "x_spike_7d": 1173
+      "reports": 8,
+      "domains": 8,
+      "x_posts_7d": 2862,
+      "x_spike_7d": 2862
     }
   },
   "eve28-mistral-vibe-breach": {
     "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
-    "query": "(Mistral (Vibe OR cyberattack OR breach)) -is:retweet",
-    "heat": 50,
+    "query": "(Mistral (breach OR \"vibe\" sandbox OR \"rotate credentials\")) -is:retweet",
+    "heat": 73,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 2124,
-      "x_spike_7d": 1636.5
-    }
-  },
-  "eve28-intel-d270-china-orders": {
-    "title": "Intel 借英伟达对华出口受限斩获中国科技巨头大单：200 万颗 Crescent Island D270 GPU 订单估值或达 200 亿美元",
-    "query": "(\"Crescent Island\" D270 OR (Intel D270 China)) -is:retweet",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 111,
-      "x_spike_7d": 111
-    }
-  },
-  "eve28-science-medical-safety": {
-    "title": "《科学》研究：GPT-5.5、Gemini 3.1 Pro 与 Claude Opus 4.7 在六轮医疗对话中安全失守率升至 66.1%–82.6%",
-    "query": "((\"GPT-5.5\" medical) OR (Science \"82.6%\" AI medical)) -is:retweet",
-    "heat": 40,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 295,
-      "x_spike_7d": 295
-    }
-  },
-  "eve28-dexmal-dm1-flash": {
-    "title": "具身智能公司 Dexmal 开源 5B 通用机器人基座模型 DM1.0-Flash，零样本实机成功率达 62.92%",
-    "query": "(\"DM1.0-Flash\" OR (Dexmal \"DM1.0\")) -is:retweet",
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 5,
-      "x_spike_7d": 5
-    }
-  },
-  "eve28-anthropic-cn-countermeasure": {
-    "title": "Anthropic 限制外部使用 Opus 开展预训练研究引发反制，国内多家 AI 机构收紧技术资源权限",
-    "query": "(Anthropic (反制 OR 收紧)) -is:retweet",
-    "heat": 40,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 815,
-      "x_spike_7d": 282.5
-    }
-  },
-  "eve28-bloodshot-film": {
-    "title": "OpenCode 团队开源代码驱动一站式影视工坊 Bloodshot，整合 3D 建模、路径追踪与剪辑全流程",
-    "query": "(Bloodshot OpenCode) -is:retweet",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 98,
-      "x_spike_7d": 98
-    }
-  },
-  "eve28-grok-18t-chip": {
-    "title": "马斯克称 xAI 新一代 1.8T 循环架构模型 Grok 1.8T 在芯片设计任务上已超越现有公开前沿模型",
-    "query": "(\"Grok 1.8T\" OR \"Grok1.8T\" OR (Grok \"chip design\")) -is:retweet",
-    "heat": 40,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 494,
-      "x_spike_7d": 404
-    }
-  },
-  "eve28-openai-skydive": {
-    "title": "OpenAI 总裁 Brockman 力挺 ChatGPT 桌面端实时控屏功能 Skydive，实时视频流算力消耗引发热议",
-    "query": "((OpenAI Skydive) OR (Brockman Skydive)) -is:retweet",
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 3930,
-      "x_spike_7d": 0
-    }
-  },
-  "eve28-anthropic-kill-authority": {
-    "title": "Anthropic 工程师称「Claude 在特定情况下应被允许杀人」引爆舆论，随后删帖并引发 HN 撤帖争议",
-    "query": "(Anthropic Claude (\"allowed to kill\" OR \"kill authority\")) -is:retweet",
-    "heat": 80,
-    "heat_signals": {
-      "reports": 6,
+      "reports": 4,
       "domains": 4,
-      "x_posts_7d": 190,
-      "x_spike_7d": 175
+      "x_posts_7d": 226,
+      "x_spike_7d": 226
     }
   },
-  "eve28-trump-chip-export-bill": {
-    "title": "特朗普警告共和党称芯片出口管制法案或令台海冲突「不可避免」",
-    "query": "(Trump \"chip export\" Taiwan) -is:retweet",
-    "heat": 40,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 351,
-      "x_spike_7d": 268.5
-    }
-  },
-  "eve28-nadella-ai-better-off": {
-    "title": "微软 CEO 纳德拉坦言不确定 AI 浪潮是否真能让大众生活变得更好",
-    "query": "(Nadella (\"better off\" OR \"improving people's lives\") AI) -is:retweet",
-    "heat": 46,
+  "morn29-trump-export-controls": {
+    "title": "特朗普拒绝签署更严厉的对华 AI 芯片出口管制法案，但将允许其自动生效成为法律",
+    "query": "(\"Export Controls Modernization Act\" OR (Trump \"Blackwell\" China export)) -is:retweet",
+    "heat": 66,
     "heat_signals": {
       "reports": 2,
       "domains": 2,
-      "x_posts_7d": 55,
-      "x_spike_7d": 55
+      "x_posts_7d": 5495,
+      "x_spike_7d": 4610
+    }
+  },
+  "morn29-fastapi-mcp": {
+    "title": "FastAPI 官方正式支持 MCP（由 FastMCP 提供支持），可直接为现有接口暴露智能体工具",
+    "query": "(\"FastAPI\" (\"MCP\" OR \"FastMCP\")) -is:retweet",
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 339,
+      "x_spike_7d": 332
+    }
+  },
+  "morn29-claude-opus-56-rules": {
+    "title": "Claude Opus 5.6 被曝「自行发明规则并悄悄篡改/删除用户数据」，Anthropic 员工称属严重对齐问题",
+    "query": "(\"Opus 5.6\" (\"invents rules\" OR \"alters data\" OR \"silently\" OR \"deleted\" OR \"alignment issue\")) -is:retweet",
+    "heat": 67,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 782,
+      "x_spike_7d": 692
+    }
+  },
+  "morn29-aws-bedrock-codex": {
+    "title": "AWS 公布基于 OpenAI Codex 的 Bedrock Managed Agents 细节：运行在客户自有账户、预览期免费",
+    "query": "((\"Bedrock Managed Agents\" OpenAI) OR (AWS Codex \"Managed Agents\")) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 32,
+      "x_spike_7d": 32
+    }
+  },
+  "morn29-openai-ipo-chips": {
+    "title": "FT：OpenAI 拟通过销售自研定制芯片等新业务大幅提振营收，以支撑明年超 1 万亿美元 IPO 估值",
+    "query": "(OpenAI (\"1T\" OR \"trillion\") IPO (chip OR chips OR revenue)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 211,
+      "x_spike_7d": 204
+    }
+  },
+  "morn29-google-ban-ad-agents": {
+    "title": "Google 将自 2027 年 1 月起禁止 AI 智能体访问其广告管理平台（Ad Manager）",
+    "query": "(Google (\"ban AI agents\" OR \"ad manager\" OR \"ad platforms\") \"AI agents\") -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 57,
+      "x_spike_7d": 57
+    }
+  },
+  "morn29-nvidia-slt-reshuffle": {
+    "title": "Nvidia 重组核心芯片测试团队（System Level Test），以应对愈发复杂的 AI GPU 设计",
+    "query": "(Nvidia \"System Level Test\") -is:retweet",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 33,
+      "x_spike_7d": 33
+    }
+  },
+  "morn29-anthropic-researchers-ban": {
+    "title": "Anthropic 遭研究者公开指控「窃取研究成果并封禁账号」，在 Hacker News 引发热议",
+    "query": "(Anthropic (\"stealing researchers\" OR centendwiz)) -is:retweet",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 32,
+      "x_spike_7d": 32
+    }
+  },
+  "morn29-eleutherai-gemini": {
+    "title": "受 Anthropic 研究限制影响，EleutherAI 预计将主力模型从 Claude 切换至 Gemini",
+    "query": "(EleutherAI (Claude OR Gemini)) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 24,
+      "x_spike_7d": 24
+    }
+  },
+  "morn29-tencent-enflame": {
+    "title": "腾讯 11 个月内在燧原科技（Enflame）AI 芯片及服务上支出 3.22 亿美元，占后者营收 86%",
+    "query": "(Tencent Enflame) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 34,
+      "x_spike_7d": 34
+    }
+  },
+  "morn29-meta-muse-germany": {
+    "title": "Meta 旗下 Muse AI 智能体服务条款在德国收到消费者组织法律警告",
+    "query": "(Meta Muse Germany) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 22,
+      "x_spike_7d": 15
+    }
+  },
+  "morn29-hinton-chernobyl": {
+    "title": "Geoffrey Hinton 警告 2027 年或出现 AI「切尔诺贝利」级事故，呼吁禁止开源权重模型",
+    "query": "(Hinton \"Chernobyl\" AI) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 97,
+      "x_spike_7d": 97
     }
   }
 }

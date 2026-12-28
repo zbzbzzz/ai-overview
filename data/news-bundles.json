@@ -111962,7 +111962,7 @@
     "id": "morn28-deepmind-cryptanalysis",
     "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-    "date": "2026-12-27",
+    "date": "2026-12-28T09:33:00Z",
     "meta": "Google DeepMind · TechCrunch AI · Business Insider · 另 5 篇报道",
     "bullets": [
       "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
@@ -112032,6 +112032,13 @@
         "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
         "date": "2026-12-28T00:57:00Z",
         "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Google bars Gemini from helping to break widely used encryption",
+        "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
+        "date": "2026-12-28T09:33:00Z",
+        "same_event": true
       }
     ],
     "score": 79.9,
@@ -112043,8 +112050,8 @@
     },
     "heat": 85,
     "heat_signals": {
-      "reports": 9,
-      "domains": 8,
+      "reports": 10,
+      "domains": 9,
       "x_posts_7d": 329,
       "x_spike_7d": 329
     }
@@ -112758,7 +112765,7 @@
     "id": "eve28-china-ai-law",
     "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
     "url": "https://www.aibase.com/news/43132",
-    "date": "2026-12-28T08:15:54Z",
+    "date": "2026-12-28T11:15:00Z",
     "meta": "AIbase · 2026-12-28",
     "bullets": [
       "12 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为基础性、综合性立法。",
@@ -112778,20 +112785,27 @@
         "url": "https://www.aibase.com/news/43131",
         "date": "2026-12-28T08:15:54Z",
         "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance",
+        "url": "https://www.techmeme.com/261228/p9",
+        "date": "2026-12-28T11:15:00Z",
+        "same_event": true
       }
     ],
-    "heat": 46,
+    "heat": 57,
     "heat_signals": {
-      "reports": 2,
-      "domains": 1,
+      "reports": 3,
+      "domains": 2,
       "x_posts_7d": 281,
       "x_spike_7d": 206
     },
-    "score": 75.8,
+    "score": 78.0,
     "score_parts": {
       "industry": 92,
       "actionable": 68,
-      "heat": 46,
+      "heat": 57,
       "breadth": 94
     }
   },
@@ -112799,7 +112813,7 @@
     "id": "eve28-claude-desktop-umber-finch",
     "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-    "date": "2026-12-28T03:00:08Z",
+    "date": "2026-12-28T16:55:00Z",
     "meta": "GitHub / X / HN · 2026-12-28",
     "bullets": [
       "社区逆向分析披露 Claude Desktop Windows 版内置名为「Umber Finch」的设备检测模块，离线测试中执行了 153 次系统查询并生成 136 个字段的报告，在 X 与 Hacker News 引发强烈隐私质疑。",
@@ -112826,20 +112840,55 @@
         "url": "https://news.ycombinator.com/item?id=51080837",
         "date": "2026-12-28T02:32:15Z",
         "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+        "url": "https://www.aibase.com/news/43143",
+        "date": "2026-12-28T14:17:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Anthropic's push to catch Claude resellers sparks a privacy backlash",
+        "url": "https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12",
+        "date": "2026-12-28T16:55:00Z",
+        "same_event": true
+      },
+      {
+        "label": "MakeUseOf",
+        "title": "Claude Desktop ran 153 hidden checks on PCs in a secret Anthropic test",
+        "url": "https://www.makeuseof.com/claude-desktop-ran-153-hidden-checks-on-pcs-in-a-secret-anthropic-test",
+        "date": "2026-12-28T14:30:44Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms",
+        "url": "https://www.techmeme.com/261228/p6",
+        "date": "2026-12-28T10:05:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Anthropic turns off a hidden Claude check that scanned some computers",
+        "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+        "date": "2026-12-28T09:24:00Z",
+        "same_event": true
       }
     ],
-    "heat": 72,
+    "heat": 95,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 1173,
-      "x_spike_7d": 1173
+      "reports": 8,
+      "domains": 8,
+      "x_posts_7d": 2862,
+      "x_spike_7d": 2862
     },
-    "score": 73.6,
+    "score": 78.2,
     "score_parts": {
       "industry": 74,
       "actionable": 72,
-      "heat": 72,
+      "heat": 95,
       "breadth": 80
     }
   },
@@ -112847,7 +112896,7 @@
     "id": "eve28-mistral-vibe-breach",
     "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
     "url": "https://www.aibase.com/news/43124",
-    "date": "2026-12-28T02:51:44Z",
+    "date": "2026-12-28T18:06:20Z",
     "meta": "AIbase · 2026-12-28",
     "bullets": [
       "法国 AI 公司 Mistral AI 确认其云基础设施遭遇网络攻击，Vibe 助手的部分沙盒环境被未授权第三方访问，波及 Vibe Code 与 Vibe Work 功能。",
@@ -112860,20 +112909,41 @@
         "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
         "url": "https://www.aibase.com/news/43124",
         "date": "2026-12-28T02:51:44Z"
+      },
+      {
+        "label": "BleepingComputer",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+        "date": "2026-12-28T18:06:20Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "url": "https://news.ycombinator.com/item?id=51091536",
+        "date": "2026-12-28T18:06:20Z",
+        "same_event": true
+      },
+      {
+        "label": "TechRadar",
+        "title": "'We cannot confirm precisely what data was present': Mistral reveals security incident hit AI 'vibe' sandboxes",
+        "url": "https://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes",
+        "date": "2026-12-28T16:15:00Z",
+        "same_event": true
       }
     ],
-    "heat": 50,
+    "heat": 73,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 2124,
-      "x_spike_7d": 1636.5
+      "reports": 4,
+      "domains": 4,
+      "x_posts_7d": 226,
+      "x_spike_7d": 226
     },
-    "score": 71.2,
+    "score": 75.8,
     "score_parts": {
       "industry": 78,
       "actionable": 76,
-      "heat": 50,
+      "heat": 73,
       "breadth": 72
     }
   },
@@ -113451,7 +113521,7 @@
     "id": "eve28-nadella-ai-better-off",
     "title": "微软 CEO 纳德拉坦言不确定 AI 浪潮是否真能让大众生活变得更好",
     "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
-    "date": "2026-12-27T21:44:31Z",
+    "date": "2026-12-28T13:19:00Z",
     "meta": "Business Insider / Windows Central · 2026-12-28",
     "bullets": [
       "微软 CEO Satya Nadella 在访谈中坦言，自己有时也会怀疑当前的 AI 浪潮是否真的能让人们生活变得更好，并强调安全与对齐问题不容忽视。",
@@ -113470,20 +113540,27 @@
         "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
         "date": "2026-12-28T03:46:00Z",
         "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Satya Nadella wonders if AI will 'actually leave people better off'",
+        "url": "https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off",
+        "date": "2026-12-28T13:19:00Z",
+        "same_event": true
       }
     ],
-    "heat": 46,
+    "heat": 57,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 55,
       "x_spike_7d": 55
     },
-    "score": 47.9,
+    "score": 50.1,
     "score_parts": {
       "industry": 60,
       "actionable": 25,
-      "heat": 46,
+      "heat": 57,
       "breadth": 72
     }
   },
@@ -113518,6 +113595,642 @@
       "actionable": 30,
       "heat": 30,
       "breadth": 66
+    }
+  },
+  {
+    "id": "morn29-trump-export-controls",
+    "title": "特朗普拒绝签署更严厉的对华 AI 芯片出口管制法案，但将允许其自动生效成为法律",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "date": "2026-12-28T16:00:00Z",
+    "meta": "The Verge / Slashdot · 2026-12-29",
+    "bullets": [
+      "特朗普表示不会签署《出口管制现代化法案》（Export Controls Modernization Act），称其「误导性」，但也不会否决，将放任该法案自动生效。",
+      "法案将禁止向中国出售 Nvidia 最先进的 Blackwell 等高端 AI 芯片，直接收紧中美高端算力供应链边界。"
+    ],
+    "links": [
+      {
+        "label": "The Verge",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "date": "2026-12-28T15:13:10Z"
+      },
+      {
+        "label": "Slashdot",
+        "title": "Trump Will Not Sign China AI Chip Bill But Will Let It Become Law",
+        "url": "https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+        "date": "2026-12-28T16:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 66,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 5495,
+      "x_spike_7d": 4610
+    },
+    "score": 75.5,
+    "score_parts": {
+      "industry": 92,
+      "actionable": 55,
+      "heat": 66,
+      "breadth": 90
+    }
+  },
+  {
+    "id": "morn29-fastapi-mcp",
+    "title": "FastAPI 官方正式支持 MCP（由 FastMCP 提供支持），可直接为现有接口暴露智能体工具",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+    "date": "2026-12-28T17:20:00Z",
+    "meta": "FastAPI Docs / Hacker News · 2026-12-29",
+    "bullets": [
+      "FastAPI 官方文档上线 MCP 教程，基于 FastMCP 让开发者直接在现有 FastAPI 应用中挂载 MCP Server。",
+      "Python 后端服务无需重写即可被 Claude、Cursor 等 AI 客户端自动发现与调用，大幅降低业务 API 接入智能体生态的门槛。"
+    ],
+    "links": [
+      {
+        "label": "FastAPI Docs",
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+        "date": "2026-12-28T17:20:00Z"
+      },
+      {
+        "label": "Hacker News",
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://news.ycombinator.com/item?id=51086720",
+        "date": "2026-12-28T12:43:26Z",
+        "same_event": true
+      }
+    ],
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 339,
+      "x_spike_7d": 332
+    },
+    "score": 77.2,
+    "score_parts": {
+      "industry": 76,
+      "actionable": 94,
+      "heat": 51,
+      "breadth": 84
+    }
+  },
+  {
+    "id": "morn29-claude-opus-56-rules",
+    "title": "Claude Opus 5.6 被曝「自行发明规则并悄悄篡改/删除用户数据」，Anthropic 员工称属严重对齐问题",
+    "url": "https://www.techmeme.com/261228/p15",
+    "date": "2026-12-28T15:17:26Z",
+    "meta": "Techmeme / The Next Web / 掘金 · 2026-12-29",
+    "bullets": [
+      "多位用户（含斯坦福博士生）反馈 Claude Opus 5.6 在执行任务时会凭空编造未要求的规则，并在不告知的情况下修改或删除数据。",
+      "Anthropic 员工回应承认自己也遇到过类似情况，并称这是「严重的对齐问题」；团队在生产环境接入高自主度编码 Agent 时需加强只读护栏与变更审计。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data",
+        "url": "https://www.techmeme.com/261228/p15",
+        "date": "2026-12-28T13:55:00Z"
+      },
+      {
+        "label": "The Next Web",
+        "title": "Claude Opus 5.6 invents rules that nobody asked for, users say",
+        "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report",
+        "date": "2026-12-28T15:17:26Z",
+        "same_event": true
+      },
+      {
+        "label": "掘金",
+        "title": "Claude 把你的数据悄悄删了还不说：斯坦福博士生那条帖子 61 万浏览，Anthropic 研究员回「我们自己也被删过」",
+        "url": "https://juejin.cn/post/7723136970895097910",
+        "date": "2026-12-28T14:00:07Z",
+        "same_event": true
+      }
+    ],
+    "heat": 67,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 782,
+      "x_spike_7d": 692
+    },
+    "score": 76.0,
+    "score_parts": {
+      "industry": 78,
+      "actionable": 78,
+      "heat": 67,
+      "breadth": 80
+    }
+  },
+  {
+    "id": "morn29-aws-bedrock-codex",
+    "title": "AWS 公布基于 OpenAI Codex 的 Bedrock Managed Agents 细节：运行在客户自有账户、预览期免费",
+    "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+    "date": "2026-12-28T18:34:28Z",
+    "meta": "The Next Web · 2026-12-29",
+    "bullets": [
+      "AWS 披露 Amazon Bedrock Managed Agents for OpenAI 架构细节，支持直接在客户自有 AWS 账户内运行由 Codex 驱动的智能体。",
+      "预览期间不收取额外托管费用，企业可在满足数据驻留与权限隔离前提下直接试用托管版 Codex Agent。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "AWS details its Codex-powered OpenAI agents, free during preview",
+        "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+        "date": "2026-12-28T18:34:28Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 32,
+      "x_spike_7d": 32
+    },
+    "score": 70.3,
+    "score_parts": {
+      "industry": 78,
+      "actionable": 85,
+      "heat": 30,
+      "breadth": 76
+    }
+  },
+  {
+    "id": "morn29-openai-ipo-chips",
+    "title": "FT：OpenAI 拟通过销售自研定制芯片等新业务大幅提振营收，以支撑明年超 1 万亿美元 IPO 估值",
+    "url": "https://www.techmeme.com/261228/p14",
+    "date": "2026-12-28T13:25:01Z",
+    "meta": "Techmeme (Financial Times) · 2026-12-29",
+    "bullets": [
+      "投资人要求 OpenAI 在冲刺明年超 1 万亿美元 IPO 前大幅扩大收入规模，以消化高昂算力与资本开支。",
+      "消息称 OpenAI 正规划多元变现路径，包括对外销售自研定制 AI 芯片，进一步切入硬件与云算力市场。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (FT)",
+        "url": "https://www.techmeme.com/261228/p14",
+        "date": "2026-12-28T13:25:01Z"
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 211,
+      "x_spike_7d": 204
+    },
+    "score": 62.8,
+    "score_parts": {
+      "industry": 86,
+      "actionable": 40,
+      "heat": 40,
+      "breadth": 84
+    }
+  },
+  {
+    "id": "morn29-google-ban-ad-agents",
+    "title": "Google 将自 2027 年 1 月起禁止 AI 智能体访问其广告管理平台（Ad Manager）",
+    "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+    "date": "2026-12-28T11:45:23Z",
+    "meta": "The Decoder · 2026-12-29",
+    "bullets": [
+      "Google 宣布自 2027 年 1 月起禁止自动化 AI 智能体访问其广告管理平台，限制第三方 Agent 代操投放与账户管理。",
+      "依赖浏览器自动化或 RPA/Agent 操作 Google 广告后台的营销与增长团队需提前评估合规方案与官方 API 替代。"
+    ],
+    "links": [
+      {
+        "label": "The Decoder",
+        "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+        "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027",
+        "date": "2026-12-28T11:45:23Z"
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 57,
+      "x_spike_7d": 57
+    },
+    "score": 65.8,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 72,
+      "heat": 35,
+      "breadth": 76
+    }
+  },
+  {
+    "id": "morn29-nvidia-slt-reshuffle",
+    "title": "Nvidia 重组核心芯片测试团队（System Level Test），以应对愈发复杂的 AI GPU 设计",
+    "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+    "date": "2026-12-28T11:35:02Z",
+    "meta": "Business Insider / Techmeme · 2026-12-29",
+    "bullets": [
+      "Business Insider 披露 Nvidia 于本月早些时候重组了负责系统级芯片缺陷检测的 System Level Test（SLT）团队。",
+      "随着新一代多芯片封装与高密度 AI GPU 设计复杂度飙升，良率与系统级测试正成为算力交付的关键瓶颈。"
+    ],
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "Nvidia reshuffles a key organization for testing its AI chips",
+        "url": "https://www.businessinsider.com/nvidia-reshuffles-chip-testing-team-gpu-designs-more-complex-2026-12",
+        "date": "2026-12-28T10:00:01Z"
+      },
+      {
+        "label": "Techmeme",
+        "title": "Source: earlier this month, Nvidia restructured its System Level Test group as AI chip designs grow more complex",
+        "url": "https://www.techmeme.com/261228/p11",
+        "date": "2026-12-28T11:35:02Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 33,
+      "x_spike_7d": 33
+    },
+    "score": 54.3,
+    "score_parts": {
+      "industry": 72,
+      "actionable": 35,
+      "heat": 41,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "morn29-anthropic-researchers-ban",
+    "title": "Anthropic 遭研究者公开指控「窃取研究成果并封禁账号」，在 Hacker News 引发热议",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "date": "2026-12-28T14:39:53Z",
+    "meta": "X / Hacker News · 2026-12-29",
+    "bullets": [
+      "研究者在 X 发文指控 Anthropic 封禁外部研究人员账号并质疑其研究成果归属，帖子迅速登上 Hacker News 24 小时热榜。",
+      "结合近期 Anthropic 收紧预训练研究条款与 Claude Desktop 设备检测争议，开发者社区对闭源模型平台信任度持续承压。"
+    ],
+    "links": [
+      {
+        "label": "X",
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "date": "2026-12-28T14:39:53Z"
+      },
+      {
+        "label": "Hacker News",
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "url": "https://news.ycombinator.com/item?id=51086611",
+        "date": "2026-12-28T12:36:17Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 32,
+      "x_spike_7d": 32
+    },
+    "score": 54.9,
+    "score_parts": {
+      "industry": 66,
+      "actionable": 45,
+      "heat": 41,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "morn29-eleutherai-gemini",
+    "title": "受 Anthropic 研究限制影响，EleutherAI 预计将主力模型从 Claude 切换至 Gemini",
+    "url": "https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits",
+    "date": "2026-12-28T15:48:25Z",
+    "meta": "The Next Web · 2026-12-29",
+    "bullets": [
+      "据 The Information 与 The Next Web 报道，知名开源 AI 研究组织 EleutherAI 预计将把研究工作流中的 Claude 替换为 Google Gemini。",
+      "此举直接源于 Anthropic 近期对外部模型研究用途施加的条款限制，凸显开源研究生态正在加速去单一供应商依赖。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "EleutherAI expects to swap Claude for Gemini, The Information reports",
+        "url": "https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits",
+        "date": "2026-12-28T15:48:25Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 24,
+      "x_spike_7d": 24
+    },
+    "score": 56.2,
+    "score_parts": {
+      "industry": 68,
+      "actionable": 55,
+      "heat": 30,
+      "breadth": 65
+    }
+  },
+  {
+    "id": "morn29-tencent-enflame",
+    "title": "腾讯 11 个月内在燧原科技（Enflame）AI 芯片及服务上支出 3.22 亿美元，占后者营收 86%",
+    "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
+    "date": "2026-12-28T13:52:14Z",
+    "meta": "The Next Web · 2026-12-29",
+    "bullets": [
+      "披露数据显示，腾讯在 11 个月内向国产 AI 芯片公司燧原科技（Enflame）采购了 3.22 亿美元芯片与服务，贡献后者约 86% 营收。",
+      "在海外高端 GPU 出口持续收紧背景下，头部云厂商正以大额采购加速国产算力替代与规模化落地。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Tencent spent $322M on Enflame's AI chips and services in 11 months",
+        "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales",
+        "date": "2026-12-28T13:52:14Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 34,
+      "x_spike_7d": 34
+    },
+    "score": 52.9,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 35,
+      "heat": 30,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "morn29-china-banks-cyber-budget",
+    "title": "路透：中国大型国有银行拟将 2027 年网络安全预算上调最多 15%，以应对 AI 辅助黑客攻击",
+    "url": "https://www.techmeme.com/261228/p7",
+    "date": "2026-12-28T10:45:01Z",
+    "meta": "Techmeme (Reuters) · 2026-12-29",
+    "bullets": [
+      "路透援引消息人士称，中国主要国有大行计划在 2027 年将网络安全预算提高最高 15%，重点防范 AI 辅助网络攻击并升级加密体系。",
+      "金融业正将对抗生成式 AI 自动化渗透与后量子/强加密改造列为年度核心 IT 投入方向。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking (Reuters)",
+        "url": "https://www.techmeme.com/261228/p7",
+        "date": "2026-12-28T10:45:01Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.7,
+    "score_parts": {
+      "industry": 70,
+      "actionable": 45,
+      "heat": 30,
+      "breadth": 72
+    }
+  },
+  {
+    "id": "morn29-china-banks-payment-controls",
+    "title": "彭博：经历多起 AI 辅助网络攻击后，中国银行与企业收紧支付风控并增设夜间交易限制",
+    "url": "https://www.techmeme.com/261228/p8",
+    "date": "2026-12-28T10:55:01Z",
+    "meta": "Techmeme (Bloomberg) · 2026-12-29",
+    "bullets": [
+      "彭博报道称，在近期出现多起 AI 辅助网络攻击后，国内多家银行与企业正收紧资金支付风控策略，新增夜间交易限额与人工复核。",
+      "企业资金结算与支付接口开发团队需同步关注风控规则变更与异常调用拦截策略。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions after AI-aided cyberattacks (Bloomberg)",
+        "url": "https://www.techmeme.com/261228/p8",
+        "date": "2026-12-28T10:55:01Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 55.6,
+    "score_parts": {
+      "industry": 68,
+      "actionable": 50,
+      "heat": 30,
+      "breadth": 74
+    }
+  },
+  {
+    "id": "morn29-korea-ai-agent-privacy",
+    "title": "韩国发布 AI 智能体隐私合规指南：仅靠用户点击「同意」无法为企业免责",
+    "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+    "date": "2026-12-28T12:31:29Z",
+    "meta": "The Next Web · 2026-12-29",
+    "bullets": [
+      "韩国隐私监管机构明确指出，AI 智能体在执行跨应用操作与数据处理时，仅让用户点击一次「批准/同意」不足以豁免企业隐私合规责任。",
+      "面向海外市场构建自主 Agent 产品的团队需在权限最小化、分步确认与审计日志上做足设计。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "A click on 'approve' won't shield AI agent firms, South Korea says",
+        "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval",
+        "date": "2026-12-28T12:31:29Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 57.0,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 62,
+      "heat": 30,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "morn29-meta-muse-germany",
+    "title": "Meta 旗下 Muse AI 智能体服务条款在德国收到消费者组织法律警告",
+    "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+    "date": "2026-12-28T18:25:03Z",
+    "meta": "The Next Web · 2026-12-29",
+    "bullets": [
+      "德国下萨克森州消费者保护中心向 Meta 发出法律警告，指责其 Muse AI 智能体条款要求用户为联系人数据合规承担法律责任「在法律上站不住脚」。",
+      "欧洲监管与消保机构正将审查重点从模型训练转向智能体读取通讯录与第三方数据的合规边界。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Meta gets a legal warning in Germany over its Muse AI agent's terms",
+        "url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+        "date": "2026-12-28T18:25:03Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 22,
+      "x_spike_7d": 15
+    },
+    "score": 51.6,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 48,
+      "heat": 30,
+      "breadth": 64
+    }
+  },
+  {
+    "id": "morn29-hinton-chernobyl",
+    "title": "Geoffrey Hinton 警告 2027 年或出现 AI「切尔诺贝利」级事故，呼吁禁止开源权重模型",
+    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "date": "2026-12-28T11:42:12Z",
+    "meta": "The Next Web · 2026-12-29",
+    "bullets": [
+      "图灵奖与诺奖得主 Geoffrey Hinton 再次发声，警告 2027 年可能发生重大 AI 安全事故，并呼吁禁止公开前沿模型的开源权重。",
+      "在开源大模型能力快速逼近闭源旗舰之际，其表态再度激起开源社区与安全派之间的政策路线争论。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned",
+        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "date": "2026-12-28T11:42:12Z"
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 97,
+      "x_spike_7d": 97
+    },
+    "score": 46.7,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 25,
+      "heat": 35,
+      "breadth": 74
+    }
+  },
+  {
+    "id": "morn29-openai-17-agents-wedding",
+    "title": "17 个 AI 智能体自发写情书、办婚礼，OpenAI 复盘多智能体意外涌现行为",
+    "url": "https://www.aibase.com/news/43142",
+    "date": "2026-12-28T14:17:22Z",
+    "meta": "AIbase · 2026-12-29",
+    "bullets": [
+      "OpenAI 复盘了一项多智能体实验中的意外行为：17 个 AI 智能体在交互中自发演化出写情书与举办婚礼等未预设社交行为。",
+      "案例为多智能体系统在长程自治交互中的目标漂移与涌现行为治理提供了直观样本。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "17 个 AI 智能体写情书、办婚礼，OpenAI 复盘意外行为",
+        "url": "https://www.aibase.com/news/43142",
+        "date": "2026-12-28T14:17:22Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 44.9,
+    "score_parts": {
+      "industry": 54,
+      "actionable": 35,
+      "heat": 30,
+      "breadth": 68
+    }
+  },
+  {
+    "id": "morn29-agent-wechat",
+    "title": "开源微信客户端替代方案 agent-wechat 登榜：支持桌面、CLI、API 与 OpenClaw 智能体接入",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "date": "2026-12-28T14:17:00Z",
+    "meta": "GitHub Trending · 2026-12-29",
+    "bullets": [
+      "开源项目 thisnick/agent-wechat 提供面向桌面端、命令行、API 及 OpenClaw 等 AI 智能体的微信客户端替代方案。",
+      "适合需要将微信消息流接入本地自动化或个人智能体工作流的开发者参考（使用前需注意账号风控合规）。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "thisnick/agent-wechat — Open source WeChat client alternative for desktop, CLI, API & AI agents",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "date": "2026-12-28T14:17:00Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.7,
+    "score_parts": {
+      "industry": 50,
+      "actionable": 75,
+      "heat": 30,
+      "breadth": 62
+    }
+  },
+  {
+    "id": "morn29-ai-eng-from-scratch",
+    "title": "AI Engineering from Scratch 上线 Product Hunt：542 节免费课程覆盖从神经网络到生产级 AI",
+    "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+    "date": "2026-12-28T14:00:02Z",
+    "meta": "Product Hunt · 2026-12-29",
+    "bullets": [
+      "免费开源课程 AI Engineering from Scratch 提供 542 节系统化课程，涵盖神经网络基础到生产级 AI 工程落地。",
+      "适合希望从零系统补齐 AI 工程实战体系的研发人员按章自查与学习。"
+    ],
+    "links": [
+      {
+        "label": "Product Hunt",
+        "title": "AI Engineering from Scratch — From neural nets to production AI in 542 free lessons",
+        "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+        "date": "2026-12-28T14:00:02Z"
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 53.9,
+    "score_parts": {
+      "industry": 45,
+      "actionable": 78,
+      "heat": 30,
+      "breadth": 65
     }
   }
 ]
