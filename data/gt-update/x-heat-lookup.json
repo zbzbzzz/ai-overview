@@ -220,14 +220,14 @@
     }
   },
   "eve28-claude-desktop-umber-finch": {
-    "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
-    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"153\" OR \"device check\" OR \"fraud prevention\"))) -is:retweet",
+    "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
+    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"153\" OR \"device check\" OR \"fraud prevention\" OR spyware))) -is:retweet",
     "heat": 100,
     "heat_signals": {
-      "reports": 17,
-      "domains": 13,
-      "x_posts_7d": 4644,
-      "x_spike_7d": 4644
+      "reports": 29,
+      "domains": 19,
+      "x_posts_7d": 6649,
+      "x_spike_7d": 6649
     }
   },
   "eve28-mistral-vibe-breach": {
@@ -602,6 +602,127 @@
       "domains": 2,
       "x_posts_7d": 64,
       "x_spike_7d": 64
+    }
+  },
+  "eve29-playstation-ai-privacy": {
+    "title": "索尼 PlayStation 隐私政策更新引发争议：允许用玩家个人数据训练 AI 且被指无明显退出选项",
+    "query": "(PlayStation (\"privacy policy\" OR \"train AI\" OR \"AI training\")) -is:retweet",
+    "heat": 90,
+    "heat_signals": {
+      "reports": 7,
+      "domains": 7,
+      "x_posts_7d": 542,
+      "x_spike_7d": 542
+    }
+  },
+  "morn30-google-gemini4-code-theft": {
+    "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
+    "query": "(\"Gemini 4\" (\"Hydrogen\" OR \"Carbon\") (hack OR stolen OR exfiltration OR breach OR code)) -is:retweet",
+    "heat": 95,
+    "heat_signals": {
+      "reports": 8,
+      "domains": 7,
+      "x_posts_7d": 2083,
+      "x_spike_7d": 2046
+    }
+  },
+  "morn30-congress-five-ceos-ai-safety": {
+    "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
+    "query": "(\"Dario Amodei\" OR \"Sam Altman\" OR \"Sundar Pichai\") (Congress OR testify) \"AI safety\" -is:retweet",
+    "heat": 74,
+    "heat_signals": {
+      "reports": 5,
+      "domains": 5,
+      "x_posts_7d": 155,
+      "x_spike_7d": 155
+    }
+  },
+  "morn30-ai-langlands-proof": {
+    "title": "匿名 GitHub 用户宣称用 AI 辅助证明数学「大统一理论」朗兰兹纲领部分内容，含 1800 万行代码",
+    "query": "(Langlands (AI OR proof OR GitHub OR \"18 million\")) -is:retweet",
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 450,
+      "x_spike_7d": 450
+    }
+  },
+  "morn30-wyoming-ai-cyberattack": {
+    "title": "美国怀俄明州因 AI 辅助网络攻击宣布进入紧急状态并出动国民警卫队",
+    "query": "(Wyoming (\"state of emergency\" OR \"National Guard\") (cyberattack OR cyberattacks)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 257,
+      "x_spike_7d": 257
+    }
+  },
+  "morn30-alexandr-wang-meta-leaked-audio": {
+    "title": "NYT 曝光 Meta AI 负责人 Alexandr Wang 私人闭门会泄露录音：称人类将被 AI 取代并用侮辱性词汇",
+    "query": "(\"Alexandr Wang\" Meta (audio OR leaked OR retreat)) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 29,
+      "x_spike_7d": 29
+    }
+  },
+  "morn30-claude-glistening-summit": {
+    "title": "社区在 Claude 内部再曝「Glistening Summit」痕迹，质疑仍存在更多设备指纹采集模块",
+    "query": "(\"Glistening Summit\" Claude) -is:retweet",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 12,
+      "x_spike_7d": 12
+    }
+  },
+  "morn30-aws-ends-ai-chip-discounts": {
+    "title": "AWS 取消新款 AI 芯片 Capacity Blocks 预订折扣，云端算力采购成本趋紧",
+    "query": "(AWS (\"Capacity Blocks\" OR \"AI chip\") discounts) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": 5
+    }
+  },
+  "morn30-kanti-tts": {
+    "title": "开源项目 Kanti TTS 走红 HN：仅 254KB、纯 CPU 可运行的神经网络语音合成模型",
+    "query": "(\"Kanti TTS\" OR \"kantiai\") -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 11,
+      "x_spike_7d": 11
+    }
+  },
+  "morn30-tipsy-chat-1b": {
+    "title": "中国 AI 伴侣应用 Tipsy Chat 获 3000 万美元融资估值破 10 亿美元，此前曾遭苹果下架",
+    "query": "(\"Tipsy Chat\" (\"1B\" OR valuation OR \"30M\" OR billion)) -is:retweet",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 37,
+      "x_spike_7d": 37
+    }
+  },
+  "morn30-deepseek-flash-zksecurity": {
+    "title": "DeepSeek Flash 1214 在 ZkSecurity 漏洞挖掘基准测试中超越 Mythos 5.1",
+    "query": "(\"DeepSeek Flash\" (\"ZkSecurity\" OR \"Mythos 5.1\")) -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
     }
   }
 }

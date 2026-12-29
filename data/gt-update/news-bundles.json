@@ -111962,7 +111962,7 @@
     "id": "morn28-deepmind-cryptanalysis",
     "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-    "date": "2026-12-29T08:24:04Z",
+    "date": "2026-12-29T10:06:00Z",
     "meta": "Google DeepMind · TechCrunch AI · Business Insider · 另 5 篇报道",
     "bullets": [
       "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
@@ -112046,6 +112046,13 @@
         "url": "https://www.aibase.com/news/43167",
         "date": "2026-12-29T08:24:04Z",
         "same_event": true
+      },
+      {
+        "label": "Engadget",
+        "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+        "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+        "date": "2026-12-29T10:06:00Z",
+        "same_event": true
       }
     ],
     "score": 79.9,
@@ -112057,8 +112064,8 @@
     },
     "heat": 85,
     "heat_signals": {
-      "reports": 11,
-      "domains": 9,
+      "reports": 12,
+      "domains": 10,
       "x_posts_7d": 329,
       "x_spike_7d": 329
     }
@@ -112825,14 +112832,14 @@
   },
   {
     "id": "eve28-claude-desktop-umber-finch",
-    "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
+    "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-    "date": "2026-12-29T05:03:20Z",
+    "date": "2026-12-29T19:24:00Z",
     "meta": "GitHub / X / HN · 2026-12-28",
     "bullets": [
-      "Anthropic 发布官方说明，宣布移除此前在 Claude Desktop（Umber Finch 模块）引发隐私风波的设备检测测试，称仅涉及不足 10% 个人账户，且 iOS/Android 端曾运行类似测试。",
-      "该模块被曝在未充分告知情况下收集 153 项设备特征与键鼠计数等元数据，官方回应初衷为打击黑产与倒卖账号农场，现已全面下线并披露收集范围。",
-      "事件持续在 Hacker News、The Register、Business Insider 与 Techmeme 发酵，X 近 7 天讨论量升至 4644 条，成为年底 AI 产品隐私合规焦点。"
+      "Anthropic 移除 Claude Desktop 及移动端「Umber Finch」设备检测测试，员工 Addy Osmani 公开致歉称代码采集范围超出必要，公司确认该测试运行于 12 月 15 日至 27 日并将删除相关数据。",
+      "外媒报道指出这是 Anthropic 2026 年第二次在舆论压力下撤回未公开追踪模块，The Verge、MacRumors、Engadget 与 Daring Fireball 等十余家媒体集中跟进。",
+      "事件持续占据 Hacker News 热门榜首，X 近 7 天讨论量升至 6649 条，引发开发者社区对 AI 客户端隐私合规的广泛质疑。"
     ],
     "links": [
       {
@@ -112952,21 +112959,105 @@
         "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
         "date": "2026-12-28T18:51:26Z",
         "same_event": true
+      },
+      {
+        "label": "The Verge",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+        "date": "2026-12-29T11:11:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Anthropic removes Claude feature that silently scanned your devices",
+        "url": "https://news.ycombinator.com/item?id=51101985",
+        "date": "2026-12-29T11:12:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+        "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+        "date": "2026-12-29T14:02:07Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Anthropic Addy Osmani apologizes for Claude system fingerprinting",
+        "url": "https://www.techmeme.com/261229/p9",
+        "date": "2026-12-29T15:50:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Anthropic says Umber Finch ran Dec 15 to 27 and data will be deleted",
+        "url": "https://www.techmeme.com/261229/p11",
+        "date": "2026-12-29T16:25:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware",
+        "url": "https://www.businessinsider.com/anthropic-staffer-apology-claude-desktop-test-2026-12",
+        "date": "2026-12-29T16:30:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Engadget",
+        "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+        "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
+        "date": "2026-12-29T16:40:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Umber Finch is the second undisclosed tracker Anthropic pulled in 2026",
+        "url": "https://www.techmeme.com/261229/p13",
+        "date": "2026-12-29T16:50:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Daring Fireball",
+        "title": "Anthropic Removes Spyware Keylogger From Claude Desktop App",
+        "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+        "date": "2026-12-29T18:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+        "url": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices",
+        "date": "2026-12-29T18:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "MacRumors",
+        "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+        "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
+        "date": "2026-12-29T19:24:00Z",
+        "same_event": true
+      },
+      {
+        "label": "AI Breakfast",
+        "title": "Claude Desktop was quietly inspecting some users' computers",
+        "url": "https://aibreakfast.beehiiv.com/p/claude-desktop-was-quietly-inspecting-some-users-computers",
+        "date": "2026-12-29T00:00:00Z",
+        "same_event": true
       }
     ],
     "heat": 100,
     "heat_signals": {
-      "reports": 17,
-      "domains": 13,
-      "x_posts_7d": 4644,
-      "x_spike_7d": 4644
+      "reports": 29,
+      "domains": 19,
+      "x_posts_7d": 6649,
+      "x_spike_7d": 6649
     },
     "score": 86.6,
     "score_parts": {
       "industry": 86,
       "actionable": 78,
-      "heat": 100,
-      "breadth": 88
+      "breadth": 88,
+      "heat": 100
     }
   },
   {
@@ -113852,7 +113943,7 @@
     "id": "morn29-openai-ipo-chips",
     "title": "FT：OpenAI 拟通过销售自研定制芯片等新业务大幅提振营收，以支撑明年超 1 万亿美元 IPO 估值",
     "url": "https://www.techmeme.com/261228/p14",
-    "date": "2026-12-29T04:38:53Z",
+    "date": "2026-12-29T11:00:00Z",
     "meta": "Techmeme (Financial Times) · 2026-12-29",
     "bullets": [
       "投资人要求 OpenAI 在冲刺明年超 1 万亿美元 IPO 前大幅扩大收入规模，以消化高昂算力与资本开支。",
@@ -113871,20 +113962,27 @@
         "url": "https://www.aibase.com/news/43147",
         "date": "2026-12-29T04:38:53Z",
         "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+        "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo",
+        "date": "2026-12-29T11:00:00Z",
+        "same_event": true
       }
     ],
-    "heat": 51,
+    "heat": 62,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 211,
       "x_spike_7d": 204
     },
-    "score": 65.0,
+    "score": 67.2,
     "score_parts": {
       "industry": 86,
       "actionable": 40,
-      "heat": 51,
+      "heat": 62,
       "breadth": 84
     }
   },
@@ -114335,7 +114433,7 @@
     "id": "eve29-codex-cloud-ios-preview",
     "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
     "url": "https://www.techmeme.com/261228/p20",
-    "date": "2026-12-29T08:27:33Z",
+    "date": "2026-12-29T09:35:00Z",
     "meta": "Techmeme · The Next Web · Slashdot · AIbase · 掘金",
     "bullets": [
       "OpenAI 在 Codex Cloud 中新增 iPhone/iPad 应用实时交互预览功能，用户可直接在 ChatGPT 对话或浏览器中构建并交互式试玩 iOS 原型，无需本地安装 Xcode。",
@@ -114384,12 +114482,19 @@
         "url": "https://juejin.cn/post/7724237695069683763",
         "date": "2026-12-29T08:27:33Z",
         "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+        "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+        "date": "2026-12-29T09:35:00Z",
+        "same_event": true
       }
     ],
     "heat": 95,
     "heat_signals": {
-      "reports": 6,
-      "domains": 5,
+      "reports": 7,
+      "domains": 6,
       "x_posts_7d": 1960,
       "x_spike_7d": 1945
     },
@@ -114440,7 +114545,7 @@
     "id": "eve29-ant-lingbo-6b-rmb",
     "title": "蚂蚁灵波（Robbyant）完成 60 亿元（约 8.4 亿美元）A 轮融资，押注具身原生基础模型与商业化",
     "url": "https://www.aibase.com/news/43159",
-    "date": "2026-12-29T08:24:04Z",
+    "date": "2026-12-29T12:43:00Z",
     "meta": "AIbase · Techmeme / Reuters",
     "bullets": [
       "蚂蚁集团旗下核心具身智能载体蚂蚁灵波科技（Robbyant）宣布完成 60 亿元人民币（约 8.4 亿美元）A 轮融资，创下国内具身智能赛道标志性大额融资纪录。",
@@ -114460,21 +114565,28 @@
         "url": "https://www.techmeme.com/261228/p24",
         "date": "2026-12-29T03:45:01Z",
         "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Ant Group's Robbyant raises 6B yuan to build one AI brain for robots",
+        "url": "https://thenextweb.com/news/robbyant-funding-6-billion-yuan-ant-group-robot-ai",
+        "date": "2026-12-29T12:43:00Z",
+        "same_event": true
       }
     ],
-    "heat": 51,
+    "heat": 62,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 309,
       "x_spike_7d": 302
     },
-    "score": 68.9,
+    "score": 71.1,
     "score_parts": {
       "industry": 86,
       "actionable": 55,
       "breadth": 78,
-      "heat": 51
+      "heat": 62
     }
   },
   {
@@ -114583,7 +114695,7 @@
     "id": "eve29-amazon-health-ai-flaw",
     "title": "Rein Security 披露可用基础提示词诱导 Amazon Health AI 助手自曝代码漏洞，亚马逊已完成修复",
     "url": "https://www.techmeme.com/261228/p22",
-    "date": "2026-12-29T00:50:32Z",
+    "date": "2026-12-29T17:05:00Z",
     "meta": "Techmeme / FT · The Next Web",
     "bullets": [
       "安全研究机构 Rein Security 向《金融时报》披露，仅通过基础提示词即可诱导亚马逊医疗健康 AI 助手（Health AI）识别并暴露自身代码漏洞。",
@@ -114603,21 +114715,35 @@
         "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
         "date": "2026-12-28T19:24:38Z",
         "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Amazon's Health AI points out potential security flaws in its own code",
+        "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+        "date": "2026-12-29T10:01:00Z",
+        "same_event": true
+      },
+      {
+        "label": "TechRadar",
+        "title": "Amazon's Health AI agent was able to be hijacked with simple prompts",
+        "url": "https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data",
+        "date": "2026-12-29T17:05:00Z",
+        "same_event": true
       }
     ],
-    "heat": 41,
+    "heat": 63,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 4,
+      "domains": 4,
       "x_posts_7d": 36,
       "x_spike_7d": 36
     },
-    "score": 67.6,
+    "score": 72.0,
     "score_parts": {
       "industry": 76,
       "actionable": 72,
       "breadth": 74,
-      "heat": 41
+      "heat": 63
     }
   },
   {
@@ -114733,7 +114859,7 @@
     "id": "eve29-minimax-cybersecurity",
     "title": "MiniMax 推出企业级网络安全解决方案，披露内部攻防实践与治理成效",
     "url": "https://www.aibase.com/news/43165",
-    "date": "2026-12-29T08:24:04Z",
+    "date": "2026-12-29T15:03:00Z",
     "meta": "AIbase",
     "bullets": [
       "MiniMax 正式推出面向企业与相关机构的网络安全解决方案，并同步披露其内部安全攻防实践与治理成效。",
@@ -114746,21 +114872,35 @@
         "url": "https://www.aibase.com/news/43165",
         "date": "2026-12-29T08:24:04Z",
         "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "MiniMax rebuilt its security after AI attackers broke in during tests",
+        "url": "https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot",
+        "date": "2026-12-29T15:03:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "MiniMax says it has overhauled its cybersecurity after simulated AI attacks",
+        "url": "https://www.techmeme.com/261229/p6",
+        "date": "2026-12-29T14:21:00Z",
+        "same_event": true
       }
     ],
-    "heat": 30,
+    "heat": 52,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 0,
       "x_spike_7d": 0
     },
-    "score": 61.0,
+    "score": 65.4,
     "score_parts": {
       "industry": 68,
       "actionable": 70,
       "breadth": 68,
-      "heat": 30
+      "heat": 52
     }
   },
   {
@@ -114949,13 +115089,14 @@
   },
   {
     "id": "eve29-playstation-ai-privacy",
-    "title": "索尼 PlayStation 更新隐私政策，允许利用用户个人数据训练 AI 模型（提供退出选项）",
+    "title": "索尼 PlayStation 隐私政策更新引发争议：允许用玩家个人数据训练 AI 且被指无明显退出选项",
     "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
-    "date": "2026-12-29T03:13:18Z",
+    "date": "2026-12-29T16:35:00Z",
     "meta": "Mashable",
     "bullets": [
-      "索尼 PlayStation 更新隐私政策条款，明确可能使用用户个人数据用于 AI 模型训练。",
-      "玩家可在账户隐私设置中手动选择退出，引发游戏社区对消费级平台默认数据授权的关注。"
+      "索尼向 PlayStation 玩家发送隐私政策变更通知，条款自 9 月 29 日起生效，允许使用玩家个人数据训练 AI 模型。",
+      "The Verge、Notebookcheck 与 The Next Web 指出，新政策在生效数月后才广泛通知用户，且未提供明确的 AI 训练退出（opt-out）开关。",
+      "消息登上 Hacker News 与 Techmeme 热门，X 近 7 天相关讨论达 542 条，引发主机游戏玩家对数据授权透明度的不满。"
     ],
     "links": [
       {
@@ -114964,21 +115105,63 @@
         "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
         "date": "2026-12-29T03:13:18Z",
         "same_event": true
+      },
+      {
+        "label": "The Verge",
+        "title": "PlayStation has been training AI on your personal data for months",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+        "date": "2026-12-29T13:57:14Z",
+        "same_event": true
+      },
+      {
+        "label": "Notebookcheck",
+        "title": "New PlayStation Privacy Policy lets Sony train AI on personal data with no opt-out",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "date": "2026-12-29T12:47:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "PlayStation tells players months later that it can train AI on their data",
+        "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+        "date": "2026-12-29T13:53:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Sony is notifying PlayStation users of a privacy policy change in effect since Sep 29",
+        "url": "https://www.techmeme.com/261229/p12",
+        "date": "2026-12-29T16:35:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "PlayStation's Updated Privacy Policy Allows AI Training With No Apparent Opt-Out",
+        "url": "https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out",
+        "date": "2026-12-29T11:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://news.ycombinator.com/item?id=51102198",
+        "date": "2026-12-29T11:37:00Z",
+        "same_event": true
       }
     ],
-    "heat": 30,
+    "heat": 90,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 0,
-      "x_spike_7d": 0
+      "reports": 7,
+      "domains": 7,
+      "x_posts_7d": 542,
+      "x_spike_7d": 542
     },
-    "score": 57.8,
+    "score": 72.4,
     "score_parts": {
-      "industry": 62,
-      "actionable": 64,
-      "breadth": 78,
-      "heat": 30
+      "industry": 70,
+      "actionable": 60,
+      "breadth": 84,
+      "heat": 90
     }
   },
   {
@@ -115134,7 +115317,7 @@
     "id": "eve29-deepseek-engineer-mind",
     "title": "HN 热议《一位 DeepSeek 工程师的内心世界》，引发顶尖程序员与 AI 替代讨论",
     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "date": "2026-12-28T22:07:45Z",
+    "date": "2026-12-29T04:38:00Z",
     "meta": "fredgao.com · Hacker News",
     "bullets": [
       "长文《The Mind of a DeepSeek Engineer》登上 Hacker News 热门，展现一线大模型工程师对 2027 年 AI 能力跃迁与开发者角色变化的思考。"
@@ -115153,21 +115336,28 @@
         "url": "https://news.ycombinator.com/item?id=51093131",
         "date": "2026-12-28T19:51:59Z",
         "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "顶尖程序员亲手教 AI 替代自己？DeepSeek 研究员预测 2027 年 AI 将强到难想象",
+        "url": "https://www.aibase.com/news/43154",
+        "date": "2026-12-29T04:38:00Z",
+        "same_event": true
       }
     ],
-    "heat": 41,
+    "heat": 52,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 0,
       "x_spike_7d": 0
     },
-    "score": 52.8,
+    "score": 55.0,
     "score_parts": {
       "industry": 58,
       "actionable": 48,
       "breadth": 70,
-      "heat": 41
+      "heat": 52
     }
   },
   {
@@ -115248,6 +115438,785 @@
       "actionable": 60,
       "breadth": 66,
       "heat": 41
+    }
+  },
+  {
+    "id": "morn30-google-gemini4-code-theft",
+    "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "date": "2026-12-29T18:55:01Z",
+    "meta": "Google Security · 8 篇报道",
+    "bullets": [
+      "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
+      "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
+      "路透援引安全专家称这是头部 AI 公司首次公开确认模型代码被窃，发生于 Mistral 披露安全事件数日后，X 近 7 天相关讨论量达 2083 条（新增 2046）。"
+    ],
+    "links": [
+      {
+        "label": "Google Blog",
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+        "date": "2026-12-29T14:55:56Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Google says attacker exploited employee credential flaw to steal Gemini 4 Hydrogen and Carbon code",
+        "url": "https://www.techmeme.com/261229/p7",
+        "date": "2026-12-29T14:52:33Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Experts call the Google hack the first publicly known code theft from a leading AI company (Reuters)",
+        "url": "https://www.techmeme.com/261229/p15",
+        "date": "2026-12-29T18:55:01Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Hacker steals code from two of Google's Gemini AI models",
+        "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+        "date": "2026-12-29T17:35:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Google says code from two of its AI models was stolen in Christmas hack",
+        "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+        "date": "2026-12-29T15:37:33Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Google says an attacker stole code from two Gemini AI models",
+        "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+        "date": "2026-12-29T15:11:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+        "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+        "date": "2026-12-29T17:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "url": "https://news.ycombinator.com/item?id=51104011",
+        "date": "2026-12-29T14:16:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 95,
+    "heat_signals": {
+      "reports": 8,
+      "domains": 7,
+      "x_posts_7d": 2083,
+      "x_spike_7d": 2046
+    },
+    "score": 86.8,
+    "score_parts": {
+      "industry": 92,
+      "actionable": 74,
+      "breadth": 88,
+      "heat": 95
+    }
+  },
+  {
+    "id": "morn30-congress-five-ceos-ai-safety",
+    "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
+    "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+    "date": "2026-12-29T21:00:00Z",
+    "meta": "NYT · 5 篇报道",
+    "bullets": [
+      "美国众议院能源与商务委员会宣布，Dario Amodei（Anthropic）、Sundar Pichai（Google）、Mark Zuckerberg（Meta）、Sam Altman（OpenAI）与 Elon Musk（xAI）已同意于 2027 年 2 月 9 日出席国会听证会。",
+      "听证会将聚焦前沿模型安全、网络攻防风险及行业监管框架，正值 Google 与 Mistral 接连遭遇安全事件、Anthropic 陷入隐私争议之际。"
+    ],
+    "links": [
+      {
+        "label": "New York Times",
+        "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+        "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+        "date": "2026-12-29T15:03:19Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "House Energy and Commerce Committee says five AI CEOs agreed to testify on Feb 9",
+        "url": "https://www.techmeme.com/261229/p8",
+        "date": "2026-12-29T15:15:01Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Musk, Altman, and Zuckerberg agree to testify on AI safety, NYT reports",
+        "url": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
+        "date": "2026-12-29T15:25:59Z",
+        "same_event": true
+      },
+      {
+        "label": "Engadget",
+        "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+        "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+        "date": "2026-12-29T18:23:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Congress Summons Five Tech CEOs To Testify on AI Safety",
+        "url": "https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety",
+        "date": "2026-12-29T21:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 74,
+    "heat_signals": {
+      "reports": 5,
+      "domains": 5,
+      "x_posts_7d": 155,
+      "x_spike_7d": 155
+    },
+    "score": 74.4,
+    "score_parts": {
+      "industry": 85,
+      "actionable": 56,
+      "breadth": 88,
+      "heat": 74
+    }
+  },
+  {
+    "id": "morn30-ai-langlands-proof",
+    "title": "匿名 GitHub 用户宣称用 AI 辅助证明数学「大统一理论」朗兰兹纲领部分内容，含 1800 万行代码",
+    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+    "date": "2026-12-29T19:45:00Z",
+    "meta": "The Decoder · 2 篇报道",
+    "bullets": [
+      "一名匿名作者在 GitHub 发布宣称由 AI 辅助完成的朗兰兹纲领（Langlands program）部分证明，仓库包含约 1800 万行形式化代码与近 100GB 数据。",
+      "社区猜测背后作者可能与 Anthropic 数学家 Levent Alpöge 有关，目前数学界尚未完成独立验证，X 近 7 天相关讨论达 450 条。"
+    ],
+    "links": [
+      {
+        "label": "The Decoder",
+        "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+        "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+        "date": "2026-12-29T19:06:07Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program",
+        "url": "https://www.techmeme.com/261229/p16",
+        "date": "2026-12-29T19:45:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 450,
+      "x_spike_7d": 450
+    },
+    "score": 68.0,
+    "score_parts": {
+      "industry": 80,
+      "actionable": 62,
+      "breadth": 72,
+      "heat": 51
+    }
+  },
+  {
+    "id": "morn30-wyoming-ai-cyberattack",
+    "title": "美国怀俄明州因 AI 辅助网络攻击宣布进入紧急状态并出动国民警卫队",
+    "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
+    "date": "2026-12-29T14:45:40Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "怀俄明州在遭遇多起 AI 辅助网络攻击后正式宣布进入紧急状态，并调动国民警卫队协助应对基础设施防御与恢复。",
+      "该事件凸显自动化 AI 攻击工具正加速向地方政府与关键基础设施外溢，X 近 7 天相关讨论达 257 条。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Wyoming declares a state of emergency after AI-assisted cyberattacks",
+        "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
+        "date": "2026-12-29T14:45:40Z",
+        "same_event": true
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 257,
+      "x_spike_7d": 257
+    },
+    "score": 62.8,
+    "score_parts": {
+      "industry": 76,
+      "actionable": 58,
+      "breadth": 70,
+      "heat": 40
+    }
+  },
+  {
+    "id": "morn30-alexandr-wang-meta-leaked-audio",
+    "title": "NYT 曝光 Meta AI 负责人 Alexandr Wang 私人闭门会泄露录音：称人类将被 AI 取代并用侮辱性词汇",
+    "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+    "date": "2026-12-29T20:43:48Z",
+    "meta": "New York Times",
+    "bullets": [
+      "《纽约时报》披露一段私人闭门会泄露录音，Meta AI 负责人 Alexandr Wang 在发言中称人类为“retards”并声称终将被 AI 取代。",
+      "录音曝光正值科技巨头 CEO 即 将赴国会就 AI 安全作证前夕，再次激化外界对头部 AI 实验室高层治理文化的争议。"
+    ],
+    "links": [
+      {
+        "label": "New York Times",
+        "title": "At Private Retreat, Meta A.I. Chief Called Humans 'Retards' Whom A.I. Will Supplant",
+        "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "date": "2026-12-29T20:43:48Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 29,
+      "x_spike_7d": 29
+    },
+    "score": 56.2,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 42,
+      "breadth": 80,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-claude-glistening-summit",
+    "title": "社区在 Claude 内部再曝「Glistening Summit」痕迹，质疑仍存在更多设备指纹采集模块",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+    "date": "2026-12-29T18:07:49Z",
+    "meta": "Reddit · HN · 2 篇报道",
+    "bullets": [
+      "在 Anthropic 移除 Umber Finch 模块后，Reddit 与 Hacker News 开发者继续逆向分析 Claude 客户端，发现名为「Glistening Summit」的疑似额外指纹采集线索。",
+      "相关讨论迅速冲上 HN 热门，社区呼吁 Anthropic 公开完整客户端遥测清单并接受第三方安全审计。"
+    ],
+    "links": [
+      {
+        "label": "Reddit",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+        "date": "2026-12-29T18:07:49Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+        "url": "https://news.ycombinator.com/item?id=51104907",
+        "date": "2026-12-29T15:18:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 12,
+      "x_spike_7d": 12
+    },
+    "score": 63.6,
+    "score_parts": {
+      "industry": 68,
+      "actionable": 70,
+      "breadth": 72,
+      "heat": 41
+    }
+  },
+  {
+    "id": "morn30-aws-ends-ai-chip-discounts",
+    "title": "AWS 取消新款 AI 芯片 Capacity Blocks 预订折扣，云端算力采购成本趋紧",
+    "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+    "date": "2026-12-29T18:09:42Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "据 The Register 与 The Next Web 报道，AWS 已停止对新款 AI 芯片的 Capacity Blocks 预订提供折扣，反映高端 AI 算力需求依然紧俏。",
+      "对依赖 AWS 短期 GPU 预留集群进行训练或推理扩容的团队而言，2027 年初云算力预算需重新评估。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "AWS ends discounts on new AI chip bookings, The Register reports",
+        "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+        "date": "2026-12-29T18:09:42Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 5,
+      "x_spike_7d": 5
+    },
+    "score": 64.0,
+    "score_parts": {
+      "industry": 72,
+      "actionable": 74,
+      "breadth": 70,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-kanti-tts",
+    "title": "开源项目 Kanti TTS 走红 HN：仅 254KB、纯 CPU 可运行的神经网络语音合成模型",
+    "url": "https://kantiai.com",
+    "date": "2026-12-29T17:03:51Z",
+    "meta": "Show HN",
+    "bullets": [
+      "Show HN 推出超轻量开源神经网络语音合成模型 Kanti TTS，模型体积仅 254KB 且可在纯 CPU 环境本地运行。",
+      "极低体积与零 GPU 依赖使其适合嵌入式设备、浏览器端及低资源边缘场景的离线语音播报。"
+    ],
+    "links": [
+      {
+        "label": "Kanti TTS",
+        "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型",
+        "url": "https://kantiai.com",
+        "date": "2026-12-29T17:03:51Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 11,
+      "x_spike_7d": 11
+    },
+    "score": 61.0,
+    "score_parts": {
+      "industry": 58,
+      "actionable": 84,
+      "breadth": 66,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-microsoft-fire-agent-boss",
+    "title": "微软实验：去掉「主管 Agent」后，AI 编程智能体效果更好且成本更低",
+    "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
+    "date": "2026-12-29T10:16:13Z",
+    "meta": "The Decoder",
+    "bullets": [
+      "微软研究测试表明，在多智能体编程工作流中移除负责发号施令的“管理者/主管 Agent”，可同时提升任务完成质量并显著降低 Token 成本。",
+      "结论为工程团队设计 Coding Agent 编排架构提供直接参考：过度层级化的多 Agent 通信往往带来上下文损耗与冗余开销。"
+    ],
+    "links": [
+      {
+        "label": "The Decoder",
+        "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+        "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
+        "date": "2026-12-29T10:16:13Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 62.0,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 78,
+      "breadth": 70,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-us-chip-law-distillation-list",
+    "title": "美国芯片法案拟将涉嫌蒸馏的中国开源权重 AI 模型列入公开清单",
+    "url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list",
+    "date": "2026-12-29T15:45:43Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "The Next Web 梳理美国新芯片出口法案条款指出，法案要求将涉嫌通过模型蒸馏复制美国前沿模型的中国开源权重 AI 模型纳入公开清单。",
+      "该机制将把监管视角从硬件算力延伸至开源模型合规与企业供应链审查。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "US chip law will put copied Chinese AI models on a public list",
+        "url": "https://thenextweb.com/news/us-chip-law-china-open-weight-ai-models-distillation-list",
+        "date": "2026-12-29T15:45:43Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 59.8,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 56,
+      "breadth": 74,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-tipsy-chat-1b",
+    "title": "中国 AI 伴侣应用 Tipsy Chat 获 3000 万美元融资估值破 10 亿美元，此前曾遭苹果下架",
+    "url": "https://www.techmeme.com/261229/p3",
+    "date": "2026-12-29T16:03:36Z",
+    "meta": "Techmeme · 2 篇报道",
+    "bullets": [
+      "彭博社援引知情人士称，中国 AI 伴侣应用 Tipsy Chat 完成由五源资本领投的 3000 万美元融资，估值翻倍突破 10 亿美元。",
+      "尽管该应用此前曾遭苹果 App Store 下架，但其高粘性付费模式仍吸引资本加码情感陪伴赛道。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Chinese AI companion app Tipsy Chat raised $30M led by 5Y Capital, doubling valuation to $1B+",
+        "url": "https://www.techmeme.com/261229/p3",
+        "date": "2026-12-29T10:45:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Tipsy Chat, the AI app Apple removed, is worth over $1B, Bloomberg reports",
+        "url": "https://thenextweb.com/news/tipsy-chat-valuation-1b-ai-companion-app-apple-removed",
+        "date": "2026-12-29T16:03:36Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 37,
+      "x_spike_7d": 37
+    },
+    "score": 57.2,
+    "score_parts": {
+      "industry": 68,
+      "actionable": 50,
+      "breadth": 68,
+      "heat": 41
+    }
+  },
+  {
+    "id": "morn30-deepseek-flash-zksecurity",
+    "title": "DeepSeek Flash 1214 在 ZkSecurity 漏洞挖掘基准测试中超越 Mythos 5.1",
+    "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+    "date": "2026-12-29T08:49:39Z",
+    "meta": "HN 24h最热 · ZkSecurity",
+    "bullets": [
+      "安全机构 ZkSecurity 公布最新漏洞挖掘基准测试结果，DeepSeek Flash 1214 表现超越 Mythos 5.1，引发 Hacker News 开发者热议。",
+      "低成本快思考模型在代码审计与安全漏洞发现上的性价比进一步拉高，适合集成进自动化 CI 安全扫描流水线。"
+    ],
+    "links": [
+      {
+        "label": "ZkSecurity",
+        "title": "DeepSeek Flash 1214 Outperforms Mythos 5.1 on ZkSecurity Vulnerability Benchmark",
+        "url": "https://twitter.com/zksecurityXYZ/status/2137707657607979038",
+        "date": "2026-12-29T08:49:39Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    },
+    "score": 61.0,
+    "score_parts": {
+      "industry": 66,
+      "actionable": 74,
+      "breadth": 64,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-moore-threads-s6000",
+    "title": "摩尔线程发布新款 AI 芯片 S6000，CEO 称中美算力差距约 7 比 1",
+    "url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap",
+    "date": "2026-12-29T12:59:14Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "国产 GPU 厂商摩尔线程正式推出新一代 AI 芯片 S6000，公司 CEO 在发布交流中直言目前美国在总体算力规模上仍保持约 7:1 的领先优势。",
+      "新品发布进一步补充国内智算中心与大模型推理的国产替代选择。"
+    ],
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Moore Threads unveils AI chip as CEO says US leads 7 to 1 in computing",
+        "url": "https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap",
+        "date": "2026-12-29T12:59:14Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 58.0,
+    "score_parts": {
+      "industry": 72,
+      "actionable": 54,
+      "breadth": 70,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-jd-nirvana-robots",
+    "title": "刘强东启动「涅槃计划」：京东采购 300 万台机器人同时签约超 120 所学校转训一线员工",
+    "url": "https://www.aibase.com/news/43169",
+    "date": "2026-12-29T13:31:38Z",
+    "meta": "AIbase",
+    "bullets": [
+      "京东宣布在大规模采购 300 万台物流与仓储机器人的同时，由刘强东牵头启动「涅槃计划」，签约超 120 所院校对一线员工开展技能转训以保住岗位。",
+      "该举措成为国内大型互联网企业在具身自动化浪潮下探索「机器换人不裁员」的代表性样本。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
+        "url": "https://www.aibase.com/news/43169",
+        "date": "2026-12-29T13:31:38Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 56.0,
+    "score_parts": {
+      "industry": 66,
+      "actionable": 54,
+      "breadth": 74,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-deepseek-outage-dec29",
+    "title": "DeepSeek 服务出现故障波动，官方称已定位原因并推进修复",
+    "url": "https://www.aibase.com/news/43171",
+    "date": "2026-12-29T13:31:38Z",
+    "meta": "AIbase",
+    "bullets": [
+      "DeepSeek 线上服务于 12 月 29 日晚间出现访问异常与响应中断，官方随后公告称已定位故障原因并正在推进恢复。",
+      "建议生产环境调用 DeepSeek API 的团队配置多模型容灾回退策略。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
+        "url": "https://www.aibase.com/news/43171",
+        "date": "2026-12-29T13:31:38Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 56.4,
+    "score_parts": {
+      "industry": 58,
+      "actionable": 66,
+      "breadth": 74,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-office-agent-report-2026",
+    "title": "2026 办公 Agent 用户行为报告：DeepSeek Flash 与 GLM 5.3 Flash 成最热门模型搭配",
+    "url": "https://www.aibase.com/news/43170",
+    "date": "2026-12-29T13:31:38Z",
+    "meta": "AIbase",
+    "bullets": [
+      "《2026 办公 Agent 用户行为报告》显示，DeepSeek Flash 与 GLM 5.3 Flash 凭借高性价比与低延迟成为国内办公智能体场景最热门的模型组合。",
+      "数据反映日常办公自动化正从单一旗舰模型转向轻量快模型主导的高频调用模式。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
+        "url": "https://www.aibase.com/news/43170",
+        "date": "2026-12-29T13:31:38Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 55.6,
+    "score_parts": {
+      "industry": 56,
+      "actionable": 68,
+      "breadth": 68,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-idf-robotics-branch",
+    "title": "以色列国防军成立第四军种「机器人部队」，计划 2028 年底前部署百万级无人机与自主载具",
+    "url": "https://www.techmeme.com/261229/p4",
+    "date": "2026-12-29T12:45:00Z",
+    "meta": "Techmeme · Bloomberg",
+    "bullets": [
+      "彭博社报道，以色列国防军正式设立与陆海空并列的第四军种「机器人部队」，计划在 2028 年底前大规模部署自主地面、海上载具及约 100 万架无人机。",
+      "军事领域正成为自主具身智能与集群协同系统的最大规模试验场之一。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Israel unveils a robotics force as the IDF's fourth branch",
+        "url": "https://www.techmeme.com/261229/p4",
+        "date": "2026-12-29T12:45:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 52.6,
+    "score_parts": {
+      "industry": 70,
+      "actionable": 40,
+      "breadth": 66,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-anthropic-optout-safety-review",
+    "title": "社区关注 Anthropic 隐私条款：若账户触发安全审查，用户的模型训练退出选项将被忽略",
+    "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+    "date": "2026-12-29T16:08:00Z",
+    "meta": "HN 24h最热",
+    "bullets": [
+      "Hacker News 热门讨论指出，Anthropic 隐私政策条款明确在账户因安全审查被标记时，即使用户已关闭训练数据授权，相关对话仍可能被用于模型安全训练。",
+      "在 Umber Finch 风波叠加下，企业与个人开发者对闭源 AI 平台的数据合规边界审查显著趋严。"
+    ],
+    "links": [
+      {
+        "label": "Anthropic Privacy (Archive)",
+        "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+        "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+        "date": "2026-12-29T16:08:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 58.4,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 66,
+      "breadth": 70,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-xpeng-humanoid-profit",
+    "title": "小鹏汽车 CEO 何小鹏：人形机器人业务未来三至四年盈利能力有望超过汽车业务",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+    "date": "2026-12-29T20:15:00Z",
+    "meta": "TechCrunch AI",
+    "bullets": [
+      "小鹏汽车创始人兼 CEO 何小鹏接受 TechCrunch 采访时表示，预计未来三至四年内公司人形机器人业务创造的利润将超过汽车主业。",
+      "车企跨界具身智能正从技术展示迈向商业盈利预期阶段。"
+    ],
+    "links": [
+      {
+        "label": "TechCrunch AI",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+        "date": "2026-12-29T20:15:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 51.2,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 46,
+      "breadth": 66,
+      "heat": 30
+    }
+  },
+  {
+    "id": "morn30-google-2026-recap",
+    "title": "Google 发布 2026 年度 60 项重磅发布回顾，盘点 Gemini 4、Gemini Omni 与 Pixel 11 等进展",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "date": "2026-12-29T15:00:00Z",
+    "meta": "Google AI Blog",
+    "bullets": [
+      "Google 官方博客按月梳理 2026 年 60 项核心产品与模型发布，涵盖 Gemini 4 系列、Gemini Omni 与 Pixel 11 等年度里程碑。",
+      "适合研发与产品团队快速回顾 Google 全年 AI 产品线演进脉络。"
+    ],
+    "links": [
+      {
+        "label": "Google AI Blog",
+        "title": "60 of our biggest announcements in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+        "date": "2026-12-29T15:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 53.2,
+    "score_parts": {
+      "industry": 58,
+      "actionable": 56,
+      "breadth": 72,
+      "heat": 30
     }
   }
 ]

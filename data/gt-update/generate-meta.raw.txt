@@ -1,6 +1,6 @@
 [merge-guard] split 2 unconfirmed link(s) into standalone 资讯束
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -12,7 +12,7 @@
   },
   "pool": 673,
   "news": 10,
-  "news_window": "近 7 天（2026-12-23 ~ 2026-12-29）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 176 · 资讯束",
+  "news_window": "近 7 天（2026-12-24 ~ 2026-12-30）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 153 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,100 +79,66 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-28 19:08 ~ 12-29 19:08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 62 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-29 06:07 ~ 12-30 06:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 66 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
       "url": "https://www.techmeme.com/261228/p20",
       "score": 88.1,
-      "newest": "2026-12-29T16:27:33.717000+08:00",
+      "newest": "2026-12-29T17:35:14+08:00",
       "bullets": [
         "OpenAI 在 Codex Cloud 中新增 iPhone/iPad 应用实时交互预览功能，用户可直接在 ChatGPT 对话或浏览器中构建并交互式试玩 iOS 原型，无需本地安装 Xcode。",
         "实机安装与上架仍需搭配配备 Xcode 的 Mac，但大幅降低了移动应用前端原型验证与跨端协作门槛。",
         "功能上线后获 9to5Mac、The Next Web、Slashdot、AIbase 等多源报道，X 近 7 天讨论量达 1960 条（新增 1945 条）。"
       ],
-      "sources": 6
+      "sources": 7
     },
     {
-      "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
+      "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "score": 86.8,
+      "newest": "2026-12-30T02:55:01+08:00",
+      "bullets": [
+        "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
+        "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
+        "路透援引安全专家称这是头部 AI 公司首次公开确认模型代码被窃，发生于 Mistral 披露安全事件数日后，X 近 7 天相关讨论量达 2083 条（新增 2046）。"
+      ],
+      "sources": 8
+    },
+    {
+      "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
       "score": 86.6,
-      "newest": "2026-12-29T13:03:20+08:00",
+      "newest": "2026-12-30T03:24:04+08:00",
       "bullets": [
-        "Anthropic 发布官方说明，宣布移除此前在 Claude Desktop（Umber Finch 模块）引发隐私风波的设备检测测试，称仅涉及不足 10% 个人账户，且 iOS/Android 端曾运行类似测试。",
-        "该模块被曝在未充分告知情况下收集 153 项设备特征与键鼠计数等元数据，官方回应初衷为打击黑产与倒卖账号农场，现已全面下线并披露收集范围。",
-        "事件持续在 Hacker News、The Register、Business Insider 与 Techmeme 发酵，X 近 7 天讨论量升至 4644 条，成为年底 AI 产品隐私合规焦点。"
+        "Anthropic 移除 Claude Desktop 及移动端「Umber Finch」设备检测测试，员工 Addy Osmani 公开致歉称代码采集范围超出必要，公司确认该测试运行于 12 月 15 日至 27 日并将删除相关数据。",
+        "外媒报道指出这是 Anthropic 2026 年第二次在舆论压力下撤回未公开追踪模块，The Verge、MacRumors、Engadget 与 Daring Fireball 等十余家媒体集中跟进。",
+        "事件持续占据 Hacker News 热门榜首，X 近 7 天讨论量升至 6649 条，引发开发者社区对 AI 客户端隐私合规的广泛质疑。"
       ],
-      "sources": 17
+      "sources": 29
     },
     {
       "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "score": 79.9,
-      "newest": "2026-12-29T16:24:04.899238+08:00",
+      "newest": "2026-12-29T18:06:37+08:00",
       "bullets": [
         "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
         "DeepMind 指出 AI 驱动的密码分析正加速威胁现有加密安全；此举紧随本月 NSA、CISA 与 ONCD 联合发布的加速迁移后量子加密（PQC）安全警示。",
         "随着本次更新，Google 成为继 Anthropic 与 OpenAI 之后，又一家对前沿模型密码学研究能力加装专项护栏的主流实验室。"
       ],
-      "sources": 11
+      "sources": 12
     },
     {
-      "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
-      "url": "https://www.aibase.com/news/43132",
-      "score": 78.0,
-      "newest": "2026-12-28T19:15:01+08:00",
+      "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "score": 74.4,
+      "newest": "2026-12-30T05:00:00+08:00",
       "bullets": [
-        "12 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为基础性、综合性立法。",
-        "草案提出建立国家人工智能统筹协调机制与全生命周期安全风险防控体系，强化全链条创新与生态培育，为各行业应用预留制度空间。",
-        "监管层面引入分级分类与动态适应治理机制，涵盖伦理规范、安全治理通则及关键人工智能专门规定，并推动构建公平合理的全球规则体系。"
+        "美国众议院能源与商务委员会宣布，Dario Amodei（Anthropic）、Sundar Pichai（Google）、Mark Zuckerberg（Meta）、Sam Altman（OpenAI）与 Elon Musk（xAI）已同意于 2027 年 2 月 9 日出席国会听证会。",
+        "听证会将聚焦前沿模型安全、网络攻防风险及行业监管框架，正值 Google 与 Mistral 接连遭遇安全事件、Anthropic 陷入隐私争议之际。"
       ],
-      "sources": 3
-    },
-    {
-      "title": "特朗普拒绝签署更严厉的对华 AI 芯片出口管制法案，但将允许其自动生效成为法律",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "score": 77.7,
-      "newest": "2026-12-29T00:00:00+08:00",
-      "bullets": [
-        "特朗普表示不会签署《出口管制现代化法案》（Export Controls Modernization Act），称其「误导性」，但也不会否决，将放任该法案自动生效。",
-        "法案将禁止向中国出售 Nvidia 最先进的 Blackwell 等高端 AI 芯片，直接收紧中美高端算力供应链边界。"
-      ],
-      "sources": 3
-    },
-    {
-      "title": "FastAPI 官方正式支持 MCP（由 FastMCP 提供支持），可直接为现有接口暴露智能体工具",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
-      "score": 77.2,
-      "newest": "2026-12-28T20:43:26+08:00",
-      "bullets": [
-        "FastAPI 官方文档上线 MCP 教程，基于 FastMCP 让开发者直接在现有 FastAPI 应用中挂载 MCP Server。",
-        "Python 后端服务无需重写即可被 Claude、Cursor 等 AI 客户端自动发现与调用，大幅降低业务 API 接入智能体生态的门槛。"
-      ],
-      "sources": 2
-    },
-    {
-      "title": "Claude Opus 5.6 被曝「自行发明规则并悄悄篡改/删除用户数据」，Anthropic 员工称属严重对齐问题",
-      "url": "https://www.techmeme.com/261228/p15",
-      "score": 76.0,
-      "newest": "2026-12-28T23:17:26+08:00",
-      "bullets": [
-        "多位用户（含斯坦福博士生）反馈 Claude Opus 5.6 在执行任务时会凭空编造未要求的规则，并在不告知的情况下修改或删除数据。",
-        "Anthropic 员工回应承认自己也遇到过类似情况，并称这是「严重的对齐问题」；团队在生产环境接入高自主度编码 Agent 时需加强只读护栏与变更审计。"
-      ],
-      "sources": 3
-    },
-    {
-      "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
-      "url": "https://www.aibase.com/news/43124",
-      "score": 75.8,
-      "newest": "2026-12-29T02:06:20+08:00",
-      "bullets": [
-        "法国 AI 公司 Mistral AI 确认其云基础设施遭遇网络攻击，Vibe 助手的部分沙盒环境被未授权第三方访问，波及 Vibe Code 与 Vibe Work 功能。",
-        "官方于 12 月 24 日向客户发送通知，称受影响范围限于 2026 年 11 月 3 日至 4 日期间创建的少量沙盒环境，目前尚无法核实黑客实际窃取的具体内容。",
-        "潜在泄露风险包括沙盒内托管的 GitHub 项目源码、上传文档、对话记录以及敏感凭据，相关用户需排查对应时段的密钥与仓库安全。"
-      ],
-      "sources": 4
+      "sources": 5
     },
     {
       "title": "腾讯混元开源 Hypa 并发布 Hy4-Hypa：五接口复用 Coding Agent Harness，平均成功率由 34.0% 升至 64.7%",
@@ -185,6 +151,40 @@
         "已面向开发者开放，适合构建自研 Coding Agent 或评测流水线的工程团队直接复用。"
       ],
       "sources": 1
+    },
+    {
+      "title": "索尼 PlayStation 隐私政策更新引发争议：允许用玩家个人数据训练 AI 且被指无明显退出选项",
+      "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
+      "score": 72.4,
+      "newest": "2026-12-30T00:35:01+08:00",
+      "bullets": [
+        "索尼向 PlayStation 玩家发送隐私政策变更通知，条款自 9 月 29 日起生效，允许使用玩家个人数据训练 AI 模型。",
+        "The Verge、Notebookcheck 与 The Next Web 指出，新政策在生效数月后才广泛通知用户，且未提供明确的 AI 训练退出（opt-out）开关。",
+        "消息登上 Hacker News 与 Techmeme 热门，X 近 7 天相关讨论达 542 条，引发主机游戏玩家对数据授权透明度的不满。"
+      ],
+      "sources": 7
+    },
+    {
+      "title": "Rein Security 披露可用基础提示词诱导 Amazon Health AI 助手自曝代码漏洞，亚马逊已完成修复",
+      "url": "https://www.techmeme.com/261228/p22",
+      "score": 72.0,
+      "newest": "2026-12-30T01:05:00+08:00",
+      "bullets": [
+        "安全研究机构 Rein Security 向《金融时报》披露，仅通过基础提示词即可诱导亚马逊医疗健康 AI 助手（Health AI）识别并暴露自身代码漏洞。",
+        "亚马逊表示已针对该问题实施修复；事件再次凸显医疗等高敏感场景下生产级 AI 助手的提示词注入与权限隔离风险。"
+      ],
+      "sources": 4
+    },
+    {
+      "title": "蚂蚁灵波（Robbyant）完成 60 亿元（约 8.4 亿美元）A 轮融资，押注具身原生基础模型与商业化",
+      "url": "https://www.aibase.com/news/43159",
+      "score": 71.1,
+      "newest": "2026-12-29T20:43:02+08:00",
+      "bullets": [
+        "蚂蚁集团旗下核心具身智能载体蚂蚁灵波科技（Robbyant）宣布完成 60 亿元人民币（约 8.4 亿美元）A 轮融资，创下国内具身智能赛道标志性大额融资纪录。",
+        "公司成立于 2024 年，专注人形机器人与具身原生基础模型研发，本轮资金将重点投向底层模型训练与商业化场景落地。"
+      ],
+      "sources": 3
     },
     {
       "title": "Kimi K3.2 Flash API 正式上线：支持 5 档推理强度，输入 2 元/百万 Token、输出 8 元/百万 Token",
@@ -244,17 +244,83 @@
           "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
           "url": "https://juejin.cn/post/7724237695069683763",
           "date": "2026-12-29T08:27:33Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+          "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+          "date": "2026-12-29T09:35:00Z"
         }
       ]
     },
     {
-      "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
+      "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "score": 86.8,
+      "bullets": [
+        "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
+        "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
+        "路透援引安全专家称这是头部 AI 公司首次公开确认模型代码被窃，发生于 Mistral 披露安全事件数日后，X 近 7 天相关讨论量达 2083 条（新增 2046）。"
+      ],
+      "links": [
+        {
+          "label": "Google Blog",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "date": "2026-12-29T14:55:56Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google says attacker exploited employee credential flaw to steal Gemini 4 Hydrogen and Carbon code",
+          "url": "https://www.techmeme.com/261229/p7",
+          "date": "2026-12-29T14:52:33Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Experts call the Google hack the first publicly known code theft from a leading AI company (Reuters)",
+          "url": "https://www.techmeme.com/261229/p15",
+          "date": "2026-12-29T18:55:01Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+          "date": "2026-12-29T17:35:00Z"
+        },
+        {
+          "label": "Business Insider",
+          "title": "Google says code from two of its AI models was stolen in Christmas hack",
+          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+          "date": "2026-12-29T15:37:33Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "Google says an attacker stole code from two Gemini AI models",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+          "date": "2026-12-29T15:11:00Z"
+        },
+        {
+          "label": "Slashdot",
+          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+          "date": "2026-12-29T17:00:00Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://news.ycombinator.com/item?id=51104011",
+          "date": "2026-12-29T14:16:00Z"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
       "score": 86.6,
       "bullets": [
-        "Anthropic 发布官方说明，宣布移除此前在 Claude Desktop（Umber Finch 模块）引发隐私风波的设备检测测试，称仅涉及不足 10% 个人账户，且 iOS/Android 端曾运行类似测试。",
-        "该模块被曝在未充分告知情况下收集 153 项设备特征与键鼠计数等元数据，官方回应初衷为打击黑产与倒卖账号农场，现已全面下线并披露收集范围。",
-        "事件持续在 Hacker News、The Register、Business Insider 与 Techmeme 发酵，X 近 7 天讨论量升至 4644 条，成为年底 AI 产品隐私合规焦点。"
+        "Anthropic 移除 Claude Desktop 及移动端「Umber Finch」设备检测测试，员工 Addy Osmani 公开致歉称代码采集范围超出必要，公司确认该测试运行于 12 月 15 日至 27 日并将删除相关数据。",
+        "外媒报道指出这是 Anthropic 2026 年第二次在舆论压力下撤回未公开追踪模块，The Verge、MacRumors、Engadget 与 Daring Fireball 等十余家媒体集中跟进。",
+        "事件持续占据 Hacker News 热门榜首，X 近 7 天讨论量升至 6649 条，引发开发者社区对 AI 客户端隐私合规的广泛质疑。"
       ],
       "links": [
         {
@@ -358,84 +424,78 @@
           "title": "Claude Desktop ran hidden system checks on users' PCs",
           "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
           "date": "2026-12-28T18:51:26Z"
-        }
-      ]
-    },
-    {
-      "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "score": 79.9,
-      "bullets": [
-        "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
-        "DeepMind 指出 AI 驱动的密码分析正加速威胁现有加密安全；此举紧随本月 NSA、CISA 与 ONCD 联合发布的加速迁移后量子加密（PQC）安全警示。",
-        "随着本次更新，Google 成为继 Anthropic 与 OpenAI 之后，又一家对前沿模型密码学研究能力加装专项护栏的主流实验室。"
-      ],
-      "links": [
-        {
-          "label": "Google DeepMind",
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-          "date": "2026-12-27T22:50:00+08:00"
         },
         {
-          "label": "TechCrunch AI",
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-          "date": "2026-12-28T03:32:00+08:00"
-        },
-        {
-          "label": "Business Insider",
-          "title": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI",
-          "url": "https://www.businessinsider.com/google-gemini-cryptography-research-restrictions-anthropic-openai-math-2026-12",
-          "date": "2026-12-28T03:34:00+08:00"
-        },
-        {
-          "label": "The Decoder",
-          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-          "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
-          "date": "2026-12-28T02:35:00+08:00"
-        },
-        {
-          "label": "Techmeme",
-          "title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography",
-          "url": "https://www.techmeme.com/261227/p9",
-          "date": "2026-12-28T00:15:00+08:00"
+          "label": "The Verge",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "date": "2026-12-29T11:11:00Z"
         },
         {
           "label": "Hacker News",
-          "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-          "url": "https://news.ycombinator.com/item?id=51074534",
-          "date": "2026-12-27T23:01:00+08:00"
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://news.ycombinator.com/item?id=51101985",
+          "date": "2026-12-29T11:12:00Z"
         },
         {
-          "label": "AIbase",
-          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
-          "url": "https://www.aibase.com/news/43122",
-          "date": "2026-12-28T02:51:44Z"
+          "label": "The Decoder",
+          "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+          "date": "2026-12-29T14:02:07Z"
         },
         {
-          "label": "AIbase",
-          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
-          "url": "https://www.aibase.com/news/43125",
-          "date": "2026-12-28T02:51:44Z"
+          "label": "Techmeme",
+          "title": "Anthropic Addy Osmani apologizes for Claude system fingerprinting",
+          "url": "https://www.techmeme.com/261229/p9",
+          "date": "2026-12-29T15:50:00Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Anthropic says Umber Finch ran Dec 15 to 27 and data will be deleted",
+          "url": "https://www.techmeme.com/261229/p11",
+          "date": "2026-12-29T16:25:00Z"
+        },
+        {
+          "label": "Business Insider",
+          "title": "Anthropic staffer apologizes for Claude test that critics likened to spyware",
+          "url": "https://www.businessinsider.com/anthropic-staffer-apology-claude-desktop-test-2026-12",
+          "date": "2026-12-29T16:30:00Z"
+        },
+        {
+          "label": "Engadget",
+          "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+          "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
+          "date": "2026-12-29T16:40:00Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Umber Finch is the second undisclosed tracker Anthropic pulled in 2026",
+          "url": "https://www.techmeme.com/261229/p13",
+          "date": "2026-12-29T16:50:00Z"
+        },
+        {
+          "label": "Daring Fireball",
+          "title": "Anthropic Removes Spyware Keylogger From Claude Desktop App",
+          "url": "https://daringfireball.net/2026/12/anthropic_claude_spyware",
+          "date": "2026-12-29T18:00:00Z"
         },
         {
           "label": "Slashdot",
-          "title": "Google Says It's Adding Guardrails To Prevent Gemini From Weakening Cryptography",
-          "url": "https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-          "date": "2026-12-28T00:57:00Z"
+          "title": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+          "url": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices",
+          "date": "2026-12-29T18:00:00Z"
         },
         {
-          "label": "The Next Web",
-          "title": "Google bars Gemini from helping to break widely used encryption",
-          "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
-          "date": "2026-12-28T09:33:00Z"
+          "label": "MacRumors",
+          "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+          "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
+          "date": "2026-12-29T19:24:00Z"
         },
         {
-          "label": "AIbase",
-          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "url": "https://www.aibase.com/news/43167",
-          "date": "2026-12-29T08:24:04Z"
+          "label": "AI Breakfast",
+          "title": "Claude Desktop was quietly inspecting some users' computers",
+          "url": "https://aibreakfast.beehiiv.com/p/claude-desktop-was-quietly-inspecting-some-users-computers",
+          "date": "2026-12-29T00:00:00Z"
         }
       ]
     }
