@@ -10,9 +10,9 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 669,
+  "pool": 673,
   "news": 10,
-  "news_window": "近 7 天（2026-12-23 ~ 2026-12-29）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 144 · 资讯束",
+  "news_window": "近 7 天（2026-12-23 ~ 2026-12-29）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 176 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
@@ -79,55 +79,43 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-28 06:11 ~ 12-29 06:11）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 50 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-28 19:08 ~ 12-29 19:08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 62 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
-      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-      "score": 80.8,
-      "newest": "2026-12-28T10:55:05+08:00",
+      "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
+      "url": "https://www.techmeme.com/261228/p20",
+      "score": 88.1,
+      "newest": "2026-12-29T16:27:33.717000+08:00",
       "bullets": [
-        "OpenAI 在 GitHub（openai/math）发布最新数学证明，宣称其 AI 已攻克七大千禧年大奖难题之一——Birch 与 Swinnerton-Dyer（BSD）猜想的完整强版本（含非秩部分）。",
-        "就在 12 月 19 日 OpenAI 刚提出该猜想弱版本证明，仅隔 6 天便推进至强版本，期间模型还提出了两项新的数学方法；两份证明目前均尚待数学界独立同行评审与验证。",
-        "伦敦数学教授 Abhishek Saha 评价其推进速度令人震惊，称这是 OpenAI 内部可能出现类递归自我改进（RSI）信号的最清晰迹象。"
+        "OpenAI 在 Codex Cloud 中新增 iPhone/iPad 应用实时交互预览功能，用户可直接在 ChatGPT 对话或浏览器中构建并交互式试玩 iOS 原型，无需本地安装 Xcode。",
+        "实机安装与上架仍需搭配配备 Xcode 的 Mac，但大幅降低了移动应用前端原型验证与跨端协作门槛。",
+        "功能上线后获 9to5Mac、The Next Web、Slashdot、AIbase 等多源报道，X 近 7 天讨论量达 1960 条（新增 1945 条）。"
       ],
-      "sources": 4
+      "sources": 6
+    },
+    {
+      "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "score": 86.6,
+      "newest": "2026-12-29T13:03:20+08:00",
+      "bullets": [
+        "Anthropic 发布官方说明，宣布移除此前在 Claude Desktop（Umber Finch 模块）引发隐私风波的设备检测测试，称仅涉及不足 10% 个人账户，且 iOS/Android 端曾运行类似测试。",
+        "该模块被曝在未充分告知情况下收集 153 项设备特征与键鼠计数等元数据，官方回应初衷为打击黑产与倒卖账号农场，现已全面下线并披露收集范围。",
+        "事件持续在 Hacker News、The Register、Business Insider 与 Techmeme 发酵，X 近 7 天讨论量升至 4644 条，成为年底 AI 产品隐私合规焦点。"
+      ],
+      "sources": 17
     },
     {
       "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
       "score": 79.9,
-      "newest": "2026-12-28T17:33:39+08:00",
+      "newest": "2026-12-29T16:24:04.899238+08:00",
       "bullets": [
         "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
         "DeepMind 指出 AI 驱动的密码分析正加速威胁现有加密安全；此举紧随本月 NSA、CISA 与 ONCD 联合发布的加速迁移后量子加密（PQC）安全警示。",
         "随着本次更新，Google 成为继 Anthropic 与 OpenAI 之后，又一家对前沿模型密码学研究能力加装专项护栏的主流实验室。"
       ],
-      "sources": 10
-    },
-    {
-      "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
-      "url": "https://www.aibase.com/news/43133",
-      "score": 78.8,
-      "newest": "2026-12-28T16:15:54.000682+08:00",
-      "bullets": [
-        "百灵大模型团队正式开源 Ling-3.3-flash，原生支持 1M 上下文，保持约 560B 总参数（25B 激活）不变，面向编程、办公与多模态生产场景优化智能体效率。",
-        "在 Artificial Analysis 智能指数上由上一代 30 分跃升至 41 分，单任务平均输出 Token 下降约 27%，幻觉率由 34.7% 降至 20.8%。",
-        "架构升级为 7:1 混合注意力与 4:1 序列压缩并配合推理引擎优化，同等延迟下长文本编程最大请求吞吐达上一代 2.75 倍。"
-      ],
-      "sources": 1
-    },
-    {
-      "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-      "score": 78.2,
-      "newest": "2026-12-29T00:55:55+08:00",
-      "bullets": [
-        "社区逆向分析披露 Claude Desktop Windows 版内置名为「Umber Finch」的设备检测模块，离线测试中执行了 153 次系统查询并生成 136 个字段的报告，在 X 与 Hacker News 引发强烈隐私质疑。",
-        "Anthropic 工程师 Addy Osmani 在 X 回应确认该模块属于针对部分账号的测试，目的是识别号商农场与违规转售 Claude 访问权限的行为。",
-        "Anthropic 表示该模块不会读取用户聊天内容，并已关闭该项测试；若未来计划纳入正式产品，将会公开更多工作原理说明。"
-      ],
-      "sources": 8
+      "sources": 11
     },
     {
       "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
@@ -138,6 +126,17 @@
         "12 月 28 日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议，共 6 章 81 条，定位为基础性、综合性立法。",
         "草案提出建立国家人工智能统筹协调机制与全生命周期安全风险防控体系，强化全链条创新与生态培育，为各行业应用预留制度空间。",
         "监管层面引入分级分类与动态适应治理机制，涵盖伦理规范、安全治理通则及关键人工智能专门规定，并推动构建公平合理的全球规则体系。"
+      ],
+      "sources": 3
+    },
+    {
+      "title": "特朗普拒绝签署更严厉的对华 AI 芯片出口管制法案，但将允许其自动生效成为法律",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "score": 77.7,
+      "newest": "2026-12-29T00:00:00+08:00",
+      "bullets": [
+        "特朗普表示不会签署《出口管制现代化法案》（Export Controls Modernization Act），称其「误导性」，但也不会否决，将放任该法案自动生效。",
+        "法案将禁止向中国出售 Nvidia 最先进的 Blackwell 等高端 AI 芯片，直接收紧中美高端算力供应链边界。"
       ],
       "sources": 3
     },
@@ -176,62 +175,189 @@
       "sources": 4
     },
     {
-      "title": "特朗普拒绝签署更严厉的对华 AI 芯片出口管制法案，但将允许其自动生效成为法律",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "score": 75.5,
-      "newest": "2026-12-29T00:00:00+08:00",
+      "title": "腾讯混元开源 Hypa 并发布 Hy4-Hypa：五接口复用 Coding Agent Harness，平均成功率由 34.0% 升至 64.7%",
+      "url": "https://www.aibase.com/news/43144",
+      "score": 74.0,
+      "newest": "2026-12-29T09:07:00.067916+08:00",
       "bullets": [
-        "特朗普表示不会签署《出口管制现代化法案》（Export Controls Modernization Act），称其「误导性」，但也不会否决，将放任该法案自动生效。",
-        "法案将禁止向中国出售 Nvidia 最先进的 Blackwell 等高端 AI 芯片，直接收紧中美高端算力供应链边界。"
+        "腾讯混元团队宣布开源 Hypa 框架并同步发布 Hy4-Hypa，通过五接口设计复用 Coding Agent Harness，降低不同编码智能体在评测与工程落地中的适配成本。",
+        "据披露，引入该 Harness 后编码任务平均成功率从 34.0% 提升至 64.7%，显示出工程化外骨骼对编程模型实效的显著放大作用。",
+        "已面向开发者开放，适合构建自研 Coding Agent 或评测流水线的工程团队直接复用。"
       ],
-      "sources": 2
+      "sources": 1
     },
     {
-      "title": "AWS 公布基于 OpenAI Codex 的 Bedrock Managed Agents 细节：运行在客户自有账户、预览期免费",
-      "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
-      "score": 70.3,
-      "newest": "2026-12-29T02:34:28+08:00",
+      "title": "Kimi K3.2 Flash API 正式上线：支持 5 档推理强度，输入 2 元/百万 Token、输出 8 元/百万 Token",
+      "url": "https://www.aibase.com/news/43146",
+      "score": 70.8,
+      "newest": "2026-12-29T12:38:53.413929+08:00",
       "bullets": [
-        "AWS 披露 Amazon Bedrock Managed Agents for OpenAI 架构细节，支持直接在客户自有 AWS 账户内运行由 Codex 驱动的智能体。",
-        "预览期间不收取额外托管费用，企业可在满足数据驻留与权限隔离前提下直接试用托管版 Codex Agent。"
+        "月之暗面正式开放 Kimi K3.2 Flash API，支持 5 档可调推理强度，便于开发者按任务复杂度精细平衡延迟、质量与成本。",
+        "定价为每百万 Token 输入 2 元、输出 8 元，在高并发 Agent 与日常推理调用场景具备明显性价比优势。"
       ],
       "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
-      "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-      "score": 80.8,
+      "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
+      "url": "https://www.techmeme.com/261228/p20",
+      "score": 88.1,
       "bullets": [
-        "OpenAI 在 GitHub（openai/math）发布最新数学证明，宣称其 AI 已攻克七大千禧年大奖难题之一——Birch 与 Swinnerton-Dyer（BSD）猜想的完整强版本（含非秩部分）。",
-        "就在 12 月 19 日 OpenAI 刚提出该猜想弱版本证明，仅隔 6 天便推进至强版本，期间模型还提出了两项新的数学方法；两份证明目前均尚待数学界独立同行评审与验证。",
-        "伦敦数学教授 Abhishek Saha 评价其推进速度令人震惊，称这是 OpenAI 内部可能出现类递归自我改进（RSI）信号的最清晰迹象。"
+        "OpenAI 在 Codex Cloud 中新增 iPhone/iPad 应用实时交互预览功能，用户可直接在 ChatGPT 对话或浏览器中构建并交互式试玩 iOS 原型，无需本地安装 Xcode。",
+        "实机安装与上架仍需搭配配备 Xcode 的 Mac，但大幅降低了移动应用前端原型验证与跨端协作门槛。",
+        "功能上线后获 9to5Mac、The Next Web、Slashdot、AIbase 等多源报道，X 近 7 天讨论量达 1960 条（新增 1945 条）。"
       ],
       "links": [
         {
-          "label": "OpenAI GitHub",
-          "title": "OpenAI proves the non-rank part of BSD as well",
-          "url": "https://github.com/openai/math/blob/main/CONTENTS.md",
-          "date": "2026-12-27T15:32:00+08:00"
+          "label": "Techmeme",
+          "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup",
+          "url": "https://www.techmeme.com/261228/p20",
+          "date": "2026-12-28T19:05:20Z"
         },
         {
-          "label": "The Decoder",
-          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-          "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
-          "date": "2026-12-27T18:45:00+08:00"
+          "label": "The Next Web",
+          "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
+          "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+          "date": "2026-12-28T20:59:13Z"
         },
         {
-          "label": "X · Dan",
-          "title": "OpenAI announces proof of full BSD conjecture",
-          "url": "https://twitter.com/danintheory/status/2137083755848438014",
-          "date": "2026-12-27T20:07:00+08:00"
+          "label": "Slashdot",
+          "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
+          "url": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac",
+          "date": "2026-12-28T23:00:00Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
+          "url": "https://www.aibase.com/news/43153",
+          "date": "2026-12-29T04:38:53Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+          "url": "https://www.aibase.com/news/43148",
+          "date": "2026-12-29T04:38:53Z"
+        },
+        {
+          "label": "掘金",
+          "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
+          "url": "https://juejin.cn/post/7724237695069683763",
+          "date": "2026-12-29T08:27:33Z"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+      "score": 86.6,
+      "bullets": [
+        "Anthropic 发布官方说明，宣布移除此前在 Claude Desktop（Umber Finch 模块）引发隐私风波的设备检测测试，称仅涉及不足 10% 个人账户，且 iOS/Android 端曾运行类似测试。",
+        "该模块被曝在未充分告知情况下收集 153 项设备特征与键鼠计数等元数据，官方回应初衷为打击黑产与倒卖账号农场，现已全面下线并披露收集范围。",
+        "事件持续在 Hacker News、The Register、Business Insider 与 Techmeme 发酵，X 近 7 天讨论量升至 4644 条，成为年底 AI 产品隐私合规焦点。"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "title": "Claude Desktop for Windows device checks: An analysis of Umber Finch",
+          "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
+          "date": "2026-12-28T03:00:08Z"
         },
         {
           "label": "X",
-          "title": "OpenAI 在 openai/math 合并 PR #11 提交完整版 BSD 猜想 Lean 证明（428 万行）",
-          "url": "https://x.com/niyezaimenglima/status/2137381797520678963",
-          "date": "2026-12-28T02:55:00Z"
+          "title": "Anthropic engineer Addy Osmani confirms Umber Finch test and says it is turned off",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "date": "2026-12-28T02:32:15Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop (HN discussion)",
+          "url": "https://news.ycombinator.com/item?id=51080837",
+          "date": "2026-12-28T02:32:15Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "Claude 桌面版被曝内置检测模块，官方称系反滥用测试",
+          "url": "https://www.aibase.com/news/43143",
+          "date": "2026-12-28T14:17:00Z"
+        },
+        {
+          "label": "Business Insider",
+          "title": "Anthropic's push to catch Claude resellers sparks a privacy backlash",
+          "url": "https://www.businessinsider.com/anthropic-claude-desktop-app-test-privacy-backlash-2026-12",
+          "date": "2026-12-28T16:55:00Z"
+        },
+        {
+          "label": "MakeUseOf",
+          "title": "Claude Desktop ran 153 hidden checks on PCs in a secret Anthropic test",
+          "url": "https://www.makeuseof.com/claude-desktop-ran-153-hidden-checks-on-pcs-in-a-secret-anthropic-test",
+          "date": "2026-12-28T14:30:44Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms",
+          "url": "https://www.techmeme.com/261228/p6",
+          "date": "2026-12-28T10:05:00Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "Anthropic turns off a hidden Claude check that scanned some computers",
+          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+          "date": "2026-12-28T09:24:00Z"
+        },
+        {
+          "label": "Claude Support",
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "date": "2026-12-29T03:11:43Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Removing a fraud prevention test from Claude",
+          "url": "https://news.ycombinator.com/item?id=51097445",
+          "date": "2026-12-29T01:18:53Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test",
+          "url": "https://www.techmeme.com/261228/p23",
+          "date": "2026-12-29T01:41:52Z"
+        },
+        {
+          "label": "Business Insider",
+          "title": "Anthropic broke down how much device data it collected in its controversial test",
+          "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+          "date": "2026-12-29T02:47:13Z"
+        },
+        {
+          "label": "The Register",
+          "title": "Anthropic under fire for hoovering up metadata on Claude users",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+          "date": "2026-12-29T05:03:20Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+          "url": "https://www.aibase.com/news/43151",
+          "date": "2026-12-29T04:38:53Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+          "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+          "date": "2026-12-28T15:38:17Z"
+        },
+        {
+          "label": "Slashdot",
+          "title": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+          "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+          "date": "2026-12-29T00:00:00Z"
+        },
+        {
+          "label": "Neowin",
+          "title": "Claude Desktop ran hidden system checks on users' PCs",
+          "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+          "date": "2026-12-28T18:51:26Z"
         }
       ]
     },
@@ -304,24 +430,12 @@
           "title": "Google bars Gemini from helping to break widely used encryption",
           "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
           "date": "2026-12-28T09:33:00Z"
-        }
-      ]
-    },
-    {
-      "title": "百灵大模型开源 Ling-3.3-flash：原生 1M 上下文、560B 参数不变，长文本编程吞吐翻至 2.75 倍",
-      "url": "https://www.aibase.com/news/43133",
-      "score": 78.8,
-      "bullets": [
-        "百灵大模型团队正式开源 Ling-3.3-flash，原生支持 1M 上下文，保持约 560B 总参数（25B 激活）不变，面向编程、办公与多模态生产场景优化智能体效率。",
-        "在 Artificial Analysis 智能指数上由上一代 30 分跃升至 41 分，单任务平均输出 Token 下降约 27%，幻觉率由 34.7% 降至 20.8%。",
-        "架构升级为 7:1 混合注意力与 4:1 序列压缩并配合推理引擎优化，同等延迟下长文本编程最大请求吞吐达上一代 2.75 倍。"
-      ],
-      "links": [
+        },
         {
           "label": "AIbase",
-          "title": "百灵开源 Ling-3.3-flash，参数不变却把智能体效率拉满",
-          "url": "https://www.aibase.com/news/43133",
-          "date": "2026-12-28T08:15:54Z"
+          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+          "url": "https://www.aibase.com/news/43167",
+          "date": "2026-12-29T08:24:04Z"
         }
       ]
     }
@@ -937,52 +1051,52 @@
   ],
   "repo_names_overall": [
     "stablyai/orca",
-    "Leonxlnx/cinetic",
     "nextlevelbuilder/ui-ux-pro-max-skill",
     "kalil0321/reverse-api-engineer",
-    "google/GNM",
+    "NVIDIA/NOCA",
+    "Leonxlnx/cinetic",
+    "Thysrael/Horizon",
     "heygen-com/hyperframes",
     "debpalash/VoiceStudio",
-    "DietrichGebert/ponytail",
     "BitterSecurity/Decepticon",
     "Panniantong/Agent-Reach"
   ],
   "tab_repos": {
     "总榜": [
       "stablyai/orca",
-      "Leonxlnx/cinetic",
       "nextlevelbuilder/ui-ux-pro-max-skill",
       "kalil0321/reverse-api-engineer",
-      "google/GNM",
+      "NVIDIA/NOCA",
+      "Leonxlnx/cinetic",
+      "Thysrael/Horizon",
       "heygen-com/hyperframes",
       "debpalash/VoiceStudio",
-      "DietrichGebert/ponytail",
       "BitterSecurity/Decepticon",
       "Panniantong/Agent-Reach"
     ],
     "Skill": [
-      "Leonxlnx/cinetic",
       "nextlevelbuilder/ui-ux-pro-max-skill",
-      "DietrichGebert/ponytail",
+      "Leonxlnx/cinetic",
       "Panniantong/Agent-Reach",
+      "DietrichGebert/ponytail",
       "mattpocock/skills",
-      "tt-a1i/archify",
-      "HKUDS/Vibe-Trading",
       "google-gemini/demolab",
-      "sickn33/agentic-awesome-skills",
+      "HKUDS/Vibe-Trading",
+      "tt-a1i/archify",
+      "0x0funky/agent-sprite-forge",
       "mksglu/context-mode"
     ],
     "Agent": [
       "stablyai/orca",
       "nextlevelbuilder/ui-ux-pro-max-skill",
       "kalil0321/reverse-api-engineer",
+      "NVIDIA/NOCA",
+      "Thysrael/Horizon",
       "heygen-com/hyperframes",
-      "DietrichGebert/ponytail",
       "BitterSecurity/Decepticon",
       "Panniantong/Agent-Reach",
-      "Thysrael/Horizon",
-      "openhackai/OpenHack",
-      "tt-a1i/archify"
+      "DietrichGebert/ponytail",
+      "HKUDS/Vibe-Trading"
     ],
     "模型与推理": [
       "google/GNM",
@@ -992,45 +1106,45 @@
       "NousResearch/hermes-agent",
       "opendatalab/MinerU",
       "earendil-works/pi",
-      "deepseek-ai/3FS",
       "langbot-app/LangBot",
-      "jesdga95/basalt"
+      "jesdga95/basalt",
+      "commaai/openpilot"
     ],
     "应用与产品": [
+      "NVIDIA/NOCA",
       "Leonxlnx/cinetic",
+      "Thysrael/Horizon",
       "heygen-com/hyperframes",
       "debpalash/VoiceStudio",
       "BitterSecurity/Decepticon",
       "Niko1221/Strata",
-      "Thysrael/Horizon",
-      "openhackai/OpenHack",
+      "0x0funky/agent-sprite-forge",
       "NousResearch/hermes-agent",
-      "ruvnet/RuView",
-      "langbot-app/LangBot"
+      "openhackai/OpenHack"
     ],
     "开发工具链": [
       "nextlevelbuilder/ui-ux-pro-max-skill",
       "kalil0321/reverse-api-engineer",
-      "DietrichGebert/ponytail",
+      "NVIDIA/NOCA",
       "Panniantong/Agent-Reach",
+      "DietrichGebert/ponytail",
       "Niko1221/Strata",
       "magnitudedev/magnitude",
-      "openhackai/OpenHack",
-      "fastrepl/anarlog",
+      "google-gemini/demolab",
       "google-research/harness2",
-      "google-gemini/demolab"
+      "hacksider/Deep-Live-Cam"
     ],
     "数据与评测": [
       "Panniantong/Agent-Reach",
-      "sickn33/agentic-awesome-skills",
       "NVIDIA/garak",
       "ruvnet/RuView",
+      "sickn33/agentic-awesome-skills",
       "Ikaleio/dubias",
       "mlflow/mlflow",
       "future-agi/future-agi",
       "open-webui/open-webui",
-      "openai/openai-cookbook",
-      "elder-plinius/T3MP3ST"
+      "microsoft/generative-ai-for-beginners",
+      "openai/openai-cookbook"
     ]
   }
 }

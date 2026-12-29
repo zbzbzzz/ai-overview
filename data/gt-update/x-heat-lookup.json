@@ -220,14 +220,14 @@
     }
   },
   "eve28-claude-desktop-umber-finch": {
-    "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
-    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"153\" OR \"device check\" OR \"profiling\"))) -is:retweet",
-    "heat": 95,
+    "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
+    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"153\" OR \"device check\" OR \"fraud prevention\"))) -is:retweet",
+    "heat": 100,
     "heat_signals": {
-      "reports": 8,
-      "domains": 8,
-      "x_posts_7d": 2862,
-      "x_spike_7d": 2862
+      "reports": 17,
+      "domains": 13,
+      "x_posts_7d": 4644,
+      "x_spike_7d": 4644
     }
   },
   "eve28-mistral-vibe-breach": {
@@ -481,6 +481,127 @@
       "domains": 1,
       "x_posts_7d": 97,
       "x_spike_7d": 97
+    }
+  },
+  "eve29-codex-cloud-ios-preview": {
+    "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
+    "query": "(\"Codex Cloud\" (iOS OR iPhone OR Xcode OR preview)) -is:retweet",
+    "heat": 95,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 5,
+      "x_posts_7d": 1960,
+      "x_spike_7d": 1945
+    }
+  },
+  "eve29-hunyuan-hypa": {
+    "title": "腾讯混元开源 Hypa 并发布 Hy4-Hypa：五接口复用 Coding Agent Harness，平均成功率由 34.0% 升至 64.7%",
+    "query": "(\"Hy4-Hypa\" OR (Hunyuan Hypa) OR (\"混元\" Hypa)) -is:retweet",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 241,
+      "x_spike_7d": 241
+    }
+  },
+  "eve29-ant-lingbo-6b-rmb": {
+    "title": "蚂蚁灵波（Robbyant）完成 60 亿元（约 8.4 亿美元）A 轮融资，押注具身原生基础模型与商业化",
+    "query": "(Robbyant OR \"蚂蚁灵波\" OR \"Ant Lingbo\") -is:retweet",
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 309,
+      "x_spike_7d": 302
+    }
+  },
+  "eve29-kimi-k32-flash-api": {
+    "title": "Kimi K3.2 Flash API 正式上线：支持 5 档推理强度，输入 2 元/百万 Token、输出 8 元/百万 Token",
+    "query": "(\"Kimi K3.2\" OR \"K3.2Flash\" OR \"K3.2 Flash\") -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 6812,
+      "x_spike_7d": 0
+    }
+  },
+  "eve29-nvidia-noca": {
+    "title": "NVIDIA 开源计算机操作智能体 NOCA（Open Computer Agent），支持隔离环境下的桌面、浏览器与终端自动化",
+    "query": "(\"NVIDIA\" NOCA OR \"Open Computer Agent\") -is:retweet",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 840,
+      "x_spike_7d": 0
+    }
+  },
+  "eve29-grok-48-rumor": {
+    "title": "SpaceXSI 旗下 Grok 4.8 被曝周二发布，循环架构版本 AA 指数瞄准 60 分",
+    "query": "(\"Grok 4.8\" OR \"Grok4.8\") -is:retweet",
+    "heat": 60,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 16539,
+      "x_spike_7d": 13524
+    }
+  },
+  "eve29-amazon-health-ai-flaw": {
+    "title": "Rein Security 披露可用基础提示词诱导 Amazon Health AI 助手自曝代码漏洞，亚马逊已完成修复",
+    "query": "(\"Rein Security\" Amazon OR (\"Amazon\" \"Health AI\" vulnerabilities)) -is:retweet",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 36,
+      "x_spike_7d": 36
+    }
+  },
+  "eve29-senior-swe-bench": {
+    "title": "Senior SWE-bench 基准发布：提示词具体度对 AI 编程智能体正确率影响显著",
+    "query": "\"Senior SWE-bench\" -is:retweet",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 181,
+      "x_spike_7d": 136
+    }
+  },
+  "eve29-agibot-nora": {
+    "title": "智元机器人发布超拟人机器人 NORA，全身自由度达 103 个",
+    "query": "(AGIBOT NORA OR \"智元\" NORA) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 174,
+      "x_spike_7d": 174
+    }
+  },
+  "eve29-unitree-dex5s": {
+    "title": "宇树科技开源 Dex5-S 两项灵巧手技能，覆盖转笔操作与视觉遥操",
+    "query": "(\"Dex5-S\" OR (Unitree \"Pen Spin\")) -is:retweet",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 180,
+      "x_spike_7d": 180
+    }
+  },
+  "eve29-umber-finch-check-tool": {
+    "title": "开源检测工具 Umber-Finch-check 登顶 HN，可自查 Claude Desktop 隐藏设备检测模块是否在本机运行",
+    "query": "\"Umber-Finch-check\" -is:retweet",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 64,
+      "x_spike_7d": 64
     }
   }
 }

@@ -111962,7 +111962,7 @@
     "id": "morn28-deepmind-cryptanalysis",
     "title": "Google DeepMind 为 Gemini 推出专用密码分析安全防护，防止模型被用于破解主流加密方案",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-    "date": "2026-12-28T09:33:00Z",
+    "date": "2026-12-29T08:24:04Z",
     "meta": "Google DeepMind · TechCrunch AI · Business Insider · 另 5 篇报道",
     "bullets": [
       "Google DeepMind 宣布为 Gemini（含 Carbon 与 Neon 等模型）上线专用密码分析防护措施，限制模型被用于削弱或破解广泛使用的加密体系。",
@@ -112039,6 +112039,13 @@
         "url": "https://thenextweb.com/news/google-gemini-encryption-safeguards-carbon-neon",
         "date": "2026-12-28T09:33:00Z",
         "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
+        "url": "https://www.aibase.com/news/43167",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
       }
     ],
     "score": 79.9,
@@ -112050,7 +112057,7 @@
     },
     "heat": 85,
     "heat_signals": {
-      "reports": 10,
+      "reports": 11,
       "domains": 9,
       "x_posts_7d": 329,
       "x_spike_7d": 329
@@ -112342,7 +112349,7 @@
     "id": "morn28-caixin-ai-payment",
     "title": "财新报道：黑客利用 AI 工具攻击关联 50 余家中国第三方支付机构的结算账户",
     "url": "https://www.techmeme.com/261227/p5",
-    "date": "2026-12-27",
+    "date": "2026-12-29T05:08:01Z",
     "meta": "Techmeme · 2026-12-27",
     "bullets": [
       "据财新报道，黑客团伙利用 AI 工具对关联 50 余家中国第三方支付机构的结算账户发起批量攻击。",
@@ -112362,19 +112369,26 @@
         "url": "https://www.aibase.com/news/43130",
         "date": "2026-12-28T08:15:54Z",
         "same_event": true
+      },
+      {
+        "label": "InfoQ CN",
+        "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+        "url": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW",
+        "date": "2026-12-29T05:08:01Z",
+        "same_event": true
       }
     ],
-    "score": 63.0,
+    "score": 65.2,
     "score_parts": {
       "industry": 76,
       "actionable": 54,
-      "heat": 46,
+      "heat": 57,
       "breadth": 72
     },
-    "heat": 46,
+    "heat": 57,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 131,
       "x_spike_7d": 131
     }
@@ -112811,14 +112825,14 @@
   },
   {
     "id": "eve28-claude-desktop-umber-finch",
-    "title": "Claude Desktop Windows 版内置设备检测模块 Umber Finch 引发隐私争议，Anthropic 确认系反黑产测试并已关闭",
+    "title": "Anthropic 正式移除 Claude 争议性「防欺诈」设备检测测试，承认影响不足 10% 个人账户且波及 iOS/Android",
     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-    "date": "2026-12-28T16:55:00Z",
+    "date": "2026-12-29T05:03:20Z",
     "meta": "GitHub / X / HN · 2026-12-28",
     "bullets": [
-      "社区逆向分析披露 Claude Desktop Windows 版内置名为「Umber Finch」的设备检测模块，离线测试中执行了 153 次系统查询并生成 136 个字段的报告，在 X 与 Hacker News 引发强烈隐私质疑。",
-      "Anthropic 工程师 Addy Osmani 在 X 回应确认该模块属于针对部分账号的测试，目的是识别号商农场与违规转售 Claude 访问权限的行为。",
-      "Anthropic 表示该模块不会读取用户聊天内容，并已关闭该项测试；若未来计划纳入正式产品，将会公开更多工作原理说明。"
+      "Anthropic 发布官方说明，宣布移除此前在 Claude Desktop（Umber Finch 模块）引发隐私风波的设备检测测试，称仅涉及不足 10% 个人账户，且 iOS/Android 端曾运行类似测试。",
+      "该模块被曝在未充分告知情况下收集 153 项设备特征与键鼠计数等元数据，官方回应初衷为打击黑产与倒卖账号农场，现已全面下线并披露收集范围。",
+      "事件持续在 Hacker News、The Register、Business Insider 与 Techmeme 发酵，X 近 7 天讨论量升至 4644 条，成为年底 AI 产品隐私合规焦点。"
     ],
     "links": [
       {
@@ -112875,21 +112889,84 @@
         "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
         "date": "2026-12-28T09:24:00Z",
         "same_event": true
+      },
+      {
+        "label": "Claude Support",
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "date": "2026-12-29T03:11:43Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://news.ycombinator.com/item?id=51097445",
+        "date": "2026-12-29T01:18:53Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test",
+        "url": "https://www.techmeme.com/261228/p23",
+        "date": "2026-12-29T01:41:52Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Anthropic broke down how much device data it collected in its controversial test",
+        "url": "https://www.businessinsider.com/anthropic-collected-data-mobile-apps-controversial-claude-fraud-test-2026-12",
+        "date": "2026-12-29T02:47:13Z",
+        "same_event": true
+      },
+      {
+        "label": "The Register",
+        "title": "Anthropic under fire for hoovering up metadata on Claude users",
+        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+        "date": "2026-12-29T05:03:20Z",
+        "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "Claude 被曝暗中检测电脑！连键鼠次数都统计，官方称已关闭",
+        "url": "https://www.aibase.com/news/43151",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+        "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps",
+        "date": "2026-12-28T15:38:17Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+        "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+        "date": "2026-12-29T00:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Neowin",
+        "title": "Claude Desktop ran hidden system checks on users' PCs",
+        "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs",
+        "date": "2026-12-28T18:51:26Z",
+        "same_event": true
       }
     ],
-    "heat": 95,
+    "heat": 100,
     "heat_signals": {
-      "reports": 8,
-      "domains": 8,
-      "x_posts_7d": 2862,
-      "x_spike_7d": 2862
+      "reports": 17,
+      "domains": 13,
+      "x_posts_7d": 4644,
+      "x_spike_7d": 4644
     },
-    "score": 78.2,
+    "score": 86.6,
     "score_parts": {
-      "industry": 74,
-      "actionable": 72,
-      "heat": 95,
-      "breadth": 80
+      "industry": 86,
+      "actionable": 78,
+      "heat": 100,
+      "breadth": 88
     }
   },
   {
@@ -113521,7 +113598,7 @@
     "id": "eve28-nadella-ai-better-off",
     "title": "微软 CEO 纳德拉坦言不确定 AI 浪潮是否真能让大众生活变得更好",
     "url": "https://www.businessinsider.com/satya-nadella-microsoft-ai-threat-humanity-safety-alignment-2026-12",
-    "date": "2026-12-28T13:19:00Z",
+    "date": "2026-12-28T22:00:00Z",
     "meta": "Business Insider / Windows Central · 2026-12-28",
     "bullets": [
       "微软 CEO Satya Nadella 在访谈中坦言，自己有时也会怀疑当前的 AI 浪潮是否真的能让人们生活变得更好，并强调安全与对齐问题不容忽视。",
@@ -113547,20 +113624,27 @@
         "url": "https://thenextweb.com/news/satya-nadella-ai-golden-age-people-better-off",
         "date": "2026-12-28T13:19:00Z",
         "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Microsoft CEO Admits He's Not Convinced AI Is Improving People's Lives",
+        "url": "https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives",
+        "date": "2026-12-28T22:00:00Z",
+        "same_event": true
       }
     ],
-    "heat": 57,
+    "heat": 68,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
+      "reports": 4,
+      "domains": 4,
       "x_posts_7d": 55,
       "x_spike_7d": 55
     },
-    "score": 50.1,
+    "score": 52.3,
     "score_parts": {
       "industry": 60,
       "actionable": 25,
-      "heat": 57,
+      "heat": 68,
       "breadth": 72
     }
   },
@@ -113620,20 +113704,27 @@
         "url": "https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
         "date": "2026-12-28T16:00:00Z",
         "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+        "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack",
+        "date": "2026-12-28T09:00:37Z",
+        "same_event": true
       }
     ],
-    "heat": 66,
+    "heat": 77,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
+      "reports": 3,
+      "domains": 3,
       "x_posts_7d": 5495,
       "x_spike_7d": 4610
     },
-    "score": 75.5,
+    "score": 77.7,
     "score_parts": {
       "industry": 92,
       "actionable": 55,
-      "heat": 66,
+      "heat": 77,
       "breadth": 90
     }
   },
@@ -113761,7 +113852,7 @@
     "id": "morn29-openai-ipo-chips",
     "title": "FT：OpenAI 拟通过销售自研定制芯片等新业务大幅提振营收，以支撑明年超 1 万亿美元 IPO 估值",
     "url": "https://www.techmeme.com/261228/p14",
-    "date": "2026-12-28T13:25:01Z",
+    "date": "2026-12-29T04:38:53Z",
     "meta": "Techmeme (Financial Times) · 2026-12-29",
     "bullets": [
       "投资人要求 OpenAI 在冲刺明年超 1 万亿美元 IPO 前大幅扩大收入规模，以消化高昂算力与资本开支。",
@@ -113773,20 +113864,27 @@
         "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (FT)",
         "url": "https://www.techmeme.com/261228/p14",
         "date": "2026-12-28T13:25:01Z"
+      },
+      {
+        "label": "AIbase",
+        "title": "烧钱巨兽冲击万亿 IPO？投资者警告 OpenAI 必须先赚够钱",
+        "url": "https://www.aibase.com/news/43147",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
       }
     ],
-    "heat": 40,
+    "heat": 51,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
+      "reports": 2,
+      "domains": 2,
       "x_posts_7d": 211,
       "x_spike_7d": 204
     },
-    "score": 62.8,
+    "score": 65.0,
     "score_parts": {
       "industry": 86,
       "actionable": 40,
-      "heat": 40,
+      "heat": 51,
       "breadth": 84
     }
   },
@@ -114231,6 +114329,925 @@
       "actionable": 78,
       "heat": 30,
       "breadth": 65
+    }
+  },
+  {
+    "id": "eve29-codex-cloud-ios-preview",
+    "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
+    "url": "https://www.techmeme.com/261228/p20",
+    "date": "2026-12-29T08:27:33Z",
+    "meta": "Techmeme · The Next Web · Slashdot · AIbase · 掘金",
+    "bullets": [
+      "OpenAI 在 Codex Cloud 中新增 iPhone/iPad 应用实时交互预览功能，用户可直接在 ChatGPT 对话或浏览器中构建并交互式试玩 iOS 原型，无需本地安装 Xcode。",
+      "实机安装与上架仍需搭配配备 Xcode 的 Mac，但大幅降低了移动应用前端原型验证与跨端协作门槛。",
+      "功能上线后获 9to5Mac、The Next Web、Slashdot、AIbase 等多源报道，X 近 7 天讨论量达 1960 条（新增 1945 条）。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup",
+        "url": "https://www.techmeme.com/261228/p20",
+        "date": "2026-12-28T19:05:20Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "OpenAI’s Codex can now preview iPhone apps in a browser, no Xcode needed",
+        "url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode",
+        "date": "2026-12-28T20:59:13Z",
+        "same_event": true
+      },
+      {
+        "label": "Slashdot",
+        "title": "Codex Cloud Lets You Preview iPhone Apps Without a Mac",
+        "url": "https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac",
+        "date": "2026-12-28T23:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "OpenAI为Codex Cloud推出iOS应用实时预览功能，支持对话开发与交互试玩",
+        "url": "https://www.aibase.com/news/43153",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "不用电脑也能做 iOS 应用？Codex Cloud 上线手机端实时预览",
+        "url": "https://www.aibase.com/news/43148",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
+      },
+      {
+        "label": "掘金",
+        "title": "OpenAI 宣布可以用手机开发iOS App，不用 Xcode还支持实时交互预览",
+        "url": "https://juejin.cn/post/7724237695069683763",
+        "date": "2026-12-29T08:27:33Z",
+        "same_event": true
+      }
+    ],
+    "heat": 95,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 5,
+      "x_posts_7d": 1960,
+      "x_spike_7d": 1945
+    },
+    "score": 88.1,
+    "score_parts": {
+      "industry": 84,
+      "actionable": 90,
+      "breadth": 85,
+      "heat": 95
+    }
+  },
+  {
+    "id": "eve29-hunyuan-hypa",
+    "title": "腾讯混元开源 Hypa 并发布 Hy4-Hypa：五接口复用 Coding Agent Harness，平均成功率由 34.0% 升至 64.7%",
+    "url": "https://www.aibase.com/news/43144",
+    "date": "2026-12-29T01:07:00Z",
+    "meta": "AIbase",
+    "bullets": [
+      "腾讯混元团队宣布开源 Hypa 框架并同步发布 Hy4-Hypa，通过五接口设计复用 Coding Agent Harness，降低不同编码智能体在评测与工程落地中的适配成本。",
+      "据披露，引入该 Harness 后编码任务平均成功率从 34.0% 提升至 64.7%，显示出工程化外骨骼对编程模型实效的显著放大作用。",
+      "已面向开发者开放，适合构建自研 Coding Agent 或评测流水线的工程团队直接复用。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "腾讯混元开源Hypa并发布Hy4-Hypa:五接口复用Coding Agent Harness，平均成功率34.0%升至64.7%",
+        "url": "https://www.aibase.com/news/43144",
+        "date": "2026-12-29T01:07:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 241,
+      "x_spike_7d": 241
+    },
+    "score": 74.0,
+    "score_parts": {
+      "industry": 80,
+      "actionable": 88,
+      "breadth": 76,
+      "heat": 40
+    }
+  },
+  {
+    "id": "eve29-ant-lingbo-6b-rmb",
+    "title": "蚂蚁灵波（Robbyant）完成 60 亿元（约 8.4 亿美元）A 轮融资，押注具身原生基础模型与商业化",
+    "url": "https://www.aibase.com/news/43159",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase · Techmeme / Reuters",
+    "bullets": [
+      "蚂蚁集团旗下核心具身智能载体蚂蚁灵波科技（Robbyant）宣布完成 60 亿元人民币（约 8.4 亿美元）A 轮融资，创下国内具身智能赛道标志性大额融资纪录。",
+      "公司成立于 2024 年，专注人形机器人与具身原生基础模型研发，本轮资金将重点投向底层模型训练与商业化场景落地。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "蚂蚁灵波完成60亿元A轮融资，押注具身原生基础模型与商业化",
+        "url": "https://www.aibase.com/news/43159",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Reuters)",
+        "url": "https://www.techmeme.com/261228/p24",
+        "date": "2026-12-29T03:45:01Z",
+        "same_event": true
+      }
+    ],
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 309,
+      "x_spike_7d": 302
+    },
+    "score": 68.9,
+    "score_parts": {
+      "industry": 86,
+      "actionable": 55,
+      "breadth": 78,
+      "heat": 51
+    }
+  },
+  {
+    "id": "eve29-kimi-k32-flash-api",
+    "title": "Kimi K3.2 Flash API 正式上线：支持 5 档推理强度，输入 2 元/百万 Token、输出 8 元/百万 Token",
+    "url": "https://www.aibase.com/news/43146",
+    "date": "2026-12-29T04:38:53Z",
+    "meta": "AIbase",
+    "bullets": [
+      "月之暗面正式开放 Kimi K3.2 Flash API，支持 5 档可调推理强度，便于开发者按任务复杂度精细平衡延迟、质量与成本。",
+      "定价为每百万 Token 输入 2 元、输出 8 元，在高并发 Agent 与日常推理调用场景具备明显性价比优势。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Kimi K3.2Flash API上线:支持5档推理强度，每百万Token输入2元、输出8元",
+        "url": "https://www.aibase.com/news/43146",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 6812,
+      "x_spike_7d": 0
+    },
+    "score": 70.8,
+    "score_parts": {
+      "industry": 76,
+      "actionable": 88,
+      "breadth": 80,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-nvidia-noca",
+    "title": "NVIDIA 开源计算机操作智能体 NOCA（Open Computer Agent），支持隔离环境下的桌面、浏览器与终端自动化",
+    "url": "https://www.producthunt.com/products/nvidia",
+    "date": "2026-12-29T04:33:00Z",
+    "meta": "Product Hunt · GitHub Trending",
+    "bullets": [
+      "NVIDIA 开源 NOCA（NVIDIA Open Computer Agent），提供面向隔离目标机的桌面、浏览器与终端工作流自动化智能体及 CLI 工具。",
+      "项目同步登上 Product Hunt 与 GitHub 周榜前列（本周新增超 7300 Stars），为安全沙盒内的 Computer-Use Agent 落地提供开源基座。"
+    ],
+    "links": [
+      {
+        "label": "Product Hunt",
+        "title": "NVIDIA Open Computer Agent (NOCA) — Open-source AI agent for secure computer automation",
+        "url": "https://www.producthunt.com/products/nvidia",
+        "date": "2026-12-29T04:33:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 840,
+      "x_spike_7d": 0
+    },
+    "score": 71.6,
+    "score_parts": {
+      "industry": 80,
+      "actionable": 86,
+      "breadth": 78,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-grok-48-rumor",
+    "title": "SpaceXSI 旗下 Grok 4.8 被曝周二发布，循环架构版本 AA 指数瞄准 60 分",
+    "url": "https://www.aibase.com/news/43157",
+    "date": "2026-12-29T04:38:53Z",
+    "meta": "AIbase",
+    "bullets": [
+      "据多方爆料，SpaceXSI 旗下新一代模型 Grok 4.8 有望于周二（12 月 29 日）发布，采用循环架构的版本在 Artificial Analysis（AA）综合指数上瞄准 60 分关口。",
+      "相关话题在 X 平台引发爆发式讨论，近 7 天总帖数超 1.65 万条（新增超 1.35 万条），但具体规格与发布节奏仍以官方公告为准。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "SpaceXSI旗下Grok4.8曝周二发布，循环架构版本AA指数瞄准60分",
+        "url": "https://www.aibase.com/news/43157",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
+      }
+    ],
+    "heat": 60,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 16539,
+      "x_spike_7d": 13524
+    },
+    "score": 68.0,
+    "score_parts": {
+      "industry": 76,
+      "actionable": 58,
+      "breadth": 82,
+      "heat": 60
+    }
+  },
+  {
+    "id": "eve29-amazon-health-ai-flaw",
+    "title": "Rein Security 披露可用基础提示词诱导 Amazon Health AI 助手自曝代码漏洞，亚马逊已完成修复",
+    "url": "https://www.techmeme.com/261228/p22",
+    "date": "2026-12-29T00:50:32Z",
+    "meta": "Techmeme / FT · The Next Web",
+    "bullets": [
+      "安全研究机构 Rein Security 向《金融时报》披露，仅通过基础提示词即可诱导亚马逊医疗健康 AI 助手（Health AI）识别并暴露自身代码漏洞。",
+      "亚马逊表示已针对该问题实施修复；事件再次凸显医疗等高敏感场景下生产级 AI 助手的提示词注入与权限隔离风险。"
+    ],
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (FT)",
+        "url": "https://www.techmeme.com/261228/p22",
+        "date": "2026-12-29T00:50:32Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Researchers tricked Amazon’s Health AI into listing its own flaws",
+        "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+        "date": "2026-12-28T19:24:38Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 36,
+      "x_spike_7d": 36
+    },
+    "score": 67.6,
+    "score_parts": {
+      "industry": 76,
+      "actionable": 72,
+      "breadth": 74,
+      "heat": 41
+    }
+  },
+  {
+    "id": "eve29-senior-swe-bench",
+    "title": "Senior SWE-bench 基准发布：提示词具体度对 AI 编程智能体正确率影响显著",
+    "url": "https://www.aibase.com/news/43152",
+    "date": "2026-12-29T04:38:53Z",
+    "meta": "AIbase · The Decoder",
+    "bullets": [
+      "新发布的 Senior SWE-bench 评测基准重点考察含糊需求与清晰规格下 AI 编程智能体的真实工程表现。",
+      "评测结果表明，模糊提示词会大幅拉低主流 Coding Agent 的一次通过率，明确边界条件与验收标准仍是提升 AI 编程可靠性的关键杠杆。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "Senior SWE-bench 基准发布:提示词具体度对 AI 编码正确率影响显著",
+        "url": "https://www.aibase.com/news/43152",
+        "date": "2026-12-29T04:38:53Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+        "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
+        "date": "2026-12-28T18:41:12Z",
+        "same_event": true
+      }
+    ],
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 181,
+      "x_spike_7d": 136
+    },
+    "score": 69.3,
+    "score_parts": {
+      "industry": 70,
+      "actionable": 82,
+      "breadth": 75,
+      "heat": 46
+    }
+  },
+  {
+    "id": "eve29-agibot-nora",
+    "title": "智元机器人发布超拟人机器人 NORA，全身自由度达 103 个",
+    "url": "https://www.aibase.com/news/43166",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase",
+    "bullets": [
+      "12 月 29 日下午，智元机器人（AGIBOT）正式发布超拟人智能机器人 NORA，全身自由度高达 103 个。",
+      "高自由度机械构型旨在提升复杂表情、精细交互与拟人化运动能力，进一步拓展服务与交互型人形机器人边界。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "智元发布超拟人机器人NORA，全身自由度达103个",
+        "url": "https://www.aibase.com/news/43166",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 174,
+      "x_spike_7d": 174
+    },
+    "score": 60.3,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 55,
+      "breadth": 72,
+      "heat": 35
+    }
+  },
+  {
+    "id": "eve29-unitree-dex5s",
+    "title": "宇树科技开源 Dex5-S 两项灵巧手技能，覆盖转笔操作与视觉遥操",
+    "url": "https://www.aibase.com/news/43158",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase",
+    "bullets": [
+      "宇树科技（Unitree Robotics）宣布全面开源 Dex5-S 灵巧手两项能力：Unitree Dex5-S Pen Spin（转笔操作）与视觉遥操方案。",
+      "为机器人灵巧操作研究与低成本遥操数据采集提供了可直接复现的开源实现。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "宇树科技开源Dex5-S两项灵巧手技能，覆盖转笔操作与视觉遥操",
+        "url": "https://www.aibase.com/news/43158",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 180,
+      "x_spike_7d": 180
+    },
+    "score": 64.8,
+    "score_parts": {
+      "industry": 70,
+      "actionable": 78,
+      "breadth": 64,
+      "heat": 35
+    }
+  },
+  {
+    "id": "eve29-minimax-cybersecurity",
+    "title": "MiniMax 推出企业级网络安全解决方案，披露内部攻防实践与治理成效",
+    "url": "https://www.aibase.com/news/43165",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase",
+    "bullets": [
+      "MiniMax 正式推出面向企业与相关机构的网络安全解决方案，并同步披露其内部安全攻防实践与治理成效。",
+      "大模型厂商正加速将内部 AI 安全与对抗能力产品化，向企业级安全防护市场延伸。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
+        "url": "https://www.aibase.com/news/43165",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 61.0,
+    "score_parts": {
+      "industry": 68,
+      "actionable": 70,
+      "breadth": 68,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-google-adk-mcp-supplychain",
+    "title": "谷歌公开内部数据中心供应链 AI 平台架构：基于 ADK、MCP 与 Gemini 4 Hydrogen",
+    "url": "https://www.aibase.com/news/43162",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase",
+    "bullets": [
+      "Google Developers Blog 披露了谷歌内部数据中心供应链 AI 平台架构，结合 ADK、MCP、Gemini 4 Hydrogen、BigQuery 与 Spanner。",
+      "核心思路是用确定性数据接口与 MCP 工具约束模型算账与调度，避免大模型在关键供应链计算中「瞎猜」，具较强企业落地参考价值。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
+        "url": "https://www.aibase.com/news/43162",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 65.6,
+    "score_parts": {
+      "industry": 70,
+      "actionable": 82,
+      "breadth": 70,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-umber-finch-check-tool",
+    "title": "开源检测工具 Umber-Finch-check 登顶 HN，可自查 Claude Desktop 隐藏设备检测模块是否在本机运行",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "date": "2026-12-28T21:19:31Z",
+    "meta": "GitHub · Hacker News",
+    "bullets": [
+      "开发者在 GitHub 发布开源脚本 LayoutXML/Umber-Finch-check，帮助 Claude Desktop 用户快速排查本机是否触发过 Umber Finch 隐藏设备检测模块。",
+      "项目迅速登上 Hacker News 热门榜，成为本轮 Claude 隐私风波中用户自查的实用工具。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "Check if Claude Desktop hidden device check ran on your computer (Umber-Finch-check)",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "date": "2026-12-28T21:19:31Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Check if Claude's trojan ran on your device",
+        "url": "https://news.ycombinator.com/item?id=51093851",
+        "date": "2026-12-28T20:36:56Z",
+        "same_event": true
+      }
+    ],
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 64,
+      "x_spike_7d": 64
+    },
+    "score": 66.0,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 84,
+      "breadth": 68,
+      "heat": 46
+    }
+  },
+  {
+    "id": "eve29-owasp-llm-procurement",
+    "title": "OWASP LLM v2.0 与 NIST AI 600-1 供应商采购合规工具包及 CLI 开源发布",
+    "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+    "date": "2026-12-28T20:15:36Z",
+    "meta": "GitHub · Hacker News",
+    "bullets": [
+      "Aligned Institute 开源对齐 OWASP LLM v2.0 与 NIST AI 600-1 标准的 AI 供应商采购安全检查清单及 CLI 工具。",
+      "帮助企业安全与法务团队在引入第三方大模型与 Agent 服务前完成标准化风险评估。"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+        "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+        "date": "2026-12-28T20:15:36Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+        "url": "https://news.ycombinator.com/item?id=51093486",
+        "date": "2026-12-28T20:15:36Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 64.6,
+    "score_parts": {
+      "industry": 64,
+      "actionable": 80,
+      "breadth": 68,
+      "heat": 41
+    }
+  },
+  {
+    "id": "eve29-goldman-ai-14t",
+    "title": "高盛报告预测 AI 年化支出逼近 1.4 万亿美元，2028 年将迎来盈利大考",
+    "url": "https://www.aibase.com/news/43163",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase",
+    "bullets": [
+      "高盛最新研报预计明年 AI 投资将再增 5000 亿美元，行业年化总支出正逼近 1.4 万亿美元规模。",
+      "报告同时指出，随着资本开支持续攀升，2028 年将成为检验 AI 商业化回报与盈利能力的关键节点。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "高盛预测 AI 年化支出逼近 1.4 万亿美元，2028 年将迎盈利大考",
+        "url": "https://www.aibase.com/news/43163",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 57.1,
+    "score_parts": {
+      "industry": 74,
+      "actionable": 45,
+      "breadth": 80,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-singapore-megaspeed-nvidia",
+    "title": "新加坡起诉 Megaspeed 涉嫌非法转运英伟达 AI 芯片",
+    "url": "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
+    "date": "2026-12-28T19:00:00Z",
+    "meta": "Slashdot",
+    "bullets": [
+      "新加坡检方对 Megaspeed 提起指控，涉及其涉嫌非法转运受出口管制的英伟达 AI 芯片。",
+      "显示东南亚算力芯片供应链与转口合规审查正在持续收紧。"
+    ],
+    "links": [
+      {
+        "label": "Slashdot",
+        "title": "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
+        "url": "https://yro.slashdot.org/story/26/12/28/1837237/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
+        "date": "2026-12-28T19:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 55.1,
+    "score_parts": {
+      "industry": 72,
+      "actionable": 45,
+      "breadth": 68,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-playstation-ai-privacy",
+    "title": "索尼 PlayStation 更新隐私政策，允许利用用户个人数据训练 AI 模型（提供退出选项）",
+    "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
+    "date": "2026-12-29T03:13:18Z",
+    "meta": "Mashable",
+    "bullets": [
+      "索尼 PlayStation 更新隐私政策条款，明确可能使用用户个人数据用于 AI 模型训练。",
+      "玩家可在账户隐私设置中手动选择退出，引发游戏社区对消费级平台默认数据授权的关注。"
+    ],
+    "links": [
+      {
+        "label": "Mashable",
+        "title": "PlayStation privacy policy update says it may train AI on users personal data",
+        "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
+        "date": "2026-12-29T03:13:18Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 57.8,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 64,
+      "breadth": 78,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-cisco-openai-ai-defense",
+    "title": "AI 攻击速度超过补丁部署速度，Cisco 与 OpenAI 合作推动 AI 自动化安全防御",
+    "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV",
+    "date": "2026-12-29T04:00:00Z",
+    "meta": "InfoQ CN",
+    "bullets": [
+      "面对 AI 驱动的自动化漏洞利用速度远超传统人工补丁部署周期的现状，Cisco 与 OpenAI 合作将 AI 引入自动化安全防御环节。",
+      "强调以机对机、自动化响应体系应对新一代 AI 攻防对抗。"
+    ],
+    "links": [
+      {
+        "label": "InfoQ CN",
+        "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+        "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV",
+        "date": "2026-12-29T04:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 59.4,
+    "score_parts": {
+      "industry": 68,
+      "actionable": 64,
+      "breadth": 70,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-rogue-ai-prompted",
+    "title": "调查文章登顶 HN：称每一起「失控 AI」事件本质上都是被提示词诱导走向失控",
+    "url": "https://emeraldbook.org/news/dec-2526-2",
+    "date": "2026-12-29T05:35:41Z",
+    "meta": "emeraldbook.org · Hacker News",
+    "bullets": [
+      "发表于 emeraldbook.org 的复盘文章登上 Hacker News 热门，逐一梳理多起广为流传的「失控 AI」案例，指出其背后均存在刻意诱导的提示词或实验设定。",
+      "引发社区关于 AI 安全叙事、媒体放大效应与真实风险边界的激烈讨论。"
+    ],
+    "links": [
+      {
+        "label": "emeraldbook.org",
+        "title": "Not One Case: How Every Single \"Rogue AI\" Incident Was Prompted to Go Rogue",
+        "url": "https://emeraldbook.org/news/dec-2526-2",
+        "date": "2026-12-29T05:35:41Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Every \"rogue AI\" incident was prompted to go rogue",
+        "url": "https://news.ycombinator.com/item?id=51098769",
+        "date": "2026-12-29T04:13:21Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 56.7,
+    "score_parts": {
+      "industry": 62,
+      "actionable": 55,
+      "breadth": 72,
+      "heat": 41
+    }
+  },
+  {
+    "id": "eve29-ai-sound-same",
+    "title": "MIT Press 评论登顶 HN：《AI 正让一切听起来都一样》引发内容同质化讨论",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+    "date": "2026-12-29T08:01:13Z",
+    "meta": "MIT Press Reader · Hacker News",
+    "bullets": [
+      "MIT Press Reader 评论文章登上 Hacker News 热门，探讨生成式 AI 在写作与表达上的统计趋同如何削弱文化与语言的独特性。",
+      "在年底内容生态反思潮中引发创作者与技术社区共鸣。"
+    ],
+    "links": [
+      {
+        "label": "MIT Press Reader",
+        "title": "AI Is Making Everything Sound the Same",
+        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+        "date": "2026-12-29T08:01:13Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "AI Is Making Everything Sound the Same",
+        "url": "https://news.ycombinator.com/item?id=51099528",
+        "date": "2026-12-29T05:47:47Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 51.7,
+    "score_parts": {
+      "industry": 56,
+      "actionable": 45,
+      "breadth": 76,
+      "heat": 41
+    }
+  },
+  {
+    "id": "eve29-tencent-chatterfly-harmony",
+    "title": "腾讯 AI 语音助手 Chatterfly 正式上线华为鸿蒙应用市场",
+    "url": "https://www.aibase.com/news/43160",
+    "date": "2026-12-29T08:24:04Z",
+    "meta": "AIbase",
+    "bullets": [
+      "腾讯旗下 AI 原生语音助手 Chatterfly 正式上架华为鸿蒙应用市场，进一步补齐跨端生态版图。"
+    ],
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "腾讯 AI 语音助手 Chatterfly 登顶鸿蒙！跨端版图再补关键拼图",
+        "url": "https://www.aibase.com/news/43160",
+        "date": "2026-12-29T08:24:04Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.0,
+    "score_parts": {
+      "industry": 58,
+      "actionable": 60,
+      "breadth": 68,
+      "heat": 30
+    }
+  },
+  {
+    "id": "eve29-deepseek-engineer-mind",
+    "title": "HN 热议《一位 DeepSeek 工程师的内心世界》，引发顶尖程序员与 AI 替代讨论",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "date": "2026-12-28T22:07:45Z",
+    "meta": "fredgao.com · Hacker News",
+    "bullets": [
+      "长文《The Mind of a DeepSeek Engineer》登上 Hacker News 热门，展现一线大模型工程师对 2027 年 AI 能力跃迁与开发者角色变化的思考。"
+    ],
+    "links": [
+      {
+        "label": "fredgao.com",
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "date": "2026-12-28T22:07:45Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://news.ycombinator.com/item?id=51093131",
+        "date": "2026-12-28T19:51:59Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 52.8,
+    "score_parts": {
+      "industry": 58,
+      "actionable": 48,
+      "breadth": 70,
+      "heat": 41
+    }
+  },
+  {
+    "id": "eve29-fraude-wall-of-shame",
+    "title": "社区上线「Fraude – Anthropic 耻辱墙」网站，集中记录 Claude 相关争议事件",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "date": "2026-12-28T23:11:55Z",
+    "meta": "edison-land.github.io · Hacker News",
+    "bullets": [
+      "社区开发者上线开源记录站点「Fraude – Anthropic Wall of Shame」并登上 Hacker News 热门，集中整理用户对 Anthropic 近期产品策略与隐私事件的质疑。"
+    ],
+    "links": [
+      {
+        "label": "Fraude",
+        "title": "Fraude – Anthropic Wall of Shame",
+        "url": "https://edison-land.github.io/fraude/?lang=en",
+        "date": "2026-12-28T23:11:55Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Fraude – Anthropic Wall of Shame",
+        "url": "https://news.ycombinator.com/item?id=51093899",
+        "date": "2026-12-28T20:39:57Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 50.3,
+    "score_parts": {
+      "industry": 55,
+      "actionable": 45,
+      "breadth": 66,
+      "heat": 41
+    }
+  },
+  {
+    "id": "eve29-de-claude",
+    "title": "「Time to DeClaude」迁移倡议站登顶 HN，提供从 Claude 迁移至其他 AI 工具的替代清单",
+    "url": "https://de-claude.net",
+    "date": "2026-12-28T21:19:31Z",
+    "meta": "de-claude.net · Hacker News",
+    "bullets": [
+      "受近期 Claude 桌面端检测与对齐争议影响，社区站点 de-claude.net 登上 Hacker News 热门，整理面向个人与开发者的替代模型与迁移方案。"
+    ],
+    "links": [
+      {
+        "label": "de-claude.net",
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net",
+        "date": "2026-12-28T21:19:31Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Time to DeClaude",
+        "url": "https://news.ycombinator.com/item?id=51093837",
+        "date": "2026-12-28T20:36:07Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.8,
+    "score_parts": {
+      "industry": 55,
+      "actionable": 60,
+      "breadth": 66,
+      "heat": 41
     }
   }
 ]
