@@ -1603,7 +1603,7 @@ def load_news() -> tuple[dict[str, tuple[list[dict], str]], str, bool, bool]:
 
     mode = "资讯束" if not merge_fallback else "标题去重"
 
-    items_7d = sorted((it for it in items if not it.get("_extra24")), key=sort_key, reverse=True)[:10]
+    items_7d = sorted((it for it in items if not it.get("_extra24") and it.get("_newest") and win_start <= it["_newest"] <= win_end), key=sort_key, reverse=True)[:10]
     window_7d = (
         f"近 7 天（{win_start_s} ~ {win_end_s}）· 按重要度 Top 10"
         f" · 雷达 archive · AI 多源 · 候选 {cand_count} · {mode}"
