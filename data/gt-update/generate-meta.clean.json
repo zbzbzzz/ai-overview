@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "tabs": {
     "总榜": 10,
     "Skill": 10,
@@ -11,11 +11,17 @@
   },
   "pool": 683,
   "news": 10,
-  "news_window": "近 7 天（2026-12-24 ~ 2026-12-30）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 175 · 资讯束",
+  "news_window": "近 7 天（2026-12-25 ~ 2026-12-31）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 152 · 资讯束",
   "used_fallback": false,
   "merge_fallback": false,
   "type_fallback": false,
   "top_news": [
+    {
+      "title": "阿里正式发布 Qwen4-Max：2.4T 骨干、百万 token 上下文，官方称单任务成本较 Qwen3.8-Max 降约 62%",
+      "score": 90.6,
+      "date": "2026-11-16",
+      "sources": 7
+    },
     {
       "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
       "score": 88.1,
@@ -23,21 +29,33 @@
       "sources": 7
     },
     {
-      "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
-      "score": 87.8,
-      "date": "2026-12-30T03:31:33.291102Z",
-      "sources": 13
+      "title": "纽约时报曝光：SpaceX 曾秘密使用 Anthropic Claude 训练 Grok 超一年，被发现后遭切断访问",
+      "score": 87.2,
+      "date": "2026-12-30T19:42:00Z",
+      "sources": 8
     },
     {
       "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
       "score": 86.6,
-      "date": "2026-12-30T05:23:10Z",
-      "sources": 31
+      "date": "2026-12-30T14:52:00Z",
+      "sources": 34
+    },
+    {
+      "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
+      "score": 86.2,
+      "date": "2026-12-30T14:28:00Z",
+      "sources": 21
     },
     {
       "title": "OpenAI 宣布其 AI 完成千禧年大奖难题 BSD 猜想强版本（完整版）证明并公开于 GitHub",
       "score": 80.8,
       "date": "2026-12-27",
+      "sources": 4
+    },
+    {
+      "title": "千问发布 Qwen-Image-3.5：支持百轮编辑保持像素级一致，可融合 10 张参考图",
+      "score": 80.6,
+      "date": "2026-12-30T17:10:00Z",
       "sources": 4
     },
     {
@@ -57,85 +75,80 @@
       "score": 78.8,
       "date": "2026-12-28T08:15:54Z",
       "sources": 1
-    },
-    {
-      "title": "我国《人工智能法（草案）》提请全国人大常委会初次审议：6 章 81 条确立分级分类监管框架",
-      "score": 78.0,
-      "date": "2026-12-28T11:15:00Z",
-      "sources": 3
-    },
-    {
-      "title": "特朗普拒绝签署更严厉的对华 AI 芯片出口管制法案，但将允许其自动生效成为法律",
-      "score": 77.7,
-      "date": "2026-12-28T16:00:00Z",
-      "sources": 3
-    },
-    {
-      "title": "Fireworks AI 评测：DeepSeek V4.1 Flash 1214 推理成本砍掉 98%，DeepSWE 完成率 80% 超越 GPT-6.3 Astra",
-      "score": 77.4,
-      "date": "2026-12-24",
-      "sources": 1
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（12-29 19:17 ~ 12-30 19:17）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 70 束 · 资讯束",
+  "news_window_24h": "近 24 小时（12-30 06:08 ~ 12-31 06:08）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 79 束 · 资讯束",
   "top_news_24h": [
     {
-      "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "score": 87.8,
-      "newest": "2026-12-30T11:31:33.291102+08:00",
+      "title": "阿里正式发布 Qwen4-Max：2.4T 骨干、百万 token 上下文，官方称单任务成本较 Qwen3.8-Max 降约 62%",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "score": 90.6,
+      "newest": "2026-12-30T17:21:53+08:00",
       "bullets": [
-        "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
-        "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
-        "Google 正与 FBI 合作调查；FT 援引消息人士称，仅凭被盗副本很难重建这些模型。X 近 7 天相关讨论量达 3448 条。"
+        "通义千问官方宣布正式发布 Qwen4-Max，基于新的 Qwen4 架构：2.4T 骨干参数、每 token 激活 71B，另有 328B N-gram Embedding 参数，具备原生视觉能力与 100 万 token 上下文。官方称预训练过程稳定，全程无 loss spike。",
+        "官方评测称，相较 Qwen3.8-Max，Work360 上 token 用量约降 24%–35%，Terminal-Bench 4.0 约降 48%–49%，平均单任务成本从 4.43 美元降至 1.67 美元，降幅约 62%。模型已在 QwenCloud 提供 Token Plan 与 API，也可在 QwenWork、Qoder、QwenStudio 使用；官方同时表示 Qwen4 系列更小模型将逐步开源，Qwen4-Max 本身不开放权重。",
+        "通义千问还援引 Artificial Analysis：Intelligence Index 得 43 分，较 Qwen3.8-Max 高 9 分、落后 Kimi K3.1 Pro 3 分，单任务成本约 3.27 美元。Arena 称其在 Agent Arena 以约 1.47 万次真实会话净提升 7.5%、总榜第 14，成为榜上第一的中国模型，阿里巴巴实验室升至总榜第 5。"
       ],
-      "sources": 13
+      "sources": 7
+    },
+    {
+      "title": "纽约时报曝光：SpaceX 曾秘密使用 Anthropic Claude 训练 Grok 超一年，被发现后遭切断访问",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 87.2,
+      "newest": "2026-12-31T02:56:55+08:00",
+      "bullets": [
+        "《纽约时报》披露，SpaceX 过去一年多来秘密使用 Anthropic 的 AI 模型输出训练马斯克旗下 Grok；在 Anthropic 切断访问后，部分工程师转用个人账号与第三方接口继续调用。",
+        "Anthropic 提出交涉后，SpaceX 最终叫停了涉及数百人的相关训练项目，SpaceX 与 Tesla 一度失去 Anthropic 访问权限。",
+        "路透社、彭博社、Engadget、The Decoder 与 Hacker News 等广泛跟进，再次点燃前沿模型「蒸馏/越权训练」合规与竞争边界争议。"
+      ],
+      "sources": 8
     },
     {
       "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
       "score": 86.6,
-      "newest": "2026-12-30T13:23:10+08:00",
+      "newest": "2026-12-30T19:04:22+08:00",
       "bullets": [
         "Anthropic 移除 Claude Desktop 及移动端「Umber Finch」设备检测测试，员工 Addy Osmani 公开致歉称代码采集范围超出必要，公司确认该测试运行于 12 月 15 日至 27 日并将删除相关数据。",
         "外媒报道指出这是 Anthropic 2026 年第二次在舆论压力下撤回未公开追踪模块，The Verge、MacRumors、Engadget 与 Daring Fireball 等十余家媒体集中跟进。",
         "事件持续受到 Hacker News 关注，X 近 7 天讨论量达 7907 条，开发者社区持续质疑 AI 客户端的隐私合规。"
       ],
-      "sources": 31
+      "sources": 34
     },
     {
-      "title": "社区传 NVIDIA 开源权重模型 Nemotron 4 表现超过 Claude Fable 5.2",
-      "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
-      "score": 77.2,
-      "newest": "2026-12-30T05:48:17+08:00",
+      "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "score": 86.2,
+      "newest": "2026-12-30T22:28:47+08:00",
       "bullets": [
-        "X 上的帖子称 NVIDIA 开源权重模型 Nemotron 4 击败了 Claude Fable 5.2，相关讨论登上 Hacker News。",
-        "该说法目前来自社区转发，具体评测条件与官方结果尚未得到核实。"
+        "Google 证实圣诞节期间测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃；The Verge 与 Financial Times 报道 FBI 已介入调查。",
+        "Alphabet 称该事件具有「实质性影响（material）」，但拒绝说明模型权重是否一并被盗，同时强调未发现模型遭篡改且用户与客户数据安全。",
+        "BBC、The Decoder、TechRadar、Mashable、The Next Web 与 AIbase 等十余家媒体集中跟进，引发对前沿 AI 实验室云测试环境安全的新一轮审视。"
       ],
-      "sources": 1
+      "sources": 21
     },
     {
       "title": "千问发布 Qwen-Image-3.5：支持百轮编辑保持像素级一致，可融合 10 张参考图",
       "url": "https://www.aibase.com/news/43193",
-      "score": 76.8,
-      "newest": "2026-12-30T15:58:55.663259+08:00",
+      "score": 80.6,
+      "newest": "2026-12-31T01:10:38+08:00",
       "bullets": [
         "千问发布图像模型 Qwen-Image-3.5，主打经过上百轮编辑后仍保持像素级一致。",
         "新模型支持最多融合 10 张参考图，面向连续修图与多图参考创作场景。"
       ],
-      "sources": 1
+      "sources": 4
     },
     {
-      "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "score": 74.4,
-      "newest": "2026-12-30T05:00:00+08:00",
+      "title": "Anthropic 将 Opus 5.6 API 用量数据改为默认保留 30 天，部分企业客户不满",
+      "url": "https://www.techmeme.com/261229/p24",
+      "score": 75.2,
+      "newest": "2026-12-31T01:31:19+08:00",
       "bullets": [
-        "美国众议院能源与商务委员会宣布，Dario Amodei（Anthropic）、Sundar Pichai（Google）、Mark Zuckerberg（Meta）、Sam Altman（OpenAI）与 Elon Musk（xAI）已同意于 2027 年 2 月 9 日出席国会听证会。",
-        "听证会将聚焦前沿模型安全、网络攻防风险及行业监管框架，正值 Google 与 Mistral 接连遭遇安全事件、Anthropic 陷入隐私争议之际。"
+        "据 The Information 报道，Anthropic 现在默认将 Opus 5.6 的 API 使用数据保留 30 天。",
+        "此前 Anthropic 曾为 Opus 广泛提供零数据保留，这一变化引起部分企业客户反弹，处理敏感数据的团队需检查当前数据保留设置。"
       ],
-      "sources": 5
+      "sources": 3
     },
     {
       "title": "阿里发布 Qwen-Audio-4 三款语音模型，TTS 登顶两个榜单",
@@ -149,139 +162,151 @@
       "sources": 1
     },
     {
-      "title": "Rein Security 披露可用基础提示词诱导 Amazon Health AI 助手自曝代码漏洞，亚马逊已完成修复",
-      "url": "https://www.techmeme.com/261228/p22",
-      "score": 73.0,
-      "newest": "2026-12-30T01:05:00+08:00",
+      "title": "字节跳动 Seed 推出世界模型 SeedWorld 1.0 Preview，可生成可编辑轨迹的 4D 世界",
+      "url": "https://www.aibase.com/news/43173",
+      "score": 71.8,
+      "newest": "2026-12-30T22:46:24+08:00",
       "bullets": [
-        "安全研究机构 Rein Security 向《金融时报》披露，仅通过基础提示词即可诱导亚马逊医疗健康 AI 助手（Health AI）识别并暴露自身代码漏洞。",
-        "亚马逊表示已针对该问题实施修复；事件再次凸显医疗等高敏感场景下生产级 AI 助手的提示词注入与权限隔离风险。"
+        "SeedWorld 1.0 Preview 可根据一条提示词或一张图像生成 4D 世界，用户可拖拽物体运动轨迹。",
+        "模型可模拟重力、惯性和碰撞，可用于游戏与互动视频，目前仅向受邀企业伙伴开放。"
       ],
-      "sources": 4
+      "sources": 3
     },
     {
-      "title": "索尼 PlayStation 隐私政策更新引发争议：允许用玩家个人数据训练 AI 且被指无明显退出选项",
-      "url": "https://mashable.com/tech/playstation-privacy-policy-personal-data-ai-training-opt-out",
-      "score": 72.4,
-      "newest": "2026-12-30T00:35:01+08:00",
+      "title": "Google Cloud 开源 SpannerCG：面向编程智能体的代码图谱，宣称可节省最高 50% Token",
+      "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents",
+      "score": 71.6,
+      "newest": "2026-12-31T02:15:29+08:00",
       "bullets": [
-        "索尼向 PlayStation 玩家发送隐私政策变更通知，条款自 9 月 29 日起生效，允许使用玩家个人数据训练 AI 模型。",
-        "The Verge、Notebookcheck 与 The Next Web 指出，新政策在生效数月后才广泛通知用户，且未提供明确的 AI 训练退出（opt-out）开关。",
-        "消息登上 Hacker News 与 Techmeme 热门，X 近 7 天相关讨论达 542 条，引发主机游戏玩家对数据授权透明度的不满。"
-      ],
-      "sources": 7
-    },
-    {
-      "title": "Anthropic 将 Opus 5.6 API 用量数据改为默认保留 30 天，部分企业客户不满",
-      "url": "https://www.techmeme.com/261229/p24",
-      "score": 72.2,
-      "newest": "2026-12-30T08:05:00+08:00",
-      "bullets": [
-        "据 The Information 报道，Anthropic 现在默认将 Opus 5.6 的 API 使用数据保留 30 天。",
-        "此前 Anthropic 曾为 Opus 广泛提供零数据保留，这一变化引起部分企业客户反弹，处理敏感数据的团队需检查当前数据保留设置。"
+        "Google Cloud 开源 SpannerCG，为 AI 编程智能体提供结构化代码图谱查询，替代传统全仓文件搜索。",
+        "官方称通过图谱检索上下文可降低最高 50% 的 Token 消耗，直击大型代码库中 Coding Agent 的成本与上下文膨胀痛点。"
       ],
       "sources": 1
     },
     {
-      "title": "蚂蚁灵波（Robbyant）完成 60 亿元（约 8.4 亿美元）A 轮融资，押注具身原生基础模型与商业化",
-      "url": "https://www.aibase.com/news/43159",
-      "score": 72.1,
-      "newest": "2026-12-29T20:43:02+08:00",
+      "title": "Telegram 开源约 34 MB 的离线语音识别模型 TinyASR，支持 75 种语言",
+      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition",
+      "score": 71.2,
+      "newest": "2026-12-30T06:26:25+08:00",
       "bullets": [
-        "蚂蚁集团旗下核心具身智能载体蚂蚁灵波科技（Robbyant）宣布完成 60 亿元人民币（约 8.4 亿美元）A 轮融资，创下国内具身智能赛道标志性大额融资纪录。",
-        "公司成立于 2024 年，专注人形机器人与具身原生基础模型研发，本轮资金将重点投向底层模型训练与商业化场景落地。"
+        "Telegram 以 Apache 2.0 许可开源 TinyASR，支持 75 种语言的端侧离线语音识别。",
+        "各语言模型包大小为 30 至 38 MiB，报道称其在 197 个共享测试集中的 193 个上超过 Whisper Small。"
       ],
-      "sources": 3
+      "sources": 1
     }
   ],
   "focus_24h": [
     {
-      "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "score": 87.8,
+      "title": "阿里正式发布 Qwen4-Max：2.4T 骨干、百万 token 上下文，官方称单任务成本较 Qwen3.8-Max 降约 62%",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "score": 90.6,
       "bullets": [
-        "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
-        "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
-        "Google 正与 FBI 合作调查；FT 援引消息人士称，仅凭被盗副本很难重建这些模型。X 近 7 天相关讨论量达 3448 条。"
+        "通义千问官方宣布正式发布 Qwen4-Max，基于新的 Qwen4 架构：2.4T 骨干参数、每 token 激活 71B，另有 328B N-gram Embedding 参数，具备原生视觉能力与 100 万 token 上下文。官方称预训练过程稳定，全程无 loss spike。",
+        "官方评测称，相较 Qwen3.8-Max，Work360 上 token 用量约降 24%–35%，Terminal-Bench 4.0 约降 48%–49%，平均单任务成本从 4.43 美元降至 1.67 美元，降幅约 62%。模型已在 QwenCloud 提供 Token Plan 与 API，也可在 QwenWork、Qoder、QwenStudio 使用；官方同时表示 Qwen4 系列更小模型将逐步开源，Qwen4-Max 本身不开放权重。",
+        "通义千问还援引 Artificial Analysis：Intelligence Index 得 43 分，较 Qwen3.8-Max 高 9 分、落后 Kimi K3.1 Pro 3 分，单任务成本约 3.27 美元。Arena 称其在 Agent Arena 以约 1.47 万次真实会话净提升 7.5%、总榜第 14，成为榜上第一的中国模型，阿里巴巴实验室升至总榜第 5。"
       ],
       "links": [
         {
-          "label": "Google Blog",
-          "title": "Unauthorized exfiltration from a testing environment",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-          "date": "2026-12-29T14:55:56Z"
+          "label": "Qwen",
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "date": "2026-11-16"
         },
         {
-          "label": "Techmeme",
-          "title": "Google says attacker exploited employee credential flaw to steal Gemini 4 Hydrogen and Carbon code",
-          "url": "https://www.techmeme.com/261229/p7",
-          "date": "2026-12-29T14:52:33Z"
+          "label": "X · Qwen",
+          "title": "通义千问发布 Qwen4 Max，Intelligence Index 较 Qwen3.8 Max 高 9 分且成本更低",
+          "url": "https://x.com/Alibaba_Qwen/status/2122174463479542126",
+          "date": "2026-11-16"
         },
         {
-          "label": "Techmeme",
-          "title": "Experts call the Google hack the first publicly known code theft from a leading AI company (Reuters)",
-          "url": "https://www.techmeme.com/261229/p15",
-          "date": "2026-12-29T18:55:01Z"
-        },
-        {
-          "label": "The Decoder",
-          "title": "Hacker steals code from two of Google's Gemini AI models",
-          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
-          "date": "2026-12-29T17:35:00Z"
-        },
-        {
-          "label": "Business Insider",
-          "title": "Google says code from two of its AI models was stolen in Christmas hack",
-          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
-          "date": "2026-12-29T15:37:33Z"
-        },
-        {
-          "label": "The Next Web",
-          "title": "Google says an attacker stole code from two Gemini AI models",
-          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
-          "date": "2026-12-29T15:11:00Z"
-        },
-        {
-          "label": "Slashdot",
-          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
-          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
-          "date": "2026-12-29T17:00:00Z"
-        },
-        {
-          "label": "Hacker News",
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "url": "https://news.ycombinator.com/item?id=51104011",
-          "date": "2026-12-29T14:16:00Z"
+          "label": "X · Arena",
+          "title": "Qwen4-Max 登顶 Agent Arena 中国模型榜首，Alibaba 排名升至总榜第14",
+          "url": "https://x.com/arena/status/2122153116959482051",
+          "date": "2026-11-16"
         },
         {
           "label": "AIbase",
-          "title": "两款最强 Gemini 4 模型疑遭窃取，谷歌称未影响业务但 FBI 已介入",
-          "url": "https://www.aibase.com/news/43176",
-          "date": "2026-12-30T03:31:33.291102Z"
+          "title": "阿里千问发布 Qwen4-Max: 以架构升级压低 token 消耗，单任务费用降58%",
+          "url": "https://www.aibase.com/news/32332",
+          "date": "2026-11-16"
         },
         {
-          "label": "BBC News",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-30T01:21:01Z"
+          "label": "AIbase",
+          "title": "千问 AI 平台首发 Qwen4-Max: 以 Token 用量减半、得分升近28% 切入开发者市场",
+          "url": "https://www.aibase.com/news/32334",
+          "date": "2026-11-16"
         },
         {
-          "label": "Mac Rumors",
-          "title": "Hacker Stole Google Gemini AI Code",
-          "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
-          "date": "2026-12-30T00:48:39Z"
+          "label": "Bloomberg",
+          "title": "Alibaba unveils new flagship AI model in riposte to US rivals",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-16/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "The Decoder",
+          "title": "阿里巴巴Qwen4-Max以低得多的价格迎战Opus 5.5、GPT-6和Kimi K3.1 Pro",
+          "url": "https://the-decoder.com/alibabas-qwen4-max-takes-on-opus-5-5-gpt-6-and-kimi-k3-1-pro-at-much-lower-prices",
+          "date": "2026-11-16T16:56:04Z"
+        }
+      ]
+    },
+    {
+      "title": "纽约时报曝光：SpaceX 曾秘密使用 Anthropic Claude 训练 Grok 超一年，被发现后遭切断访问",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 87.2,
+      "bullets": [
+        "《纽约时报》披露，SpaceX 过去一年多来秘密使用 Anthropic 的 AI 模型输出训练马斯克旗下 Grok；在 Anthropic 切断访问后，部分工程师转用个人账号与第三方接口继续调用。",
+        "Anthropic 提出交涉后，SpaceX 最终叫停了涉及数百人的相关训练项目，SpaceX 与 Tesla 一度失去 Anthropic 访问权限。",
+        "路透社、彭博社、Engadget、The Decoder 与 Hacker News 等广泛跟进，再次点燃前沿模型「蒸馏/越权训练」合规与竞争边界争议。"
+      ],
+      "links": [
+        {
+          "label": "NYT",
+          "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "date": "2026-12-30T15:27:00Z"
+        },
+        {
+          "label": "Reuters",
+          "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
+          "date": "2026-12-30T18:09:00Z"
+        },
+        {
+          "label": "Bloomberg",
+          "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "date": "2026-12-30T16:32:00Z"
+        },
+        {
+          "label": "Engadget",
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+          "date": "2026-12-30T18:56:00Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+          "date": "2026-12-30T17:35:00Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+          "date": "2026-12-30T16:47:00Z"
         },
         {
           "label": "Techmeme",
-          "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
-          "url": "https://www.techmeme.com/261229/p22",
-          "date": "2026-12-29T22:25:02Z"
+          "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year (NYT)",
+          "url": "https://www.techmeme.com/261230/p26",
+          "date": "2026-12-30T15:45:00Z"
         },
         {
-          "label": "New York Times",
-          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-          "date": "2026-12-29T18:04:35Z"
+          "label": "Hacker News",
+          "title": "SpaceX covertly used Anthropic AI to train Grok",
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "date": "2026-12-30T18:09:00Z"
         }
       ]
     },
@@ -480,28 +505,221 @@
           "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
           "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
           "date": "2026-12-29T23:32:27Z"
+        },
+        {
+          "label": "InfoQ CN",
+          "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+          "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM",
+          "date": "2026-12-30T11:04:00Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Anthropic hacks Millions of Claude users [video]",
+          "url": "https://www.youtube.com/watch?v=sp4F6ydX6oc",
+          "date": "2026-12-30T14:52:00Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch (CNBC)",
+          "url": "https://www.techmeme.com/261230/p10",
+          "date": "2026-12-30T07:30:00Z"
         }
       ]
     },
     {
-      "title": "社区传 NVIDIA 开源权重模型 Nemotron 4 表现超过 Claude Fable 5.2",
-      "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
-      "score": 77.2,
+      "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "score": 86.2,
       "bullets": [
-        "X 上的帖子称 NVIDIA 开源权重模型 Nemotron 4 击败了 Claude Fable 5.2，相关讨论登上 Hacker News。",
-        "该说法目前来自社区转发，具体评测条件与官方结果尚未得到核实。"
+        "Google 证实圣诞节期间测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃；The Verge 与 Financial Times 报道 FBI 已介入调查。",
+        "Alphabet 称该事件具有「实质性影响（material）」，但拒绝说明模型权重是否一并被盗，同时强调未发现模型遭篡改且用户与客户数据安全。",
+        "BBC、The Decoder、TechRadar、Mashable、The Next Web 与 AIbase 等十余家媒体集中跟进，引发对前沿 AI 实验室云测试环境安全的新一轮审视。"
       ],
       "links": [
         {
-          "label": "HN Algolia · AI 24h",
-          "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
-          "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
-          "date": "2026-12-29T21:48:17Z"
+          "label": "Google Blog",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "date": "2026-12-29T14:55:56Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google says attacker exploited employee credential flaw to steal Gemini 4 Hydrogen and Carbon code",
+          "url": "https://www.techmeme.com/261229/p7",
+          "date": "2026-12-29T14:52:33Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Experts call the Google hack the first publicly known code theft from a leading AI company (Reuters)",
+          "url": "https://www.techmeme.com/261229/p15",
+          "date": "2026-12-29T18:55:01Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+          "date": "2026-12-29T17:35:00Z"
+        },
+        {
+          "label": "Business Insider",
+          "title": "Google says code from two of its AI models was stolen in Christmas hack",
+          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+          "date": "2026-12-29T15:37:33Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "Google says an attacker stole code from two Gemini AI models",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+          "date": "2026-12-29T15:11:00Z"
+        },
+        {
+          "label": "Slashdot",
+          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+          "date": "2026-12-29T17:00:00Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://news.ycombinator.com/item?id=51104011",
+          "date": "2026-12-29T14:16:00Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "两款最强 Gemini 4 模型疑遭窃取，谷歌称未影响业务但 FBI 已介入",
+          "url": "https://www.aibase.com/news/43176",
+          "date": "2026-12-30T03:31:33.291102Z"
+        },
+        {
+          "label": "BBC News",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-30T01:21:01Z"
+        },
+        {
+          "label": "Mac Rumors",
+          "title": "Hacker Stole Google Gemini AI Code",
+          "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
+          "date": "2026-12-30T00:48:39Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+          "url": "https://www.techmeme.com/261229/p22",
+          "date": "2026-12-29T22:25:02Z"
+        },
+        {
+          "label": "New York Times",
+          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+          "date": "2026-12-29T18:04:35Z"
+        },
+        {
+          "label": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "date": "2026-12-30T14:28:00Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "FBI investigates theft of Google’s Gemini code, Financial Times reports",
+          "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+          "date": "2026-12-30T13:04:00Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+          "date": "2026-12-30T10:08:00Z"
+        },
+        {
+          "label": "TechRadar",
+          "title": "Google says hackers stole code from two key Gemini models over Christmas",
+          "url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+          "date": "2026-12-30T11:35:00Z"
+        },
+        {
+          "label": "Mashable",
+          "title": "Google hacked: Code stolen from two Gemini models",
+          "url": "https://mashable.com/tech/google-gemini-hack",
+          "date": "2026-12-30T10:39:00Z"
+        },
+        {
+          "label": "BBC News",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "date": "2026-12-30T08:22:00Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+          "url": "https://www.aibase.com/news/43175",
+          "date": "2026-12-30T03:31:00Z"
+        },
+        {
+          "label": "AI Breakfast",
+          "title": "Gemini code stolen from Google over Christmas",
+          "url": "https://aibreakfast.beehiiv.com/p/gemini-code-stolen-from-google-over-christmas",
+          "date": "2026-12-30T00:00:00Z"
         }
       ]
     }
   ],
   "focus_7d": [
+    {
+      "title": "阿里正式发布 Qwen4-Max：2.4T 骨干、百万 token 上下文，官方称单任务成本较 Qwen3.8-Max 降约 62%",
+      "url": "https://qwen.ai/blog?id=qwen4-max",
+      "score": 90.6,
+      "bullets": [
+        "通义千问官方宣布正式发布 Qwen4-Max，基于新的 Qwen4 架构：2.4T 骨干参数、每 token 激活 71B，另有 328B N-gram Embedding 参数，具备原生视觉能力与 100 万 token 上下文。官方称预训练过程稳定，全程无 loss spike。",
+        "官方评测称，相较 Qwen3.8-Max，Work360 上 token 用量约降 24%–35%，Terminal-Bench 4.0 约降 48%–49%，平均单任务成本从 4.43 美元降至 1.67 美元，降幅约 62%。模型已在 QwenCloud 提供 Token Plan 与 API，也可在 QwenWork、Qoder、QwenStudio 使用；官方同时表示 Qwen4 系列更小模型将逐步开源，Qwen4-Max 本身不开放权重。",
+        "通义千问还援引 Artificial Analysis：Intelligence Index 得 43 分，较 Qwen3.8-Max 高 9 分、落后 Kimi K3.1 Pro 3 分，单任务成本约 3.27 美元。Arena 称其在 Agent Arena 以约 1.47 万次真实会话净提升 7.5%、总榜第 14，成为榜上第一的中国模型，阿里巴巴实验室升至总榜第 5。"
+      ],
+      "links": [
+        {
+          "label": "Qwen",
+          "title": "Qwen4-Max: Your New Teammate Has Arrived",
+          "url": "https://qwen.ai/blog?id=qwen4-max",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "X · Qwen",
+          "title": "通义千问发布 Qwen4 Max，Intelligence Index 较 Qwen3.8 Max 高 9 分且成本更低",
+          "url": "https://x.com/Alibaba_Qwen/status/2122174463479542126",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "X · Arena",
+          "title": "Qwen4-Max 登顶 Agent Arena 中国模型榜首，Alibaba 排名升至总榜第14",
+          "url": "https://x.com/arena/status/2122153116959482051",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "AIbase",
+          "title": "阿里千问发布 Qwen4-Max: 以架构升级压低 token 消耗，单任务费用降58%",
+          "url": "https://www.aibase.com/news/32332",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "AIbase",
+          "title": "千问 AI 平台首发 Qwen4-Max: 以 Token 用量减半、得分升近28% 切入开发者市场",
+          "url": "https://www.aibase.com/news/32334",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "Bloomberg",
+          "title": "Alibaba unveils new flagship AI model in riposte to US rivals",
+          "url": "https://www.bloomberg.com/news/articles/2026-11-16/alibaba-unveils-new-flagship-ai-model-in-riposte-to-us-rivals",
+          "date": "2026-11-16"
+        },
+        {
+          "label": "The Decoder",
+          "title": "阿里巴巴Qwen4-Max以低得多的价格迎战Opus 5.5、GPT-6和Kimi K3.1 Pro",
+          "url": "https://the-decoder.com/alibabas-qwen4-max-takes-on-opus-5-5-gpt-6-and-kimi-k3-1-pro-at-much-lower-prices",
+          "date": "2026-11-16T16:56:04Z"
+        }
+      ]
+    },
     {
       "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
       "url": "https://www.techmeme.com/261228/p20",
@@ -557,92 +775,62 @@
       ]
     },
     {
-      "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-      "score": 87.8,
+      "title": "纽约时报曝光：SpaceX 曾秘密使用 Anthropic Claude 训练 Grok 超一年，被发现后遭切断访问",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "score": 87.2,
       "bullets": [
-        "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
-        "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
-        "Google 正与 FBI 合作调查；FT 援引消息人士称，仅凭被盗副本很难重建这些模型。X 近 7 天相关讨论量达 3448 条。"
+        "《纽约时报》披露，SpaceX 过去一年多来秘密使用 Anthropic 的 AI 模型输出训练马斯克旗下 Grok；在 Anthropic 切断访问后，部分工程师转用个人账号与第三方接口继续调用。",
+        "Anthropic 提出交涉后，SpaceX 最终叫停了涉及数百人的相关训练项目，SpaceX 与 Tesla 一度失去 Anthropic 访问权限。",
+        "路透社、彭博社、Engadget、The Decoder 与 Hacker News 等广泛跟进，再次点燃前沿模型「蒸馏/越权训练」合规与竞争边界争议。"
       ],
       "links": [
         {
-          "label": "Google Blog",
-          "title": "Unauthorized exfiltration from a testing environment",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-          "date": "2026-12-29T14:55:56Z"
+          "label": "NYT",
+          "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "date": "2026-12-30T15:27:00Z"
         },
         {
-          "label": "Techmeme",
-          "title": "Google says attacker exploited employee credential flaw to steal Gemini 4 Hydrogen and Carbon code",
-          "url": "https://www.techmeme.com/261229/p7",
-          "date": "2026-12-29T14:52:33Z"
+          "label": "Reuters",
+          "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
+          "date": "2026-12-30T18:09:00Z"
         },
         {
-          "label": "Techmeme",
-          "title": "Experts call the Google hack the first publicly known code theft from a leading AI company (Reuters)",
-          "url": "https://www.techmeme.com/261229/p15",
-          "date": "2026-12-29T18:55:01Z"
+          "label": "Bloomberg",
+          "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "date": "2026-12-30T16:32:00Z"
+        },
+        {
+          "label": "Engadget",
+          "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+          "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+          "date": "2026-12-30T18:56:00Z"
         },
         {
           "label": "The Decoder",
-          "title": "Hacker steals code from two of Google's Gemini AI models",
-          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
-          "date": "2026-12-29T17:35:00Z"
-        },
-        {
-          "label": "Business Insider",
-          "title": "Google says code from two of its AI models was stolen in Christmas hack",
-          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
-          "date": "2026-12-29T15:37:33Z"
+          "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+          "date": "2026-12-30T17:35:00Z"
         },
         {
           "label": "The Next Web",
-          "title": "Google says an attacker stole code from two Gemini AI models",
-          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
-          "date": "2026-12-29T15:11:00Z"
-        },
-        {
-          "label": "Slashdot",
-          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
-          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
-          "date": "2026-12-29T17:00:00Z"
-        },
-        {
-          "label": "Hacker News",
-          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-          "url": "https://news.ycombinator.com/item?id=51104011",
-          "date": "2026-12-29T14:16:00Z"
-        },
-        {
-          "label": "AIbase",
-          "title": "两款最强 Gemini 4 模型疑遭窃取，谷歌称未影响业务但 FBI 已介入",
-          "url": "https://www.aibase.com/news/43176",
-          "date": "2026-12-30T03:31:33.291102Z"
-        },
-        {
-          "label": "BBC News",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-          "date": "2026-12-30T01:21:01Z"
-        },
-        {
-          "label": "Mac Rumors",
-          "title": "Hacker Stole Google Gemini AI Code",
-          "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
-          "date": "2026-12-30T00:48:39Z"
+          "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+          "date": "2026-12-30T16:47:00Z"
         },
         {
           "label": "Techmeme",
-          "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
-          "url": "https://www.techmeme.com/261229/p22",
-          "date": "2026-12-29T22:25:02Z"
+          "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year (NYT)",
+          "url": "https://www.techmeme.com/261230/p26",
+          "date": "2026-12-30T15:45:00Z"
         },
         {
-          "label": "New York Times",
-          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
-          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
-          "date": "2026-12-29T18:04:35Z"
+          "label": "Hacker News",
+          "title": "SpaceX covertly used Anthropic AI to train Grok",
+          "url": "https://news.ycombinator.com/item?id=51121955",
+          "date": "2026-12-30T18:09:00Z"
         }
       ]
     },
@@ -841,6 +1029,162 @@
           "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
           "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
           "date": "2026-12-29T23:32:27Z"
+        },
+        {
+          "label": "InfoQ CN",
+          "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+          "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM",
+          "date": "2026-12-30T11:04:00Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Anthropic hacks Millions of Claude users [video]",
+          "url": "https://www.youtube.com/watch?v=sp4F6ydX6oc",
+          "date": "2026-12-30T14:52:00Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch (CNBC)",
+          "url": "https://www.techmeme.com/261230/p10",
+          "date": "2026-12-30T07:30:00Z"
+        }
+      ]
+    },
+    {
+      "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "score": 86.2,
+      "bullets": [
+        "Google 证实圣诞节期间测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃；The Verge 与 Financial Times 报道 FBI 已介入调查。",
+        "Alphabet 称该事件具有「实质性影响（material）」，但拒绝说明模型权重是否一并被盗，同时强调未发现模型遭篡改且用户与客户数据安全。",
+        "BBC、The Decoder、TechRadar、Mashable、The Next Web 与 AIbase 等十余家媒体集中跟进，引发对前沿 AI 实验室云测试环境安全的新一轮审视。"
+      ],
+      "links": [
+        {
+          "label": "Google Blog",
+          "title": "Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+          "date": "2026-12-29T14:55:56Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google says attacker exploited employee credential flaw to steal Gemini 4 Hydrogen and Carbon code",
+          "url": "https://www.techmeme.com/261229/p7",
+          "date": "2026-12-29T14:52:33Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Experts call the Google hack the first publicly known code theft from a leading AI company (Reuters)",
+          "url": "https://www.techmeme.com/261229/p15",
+          "date": "2026-12-29T18:55:01Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Hacker steals code from two of Google's Gemini AI models",
+          "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+          "date": "2026-12-29T17:35:00Z"
+        },
+        {
+          "label": "Business Insider",
+          "title": "Google says code from two of its AI models was stolen in Christmas hack",
+          "url": "https://www.businessinsider.com/google-hack-christmas-gemini-4-ai-models-code-copies-2026-12",
+          "date": "2026-12-29T15:37:33Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "Google says an attacker stole code from two Gemini AI models",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+          "date": "2026-12-29T15:11:00Z"
+        },
+        {
+          "label": "Slashdot",
+          "title": "Google Confirms Hacker Stole Code From Two Gemini 4 AI Models",
+          "url": "https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models",
+          "date": "2026-12-29T17:00:00Z"
+        },
+        {
+          "label": "Hacker News",
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://news.ycombinator.com/item?id=51104011",
+          "date": "2026-12-29T14:16:00Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "两款最强 Gemini 4 模型疑遭窃取，谷歌称未影响业务但 FBI 已介入",
+          "url": "https://www.aibase.com/news/43176",
+          "date": "2026-12-30T03:31:33.291102Z"
+        },
+        {
+          "label": "BBC News",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+          "date": "2026-12-30T01:21:01Z"
+        },
+        {
+          "label": "Mac Rumors",
+          "title": "Hacker Stole Google Gemini AI Code",
+          "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
+          "date": "2026-12-30T00:48:39Z"
+        },
+        {
+          "label": "Techmeme",
+          "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+          "url": "https://www.techmeme.com/261229/p22",
+          "date": "2026-12-29T22:25:02Z"
+        },
+        {
+          "label": "New York Times",
+          "title": "Google Says Attacker Stole Code From Two Gemini A.I. Models",
+          "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
+          "date": "2026-12-29T18:04:35Z"
+        },
+        {
+          "label": "The Verge",
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "date": "2026-12-30T14:28:00Z"
+        },
+        {
+          "label": "The Next Web",
+          "title": "FBI investigates theft of Google’s Gemini code, Financial Times reports",
+          "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+          "date": "2026-12-30T13:04:00Z"
+        },
+        {
+          "label": "The Decoder",
+          "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+          "date": "2026-12-30T10:08:00Z"
+        },
+        {
+          "label": "TechRadar",
+          "title": "Google says hackers stole code from two key Gemini models over Christmas",
+          "url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+          "date": "2026-12-30T11:35:00Z"
+        },
+        {
+          "label": "Mashable",
+          "title": "Google hacked: Code stolen from two Gemini models",
+          "url": "https://mashable.com/tech/google-gemini-hack",
+          "date": "2026-12-30T10:39:00Z"
+        },
+        {
+          "label": "BBC News",
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "date": "2026-12-30T08:22:00Z"
+        },
+        {
+          "label": "AIbase",
+          "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+          "url": "https://www.aibase.com/news/43175",
+          "date": "2026-12-30T03:31:00Z"
+        },
+        {
+          "label": "AI Breakfast",
+          "title": "Gemini code stolen from Google over Christmas",
+          "url": "https://aibreakfast.beehiiv.com/p/gemini-code-stolen-from-google-over-christmas",
+          "date": "2026-12-30T00:00:00Z"
         }
       ]
     }

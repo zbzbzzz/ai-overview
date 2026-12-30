@@ -112974,7 +112974,7 @@
     "id": "eve28-claude-desktop-umber-finch",
     "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
     "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md",
-    "date": "2026-12-30T05:23:10Z",
+    "date": "2026-12-30T14:52:00Z",
     "meta": "GitHub / X / HN · 2026-12-28",
     "bullets": [
       "Anthropic 移除 Claude Desktop 及移动端「Umber Finch」设备检测测试，员工 Addy Osmani 公开致歉称代码采集范围超出必要，公司确认该测试运行于 12 月 15 日至 27 日并将删除相关数据。",
@@ -113197,14 +113197,35 @@
         "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
         "date": "2026-12-29T23:32:27Z",
         "same_event": true
+      },
+      {
+        "label": "InfoQ CN",
+        "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+        "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM",
+        "date": "2026-12-30T11:04:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Anthropic hacks Millions of Claude users [video]",
+        "url": "https://www.youtube.com/watch?v=sp4F6ydX6oc",
+        "date": "2026-12-30T14:52:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch (CNBC)",
+        "url": "https://www.techmeme.com/261230/p10",
+        "date": "2026-12-30T07:30:00Z",
+        "same_event": true
       }
     ],
     "heat": 100,
     "heat_signals": {
-      "reports": 31,
-      "domains": 21,
-      "x_posts_7d": 7907,
-      "x_spike_7d": 7907
+      "reports": 34,
+      "domains": 23,
+      "x_posts_7d": 8439,
+      "x_spike_7d": 8439
     },
     "score": 86.6,
     "score_parts": {
@@ -115603,14 +115624,14 @@
   },
   {
     "id": "morn30-google-gemini4-code-theft",
-    "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
+    "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-    "date": "2026-12-30T03:31:33.291102Z",
+    "date": "2026-12-30T14:28:00Z",
     "meta": "Google Security · 8 篇报道",
     "bullets": [
-      "Google 安全副总裁 Heather Adkins 与 Google Cloud CISO Chris Betz 披露，12 月 24–25 日攻击者利用员工凭证相关漏洞入侵独立云测试环境，复制了已公开发布的 Gemini 4 Hydrogen 与 Gemini 4 Carbon 部分模型代码。",
-      "Google 称已阻断访问并联动执法部门调查，未发现模型被篡改、内部人员涉案、客户/用户或训练数据泄露，也无迹象表明未发布下一代模型受影响。",
-      "Google 正与 FBI 合作调查；FT 援引消息人士称，仅凭被盗副本很难重建这些模型。X 近 7 天相关讨论量达 3448 条。"
+      "Google 证实圣诞节期间测试环境遭入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃；The Verge 与 Financial Times 报道 FBI 已介入调查。",
+      "Alphabet 称该事件具有「实质性影响（material）」，但拒绝说明模型权重是否一并被盗，同时强调未发现模型遭篡改且用户与客户数据安全。",
+      "BBC、The Decoder、TechRadar、Mashable、The Next Web 与 AIbase 等十余家媒体集中跟进，引发对前沿 AI 实验室云测试环境安全的新一轮审视。"
     ],
     "links": [
       {
@@ -115703,20 +115724,76 @@
         "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html",
         "date": "2026-12-29T18:04:35Z",
         "same_event": true
+      },
+      {
+        "label": "The Verge",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "date": "2026-12-30T14:28:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "FBI investigates theft of Google’s Gemini code, Financial Times reports",
+        "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft",
+        "date": "2026-12-30T13:04:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+        "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+        "date": "2026-12-30T10:08:00Z",
+        "same_event": true
+      },
+      {
+        "label": "TechRadar",
+        "title": "Google says hackers stole code from two key Gemini models over Christmas",
+        "url": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+        "date": "2026-12-30T11:35:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Mashable",
+        "title": "Google hacked: Code stolen from two Gemini models",
+        "url": "https://mashable.com/tech/google-gemini-hack",
+        "date": "2026-12-30T10:39:00Z",
+        "same_event": true
+      },
+      {
+        "label": "BBC News",
+        "title": "Google says cutting-edge AI code stolen in Christmas hack",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+        "date": "2026-12-30T08:22:00Z",
+        "same_event": true
+      },
+      {
+        "label": "AIbase",
+        "title": "Gemini4双模型代码遭复制，云测试环境成 AI 攻防新前线",
+        "url": "https://www.aibase.com/news/43175",
+        "date": "2026-12-30T03:31:00Z",
+        "same_event": true
+      },
+      {
+        "label": "AI Breakfast",
+        "title": "Gemini code stolen from Google over Christmas",
+        "url": "https://aibreakfast.beehiiv.com/p/gemini-code-stolen-from-google-over-christmas",
+        "date": "2026-12-30T00:00:00Z",
+        "same_event": true
       }
     ],
-    "heat": 100,
+    "heat": 95,
     "heat_signals": {
-      "reports": 13,
-      "domains": 11,
-      "x_posts_7d": 3448,
-      "x_spike_7d": 3223
+      "reports": 21,
+      "domains": 15,
+      "x_posts_7d": 2941,
+      "x_spike_7d": 2941
     },
-    "score": 87.8,
+    "score": 86.2,
     "score_parts": {
       "industry": 92,
-      "actionable": 74,
-      "heat": 100,
+      "actionable": 72,
+      "heat": 95,
       "breadth": 88
     }
   },
@@ -115861,7 +115938,7 @@
     "id": "morn30-alexandr-wang-meta-leaked-audio",
     "title": "NYT 曝光 Meta AI 负责人 Alexandr Wang 私人闭门会泄露录音：称人类将被 AI 取代并用侮辱性词汇",
     "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-    "date": "2026-12-30T03:31:33.291102Z",
+    "date": "2026-12-30T18:04:00Z",
     "meta": "New York Times",
     "bullets": [
       "《纽约时报》披露一段私人闭门会泄露录音，Meta AI 负责人 Alexandr Wang 在发言中称人类为“retards”并声称终将被 AI 取代。",
@@ -115916,20 +115993,55 @@
         "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments",
         "date": "2026-12-29T22:49:58Z",
         "same_event": true
+      },
+      {
+        "label": "BBC News",
+        "title": "Meta AI boss apologises for using slur and calling humans 'stupid'",
+        "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+        "date": "2026-12-30T17:19:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+        "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+        "date": "2026-12-30T18:04:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
+        "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+        "date": "2026-12-30T11:39:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Meta AI chief Alexandr Wang says his remarks about humans being \"so stupid\" were a thought experiment",
+        "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment",
+        "date": "2026-12-30T09:41:00Z",
+        "same_event": true
+      },
+      {
+        "label": "TechCrunch",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+        "date": "2026-12-30T00:02:00Z",
+        "same_event": true
       }
     ],
-    "heat": 85,
+    "heat": 95,
     "heat_signals": {
-      "reports": 7,
-      "domains": 7,
-      "x_posts_7d": 200,
-      "x_spike_7d": 200
+      "reports": 12,
+      "domains": 11,
+      "x_posts_7d": 1632,
+      "x_spike_7d": 1632
     },
-    "score": 67.2,
+    "score": 69.2,
     "score_parts": {
       "industry": 74,
       "actionable": 42,
-      "heat": 85,
+      "heat": 95,
       "breadth": 80
     }
   },
@@ -116482,7 +116594,7 @@
     "id": "eve30-qwen-image-35",
     "title": "千问发布 Qwen-Image-3.5：支持百轮编辑保持像素级一致，可融合 10 张参考图",
     "url": "https://www.aibase.com/news/43193",
-    "date": "2026-12-30T07:58:55.663259Z",
+    "date": "2026-12-30T17:10:00Z",
     "meta": "AIbase",
     "bullets": [
       "千问发布图像模型 Qwen-Image-3.5，主打经过上百轮编辑后仍保持像素级一致。",
@@ -116495,22 +116607,43 @@
         "url": "https://www.aibase.com/news/43193",
         "date": "2026-12-30T07:58:55.663259Z",
         "same_event": true
+      },
+      {
+        "label": "Qwen Blog",
+        "title": "Qwen-Image-3.5",
+        "url": "https://qwen.ai/blog?id=qwen-image-3.5",
+        "date": "2026-12-30T09:21:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+        "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits",
+        "date": "2026-12-30T13:26:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Alibaba says its new AI can edit an image 100 times without spoiling it",
+        "url": "https://thenextweb.com/news/alibaba-qwen-image-ai-editing-model",
+        "date": "2026-12-30T17:10:00Z",
+        "same_event": true
       }
     ],
     "score_parts": {
-      "industry": 82,
-      "actionable": 88,
-      "breadth": 86,
-      "heat": 45
+      "industry": 76,
+      "actionable": 86,
+      "breadth": 78,
+      "heat": 83
     },
-    "heat": 45,
+    "heat": 83,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 546,
-      "x_spike_7d": 546
+      "reports": 4,
+      "domains": 4,
+      "x_posts_7d": 1471,
+      "x_spike_7d": 1471
     },
-    "score": 76.8
+    "score": 80.6
   },
   {
     "id": "eve30-qwen-audio-4",
@@ -116584,7 +116717,7 @@
     "id": "eve30-anthropic-opus56-retention",
     "title": "Anthropic 将 Opus 5.6 API 用量数据改为默认保留 30 天，部分企业客户不满",
     "url": "https://www.techmeme.com/261229/p24",
-    "date": "2026-12-30T00:05:00Z",
+    "date": "2026-12-30T17:31:00Z",
     "meta": "Techmeme",
     "bullets": [
       "据 The Information 报道，Anthropic 现在默认将 Opus 5.6 的 API 使用数据保留 30 天。",
@@ -116597,28 +116730,42 @@
         "url": "https://www.techmeme.com/261229/p24",
         "date": "2026-12-30T00:05:00Z",
         "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+        "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
+        "date": "2026-12-30T11:21:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
+        "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+        "date": "2026-12-30T17:31:00Z",
+        "same_event": true
       }
     ],
     "score_parts": {
-      "industry": 80,
-      "actionable": 86,
-      "breadth": 84,
-      "heat": 30
+      "industry": 74,
+      "actionable": 82,
+      "breadth": 76,
+      "heat": 67
     },
-    "heat": 30,
+    "heat": 67,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 568,
-      "x_spike_7d": -144
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 591,
+      "x_spike_7d": 539
     },
-    "score": 72.2
+    "score": 75.2
   },
   {
     "id": "eve30-seedworld-1",
     "title": "字节跳动 Seed 推出世界模型 SeedWorld 1.0 Preview，可生成可编辑轨迹的 4D 世界",
     "url": "https://www.aibase.com/news/43173",
-    "date": "2026-12-30T03:31:33.291102Z",
+    "date": "2026-12-30T14:46:00Z",
     "meta": "AIbase · 2 篇报道",
     "bullets": [
       "SeedWorld 1.0 Preview 可根据一条提示词或一张图像生成 4D 世界，用户可拖拽物体运动轨迹。",
@@ -116638,22 +116785,29 @@
         "url": "https://waytoagi.feishu.cn/wiki/SHngwAXFdiqiRMkkDbmcN8cqnbe",
         "date": "2026-12-29T21:12:19.642910Z",
         "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+        "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds",
+        "date": "2026-12-30T14:46:00Z",
+        "same_event": true
       }
     ],
     "score_parts": {
       "industry": 78,
       "actionable": 70,
       "breadth": 72,
-      "heat": 51
+      "heat": 62
     },
-    "heat": 51,
+    "heat": 62,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 393,
-      "x_spike_7d": 385
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 358,
+      "x_spike_7d": 358
     },
-    "score": 69.6
+    "score": 71.8
   },
   {
     "id": "eve30-deepseek-cyberwarbench",
@@ -116700,7 +116854,7 @@
     "id": "eve30-oracle-broadcom-jalapeno",
     "title": "甲骨文拟向博通借款至多 157 亿美元，采购 OpenAI 定制 Jalapeño 推理芯片",
     "url": "https://www.techmeme.com/261230/p4",
-    "date": "2026-12-30T06:10:16Z",
+    "date": "2026-12-30T11:57:00Z",
     "meta": "Techmeme · 2 篇报道",
     "bullets": [
       "文件显示甲骨文正从博通借款至多 157 亿美元；据 The Information 报道，资金拟用于购买 OpenAI 与博通合作开发的 Jalapeño 芯片。",
@@ -116720,28 +116874,35 @@
         "url": "https://www.aibase.com/news/43183",
         "date": "2026-12-30T03:31:33.291102Z",
         "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Broadcom to lend Oracle $15.7B for OpenAI’s chips, The Information reports",
+        "url": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "date": "2026-12-30T11:57:00Z",
+        "same_event": true
       }
     ],
     "score_parts": {
       "industry": 88,
       "actionable": 35,
       "breadth": 72,
-      "heat": 51
+      "heat": 72
     },
-    "heat": 51,
+    "heat": 72,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 317,
-      "x_spike_7d": 294
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 1202,
+      "x_spike_7d": 1180
     },
-    "score": 63.1
+    "score": 67.3
   },
   {
     "id": "eve30-google-tpu-production-2027",
     "title": "路透：谷歌预计 2027 年 AI 芯片产量追平英伟达，Meta 据传租下大批 TPU",
     "url": "https://www.techmeme.com/261230/p7",
-    "date": "2026-12-30T07:00:40Z",
+    "date": "2026-12-30T13:38:00Z",
     "meta": "Techmeme · 2 篇报道",
     "bullets": [
       "路透援引消息人士称，谷歌预计 2027 年在台积电等代工厂的 AI 芯片产量将追平英伟达。",
@@ -116761,22 +116922,29 @@
         "url": "https://www.aibase.com/news/43177",
         "date": "2026-12-30T03:31:33.291102Z",
         "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+        "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+        "date": "2026-12-30T13:38:00Z",
+        "same_event": true
       }
     ],
     "score_parts": {
       "industry": 87,
       "actionable": 35,
       "breadth": 80,
-      "heat": 46
+      "heat": 67
     },
-    "heat": 46,
+    "heat": 67,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 199,
-      "x_spike_7d": 176
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 521,
+      "x_spike_7d": 521
     },
-    "score": 62.5
+    "score": 66.7
   },
   {
     "id": "eve30-mitnc-boycott",
@@ -117483,7 +117651,7 @@
     "id": "eve30-spotify-ai-artists",
     "title": "Spotify 头部 AI 音乐艺人六个月内听众减少 68%",
     "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-    "date": "2026-12-30T02:47:06Z",
+    "date": "2026-12-30T12:30:00Z",
     "meta": "Hacker News · 2 篇报道",
     "bullets": [
       "Spotify 上 19 位最大的 AI 音乐艺人，月听众数从 1730 万降至 550 万，六个月下降 68%。",
@@ -117503,22 +117671,29 @@
         "url": "https://news.ycombinator.com/item?id=51113632",
         "date": "2026-12-30T02:47:06Z",
         "same_event": true
+      },
+      {
+        "label": "TechRadar",
+        "title": "AI artists on Spotify lose two-thirds of their listeners in 6 months",
+        "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+        "date": "2026-12-30T12:30:00Z",
+        "same_event": true
       }
     ],
     "score_parts": {
       "industry": 52,
       "actionable": 25,
       "breadth": 62,
-      "heat": 41
+      "heat": 52
     },
-    "heat": 41,
+    "heat": 52,
     "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 11,
-      "x_spike_7d": 3
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
     },
-    "score": 42.7
+    "score": 44.9
   },
   {
     "id": "eve30-1x-neo",
@@ -117757,5 +117932,1409 @@
       "x_spike_7d": 0
     },
     "score": 45.0
+  },
+  {
+    "id": "morn31-spacex-anthropic-grok",
+    "title": "纽约时报曝光：SpaceX 曾秘密使用 Anthropic Claude 训练 Grok 超一年，被发现后遭切断访问",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "date": "2026-12-30T19:42:00Z",
+    "meta": "NYT / Reuters / Bloomberg 等 8 篇报道",
+    "bullets": [
+      "《纽约时报》披露，SpaceX 过去一年多来秘密使用 Anthropic 的 AI 模型输出训练马斯克旗下 Grok；在 Anthropic 切断访问后，部分工程师转用个人账号与第三方接口继续调用。",
+      "Anthropic 提出交涉后，SpaceX 最终叫停了涉及数百人的相关训练项目，SpaceX 与 Tesla 一度失去 Anthropic 访问权限。",
+      "路透社、彭博社、Engadget、The Decoder 与 Hacker News 等广泛跟进，再次点燃前沿模型「蒸馏/越权训练」合规与竞争边界争议。"
+    ],
+    "score_parts": {
+      "industry": 92,
+      "actionable": 72,
+      "breadth": 88,
+      "heat": 100
+    },
+    "links": [
+      {
+        "label": "NYT",
+        "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "date": "2026-12-30T15:27:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Reuters",
+        "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+        "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30",
+        "date": "2026-12-30T18:09:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Bloomberg",
+        "title": "SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+        "date": "2026-12-30T16:32:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Engadget",
+        "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+        "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+        "date": "2026-12-30T18:56:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+        "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+        "date": "2026-12-30T17:35:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Next Web",
+        "title": "SpaceX reportedly used Claude to improve Grok for more than a year",
+        "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+        "date": "2026-12-30T16:47:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year (NYT)",
+        "url": "https://www.techmeme.com/261230/p26",
+        "date": "2026-12-30T15:45:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "SpaceX covertly used Anthropic AI to train Grok",
+        "url": "https://news.ycombinator.com/item?id=51121955",
+        "date": "2026-12-30T18:09:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 100,
+    "heat_signals": {
+      "reports": 8,
+      "domains": 8,
+      "x_posts_7d": 16559,
+      "x_spike_7d": 15284
+    },
+    "score": 87.2
+  },
+  {
+    "id": "morn31-anthropic-foiled-hack",
+    "title": "路透：Anthropic 近期发现并挫败与 Google 失窃案类似的系统入侵企图，目前无证据显示数据被盗",
+    "url": "https://www.techmeme.com/261230/p29",
+    "date": "2026-12-30T19:05:00Z",
+    "meta": "Techmeme / Reuters",
+    "bullets": [
+      "路透社援引知情人士称，Anthropic 检测到并成功拦截了针对其内部系统的入侵尝试，攻击手法与 Google 披露的 Gemini 代码失窃事件相似。",
+      "消息人士表示，目前没有迹象表明 Anthropic 有任何代码或模型资产遭窃，显示前沿 AI 实验室正面临协同化定向攻击。"
+    ],
+    "score_parts": {
+      "industry": 84,
+      "actionable": 64,
+      "breadth": 80,
+      "heat": 45
+    },
+    "links": [
+      {
+        "label": "Techmeme / Reuters",
+        "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google",
+        "url": "https://www.techmeme.com/261230/p29",
+        "date": "2026-12-30T19:05:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 45,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 578,
+      "x_spike_7d": 541
+    },
+    "score": 69.8
+  },
+  {
+    "id": "morn31-tesla-anthropic-agreement",
+    "title": "马斯克称 Tesla 在短暂纠纷后已与 Anthropic 签署「长期协议」，双方关系恢复积极",
+    "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12",
+    "date": "2026-12-30T18:48:00Z",
+    "meta": "Business Insider",
+    "bullets": [
+      "在《纽约时报》曝光 SpaceX/Tesla 与 Anthropic 纠纷后，马斯克公开表示双方争议已迅速解决，Tesla 已与 Anthropic 签署长期合作协议。",
+      "马斯克称其与这家竞争对手 AI 公司的关系总体积极，但未披露协议的具体范围与商业条款。"
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 55,
+      "breadth": 72,
+      "heat": 45
+    },
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "Elon Musk says Tesla signed a 'long-term' agreement with Anthropic after a brief dispute",
+        "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12",
+        "date": "2026-12-30T18:48:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 45,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 807,
+      "x_spike_7d": 785
+    },
+    "score": 63.1
+  },
+  {
+    "id": "morn31-moore-threads-s6000",
+    "title": "摩尔线程发布旗舰 GPU S6000：DeepSeek 推理达 480 Token/s，万亿参数科学模型已启动训练",
+    "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+    "date": "2026-12-30T20:30:00Z",
+    "meta": "InfoQ CN",
+    "bullets": [
+      "摩尔线程正式发布新一代旗舰 AI GPU S6000，主打国产算力训练与推理国产大模型。",
+      "官方披露 S6000 运行 DeepSeek 推理速度可达 480 Token/s，并已启动万亿参数级别科学大模型训练任务。"
+    ],
+    "score_parts": {
+      "industry": 80,
+      "actionable": 72,
+      "breadth": 76,
+      "heat": 45
+    },
+    "links": [
+      {
+        "label": "InfoQ CN",
+        "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
+        "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC",
+        "date": "2026-12-30T20:30:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 45,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 769,
+      "x_spike_7d": 769
+    },
+    "score": 70.2
+  },
+  {
+    "id": "morn31-sk-hynix-asml-7b",
+    "title": "SK 海力士拟两年斥资约 70 亿美元采购 ASML DUV 光刻设备，加码 2027 年 AI 芯片产能",
+    "url": "https://www.techmeme.com/261230/p13",
+    "date": "2026-12-30T09:35:00Z",
+    "meta": "Techmeme / Bloomberg",
+    "bullets": [
+      "监管文件显示，SK 海力士计划在未来两年内向 ASML 投入约 70 亿美元采购 DUV 光刻机，按单机交付付款。",
+      "此举旨在大幅扩充 2027 年 AI 存储与相关芯片制造产能，折射全球 AI 硬件供应链投资仍处高位。"
+    ],
+    "score_parts": {
+      "industry": 80,
+      "actionable": 55,
+      "breadth": 76,
+      "heat": 45
+    },
+    "links": [
+      {
+        "label": "Techmeme / Bloomberg",
+        "title": "SK Hynix plans to spend ~$7B over two years on ASML's DUV lithography equipment",
+        "url": "https://www.techmeme.com/261230/p13",
+        "date": "2026-12-30T09:35:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 45,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 812,
+      "x_spike_7d": 782
+    },
+    "score": 65.1
+  },
+  {
+    "id": "morn31-google-cloud-spannercg",
+    "title": "Google Cloud 开源 SpannerCG：面向编程智能体的代码图谱，宣称可节省最高 50% Token",
+    "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents",
+    "date": "2026-12-30T18:15:00Z",
+    "meta": "MarkTechPost",
+    "bullets": [
+      "Google Cloud 开源 SpannerCG，为 AI 编程智能体提供结构化代码图谱查询，替代传统全仓文件搜索。",
+      "官方称通过图谱检索上下文可降低最高 50% 的 Token 消耗，直击大型代码库中 Coding Agent 的成本与上下文膨胀痛点。"
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 88,
+      "breadth": 78,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "MarkTechPost",
+        "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+        "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents",
+        "date": "2026-12-30T18:15:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 169,
+      "x_spike_7d": 147
+    },
+    "score": 71.6
+  },
+  {
+    "id": "morn31-nrg-1gw-ai-power",
+    "title": "NRG 签下 15 年约 1GW 供电协议，将建 32 亿美元德州燃气电厂服务 AI 超大规模数据中心",
+    "url": "https://www.techmeme.com/261230/p21",
+    "date": "2026-12-30T13:30:00Z",
+    "meta": "Techmeme / Reuters",
+    "bullets": [
+      "美国能源公司 NRG 与一家未具名 AI 超大规模云厂商签署 15 年供电协议，从拟建的 32 亿美元德州燃气电厂提供约 1GW 电力。",
+      "NRG 同时正就额外 2.4GW 供电展开谈判，显示 AI 算力集群的能源基建锁定持续加速。"
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 52,
+      "breadth": 74,
+      "heat": 40
+    },
+    "links": [
+      {
+        "label": "Techmeme / Reuters",
+        "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler",
+        "url": "https://www.techmeme.com/261230/p21",
+        "date": "2026-12-30T13:30:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 289,
+      "x_spike_7d": 289
+    },
+    "score": 61.4
+  },
+  {
+    "id": "morn31-nvidia-neocloud-financing",
+    "title": "The Verge：英伟达曾大举资助 Neocloud 算力初创潮，如今融资模式面临撤退风险",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "date": "2026-12-30T13:00:00Z",
+    "meta": "The Verge",
+    "bullets": [
+      "The Verge 调查分析称，英伟达过去通过投资与芯片优先供应催生了一批 CoreWeave 等 Neocloud AI 算力云厂商。",
+      "随着资本结构与客户集中度压力上升，市场开始担忧英伟达放缓输血后部分中小算力服务商的资金链承压。"
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 58,
+      "breadth": 74,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "The Verge",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "date": "2026-12-30T13:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 201,
+      "x_spike_7d": 179
+    },
+    "score": 62.2
+  },
+  {
+    "id": "morn31-cursor-plugins",
+    "title": "Cursor 开源官方插件规范与插件仓库 cursor/plugins，登上 GitHub Trending",
+    "url": "https://github.com/cursor/plugins",
+    "date": "2026-12-30T12:51:00Z",
+    "meta": "GitHub Trending",
+    "bullets": [
+      "Cursor 发布官方仓库 cursor/plugins，公开插件规范定义及首批官方插件实现。",
+      "开发者可据此为 Cursor IDE 与 AI 编程工作流扩展自定义工具与集成能力。"
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 86,
+      "breadth": 78,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "GitHub",
+        "title": "cursor/plugins — Cursor plugin specification and official plugins",
+        "url": "https://github.com/cursor/plugins",
+        "date": "2026-12-30T12:51:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 128,
+      "x_spike_7d": 128
+    },
+    "score": 69.4
+  },
+  {
+    "id": "morn31-copilot-automations-jetbrains",
+    "title": "GitHub Copilot Automations 登陆 JetBrains IDE，支持定时调度重复性 AI 编程任务",
+    "url": "https://www.producthunt.com/products/github-copilot",
+    "date": "2026-12-30T12:55:00Z",
+    "meta": "Product Hunt",
+    "bullets": [
+      "GitHub Copilot Automations 扩展至 JetBrains 系列 IDE，允许开发者按计划自动触发常规代码检查、重构与维护等 AI 任务。",
+      "进一步将异步自动化编程 Agent 能力从 VS Code 延伸至 Java/Kotlin 等主流企业级开发栈。"
+    ],
+    "score_parts": {
+      "industry": 70,
+      "actionable": 84,
+      "breadth": 78,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Product Hunt",
+        "title": "GitHub Copilot Automations for JetBrains — Schedule recurring AI coding tasks in JetBrains IDEs",
+        "url": "https://www.producthunt.com/products/github-copilot",
+        "date": "2026-12-30T12:55:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 7,
+      "x_spike_7d": 7
+    },
+    "score": 67.0
+  },
+  {
+    "id": "morn31-google-pixel-camera-coach-removed",
+    "title": "Google 宣布 1 月 31 日下线 Pixel 手机主打 AI 功能 Camera Coach，称因使用率偏低",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "date": "2026-12-30T11:00:00Z",
+    "meta": "The Verge / Mashable",
+    "bullets": [
+      "Google 确认将于 1 月 31 日关闭 Pixel 手机发布时重点宣传的 AI 拍照指导功能 Camera Coach。",
+      "外媒指出，这已是 Google 又一次因实际用户留存不足而砍掉高调推出的端侧 AI 消费功能。"
+    ],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 56,
+      "breadth": 72,
+      "heat": 46
+    },
+    "links": [
+      {
+        "label": "The Verge",
+        "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+        "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+        "date": "2026-12-30T11:00:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Mashable",
+        "title": "Goodbye Camera Coach: Google kills a signature AI feature on Pixel phones due to lack of use",
+        "url": "https://mashable.com/tech/google-ai-pixel-camera-coach-shut-down-jan-31",
+        "date": "2026-12-30T17:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 187,
+      "x_spike_7d": 187
+    },
+    "score": 58.8
+  },
+  {
+    "id": "morn31-nejm-ai-peer-review",
+    "title": "医学期刊 NEJM AI 将 AI 辅助审稿纳入标准同行评审流程，2027 年起仅需一名外部审稿人",
+    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
+    "date": "2026-12-30T18:17:00Z",
+    "meta": "The Decoder",
+    "bullets": [
+      "为应对投稿激增与审稿人短缺，NEJM AI 宣布自 2027 年起把 AI 辅助检查作为同行评审标配，并将外部人工审稿人数量从两位减至一位。",
+      "新规明确 AI 工具仅负责标记潜在错误与方法学缺陷，不得直接给出录用建议，最终裁决仍由人类编辑掌握。"
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 64,
+      "breadth": 72,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "The Decoder",
+        "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+        "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
+        "date": "2026-12-30T18:17:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 57,
+      "x_spike_7d": 57
+    },
+    "score": 62.2
+  },
+  {
+    "id": "morn31-sharon-ai-920m",
+    "title": "Sharon AI 签署 9.2 亿美元算力合同并融资 3.3 亿美元，扩建澳大利亚 AI 数据中心",
+    "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
+    "date": "2026-12-30T17:52:00Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "澳大利亚 AI 基础设施公司 Sharon AI 宣布签署 9.2 亿美元商业协议，并完成 3.3 亿美元融资。",
+      "资金将用于扩建其位于阿尔伯里（Albury）的 AI 数据中心集群。"
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 45,
+      "breadth": 60,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Sharon AI signs $920M deal and raises $330M for Australian site",
+        "url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
+        "date": "2026-12-30T17:52:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 97,
+      "x_spike_7d": 97
+    },
+    "score": 53.7
+  },
+  {
+    "id": "morn31-south-korea-frontier-ai",
+    "title": "韩国政府拟向一家私营企业注资 35 亿美元，打造本土前沿基础大模型",
+    "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+    "date": "2026-12-30T12:32:00Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "韩国计划通过国家级资金向单一私营 AI 企业投入 35 亿美元，集中资源研发具备全球竞争力的前沿模型。",
+      "此举凸显主权 AI 竞赛在亚洲主要经济体中进一步升温。"
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 48,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "South Korea will put $3.5B into a private company to build frontier AI",
+        "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+        "date": "2026-12-30T12:32:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 18,
+      "x_spike_7d": 18
+    },
+    "score": 56.8
+  },
+  {
+    "id": "morn31-south-korea-ai-agent-calls",
+    "title": "韩国发布紧急指引：政府工作人员接到 AI 语音智能体来电时可直接挂断",
+    "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up",
+    "date": "2026-12-30T16:38:00Z",
+    "meta": "The Decoder",
+    "bullets": [
+      "由于某款 AI 代拨电话应用的周活用户在不到两个月内暴涨约 50 倍至 117 万，韩国政府出台紧急指南。",
+      "新指南授权公务员在接到 AI 智能体自动来电时可自行决定挂断，以防公共服务热线被自动化呼叫挤占。"
+    ],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 58,
+      "breadth": 70,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "The Decoder",
+        "title": "When AI agents call, South Korea says it's OK to hang up",
+        "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up",
+        "date": "2026-12-30T16:38:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 56.0
+  },
+  {
+    "id": "morn31-spain-ai-cyberattack-arrest",
+    "title": "西班牙警方逮捕涉嫌利用 AI 发起交通管理局网络攻击的嫌疑人",
+    "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+    "date": "2026-12-30T15:42:00Z",
+    "meta": "Reuters",
+    "bullets": [
+      "路透社报道，西班牙执法部门逮捕一名男子，涉嫌借助 AI 工具对国家交通管理机构实施网络攻击。",
+      "该案成为 AI 驱动自动化网络攻击进入现实司法追责的最新案例。"
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 52,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Reuters",
+        "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+        "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30",
+        "date": "2026-12-30T15:42:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.8
+  },
+  {
+    "id": "morn31-claude-refusing-math",
+    "title": "The Verge：用户反馈 Claude 近期大面积拒绝回答常规数学问题，引发过度拒答争议",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+    "date": "2026-12-30T12:10:00Z",
+    "meta": "The Verge",
+    "bullets": [
+      "多名开发者与科研用户在社区反馈，Claude 近期频繁对正常数学推导与计算请求触发安全拒答。",
+      "社区普遍怀疑这与近期密码学/安全护栏收紧导致的误伤有关，影响日常工程与学术使用体验。"
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 72,
+      "breadth": 74,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "The Verge",
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "date": "2026-12-30T12:10:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 69,
+      "x_spike_7d": 54
+    },
+    "score": 62.4
+  },
+  {
+    "id": "morn31-anthropic-100k-refund",
+    "title": "AI 研究员称 Anthropic 拒绝退还 10 万美元 API 预付款，在 X 与 HN 引发热议",
+    "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+    "date": "2026-12-30T05:54:00Z",
+    "meta": "Hacker News / X",
+    "bullets": [
+      "AI 研究员 Victor Taelin 公开表示 Anthropic 拒绝退还其 10 万美元账户资金，帖子迅速登上 Hacker News 热门。",
+      "叠加近期设备检测与数据保留风波，进一步放大开发者社区对 Anthropic 商业条款与信任度的不满。"
+    ],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 66,
+      "breadth": 68,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "X / HN",
+        "title": "Anthropic refused $100k refund to AI researcher",
+        "url": "https://twitter.com/VictorTaelin/status/2138069426578805175",
+        "date": "2026-12-30T05:54:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 143,
+      "x_spike_7d": 143
+    },
+    "score": 59.2
+  },
+  {
+    "id": "morn31-oxford-ai-heart-scan",
+    "title": "牛津大学等研发 AI 影像工具：可从常规 CT 扫描提前数年识别隐匿性心脏炎症",
+    "url": "https://www.techmeme.com/261230/p15",
+    "date": "2026-12-30T10:55:00Z",
+    "meta": "Techmeme / The Guardian",
+    "bullets": [
+      "牛津大学科学家联合团队开发出新型 AI 医学影像分析工具，可在常规心脏扫描中捕捉肉眼难辨的冠状动脉炎症信号。",
+      "该技术有望在心脏病发作前数年预警高危人群，推动预防性医疗落地。"
+    ],
+    "score_parts": {
+      "industry": 70,
+      "actionable": 60,
+      "breadth": 78,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / Guardian",
+        "title": "University of Oxford scientists develop an AI tool that spots hidden heart inflammation in routine scans",
+        "url": "https://www.techmeme.com/261230/p15",
+        "date": "2026-12-30T10:55:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 59.8
+  },
+  {
+    "id": "morn31-translated-taus-data",
+    "title": "翻译科技公司 Translated 收购 74 亿词人类翻译语料，用于训练下一代 AI 翻译模型",
+    "url": "https://thenextweb.com/news/translated-taus-ai-translation-data",
+    "date": "2026-12-30T18:23:00Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "Translated 宣布购入来自 TAUS 的 74 亿词高质量人工翻译数据集，以强化垂直领域多语言 AI 模型训练。",
+      "在公开网页语料趋近枯竭的背景下，稀缺专业人工语料的商业并购价值持续走高。"
+    ],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 52,
+      "breadth": 62,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "Translated buys 7.4 billion words of human translations to train its AI",
+        "url": "https://thenextweb.com/news/translated-taus-ai-translation-data",
+        "date": "2026-12-30T18:23:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 52.6
+  },
+  {
+    "id": "morn31-youdao-ai-interpretation",
+    "title": "网易有道 AI 同传开源三个月下载量破 50 万次，成为热门语音 AI 基础设施",
+    "url": "https://www.aibase.com/news/43195",
+    "date": "2026-12-30T12:51:00Z",
+    "meta": "AIbase",
+    "bullets": [
+      "网易有道开源 AI 同传项目上线三个月累计下载突破 50 万次，在实时语音翻译与低延迟同传场景获广泛采用。",
+      "项目降低了开发者自建多语种实时语音交互链路的工程门槛。"
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 72,
+      "breadth": 64,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "AIbase",
+        "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+        "url": "https://www.aibase.com/news/43195",
+        "date": "2026-12-30T12:51:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 57.2
+  },
+  {
+    "id": "morn31-dlink-800g-switch",
+    "title": "D-Link 推出 800G 数据中心交换机，切入 AI 算力网络基础设施需求",
+    "url": "https://thenextweb.com/news/d-link-ai-data-centre-switches",
+    "date": "2026-12-30T19:07:00Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "网络设备商 D-Link 发布新一代 800G 高速交换机，瞄准 AI 数据中心集群东西向流量与低延迟互联需求。",
+      "传统网络厂商正加速向高带宽 AI 算力互联赛道转型。"
+    ],
+    "score_parts": {
+      "industry": 60,
+      "actionable": 50,
+      "breadth": 60,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "D-Link launches 800G switch as it chases the AI data centre boom",
+        "url": "https://thenextweb.com/news/d-link-ai-data-centre-switches",
+        "date": "2026-12-30T19:07:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 51.0
+  },
+  {
+    "id": "morn31-how-llms-work-visual",
+    "title": "直观可视化交互指南《LLM 的工作原理》登上 Hacker News 24 小时最热",
+    "url": "https://www.jonathanlhuang.com/llms",
+    "date": "2026-12-30T17:50:00Z",
+    "meta": "Hacker News",
+    "bullets": [
+      "作者 Jonathan Huang 发布交互式可视化指南，循序拆解分词、注意力机制与自回归生成等大语言模型核心原理。",
+      "因图解清晰、上手门槛低，迅速登上 Hacker News 24 小时热门榜。"
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 78,
+      "breadth": 74,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "jonathanlhuang.com",
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms",
+        "date": "2026-12-30T17:50:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://news.ycombinator.com/item?id=51120884",
+        "date": "2026-12-30T16:38:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 4,
+      "x_spike_7d": 4
+    },
+    "score": 59.0
+  },
+  {
+    "id": "morn31-claude-code-compaction",
+    "title": "深度解析：Claude Code 上下文压缩机制变化及其对长会话开发体验的影响",
+    "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+    "date": "2026-12-29T21:22:00Z",
+    "meta": "dbreunig.com / HN",
+    "bullets": [
+      "作者拆解 Claude Code 近期上下文压缩（compaction）策略的调整，分析隐藏机制如何改变代码上下文保留与任务连贯性。",
+      "文章探讨了闭源黑盒压缩机制给重度 AI 编程用户带来的可控性挑战。"
+    ],
+    "score_parts": {
+      "industry": 56,
+      "actionable": 82,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "dbreunig.com",
+        "title": "How Claude Code's compaction changed and what it means for your context",
+        "url": "https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can-t-understand.html",
+        "date": "2026-12-29T21:22:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 59.8
+  },
+  {
+    "id": "morn31-claude-bill-rereading",
+    "title": "成本拆解：你的 Claude API 账单里，绝大部分可能花在了模型反复重读历史对话上",
+    "url": "https://ajaychavda.com/blog/most-of-your-claude-bill-is-probably-the-model-rereading-the-conversation",
+    "date": "2026-12-30T06:18:00Z",
+    "meta": "ajaychavda.com / HN",
+    "bullets": [
+      "技术博客分析多轮对话与 Agent 循环中的输入 Token 计费结构，指出未命中缓存的历史上下文重读往往占账单大头。",
+      "对开发者优化 Prompt Caching、控制上下文窗口与压缩 Agent 工具返回提供了实操参考。"
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 82,
+      "breadth": 72,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "ajaychavda.com",
+        "title": "Most of your Claude bill is probably the model rereading the conversation",
+        "url": "https://ajaychavda.com/blog/most-of-your-claude-bill-is-probably-the-model-rereading-the-conversation",
+        "date": "2026-12-30T06:18:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 58.6
+  },
+  {
+    "id": "morn31-cybersecurity-firms-capacity",
+    "title": "TechRadar：AI 驱动网络攻击激增导致多家网络安全公司满负荷运转，开始拒接新客户",
+    "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+    "date": "2026-12-30T20:05:00Z",
+    "meta": "TechRadar",
+    "bullets": [
+      "TechRadar 报道，自动化 AI 攻击事件激增令安全响应机构人手告急，多家安全服务商被迫暂停接收新客户。",
+      "即便是现有付费企业客户也面临更长的应急响应排队时间，倒逼安全运维向智能体自动化防御升级。"
+    ],
+    "score_parts": {
+      "industry": 70,
+      "actionable": 62,
+      "breadth": 74,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "TechRadar",
+        "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity",
+        "url": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+        "date": "2026-12-30T20:05:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 60.0
+  },
+  {
+    "id": "morn31-artex-ai-hacking-tool",
+    "title": "Business Insider 揭秘 AI 黑客工具 Artex：被指是近期多起大规模网络攻击潮的幕后推手",
+    "url": "https://www.businessinsider.com/artex-ai-hacking-tool-tsunami-cyberattacks-2026-12",
+    "date": "2026-12-29T23:20:00Z",
+    "meta": "Business Insider",
+    "bullets": [
+      "报道披露名为 Artex 的 AI 自动化攻击工具正在地下圈层扩散，显著降低了漏洞探测与批量入侵的技术门槛。",
+      "安全专家警告，自动化攻防不对称正在迅速拉大，传统人工告警处置体系已难以招架。"
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 60,
+      "breadth": 72,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "Meet Artex, the AI hacking tool behind a tsunami of cyberattacks",
+        "url": "https://www.businessinsider.com/artex-ai-hacking-tool-tsunami-cyberattacks-2026-12",
+        "date": "2026-12-29T23:20:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 58.4
+  },
+  {
+    "id": "morn31-redwood-ai-ip-exfiltration",
+    "title": "Redwood Research 报告：美国前沿 AI 实验室仍面临算法机密与训练管线外泄脆弱性",
+    "url": "https://www.techmeme.com/261230/p18",
+    "date": "2026-12-30T12:15:00Z",
+    "meta": "Techmeme / Redwood Research",
+    "bullets": [
+      "Redwood Research 评估指出，美国头部 AI 实验室在代码库、算法机密与训练管线防护上仍存在明显短板。",
+      "报告在 Google Gemini 代码失窃案曝光之际发布，引发业界对 AI 知识产权防泄漏投入的广泛讨论。"
+    ],
+    "score_parts": {
+      "industry": 68,
+      "actionable": 56,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / Redwood",
+        "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets and training pipelines",
+        "url": "https://www.techmeme.com/261230/p18",
+        "date": "2026-12-30T12:15:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 56.8
+  },
+  {
+    "id": "morn31-sec-rule-ai-circular-financing",
+    "title": "WSJ：2020 年 SEC 披露规则松绑掩盖了 AI 产业链中的循环融资与大客户集中风险",
+    "url": "https://www.techmeme.com/261230/p22",
+    "date": "2026-12-30T14:10:00Z",
+    "meta": "Techmeme / WSJ",
+    "bullets": [
+      "《华尔街日报》专栏指出，2020 年 SEC 取消披露占比超 10% 客户名称的硬性要求后，外界更难看清 AI 芯片与云厂商间的关联循环交易。",
+      "文章认为这放大了投资者对 AI 基础设施真实需求与客户集中度风险的盲区。"
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 48,
+      "breadth": 66,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / WSJ",
+        "title": "How a 2020 SEC rule change obscured AI circular financing and concentration risks",
+        "url": "https://www.techmeme.com/261230/p22",
+        "date": "2026-12-30T14:10:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 53.4
+  },
+  {
+    "id": "morn31-mustafa-suleyman-2027",
+    "title": "微软 AI 掌门 Mustafa Suleyman 预测 2027：前沿实验室算力扩百倍、开源权重或被拉大差距",
+    "url": "https://www.techmeme.com/261230/p12",
+    "date": "2026-12-30T09:10:00Z",
+    "meta": "Techmeme / Business Insider",
+    "bullets": [
+      "Mustafa Suleyman 发布 2027 年 AI 趋势预测，认为头部实验室将以百倍算力拉开领先优势，递归自我改进（RSI）可能触发「智能起飞」。",
+      "他同时判断开源权重模型在 2027 年可能逐渐落后于闭源前沿模型，引发开源社区争议。"
+    ],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 48,
+      "breadth": 72,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "AI predictions for 2027: frontier labs pull ahead with 100x more compute (Mustafa Suleyman)",
+        "url": "https://www.techmeme.com/261230/p12",
+        "date": "2026-12-30T09:10:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Mustafa Suleyman joins the prediction party with his best guesses for AI in 2027",
+        "url": "https://www.businessinsider.com/microsoft-ai-chief-mustafa-suleyman-ai-predictions-2027-2026-12",
+        "date": "2026-12-30T11:25:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 55.4
+  },
+  {
+    "id": "morn31-ai-math-conjectures-wsj",
+    "title": "WSJ：受 AI 数学推理驱动，图论教授一年收到约 200 份猜想证明，往年仅一两份",
+    "url": "https://www.techmeme.com/261230/p14",
+    "date": "2026-12-30T10:15:00Z",
+    "meta": "Techmeme / WSJ",
+    "bullets": [
+      "《华尔街日报》报道，数学教授 Ermelinda DeLaViña 维护的 500 余个图论猜想库在 2026 年收到约 200 份证明提交，远超往年年均 1–2 份。",
+      "AI 辅助定理证明正在显著改变纯数学研究与同行核验的节奏。"
+    ],
+    "score_parts": {
+      "industry": 64,
+      "actionable": 52,
+      "breadth": 64,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / WSJ",
+        "title": "Math professor received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, driven by AI",
+        "url": "https://www.techmeme.com/261230/p14",
+        "date": "2026-12-30T10:15:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 53.6
+  },
+  {
+    "id": "morn31-daring-fireball-trust-claude",
+    "title": "Daring Fireball 评论：一连串隐私与策略风波后，开发者对 Claude 的信任正在流失",
+    "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+    "date": "2026-12-30T09:35:00Z",
+    "meta": "Daring Fireball / HN",
+    "bullets": [
+      "科技评论人 John Gruber 撰文指出，Anthropic 近期在客户端静默检测与政策沟通上的反复，正持续消耗开发者对 Claude 的品牌信任。",
+      "文章在 Hacker News 引发高热度共鸣，折射技术用户对 AI 工具透明度的敏感度上升。"
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 55,
+      "breadth": 70,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Daring Fireball",
+        "title": "Trust in Claude Is Eroding",
+        "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+        "date": "2026-12-30T09:35:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 52.7
+  },
+  {
+    "id": "morn31-chatgpt-not-your-friend",
+    "title": "HN 热议文章《ChatGPT 不是你的朋友》：警示对话式 AI 拟人化带来的认知与情感误区",
+    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "date": "2026-12-30T03:27:00Z",
+    "meta": "Hacker News",
+    "bullets": [
+      "哲学博客文章在 Hacker News 登上 24 小时最热，剖析大语言模型讨好式回复如何诱发用户产生「数字挚友」错觉。",
+      "引发社区对 AI 伴侣边界与长期心理影响的广泛讨论。"
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 52,
+      "breadth": 72,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "Blogspot",
+        "title": "ChatGPT is not your friend",
+        "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+        "date": "2026-12-30T01:09:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "ChatGPT is not your friend",
+        "url": "https://news.ycombinator.com/item?id=51112813",
+        "date": "2026-12-30T01:09:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 51.0
+  },
+  {
+    "id": "morn31-south-korea-40k-ai-jobs",
+    "title": "韩国推出最高 4 万美元企业补贴，鼓励雇佣年轻人从事首份 AI 岗位",
+    "url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12",
+    "date": "2026-12-30T06:16:00Z",
+    "meta": "Business Insider",
+    "bullets": [
+      "韩国政府面向招聘年轻从业者进入 AI 岗位的企业提供最高 4 万美元补贴，缓解青年就业与 AI 人才缺口。",
+      "反映各国正从算力基建延伸至 AI 人才培养与就业激励政策。"
+    ],
+    "score_parts": {
+      "industry": 56,
+      "actionable": 48,
+      "breadth": 62,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "South Korea is offering $40,000 bonuses to firms hiring young workers for AI jobs",
+        "url": "https://www.businessinsider.com/south-korea-offering-money-young-people-first-ai-job-2026-12",
+        "date": "2026-12-30T06:16:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 49.0
+  },
+  {
+    "id": "morn31-openai-med-student-ban",
+    "title": "医学生因医学闪卡触发「CSAM」误判遭 OpenAI 封号，引发 AI 内容审核误伤讨论",
+    "url": "https://www.reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student",
+    "date": "2026-12-30T13:38:00Z",
+    "meta": "Reddit / HN",
+    "bullets": [
+      "一名医学生在 Reddit 发帖称其使用医学学习闪卡复习时被 OpenAI 自动审核误判为违规内容并永久封禁账号。",
+      "帖子登上 Hacker News 热门，社区呼吁大模型平台为误封提供透明人工申诉通道。"
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 56,
+      "breadth": 66,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Reddit / HN",
+        "title": "OpenAI User got banned for \"CSAM\" material from Medical Flashcards",
+        "url": "https://www.reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student",
+        "date": "2026-12-30T13:38:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 50.2
+  },
+  {
+    "id": "morn31-signal-whittaker-ai-privacy",
+    "title": "Signal 总裁 Meredith Whittaker 警告：AI 智能体或在两年内终结端到端私密通信",
+    "url": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years",
+    "date": "2026-12-30T13:00:00Z",
+    "meta": "Slashdot",
+    "bullets": [
+      "Signal 总裁 Meredith Whittaker 指出，深入操作系统层的 AI 智能体需要广泛读取屏幕与消息内容，正从终端侧绕过端到端加密保护。",
+      "她警告若缺乏硬件与系统级隐私隔离，传统加密通信防护可能在两年内名存实亡。"
+    ],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 58,
+      "breadth": 76,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Slashdot",
+        "title": "Signal's Meredith Whittaker Warns AI Could End Private Messaging Within Two Years",
+        "url": "https://it.slashdot.org/story/26/12/29/2052204/signals-meredith-whittaker-warns-ai-could-end-private-messaging-within-two-years",
+        "date": "2026-12-30T13:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 55.8
+  },
+  {
+    "id": "morn31-github-top-2026-posts",
+    "title": "GitHub 盘点 2026 年度最热门技术博客：聚焦编程 Agent、自动化与 Git 底层机制",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "date": "2026-12-30T16:00:00Z",
+    "meta": "GitHub Blog",
+    "bullets": [
+      "GitHub 官方汇总 2026 年阅读量最高的技术博文，涵盖编程智能体工程实践、自动化工作流与 Git 底层原理解析。",
+      "适合工程团队回顾年度 AI 研发工具链演进脉络。"
+    ],
+    "score_parts": {
+      "industry": 50,
+      "actionable": 70,
+      "breadth": 70,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "GitHub Blog",
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+        "date": "2026-12-30T16:00:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 54.0
+  },
+  {
+    "id": "morn31-megaspeed-nyt-conduit",
+    "title": "NYT 调查：Megaspeed 如何在东南亚成为英伟达最大客户并充当对华 AI 芯片转运通道",
+    "url": "https://www.techmeme.com/261229/p17",
+    "date": "2026-12-29T20:50:00Z",
+    "meta": "Techmeme / NYT",
+    "bullets": [
+      "《纽约时报》援引文件与知情人士披露，Alice Huang 掌舵的 Megaspeed 迅速崛起为英伟达在东南亚的最大客户，并涉及向中国转运受限 AI 芯片。",
+      "报道进一步揭示全球高端 AI 算力出口管制与供应链合规审核面临的灰色地带。"
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 45,
+      "breadth": 70,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / NYT",
+        "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China",
+        "url": "https://www.techmeme.com/261229/p17",
+        "date": "2026-12-29T20:50:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 56.1
+  },
+  {
+    "id": "morn31-anthropic-scientists-blocking",
+    "title": "朝鲜日报：科研界批评 Anthropic 一边利用科学家研究成果、一边在服务条款中限制科研工作",
+    "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM",
+    "date": "2026-12-29T22:40:00Z",
+    "meta": "Chosun / HN",
+    "bullets": [
+      "韩国《朝鲜日报》英文版报道引发 Hacker News 热议，部分科研人员批评 Anthropic 依赖公开学术成果训练模型，却对部分科研用途设限。",
+      "凸显前沿 AI 商业公司与学术界在数据互惠与安全边界上的摩擦加剧。"
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 52,
+      "breadth": 64,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Chosun / HN",
+        "title": "Anthropic Uses Scientists' Research While Blocking Their Work",
+        "url": "https://www.chosun.com/english/industry-en/2026/12/29/O5YGP2OLTZADJDC7QMEZRZ7ZBM",
+        "date": "2026-12-29T22:40:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 51.2
   }
 ]

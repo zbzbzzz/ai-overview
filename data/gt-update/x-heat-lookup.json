@@ -220,15 +220,19 @@
     }
   },
   "eve28-claude-desktop-umber-finch": {
-    "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
-    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"153\" OR \"device check\" OR \"fraud prevention\" OR spyware))) -is:retweet",
-    "heat": 100,
-    "heat_signals": {
-      "reports": 31,
-      "domains": 21,
-      "x_posts_7d": 7907,
-      "x_spike_7d": 7907
-    }
+    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"spyware\" OR \"fraud\" OR \"telemetry\"))) -is:retweet",
+    "x_posts_7d": 8439,
+    "x_spike_7d": 8439,
+    "days": [
+      0,
+      6,
+      0,
+      4,
+      176,
+      2650,
+      3388,
+      2215
+    ]
   },
   "eve28-mistral-vibe-breach": {
     "title": "Mistral AI 确认云基础设施遭网络攻击，Vibe Code/Work 部分沙盒环境存在代码与数据泄露风险",
@@ -616,15 +620,19 @@
     }
   },
   "morn30-google-gemini4-code-theft": {
-    "title": "Google 证实圣诞节期间测试环境遭黑客入侵，Gemini 4 Hydrogen 与 Carbon 模型代码副本被窃",
-    "query": "(\"Gemini 4\" (\"Hydrogen\" OR \"Carbon\") (hack OR stolen OR exfiltration OR breach OR code)) -is:retweet",
-    "heat": 100,
-    "heat_signals": {
-      "reports": 13,
-      "domains": 11,
-      "x_posts_7d": 3448,
-      "x_spike_7d": 3223
-    }
+    "query": "(\"Gemini\" (\"stolen\" OR \"code theft\" OR \"hacked\" OR \"FBI\") (\"Google\" OR \"Hydrogen\" OR \"Carbon\")) -is:retweet",
+    "x_posts_7d": 2941,
+    "x_spike_7d": 2941,
+    "days": [
+      0,
+      13,
+      9,
+      49,
+      63,
+      41,
+      927,
+      1839
+    ]
   },
   "morn30-congress-five-ceos-ai-safety": {
     "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
@@ -660,15 +668,19 @@
     }
   },
   "morn30-alexandr-wang-meta-leaked-audio": {
-    "title": "NYT 曝光 Meta AI 负责人 Alexandr Wang 私人闭门会泄露录音：称人类将被 AI 取代并用侮辱性词汇",
-    "query": "(\"Alexandr Wang\" Meta (audio OR leaked OR retreat)) -is:retweet",
-    "heat": 85,
-    "heat_signals": {
-      "reports": 7,
-      "domains": 7,
-      "x_posts_7d": 200,
-      "x_spike_7d": 200
-    }
+    "query": "\"Alexandr Wang\" (\"stupid\" OR \"leaked\" OR \"Meta\") -is:retweet",
+    "x_posts_7d": 1632,
+    "x_spike_7d": 1632,
+    "days": [
+      0,
+      34,
+      12,
+      7,
+      57,
+      38,
+      206,
+      1278
+    ]
   },
   "morn30-claude-glistening-summit": {
     "title": "社区在 Claude 内部再曝「Glistening Summit」痕迹，质疑仍存在更多设备指纹采集模块",
@@ -748,15 +760,19 @@
     }
   },
   "eve30-qwen-image-35": {
-    "title": "千问发布 Qwen-Image-3.5：支持百轮编辑保持像素级一致，可融合 10 张参考图",
-    "query": "(\"Qwen-Image-3.5\" OR \"Qwen Image 3.5\") -is:retweet",
-    "heat": 45,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 546,
-      "x_spike_7d": 546
-    }
+    "query": "\"Qwen-Image-3.5\" OR \"Qwen Image 3.5\" -is:retweet",
+    "x_posts_7d": 1471,
+    "x_spike_7d": 1471,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1471
+    ]
   },
   "eve30-qwen-audio-4": {
     "title": "阿里发布 Qwen-Audio-4 三款语音模型，TTS 登顶两个榜单",
@@ -781,26 +797,34 @@
     }
   },
   "eve30-anthropic-opus56-retention": {
-    "title": "Anthropic 将 Opus 5.6 API 用量数据改为默认保留 30 天，部分企业客户不满",
-    "query": "(\"Opus 5.6\" OR \"Claude Opus\") (retention OR \"30 days\" OR ZDR) -is:retweet",
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 568,
-      "x_spike_7d": -144
-    }
+    "query": "(\"Opus 5.6\" (\"retention\" OR \"ZDR\" OR \"30 days\")) -is:retweet",
+    "x_posts_7d": 591,
+    "x_spike_7d": 539,
+    "days": [
+      7,
+      89,
+      77,
+      62,
+      32,
+      52,
+      31,
+      241
+    ]
   },
   "eve30-seedworld-1": {
-    "title": "字节跳动 Seed 推出世界模型 SeedWorld 1.0 Preview，可生成可编辑轨迹的 4D 世界",
-    "query": "(\"SeedWorld\" OR \"SeedWorld1.0\") -is:retweet",
-    "heat": 51,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 393,
-      "x_spike_7d": 385
-    }
+    "query": "\"SeedWorld\" (\"ByteDance\" OR \"Seed\" OR \"4D\") -is:retweet",
+    "x_posts_7d": 358,
+    "x_spike_7d": 358,
+    "days": [
+      0,
+      5,
+      4,
+      2,
+      3,
+      2,
+      44,
+      298
+    ]
   },
   "eve30-deepseek-cyberwarbench": {
     "title": "DeepSeek-V4.1-Flash-1214 登顶 CyberWarBench 攻击榜，单次模拟渗透成本低至 23 美分",
@@ -814,26 +838,34 @@
     }
   },
   "eve30-oracle-broadcom-jalapeno": {
-    "title": "甲骨文拟向博通借款至多 157 亿美元，采购 OpenAI 定制 Jalapeño 推理芯片",
-    "query": "(Oracle Broadcom (Jalapeño OR Jalapeno OR \"15.7\")) -is:retweet",
-    "heat": 51,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 317,
-      "x_spike_7d": 294
-    }
+    "query": "(\"Broadcom\" \"Oracle\" (\"15.7\" OR \"Jalapeno\" OR \"OpenAI\")) -is:retweet",
+    "x_posts_7d": 1202,
+    "x_spike_7d": 1180,
+    "days": [
+      3,
+      22,
+      8,
+      16,
+      7,
+      21,
+      8,
+      1117
+    ]
   },
   "eve30-google-tpu-production-2027": {
-    "title": "路透：谷歌预计 2027 年 AI 芯片产量追平英伟达，Meta 据传租下大批 TPU",
-    "query": "(Google (TPU OR TPUs) Nvidia (2027) (production OR volumes OR TSMC)) -is:retweet",
-    "heat": 46,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 199,
-      "x_spike_7d": 176
-    }
+    "query": "(\"Google\" \"TPU\" \"Nvidia\" \"2027\") -is:retweet",
+    "x_posts_7d": 521,
+    "x_spike_7d": 521,
+    "days": [
+      0,
+      16,
+      16,
+      34,
+      40,
+      22,
+      120,
+      273
+    ]
   },
   "eve30-mitnc-boycott": {
     "title": "约 1.8 万个开源仓库采用 MITNC 许可证，开发者持续抵制 Anthropic",
@@ -1032,5 +1064,260 @@
       "x_posts_7d": 102,
       "x_spike_7d": -123
     }
+  },
+  "morn31-spacex-anthropic-grok": {
+    "query": "(\"SpaceX\" OR \"Grok\") \"Anthropic\" -is:retweet",
+    "x_posts_7d": 16559,
+    "x_spike_7d": 15284,
+    "days": [
+      170,
+      2247,
+      1592,
+      1685,
+      1576,
+      1841,
+      1820,
+      5628
+    ]
+  },
+  "morn31-anthropic-foiled-hack": {
+    "query": "\"Anthropic\" (\"foiled\" OR \"break into\" OR \"hackers\") -is:retweet",
+    "x_posts_7d": 578,
+    "x_spike_7d": 541,
+    "days": [
+      5,
+      46,
+      31,
+      87,
+      68,
+      63,
+      81,
+      197
+    ]
+  },
+  "morn31-tesla-anthropic-agreement": {
+    "query": "\"Tesla\" \"Anthropic\" (\"agreement\" OR \"deal\" OR \"dispute\") -is:retweet",
+    "x_posts_7d": 807,
+    "x_spike_7d": 785,
+    "days": [
+      3,
+      18,
+      10,
+      20,
+      7,
+      15,
+      28,
+      706
+    ]
+  },
+  "morn31-google-cloud-spannercg": {
+    "query": "\"SpannerCG\" -is:retweet",
+    "x_posts_7d": 169,
+    "x_spike_7d": 147,
+    "days": [
+      3,
+      53,
+      31,
+      19,
+      28,
+      12,
+      11,
+      12
+    ]
+  },
+  "morn31-moore-threads-s6000": {
+    "query": "(\"Moore Threads\" OR \"摩尔线程\") \"S6000\" -is:retweet",
+    "x_posts_7d": 769,
+    "x_spike_7d": 769,
+    "days": [
+      0,
+      6,
+      7,
+      3,
+      3,
+      13,
+      481,
+      256
+    ]
+  },
+  "morn31-google-pixel-camera-coach-removed": {
+    "query": "\"Camera Coach\" \"Pixel\" -is:retweet",
+    "x_posts_7d": 187,
+    "x_spike_7d": 187,
+    "days": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      14,
+      171
+    ]
+  },
+  "morn31-nejm-ai-peer-review": {
+    "query": "\"NEJM AI\" \"peer review\" -is:retweet",
+    "x_posts_7d": 57,
+    "x_spike_7d": 57,
+    "days": [
+      0,
+      5,
+      1,
+      0,
+      2,
+      9,
+      21,
+      19
+    ]
+  },
+  "morn31-sk-hynix-asml-7b": {
+    "query": "\"SK Hynix\" \"ASML\" -is:retweet",
+    "x_posts_7d": 812,
+    "x_spike_7d": 782,
+    "days": [
+      4,
+      31,
+      38,
+      25,
+      30,
+      75,
+      35,
+      574
+    ]
+  },
+  "morn31-nrg-1gw-ai-power": {
+    "query": "\"NRG\" (\"1GW\" OR \"hyperscaler\" OR \"Texas\") \"AI\" -is:retweet",
+    "x_posts_7d": 289,
+    "x_spike_7d": 289,
+    "days": [
+      0,
+      1,
+      1,
+      0,
+      2,
+      0,
+      1,
+      284
+    ]
+  },
+  "morn31-sharon-ai-920m": {
+    "query": "\"Sharon AI\" (\"920M\" OR \"330M\" OR \"Albury\") -is:retweet",
+    "x_posts_7d": 97,
+    "x_spike_7d": 97,
+    "days": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      96
+    ]
+  },
+  "morn31-nvidia-neocloud-financing": {
+    "query": "\"Nvidia\" (\"neocloud\" OR \"CoreWeave\") \"financing\" -is:retweet",
+    "x_posts_7d": 201,
+    "x_spike_7d": 179,
+    "days": [
+      3,
+      34,
+      21,
+      31,
+      23,
+      35,
+      18,
+      36
+    ]
+  },
+  "morn31-copilot-automations-jetbrains": {
+    "query": "\"Copilot Automations\" \"JetBrains\" -is:retweet",
+    "x_posts_7d": 7,
+    "x_spike_7d": 7,
+    "days": [
+      0,
+      2,
+      2,
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  "morn31-cursor-plugins": {
+    "query": "\"cursor/plugins\" OR (\"Cursor\" \"plugin specification\") -is:retweet",
+    "x_posts_7d": 128,
+    "x_spike_7d": 128,
+    "days": [
+      0,
+      6,
+      4,
+      3,
+      9,
+      6,
+      27,
+      73
+    ]
+  },
+  "morn31-south-korea-frontier-ai": {
+    "query": "\"South Korea\" \"$3.5B\" \"AI\" -is:retweet",
+    "x_posts_7d": 18,
+    "x_spike_7d": 18,
+    "days": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      16
+    ]
+  },
+  "morn31-claude-refusing-math": {
+    "query": "\"Claude\" \"refusing\" \"math\" -is:retweet",
+    "x_posts_7d": 69,
+    "x_spike_7d": 54,
+    "days": [
+      2,
+      19,
+      9,
+      12,
+      4,
+      6,
+      8,
+      9
+    ]
+  },
+  "morn31-anthropic-100k-refund": {
+    "query": "\"Anthropic\" (\"100k\" OR \"VictorTaelin\") \"refund\" -is:retweet",
+    "x_posts_7d": 143,
+    "x_spike_7d": 143,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      143
+    ]
+  },
+  "morn31-how-llms-work-visual": {
+    "query": "\"jonathanlhuang.com/llms\" OR (\"How LLMs work\" \"visual guide\") -is:retweet",
+    "x_posts_7d": 4,
+    "x_spike_7d": 4,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
   }
 }
