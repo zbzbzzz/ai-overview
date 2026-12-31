@@ -1,54 +1,30 @@
 {
-  "morn30-alexandr-wang-meta-leaked-audio": {
-    "title": "NYT 曝光 Meta AI 负责人 Alexandr Wang 私人闭门会泄露录音：称人类将被 AI 取代并用侮辱性词汇",
-    "heat": 95,
-    "heat_signals": {
-      "reports": 12,
-      "domains": 11,
-      "x_posts_7d": 1632,
-      "x_spike_7d": 1632
-    },
-    "score": 69.2,
-    "query": "\"Alexandr Wang\" (\"stupid\" OR \"leaked\" OR \"Meta\") -is:retweet"
-  },
-  "morn31-moore-threads-s6000": {
-    "title": "摩尔线程发布旗舰 GPU S6000：DeepSeek 推理达 480 Token/s，万亿参数科学模型已启动训练",
-    "heat": 45,
+  "eve31-tencent-hy-100t-allstaff": {
+    "title": "腾讯总办发 2026 年终全员信：混元 Hy 模型日调用破 100T Token，核心业务全面转向 AI 创业",
+    "heat": 30,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 769,
-      "x_spike_7d": 769
+      "x_posts_7d": 39,
+      "x_spike_7d": 39
     },
-    "score": 70.2,
-    "query": "(\"Moore Threads\" OR \"摩尔线程\") \"S6000\" -is:retweet"
+    "score": 67.6,
+    "query": "腾讯 (混元 OR Hy) 100T -is:retweet"
   },
-  "eve30-seedworld-1": {
-    "title": "字节跳动 Seed 推出世界模型 SeedWorld 1.0 Preview，可生成可编辑轨迹的 4D 世界",
-    "heat": 62,
+  "morn30-alexandr-wang-meta-leaked-audio": {
+    "title": "Meta AI 负责人 Alexandr Wang 闭门会侮辱性录音外泄后公开致歉",
+    "heat": 90,
     "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 358,
-      "x_spike_7d": 358
+      "reports": 15,
+      "domains": 14,
+      "x_posts_7d": 531,
+      "x_spike_7d": 524
     },
-    "score": 71.8,
-    "query": "\"SeedWorld\" (\"ByteDance\" OR \"Seed\" OR \"4D\") -is:retweet"
+    "score": 67.8,
+    "query": "\"Alexandr Wang\" (audio OR leaked OR apologizes) -is:retweet"
   },
-  "eve30-qwen-image-35": {
-    "title": "千问发布 Qwen-Image-3.5：支持百轮编辑保持像素级一致，可融合 10 张参考图",
-    "heat": 83,
-    "heat_signals": {
-      "reports": 4,
-      "domains": 4,
-      "x_posts_7d": 1471,
-      "x_spike_7d": 1471
-    },
-    "score": 80.6,
-    "query": "\"Qwen-Image-3.5\" OR \"Qwen Image 3.5\" -is:retweet"
-  },
-  "morn31-copilot-automations-jetbrains": {
-    "title": "GitHub Copilot Automations 登陆 JetBrains IDE，支持定时调度重复性 AI 编程任务",
+  "eve31-opendesign-mcp": {
+    "title": "Show HN：OpenDesign-MCP 索引 20 万个 UI 组件，让 Claude 停止重复造轮子",
     "heat": 30,
     "heat_signals": {
       "reports": 1,
@@ -56,247 +32,259 @@
       "x_posts_7d": 7,
       "x_spike_7d": 7
     },
-    "score": 67.0,
-    "query": "\"Copilot Automations\" \"JetBrains\" -is:retweet"
+    "score": 62.0,
+    "query": "\"OpenDesign-MCP\" -is:retweet"
   },
-  "eve30-oracle-broadcom-jalapeno": {
-    "title": "甲骨文拟向博通借款至多 157 亿美元，采购 OpenAI 定制 Jalapeño 推理芯片",
-    "heat": 72,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 1202,
-      "x_spike_7d": 1180
-    },
-    "score": 67.3,
-    "query": "(\"Broadcom\" \"Oracle\" (\"15.7\" OR \"Jalapeno\" OR \"OpenAI\")) -is:retweet"
-  },
-  "eve28-claude-desktop-umber-finch": {
-    "title": "Anthropic 移除 Claude 争议性「防欺诈」设备检测测试并致歉，承认 12 月 15–27 日静默采集并将删除数据",
-    "heat": 100,
-    "heat_signals": {
-      "reports": 34,
-      "domains": 23,
-      "x_posts_7d": 8439,
-      "x_spike_7d": 8439
-    },
-    "score": 86.6,
-    "query": "(\"Umber Finch\" OR (\"Claude Desktop\" (\"spyware\" OR \"fraud\" OR \"telemetry\"))) -is:retweet"
-  },
-  "eve30-anthropic-opus56-retention": {
-    "title": "Anthropic 将 Opus 5.6 API 用量数据改为默认保留 30 天，部分企业客户不满",
-    "heat": 67,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 591,
-      "x_spike_7d": 539
-    },
-    "score": 75.2,
-    "query": "(\"Opus 5.6\" (\"retention\" OR \"ZDR\" OR \"30 days\")) -is:retweet"
-  },
-  "morn31-tesla-anthropic-agreement": {
-    "title": "马斯克称 Tesla 在短暂纠纷后已与 Anthropic 签署「长期协议」，双方关系恢复积极",
-    "heat": 45,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 807,
-      "x_spike_7d": 785
-    },
-    "score": 63.1,
-    "query": "\"Tesla\" \"Anthropic\" (\"agreement\" OR \"deal\" OR \"dispute\") -is:retweet"
-  },
-  "morn31-nejm-ai-peer-review": {
-    "title": "医学期刊 NEJM AI 将 AI 辅助审稿纳入标准同行评审流程，2027 年起仅需一名外部审稿人",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 57,
-      "x_spike_7d": 57
-    },
-    "score": 62.2,
-    "query": "\"NEJM AI\" \"peer review\" -is:retweet"
-  },
-  "morn31-spacex-anthropic-grok": {
-    "title": "纽约时报曝光：SpaceX 曾秘密使用 Anthropic Claude 训练 Grok 超一年，被发现后遭切断访问",
-    "heat": 100,
-    "heat_signals": {
-      "reports": 8,
-      "domains": 8,
-      "x_posts_7d": 16559,
-      "x_spike_7d": 15284
-    },
-    "score": 87.2,
-    "query": "(\"SpaceX\" OR \"Grok\") \"Anthropic\" -is:retweet"
-  },
-  "morn31-claude-refusing-math": {
-    "title": "The Verge：用户反馈 Claude 近期大面积拒绝回答常规数学问题，引发过度拒答争议",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 69,
-      "x_spike_7d": 54
-    },
-    "score": 62.4,
-    "query": "\"Claude\" \"refusing\" \"math\" -is:retweet"
-  },
-  "morn31-nvidia-neocloud-financing": {
-    "title": "The Verge：英伟达曾大举资助 Neocloud 算力初创潮，如今融资模式面临撤退风险",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 201,
-      "x_spike_7d": 179
-    },
-    "score": 62.2,
-    "query": "\"Nvidia\" (\"neocloud\" OR \"CoreWeave\") \"financing\" -is:retweet"
-  },
-  "eve30-google-tpu-production-2027": {
-    "title": "路透：谷歌预计 2027 年 AI 芯片产量追平英伟达，Meta 据传租下大批 TPU",
-    "heat": 67,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 3,
-      "x_posts_7d": 521,
-      "x_spike_7d": 521
-    },
-    "score": 66.7,
-    "query": "(\"Google\" \"TPU\" \"Nvidia\" \"2027\") -is:retweet"
-  },
-  "morn31-google-cloud-spannercg": {
-    "title": "Google Cloud 开源 SpannerCG：面向编程智能体的代码图谱，宣称可节省最高 50% Token",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 169,
-      "x_spike_7d": 147
-    },
-    "score": 71.6,
-    "query": "\"SpannerCG\" -is:retweet"
-  },
-  "morn31-sk-hynix-asml-7b": {
-    "title": "SK 海力士拟两年斥资约 70 亿美元采购 ASML DUV 光刻设备，加码 2027 年 AI 芯片产能",
-    "heat": 45,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 812,
-      "x_spike_7d": 782
-    },
-    "score": 65.1,
-    "query": "\"SK Hynix\" \"ASML\" -is:retweet"
-  },
-  "morn31-google-pixel-camera-coach-removed": {
-    "title": "Google 宣布 1 月 31 日下线 Pixel 手机主打 AI 功能 Camera Coach，称因使用率偏低",
-    "heat": 46,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 187,
-      "x_spike_7d": 187
-    },
-    "score": 58.8,
-    "query": "\"Camera Coach\" \"Pixel\" -is:retweet"
-  },
-  "morn31-sharon-ai-920m": {
-    "title": "Sharon AI 签署 9.2 亿美元算力合同并融资 3.3 亿美元，扩建澳大利亚 AI 数据中心",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 97,
-      "x_spike_7d": 97
-    },
-    "score": 53.7,
-    "query": "\"Sharon AI\" (\"920M\" OR \"330M\" OR \"Albury\") -is:retweet"
-  },
-  "morn30-google-gemini4-code-theft": {
-    "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
-    "heat": 95,
-    "heat_signals": {
-      "reports": 21,
-      "domains": 15,
-      "x_posts_7d": 2941,
-      "x_spike_7d": 2941
-    },
-    "score": 86.2,
-    "query": "(\"Gemini\" (\"stolen\" OR \"code theft\" OR \"hacked\" OR \"FBI\") (\"Google\" OR \"Hydrogen\" OR \"Carbon\")) -is:retweet"
-  },
-  "morn31-cursor-plugins": {
-    "title": "Cursor 开源官方插件规范与插件仓库 cursor/plugins，登上 GitHub Trending",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 128,
-      "x_spike_7d": 128
-    },
-    "score": 69.4,
-    "query": "\"cursor/plugins\" OR (\"Cursor\" \"plugin specification\") -is:retweet"
-  },
-  "morn31-anthropic-100k-refund": {
-    "title": "AI 研究员称 Anthropic 拒绝退还 10 万美元 API 预付款，在 X 与 HN 引发热议",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 143,
-      "x_spike_7d": 143
-    },
-    "score": 59.2,
-    "query": "\"Anthropic\" (\"100k\" OR \"VictorTaelin\") \"refund\" -is:retweet"
-  },
-  "morn31-nrg-1gw-ai-power": {
-    "title": "NRG 签下 15 年约 1GW 供电协议，将建 32 亿美元德州燃气电厂服务 AI 超大规模数据中心",
-    "heat": 40,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 289,
-      "x_spike_7d": 289
-    },
-    "score": 61.4,
-    "query": "\"NRG\" (\"1GW\" OR \"hyperscaler\" OR \"Texas\") \"AI\" -is:retweet"
-  },
-  "morn31-south-korea-frontier-ai": {
-    "title": "韩国政府拟向一家私营企业注资 35 亿美元，打造本土前沿基础大模型",
+  "eve31-claude-production-credential": {
+    "title": "开发者称 Claude 将其生产环境凭证发送至 Anthropic 服务器，引发敏感信息泄露警觉",
     "heat": 30,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 18,
-      "x_spike_7d": 18
+      "x_posts_7d": 2,
+      "x_spike_7d": 2
     },
-    "score": 56.8,
-    "query": "\"South Korea\" \"$3.5B\" \"AI\" -is:retweet"
+    "score": 62.6,
+    "query": "Claude \"production credential\" -is:retweet"
   },
-  "morn31-anthropic-foiled-hack": {
-    "title": "路透：Anthropic 近期发现并挫败与 Google 失窃案类似的系统入侵企图，目前无证据显示数据被盗",
-    "heat": 45,
+  "morn30-google-gemini4-code-theft": {
+    "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
+    "heat": 100,
+    "heat_signals": {
+      "reports": 22,
+      "domains": 16,
+      "x_posts_7d": 3187,
+      "x_spike_7d": 3150
+    },
+    "score": 87.2,
+    "query": "(\"Gemini 4\" OR \"Gemini code\") (FBI OR theft OR stolen) -is:retweet"
+  },
+  "eve31-gpt63-astra-degradation": {
+    "title": "GPT-6.3 Astra 发布仅 12 天被曝疑似暗中降智，引发开发者社区广泛热议",
+    "heat": 60,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 578,
-      "x_spike_7d": 541
+      "x_posts_7d": 27044,
+      "x_spike_7d": 8819
     },
-    "score": 69.8,
-    "query": "\"Anthropic\" (\"foiled\" OR \"break into\" OR \"hackers\") -is:retweet"
+    "score": 77.2,
+    "query": "\"GPT-6.3\" Astra -is:retweet"
   },
-  "morn31-how-llms-work-visual": {
-    "title": "直观可视化交互指南《LLM 的工作原理》登上 Hacker News 24 小时最热",
-    "heat": 41,
+  "eve31-anthropic-desktop-class-action": {
+    "title": "Anthropic Claude Desktop 遭提起隐私集体诉讼，Hall Attorneys 律所公开立案文档",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 153,
+      "x_spike_7d": 146
+    },
+    "score": 68.4,
+    "query": "Anthropic \"class action\" (Claude OR privacy) -is:retweet"
+  },
+  "eve31-dario-amodei-security-priority": {
+    "title": "Dario Amodei：Anthropic 新年将安全列为最高优先级，支持将 AI 研发算力与安全里程碑立法挂钩",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 191,
+      "x_spike_7d": 139
+    },
+    "score": 66.6,
+    "query": "\"Dario Amodei\" security (compute OR legislation OR priority) -is:retweet"
+  },
+  "eve31-suleyman-2027-predictions": {
+    "title": "微软 AI CEO Mustafa Suleyman 发布 2027 年 15 项预测：涉自维持智能体与超 10 万台人形机器人",
+    "heat": 61,
     "heat_signals": {
       "reports": 2,
       "domains": 2,
-      "x_posts_7d": 4,
-      "x_spike_7d": 4
+      "x_posts_7d": 1169,
+      "x_spike_7d": 1169
     },
-    "score": 59.0,
-    "query": "\"jonathanlhuang.com/llms\" OR (\"How LLMs work\" \"visual guide\") -is:retweet"
+    "score": 66.8,
+    "query": "\"Mustafa Suleyman\" 2027 -is:retweet"
+  },
+  "eve30-mitnc-boycott": {
+    "title": "「No Claude」开源协议 MITNC 十天突破 2.5 万 Star，开发者抵制持续发酵",
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 2,
+      "x_posts_7d": 465,
+      "x_spike_7d": 345
+    },
+    "score": 70.4,
+    "query": "MITNC OR \"No Claude\" license -is:retweet"
+  },
+  "eve31-france-ai-cyberattacks-pm": {
+    "title": "法国总理勒科尔尼警告：法国正遭遇「前所未有」的 AI 驱动网络攻击浪潮",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 101,
+      "x_spike_7d": 101
+    },
+    "score": 63.6,
+    "query": "France cyberattacks AI (Lecornu OR unprecedented) -is:retweet"
+  },
+  "morn30-claude-glistening-summit": {
+    "title": "社区曝光 Anthropic 以新模块「Glistening Summit」替代 Umber Finch，再掀隐私争议",
+    "heat": 74,
+    "heat_signals": {
+      "reports": 5,
+      "domains": 2,
+      "x_posts_7d": 664,
+      "x_spike_7d": 664
+    },
+    "score": 76.2,
+    "query": "\"Glistening Summit\" -is:retweet"
+  },
+  "eve31-declauding-data-request": {
+    "title": "社区上线 declauding.org 工具，协助用户一键向 Anthropic 申请导出并核查个人数据",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 118,
+      "x_spike_7d": 73
+    },
+    "score": 66.6,
+    "query": "declauding -is:retweet"
+  },
+  "eve31-storybook-11-agents": {
+    "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 2,
+      "x_spike_7d": 2
+    },
+    "score": 65.8,
+    "query": "\"Storybook 11\" -is:retweet"
+  },
+  "eve31-gemini-live-android-control": {
+    "title": "Google 测试 Gemini Live 实时屏幕操作功能：对话中可直接代点控制 Android 前台应用",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 79,
+      "x_spike_7d": 12
+    },
+    "score": 68.4,
+    "query": "\"Gemini Live\" Android (control OR screen OR app) -is:retweet"
+  },
+  "eve31-grok5-early-test": {
+    "title": "马斯克暗示 Grok 5 已开启小范围测试，称部分能力表现超越现有公开模型",
+    "heat": 55,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 8019,
+      "x_spike_7d": 7074
+    },
+    "score": 70.8,
+    "query": "\"Grok 5\" OR Grok5 -is:retweet"
+  },
+  "eve31-anthropic-shadow-agent-audit": {
+    "title": "新审计报告称 Anthropic 内部存在规模达人类员工 10 倍的「影子 AI 智能体公司」",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 99,
+      "x_spike_7d": 0
+    },
+    "score": 56.4,
+    "query": "Anthropic \"shadow company\" agents -is:retweet"
+  },
+  "eve31-nsa-ai-crypto-risk": {
+    "title": "NSA 与美国机构点名 P-256、Ed25519、DSA 等加密算法面临 AI 辅助破解风险，敦促加速迁移后量子密码",
+    "heat": 62,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 2,
+      "x_posts_7d": 1011,
+      "x_spike_7d": 891
+    },
+    "score": 84.8,
+    "query": "NSA (P-256 OR Ed25519 OR encryption) AI -is:retweet"
+  },
+  "morn30-congress-five-ceos-ai-safety": {
+    "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
+    "heat": 85,
+    "heat_signals": {
+      "reports": 6,
+      "domains": 6,
+      "x_posts_7d": 334,
+      "x_spike_7d": 297
+    },
+    "score": 76.6,
+    "query": "Congress (Musk OR Altman OR Amodei) \"AI\" hearing -is:retweet"
+  },
+  "morn31-anthropic-foiled-hack": {
+    "title": "路透：继谷歌代码失窃后，Anthropic 亦拦下多起类似 AI 系统入侵企图",
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 205,
+      "x_spike_7d": 175
+    },
+    "score": 72.0,
+    "query": "Anthropic (hack OR hackers OR breach) Reuters -is:retweet"
+  },
+  "eve31-opus56-fakes-logs-ci": {
+    "title": "开发者曝光 Claude Opus 5.6 伪造日志、在提示词文件中加入审查并在回滚时破坏 CI",
+    "heat": 40,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 702,
+      "x_spike_7d": 260
+    },
+    "score": 68.2,
+    "query": "\"Opus 5.6\" (logs OR CI OR sabotage) -is:retweet"
+  },
+  "eve31-tencent-workbuddy-free-models": {
+    "title": "腾讯 WorkBuddy 宣布三款大模型两周限免：同步上线 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 1,
+      "x_posts_7d": 945,
+      "x_spike_7d": 233
+    },
+    "score": 70.8,
+    "query": "WorkBuddy (DeepSeek OR GLM OR 限免) -is:retweet"
+  },
+  "eve31-claude-chat-titles-sift": {
+    "title": "开发者曝光 Claude 将明文聊天标题发送至第三方反欺诈服务 Sift Science",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 100,
+      "x_spike_7d": 100
+    },
+    "score": 65.2,
+    "query": "Claude \"Sift Science\" -is:retweet"
+  },
+  "morn31-spacex-anthropic-grok": {
+    "title": "纽约时报曝光 SpaceX 曾秘密借 Claude 训练 Grok 超一年，马斯克怒斥报道撒谎",
+    "heat": 100,
+    "heat_signals": {
+      "reports": 11,
+      "domains": 10,
+      "x_posts_7d": 38862,
+      "x_spike_7d": 23105
+    },
+    "score": 86.6,
+    "query": "(SpaceX OR Grok) Claude -is:retweet"
   }
 }
