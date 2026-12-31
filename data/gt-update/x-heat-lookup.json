@@ -488,15 +488,19 @@
     }
   },
   "eve29-codex-cloud-ios-preview": {
-    "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
-    "query": "(\"Codex Cloud\" (iOS OR iPhone OR Xcode OR preview)) -is:retweet",
-    "heat": 95,
-    "heat_signals": {
-      "reports": 6,
-      "domains": 5,
-      "x_posts_7d": 1960,
-      "x_spike_7d": 1945
-    }
+    "query": "\"ChatGPT\" (\"iPhone apps\" OR \"iPhone app\") \"Mac\" -is:retweet",
+    "x_posts_7d": 328,
+    "x_spike_7d": 328,
+    "counts": [
+      0,
+      0,
+      1,
+      4,
+      40,
+      198,
+      57,
+      28
+    ]
   },
   "eve29-hunyuan-hypa": {
     "title": "腾讯混元开源 Hypa 并发布 Hy4-Hypa：五接口复用 Coding Agent Harness，平均成功率由 34.0% 升至 64.7%",
@@ -783,15 +787,19 @@
     ]
   },
   "eve30-qwen-audio-4": {
-    "title": "阿里发布 Qwen-Audio-4 三款语音模型，TTS 登顶两个榜单",
     "query": "(\"Qwen-Audio-4\" OR \"Qwen Audio 4\") -is:retweet",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 190,
-      "x_spike_7d": 190
-    }
+    "x_posts_7d": 1537,
+    "x_spike_7d": 1537,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      383,
+      1154
+    ]
   },
   "eve30-nemotron-4": {
     "title": "社区传 NVIDIA 开源权重模型 Nemotron 4 表现超过 Claude Fable 5.2",
@@ -1333,18 +1341,18 @@
     ]
   },
   "eve31-nsa-ai-crypto-risk": {
-    "query": "NSA (P-256 OR Ed25519 OR encryption) AI -is:retweet",
-    "x_posts_7d": 1011,
-    "x_spike_7d": 891,
-    "days": [
-      16,
-      27,
-      24,
-      73,
-      80,
-      26,
-      208,
-      557
+    "query": "(\"NSA\" (\"P-256\" OR \"Ed25519\" OR \"cryptographic\" OR \"encryption\")) \"AI\" -is:retweet",
+    "x_posts_7d": 1448,
+    "x_spike_7d": 1441,
+    "counts": [
+      1,
+      33,
+      29,
+      83,
+      83,
+      29,
+      224,
+      966
     ]
   },
   "eve31-anthropic-desktop-class-action": {
@@ -1408,18 +1416,18 @@
     ]
   },
   "eve31-dario-amodei-security-priority": {
-    "query": "\"Dario Amodei\" security (compute OR legislation OR priority) -is:retweet",
-    "x_posts_7d": 191,
-    "x_spike_7d": 139,
-    "days": [
-      8,
-      7,
-      7,
-      4,
-      7,
-      10,
-      27,
-      121
+    "query": "\"Dario Amodei\" \"security\" \"top priority\" -is:retweet",
+    "x_posts_7d": 178,
+    "x_spike_7d": 178,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      9,
+      168
     ]
   },
   "eve31-grok5-early-test": {
@@ -1438,18 +1446,18 @@
     ]
   },
   "eve31-suleyman-2027-predictions": {
-    "query": "\"Mustafa Suleyman\" 2027 -is:retweet",
-    "x_posts_7d": 1169,
-    "x_spike_7d": 1169,
-    "days": [
-      3,
-      0,
-      5,
+    "query": "(\"Mustafa Suleyman\" OR \"Suleyman\") (\"2027\" OR \"rogue AI\") -is:retweet",
+    "x_posts_7d": 1654,
+    "x_spike_7d": 1639,
+    "counts": [
+      2,
+      16,
       11,
-      3,
-      140,
-      824,
-      183
+      22,
+      6,
+      188,
+      961,
+      448
     ]
   },
   "eve31-gemini-live-android-control": {
@@ -1483,18 +1491,18 @@
     ]
   },
   "eve31-claude-chat-titles-sift": {
-    "query": "Claude \"Sift Science\" -is:retweet",
-    "x_posts_7d": 100,
-    "x_spike_7d": 100,
-    "days": [
-      0,
-      0,
-      0,
-      0,
-      1,
+    "query": "(\"Claude\" (\"Sift\" OR \"sift-beacon\" OR \"chat titles\")) -is:retweet",
+    "x_posts_7d": 1473,
+    "x_spike_7d": 1473,
+    "counts": [
       0,
       6,
-      93
+      32,
+      35,
+      31,
+      13,
+      357,
+      999
     ]
   },
   "eve31-claude-production-credential": {
@@ -1585,6 +1593,246 @@
       0,
       0,
       7
+    ]
+  },
+  "morn01-river-1-base": {
+    "query": "(\"River-1-Base\" OR (\"River AI\" \"2.66T\")) -is:retweet",
+    "x_posts_7d": 253,
+    "x_spike_7d": 253,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      253
+    ]
+  },
+  "morn01-chatgpt-desktop-uploads-code": {
+    "query": "((\"ChatGPT\" OR \"Codex\") (\"Mooth\" OR \"local code\" OR \"uncommitted code\")) -is:retweet",
+    "x_posts_7d": 408,
+    "x_spike_7d": 408,
+    "counts": [
+      0,
+      2,
+      4,
+      2,
+      5,
+      2,
+      5,
+      388
+    ]
+  },
+  "morn01-nvidia-nemotron4-super": {
+    "query": "(\"Nemotron 4\" OR \"Nemotron-4\" OR \"Nemotron4\") -is:retweet",
+    "x_posts_7d": 2674,
+    "x_spike_7d": 2644,
+    "counts": [
+      4,
+      106,
+      379,
+      274,
+      195,
+      472,
+      1048,
+      196
+    ]
+  },
+  "morn01-magi-2-open-video": {
+    "query": "(\"MAGI-2\" OR \"MAGI 2\") (video OR 482B OR model) -is:retweet",
+    "x_posts_7d": 2565,
+    "x_spike_7d": 2565,
+    "counts": [
+      0,
+      20,
+      30,
+      19,
+      334,
+      1253,
+      720,
+      189
+    ]
+  },
+  "morn01-minicpm-o-5-5": {
+    "query": "(\"MiniCPM-o 5.5\" OR \"MiniCPM-o-5.5\") -is:retweet",
+    "x_posts_7d": 1759,
+    "x_spike_7d": 1744,
+    "counts": [
+      2,
+      26,
+      29,
+      8,
+      28,
+      301,
+      905,
+      460
+    ]
+  },
+  "morn01-gemini-flash-price-double": {
+    "query": "\"Gemini Flash\" (price OR pricing OR double OR \"Jan 1\") -is:retweet",
+    "x_posts_7d": 78,
+    "x_spike_7d": 78,
+    "counts": [
+      0,
+      2,
+      3,
+      7,
+      9,
+      4,
+      13,
+      40
+    ]
+  },
+  "morn01-wyoming-virginia-ai-cyber": {
+    "query": "(\"Wyoming\" \"Virginia\") (\"AI\" OR \"cyberattack\") \"emergency\" -is:retweet",
+    "x_posts_7d": 35,
+    "x_spike_7d": 35,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      1,
+      2,
+      29
+    ]
+  },
+  "morn01-ny-raise-act": {
+    "query": "(\"RAISE Act\" OR (\"New York\" \"AI safety law\")) -is:retweet",
+    "x_posts_7d": 127,
+    "x_spike_7d": 127,
+    "counts": [
+      0,
+      3,
+      2,
+      15,
+      17,
+      17,
+      16,
+      57
+    ]
+  },
+  "morn01-california-ai-image-tag": {
+    "query": "\"California\" \"AI\" (\"image tagging\" OR \"watermark\" OR \"tag your pictures\") -is:retweet",
+    "x_posts_7d": 27,
+    "x_spike_7d": 27,
+    "counts": [
+      0,
+      0,
+      1,
+      0,
+      3,
+      4,
+      3,
+      16
+    ]
+  },
+  "morn01-ai-agents-glibc-flaw": {
+    "query": "(\"glibc\" \"26-year-old\" OR (\"glibc\" \"AI agents\" \"Linux\")) -is:retweet",
+    "x_posts_7d": 264,
+    "x_spike_7d": 264,
+    "counts": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      19,
+      182,
+      61
+    ]
+  },
+  "morn01-google-schools-consent-1b": {
+    "query": "\"Google\" \"consent\" (\"schools\" OR \"speed bump\") \"AI\" -is:retweet",
+    "x_posts_7d": 26,
+    "x_spike_7d": 26,
+    "counts": [
+      0,
+      4,
+      1,
+      2,
+      1,
+      0,
+      2,
+      16
+    ]
+  },
+  "morn01-openai-3m-loss": {
+    "query": "\"OpenAI\" \"Anthropic\" (\"3 months\" OR \"three months\") (\"lost\" OR \"loss\") -is:retweet",
+    "x_posts_7d": 69,
+    "x_spike_7d": 69,
+    "counts": [
+      0,
+      3,
+      10,
+      6,
+      6,
+      10,
+      18,
+      16
+    ]
+  },
+  "morn01-gnu-no-llm-code": {
+    "query": "\"GNU\" (\"LLM\" OR \"LLMs\") \"packages\" -is:retweet",
+    "x_posts_7d": 7,
+    "x_spike_7d": 7,
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      7
+    ]
+  },
+  "morn01-grok-5-launch": {
+    "query": "\"Grok 5\" (release OR launch OR spacexsi OR xAI) -is:retweet",
+    "x_posts_7d": 1835,
+    "x_spike_7d": 1768,
+    "counts": [
+      9,
+      39,
+      16,
+      18,
+      19,
+      22,
+      20,
+      1692
+    ]
+  },
+  "morn01-anthropic-house-democrats": {
+    "query": "\"Anthropic\" (\"House Democrat\" OR \"campaign money\" OR \"new Democrat\") -is:retweet",
+    "x_posts_7d": 15,
+    "x_spike_7d": 15,
+    "counts": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      2,
+      10
+    ]
+  },
+  "morn01-pangram-detector-flip": {
+    "query": "\"Pangram\" \"AI detector\" -is:retweet",
+    "x_posts_7d": 217,
+    "x_spike_7d": 187,
+    "counts": [
+      4,
+      25,
+      23,
+      21,
+      33,
+      20,
+      27,
+      64
     ]
   }
 }

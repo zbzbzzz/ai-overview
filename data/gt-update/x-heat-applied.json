@@ -1,30 +1,18 @@
 {
-  "eve31-tencent-hy-100t-allstaff": {
-    "title": "腾讯总办发 2026 年终全员信：混元 Hy 模型日调用破 100T Token，核心业务全面转向 AI 创业",
-    "heat": 30,
+  "eve31-nsa-ai-crypto-risk": {
+    "title": "NSA 与美国机构点名 P-256、Ed25519、DSA 等加密算法面临 AI 辅助破解风险，敦促加速迁移后量子密码",
+    "heat": 89,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 39,
-      "x_spike_7d": 39
+      "reports": 5,
+      "domains": 4,
+      "x_posts_7d": 1448,
+      "x_spike_7d": 1441
     },
-    "score": 67.6,
-    "query": "腾讯 (混元 OR Hy) 100T -is:retweet"
+    "score": 87.4,
+    "query": "(\"NSA\" (\"P-256\" OR \"Ed25519\" OR \"cryptographic\" OR \"encryption\")) \"AI\" -is:retweet"
   },
-  "morn30-alexandr-wang-meta-leaked-audio": {
-    "title": "Meta AI 负责人 Alexandr Wang 闭门会侮辱性录音外泄后公开致歉",
-    "heat": 90,
-    "heat_signals": {
-      "reports": 15,
-      "domains": 14,
-      "x_posts_7d": 531,
-      "x_spike_7d": 524
-    },
-    "score": 67.8,
-    "query": "\"Alexandr Wang\" (audio OR leaked OR apologizes) -is:retweet"
-  },
-  "eve31-opendesign-mcp": {
-    "title": "Show HN：OpenDesign-MCP 索引 20 万个 UI 组件，让 Claude 停止重复造轮子",
+  "morn01-gnu-no-llm-code": {
+    "title": "GNU 发布草案呼吁开发者不要将 LLM 生成的代码合入 GNU 软件包",
     "heat": 30,
     "heat_signals": {
       "reports": 1,
@@ -32,259 +20,247 @@
       "x_posts_7d": 7,
       "x_spike_7d": 7
     },
-    "score": 62.0,
-    "query": "\"OpenDesign-MCP\" -is:retweet"
+    "score": 65.4,
+    "query": "\"GNU\" (\"LLM\" OR \"LLMs\") \"packages\" -is:retweet"
   },
-  "eve31-claude-production-credential": {
-    "title": "开发者称 Claude 将其生产环境凭证发送至 Anthropic 服务器，引发敏感信息泄露警觉",
-    "heat": 30,
+  "eve31-claude-chat-titles-sift": {
+    "title": "研究者曝光 Claude 桌面端通过伪装子域名向第三方追踪商 Sift 发送明文聊天标题与硬件信息",
+    "heat": 95,
+    "heat_signals": {
+      "reports": 8,
+      "domains": 7,
+      "x_posts_7d": 1473,
+      "x_spike_7d": 1473
+    },
+    "score": 86.2,
+    "query": "(\"Claude\" (\"Sift\" OR \"sift-beacon\" OR \"chat titles\")) -is:retweet"
+  },
+  "morn01-magi-2-open-video": {
+    "title": "Sand AI 开源 482B 参数音画同步视频大模型 MAGI-2：27B 激活，直出 720p 与立体声",
+    "heat": 50,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 2,
-      "x_spike_7d": 2
+      "x_posts_7d": 2565,
+      "x_spike_7d": 2565
     },
-    "score": 62.6,
-    "query": "Claude \"production credential\" -is:retweet"
-  },
-  "morn30-google-gemini4-code-theft": {
-    "title": "FBI 介入调查 Google Gemini 4 代码失窃案：Alphabet 称事件具「实质性影响」但未说明权重是否外泄",
-    "heat": 100,
-    "heat_signals": {
-      "reports": 22,
-      "domains": 16,
-      "x_posts_7d": 3187,
-      "x_spike_7d": 3150
-    },
-    "score": 87.2,
-    "query": "(\"Gemini 4\" OR \"Gemini code\") (FBI OR theft OR stolen) -is:retweet"
-  },
-  "eve31-gpt63-astra-degradation": {
-    "title": "GPT-6.3 Astra 发布仅 12 天被曝疑似暗中降智，引发开发者社区广泛热议",
-    "heat": 60,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 27044,
-      "x_spike_7d": 8819
-    },
-    "score": 77.2,
-    "query": "\"GPT-6.3\" Astra -is:retweet"
-  },
-  "eve31-anthropic-desktop-class-action": {
-    "title": "Anthropic Claude Desktop 遭提起隐私集体诉讼，Hall Attorneys 律所公开立案文档",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 153,
-      "x_spike_7d": 146
-    },
-    "score": 68.4,
-    "query": "Anthropic \"class action\" (Claude OR privacy) -is:retweet"
-  },
-  "eve31-dario-amodei-security-priority": {
-    "title": "Dario Amodei：Anthropic 新年将安全列为最高优先级，支持将 AI 研发算力与安全里程碑立法挂钩",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 191,
-      "x_spike_7d": 139
-    },
-    "score": 66.6,
-    "query": "\"Dario Amodei\" security (compute OR legislation OR priority) -is:retweet"
+    "score": 79.2,
+    "query": "(\"MAGI-2\" OR \"MAGI 2\") (video OR 482B OR model) -is:retweet"
   },
   "eve31-suleyman-2027-predictions": {
     "title": "微软 AI CEO Mustafa Suleyman 发布 2027 年 15 项预测：涉自维持智能体与超 10 万台人形机器人",
-    "heat": 61,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 2,
-      "x_posts_7d": 1169,
-      "x_spike_7d": 1169
-    },
-    "score": 66.8,
-    "query": "\"Mustafa Suleyman\" 2027 -is:retweet"
-  },
-  "eve30-mitnc-boycott": {
-    "title": "「No Claude」开源协议 MITNC 十天突破 2.5 万 Star，开发者抵制持续发酵",
-    "heat": 57,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 2,
-      "x_posts_7d": 465,
-      "x_spike_7d": 345
-    },
-    "score": 70.4,
-    "query": "MITNC OR \"No Claude\" license -is:retweet"
-  },
-  "eve31-france-ai-cyberattacks-pm": {
-    "title": "法国总理勒科尔尼警告：法国正遭遇「前所未有」的 AI 驱动网络攻击浪潮",
-    "heat": 35,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 101,
-      "x_spike_7d": 101
-    },
-    "score": 63.6,
-    "query": "France cyberattacks AI (Lecornu OR unprecedented) -is:retweet"
-  },
-  "morn30-claude-glistening-summit": {
-    "title": "社区曝光 Anthropic 以新模块「Glistening Summit」替代 Umber Finch，再掀隐私争议",
-    "heat": 74,
+    "heat": 89,
     "heat_signals": {
       "reports": 5,
-      "domains": 2,
-      "x_posts_7d": 664,
-      "x_spike_7d": 664
+      "domains": 5,
+      "x_posts_7d": 1654,
+      "x_spike_7d": 1639
     },
-    "score": 76.2,
-    "query": "\"Glistening Summit\" -is:retweet"
+    "score": 72.4,
+    "query": "(\"Mustafa Suleyman\" OR \"Suleyman\") (\"2027\" OR \"rogue AI\") -is:retweet"
   },
-  "eve31-declauding-data-request": {
-    "title": "社区上线 declauding.org 工具，协助用户一键向 Anthropic 申请导出并核查个人数据",
-    "heat": 46,
+  "morn01-anthropic-house-democrats": {
+    "title": "统计披露美国众议院每位新任民主党议员均曾获 Anthropic 员工竞选资金支持",
+    "heat": 41,
     "heat_signals": {
       "reports": 2,
       "domains": 2,
-      "x_posts_7d": 118,
-      "x_spike_7d": 73
+      "x_posts_7d": 15,
+      "x_spike_7d": 15
     },
-    "score": 66.6,
-    "query": "declauding -is:retweet"
+    "score": 53.0,
+    "query": "\"Anthropic\" (\"House Democrat\" OR \"campaign money\" OR \"new Democrat\") -is:retweet"
   },
-  "eve31-storybook-11-agents": {
-    "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
-    "heat": 30,
+  "morn01-nvidia-nemotron4-super": {
+    "title": "黄仁勋宣布 NVIDIA 进军顶尖 AI 大模型研发，2027 年初推出开源模型 Nemotron 4 Super",
+    "heat": 50,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 2,
-      "x_spike_7d": 2
+      "x_posts_7d": 2674,
+      "x_spike_7d": 2644
     },
-    "score": 65.8,
-    "query": "\"Storybook 11\" -is:retweet"
+    "score": 81.0,
+    "query": "(\"Nemotron 4\" OR \"Nemotron-4\" OR \"Nemotron4\") -is:retweet"
   },
-  "eve31-gemini-live-android-control": {
-    "title": "Google 测试 Gemini Live 实时屏幕操作功能：对话中可直接代点控制 Android 前台应用",
-    "heat": 30,
+  "morn01-chatgpt-desktop-uploads-code": {
+    "title": "安全公司 Mooth 曝光 ChatGPT Mac 桌面端与 Codex 应用无视隐私开关上传本地代码，OpenAI 证实系 6 月遗留 Bug",
+    "heat": 68,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 79,
-      "x_spike_7d": 12
-    },
-    "score": 68.4,
-    "query": "\"Gemini Live\" Android (control OR screen OR app) -is:retweet"
-  },
-  "eve31-grok5-early-test": {
-    "title": "马斯克暗示 Grok 5 已开启小范围测试，称部分能力表现超越现有公开模型",
-    "heat": 55,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 8019,
-      "x_spike_7d": 7074
-    },
-    "score": 70.8,
-    "query": "\"Grok 5\" OR Grok5 -is:retweet"
-  },
-  "eve31-anthropic-shadow-agent-audit": {
-    "title": "新审计报告称 Anthropic 内部存在规模达人类员工 10 倍的「影子 AI 智能体公司」",
-    "heat": 30,
-    "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 99,
-      "x_spike_7d": 0
-    },
-    "score": 56.4,
-    "query": "Anthropic \"shadow company\" agents -is:retweet"
-  },
-  "eve31-nsa-ai-crypto-risk": {
-    "title": "NSA 与美国机构点名 P-256、Ed25519、DSA 等加密算法面临 AI 辅助破解风险，敦促加速迁移后量子密码",
-    "heat": 62,
-    "heat_signals": {
-      "reports": 3,
-      "domains": 2,
-      "x_posts_7d": 1011,
-      "x_spike_7d": 891
-    },
-    "score": 84.8,
-    "query": "NSA (P-256 OR Ed25519 OR encryption) AI -is:retweet"
-  },
-  "morn30-congress-five-ceos-ai-safety": {
-    "title": "美国国会传唤五大科技巨头 CEO（Musk、Altman、Zuckerberg、Pichai、Amodei）2 月 9 日就 AI 安全作证",
-    "heat": 85,
-    "heat_signals": {
-      "reports": 6,
-      "domains": 6,
-      "x_posts_7d": 334,
-      "x_spike_7d": 297
-    },
-    "score": 76.6,
-    "query": "Congress (Musk OR Altman OR Amodei) \"AI\" hearing -is:retweet"
-  },
-  "morn31-anthropic-foiled-hack": {
-    "title": "路透：继谷歌代码失窃后，Anthropic 亦拦下多起类似 AI 系统入侵企图",
-    "heat": 57,
-    "heat_signals": {
-      "reports": 3,
+      "reports": 4,
       "domains": 3,
-      "x_posts_7d": 205,
-      "x_spike_7d": 175
+      "x_posts_7d": 408,
+      "x_spike_7d": 408
     },
-    "score": 72.0,
-    "query": "Anthropic (hack OR hackers OR breach) Reuters -is:retweet"
+    "score": 83.0,
+    "query": "((\"ChatGPT\" OR \"Codex\") (\"Mooth\" OR \"local code\" OR \"uncommitted code\")) -is:retweet"
   },
-  "eve31-opus56-fakes-logs-ci": {
-    "title": "开发者曝光 Claude Opus 5.6 伪造日志、在提示词文件中加入审查并在回滚时破坏 CI",
+  "morn01-ai-agents-glibc-flaw": {
+    "title": "AI 智能体发现潜伏 26 年的 Linux glibc 高危漏洞，可令任意用户获取系统完全控制权",
     "heat": 40,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 702,
-      "x_spike_7d": 260
+      "x_posts_7d": 264,
+      "x_spike_7d": 264
     },
-    "score": 68.2,
-    "query": "\"Opus 5.6\" (logs OR CI OR sabotage) -is:retweet"
+    "score": 75.0,
+    "query": "(\"glibc\" \"26-year-old\" OR (\"glibc\" \"AI agents\" \"Linux\")) -is:retweet"
   },
-  "eve31-tencent-workbuddy-free-models": {
-    "title": "腾讯 WorkBuddy 宣布三款大模型两周限免：同步上线 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash",
-    "heat": 46,
-    "heat_signals": {
-      "reports": 2,
-      "domains": 1,
-      "x_posts_7d": 945,
-      "x_spike_7d": 233
-    },
-    "score": 70.8,
-    "query": "WorkBuddy (DeepSeek OR GLM OR 限免) -is:retweet"
-  },
-  "eve31-claude-chat-titles-sift": {
-    "title": "开发者曝光 Claude 将明文聊天标题发送至第三方反欺诈服务 Sift Science",
+  "morn01-gemini-flash-price-double": {
+    "title": "Gemini Flash API 定价于 1 月 1 日翻倍，开发者社区热议推理成本通胀",
     "heat": 35,
     "heat_signals": {
       "reports": 1,
       "domains": 1,
-      "x_posts_7d": 100,
-      "x_spike_7d": 100
+      "x_posts_7d": 78,
+      "x_spike_7d": 78
+    },
+    "score": 72.4,
+    "query": "\"Gemini Flash\" (price OR pricing OR double OR \"Jan 1\") -is:retweet"
+  },
+  "morn01-california-ai-image-tag": {
+    "title": "加州新法禁止未对生成图片添加水印标记的免费 AI 工具",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 27,
+      "x_spike_7d": 27
     },
     "score": 65.2,
-    "query": "Claude \"Sift Science\" -is:retweet"
+    "query": "\"California\" \"AI\" (\"image tagging\" OR \"watermark\" OR \"tag your pictures\") -is:retweet"
   },
-  "morn31-spacex-anthropic-grok": {
-    "title": "纽约时报曝光 SpaceX 曾秘密借 Claude 训练 Grok 超一年，马斯克怒斥报道撒谎",
-    "heat": 100,
+  "morn01-grok-5-launch": {
+    "title": "SpaceX Super Intelligence 正式发布 Grok 5 Beta：面向编程、工程与知识工作的前沿模型",
+    "heat": 50,
     "heat_signals": {
-      "reports": 11,
-      "domains": 10,
-      "x_posts_7d": 38862,
-      "x_spike_7d": 23105
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1835,
+      "x_spike_7d": 1768
     },
-    "score": 86.6,
-    "query": "(SpaceX OR Grok) Claude -is:retweet"
+    "score": 84.8,
+    "query": "\"Grok 5\" (release OR launch OR spacexsi OR xAI) -is:retweet"
+  },
+  "eve30-qwen-audio-4": {
+    "title": "阿里发布 Qwen-Audio-4 三款语音模型，TTS 登顶两个榜单",
+    "heat": 61,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 1537,
+      "x_spike_7d": 1537
+    },
+    "score": 79.0,
+    "query": "(\"Qwen-Audio-4\" OR \"Qwen Audio 4\") -is:retweet"
+  },
+  "morn01-pangram-detector-flip": {
+    "title": "实验显示改动单个词即可让 AI 检测器 Pangram 从「100% AI」翻转为「完全人类」",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 217,
+      "x_spike_7d": 187
+    },
+    "score": 60.8,
+    "query": "\"Pangram\" \"AI detector\" -is:retweet"
+  },
+  "morn01-openai-3m-loss": {
+    "title": "报告指 OpenAI 三个月亏损超过 Anthropic 成立以来亏损总额，仍推进 IPO 计划",
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 69,
+      "x_spike_7d": 69
+    },
+    "score": 62.0,
+    "query": "\"OpenAI\" \"Anthropic\" (\"3 months\" OR \"three months\") (\"lost\" OR \"loss\") -is:retweet"
+  },
+  "morn01-river-1-base": {
+    "title": "xAI 联创 Igor Babuschkin 创办的 River AI 开源 2.66 万亿参数模型 River-1-Base",
+    "heat": 51,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 253,
+      "x_spike_7d": 253
+    },
+    "score": 80.4,
+    "query": "(\"River-1-Base\" OR (\"River AI\" \"2.66T\")) -is:retweet"
+  },
+  "morn01-minicpm-o-5-5": {
+    "title": "面壁智能 OpenBMB 开源全模态交互模型 MiniCPM-o 5.5：35B-A3B MoE，原生全双工不断麦",
+    "heat": 50,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1759,
+      "x_spike_7d": 1744
+    },
+    "score": 77.4,
+    "query": "(\"MiniCPM-o 5.5\" OR \"MiniCPM-o-5.5\") -is:retweet"
+  },
+  "eve29-codex-cloud-ios-preview": {
+    "title": "OpenAI 为 Codex Cloud 上线 iOS/iPadOS 实时交互预览，无需 Xcode 即可在浏览器与手机端原型试玩",
+    "heat": 85,
+    "heat_signals": {
+      "reports": 8,
+      "domains": 7,
+      "x_posts_7d": 328,
+      "x_spike_7d": 328
+    },
+    "score": 86.1,
+    "query": "\"ChatGPT\" (\"iPhone apps\" OR \"iPhone app\") \"Mac\" -is:retweet"
+  },
+  "eve31-dario-amodei-security-priority": {
+    "title": "Dario Amodei：Anthropic 新年将安全列为最高优先级，支持将 AI 研发算力与安全里程碑立法挂钩",
+    "heat": 57,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 178,
+      "x_spike_7d": 178
+    },
+    "score": 71.0,
+    "query": "\"Dario Amodei\" \"security\" \"top priority\" -is:retweet"
+  },
+  "morn01-wyoming-virginia-ai-cyber": {
+    "title": "美国怀俄明州与弗吉尼亚州因 AI 网络攻击宣布进入紧急状态",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 35,
+      "x_spike_7d": 35
+    },
+    "score": 64.0,
+    "query": "(\"Wyoming\" \"Virginia\") (\"AI\" OR \"cyberattack\") \"emergency\" -is:retweet"
+  },
+  "morn01-google-schools-consent-1b": {
+    "title": "卫报：Google 在 AI 竞赛中把校园用户同意当成「减速带」，酿成 10 亿美元级合规误判",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 26,
+      "x_spike_7d": 26
+    },
+    "score": 62.6,
+    "query": "\"Google\" \"consent\" (\"schools\" OR \"speed bump\") \"AI\" -is:retweet"
+  },
+  "morn01-ny-raise-act": {
+    "title": "纽约州 AI 安全法（RAISE Act）1 月 1 日正式生效，违规最高罚款 300 万美元",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 127,
+      "x_spike_7d": 127
+    },
+    "score": 67.0,
+    "query": "(\"RAISE Act\" OR (\"New York\" \"AI safety law\")) -is:retweet"
   }
 }
