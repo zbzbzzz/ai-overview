@@ -1491,10 +1491,20 @@
     ]
   },
   "eve31-claude-chat-titles-sift": {
-    "query": "(Claude Sift OR \"Sift Science\" Claude OR \"chat titles\" Sift) -is:retweet",
-    "x_posts_7d": 2401,
-    "x_spike_7d": 2386,
-    "x_bonus": 20
+    "query": "Anthropic Sift Claude -is:retweet",
+    "x_posts_7d": 2502,
+    "x_spike_7d": 2502,
+    "x_points": 20,
+    "daily": [
+      0,
+      8,
+      11,
+      20,
+      6,
+      230,
+      534,
+      1693
+    ]
   },
   "eve31-claude-production-credential": {
     "query": "Claude \"production credential\" -is:retweet",
@@ -1587,10 +1597,20 @@
     ]
   },
   "morn01-river-1-base": {
-    "query": "\"River-1-Base\" -is:retweet",
-    "x_posts_7d": 1185,
-    "x_spike_7d": 1185,
-    "x_bonus": 20
+    "query": "\"River-1-Base\" OR (\"River AI\" \"River-1\") -is:retweet",
+    "x_posts_7d": 1839,
+    "x_spike_7d": 1839,
+    "x_points": 20,
+    "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      352,
+      1487
+    ]
   },
   "morn01-chatgpt-desktop-uploads-code": {
     "query": "(Mooth ChatGPT OR \"ChatGPT\" \"uploads code\" OR \"ChatGPT desktop\" code) -is:retweet",
@@ -1659,17 +1679,18 @@
     ]
   },
   "morn01-wyoming-virginia-ai-cyber": {
-    "query": "(\"Wyoming\" \"Virginia\") (\"AI\" OR \"cyberattack\") \"emergency\" -is:retweet",
-    "x_posts_7d": 35,
-    "x_spike_7d": 35,
-    "counts": [
+    "query": "Virginia emergency cyberattack AI -is:retweet",
+    "x_posts_7d": 49,
+    "x_spike_7d": 49,
+    "x_points": 0,
+    "daily": [
       0,
       0,
       0,
-      0,
-      3,
-      1,
       2,
+      1,
+      1,
+      16,
       29
     ]
   },
@@ -1764,10 +1785,20 @@
     ]
   },
   "morn01-grok-5-launch": {
-    "query": "(\"Grok 5\" OR \"Grok-5\") -is:retweet",
-    "x_posts_7d": 32146,
-    "x_spike_7d": 31149,
-    "x_bonus": 30
+    "query": "\"Grok 5\" -is:retweet",
+    "x_posts_7d": 47601,
+    "x_spike_7d": 47526,
+    "x_points": 30,
+    "daily": [
+      10,
+      151,
+      178,
+      198,
+      171,
+      182,
+      17013,
+      29698
+    ]
   },
   "morn01-anthropic-house-democrats": {
     "query": "\"Anthropic\" (\"House Democrat\" OR \"campaign money\" OR \"new Democrat\") -is:retweet",
@@ -1878,10 +1909,20 @@
     "x_bonus": 0
   },
   "eve01-plaud-cybersecurity-incident": {
-    "query": "(\"Plaud\" \"Cybersecurity Incident\" OR \"security.plaud.ai\") -is:retweet",
-    "x_posts_7d": 8,
-    "x_spike_7d": 8,
-    "x_bonus": 0
+    "query": "Plaud breach OR \"cybersecurity incident\" -is:retweet",
+    "x_posts_7d": 90,
+    "x_spike_7d": 90,
+    "x_points": 5,
+    "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      88
+    ]
   },
   "eve01-simonwillison-grok5-river1": {
     "query": "(\"simonwillison.net\" \"Grok 5\" OR \"Grok 5 and River-1-Base\") -is:retweet",
@@ -1918,5 +1959,181 @@
     "x_posts_7d": 1,
     "x_spike_7d": 1,
     "x_bonus": 0
+  },
+  "morn02-arcee-neo-flash-lite": {
+    "query": "(\"Neo-Flash\" OR \"Neo-Lite\" OR \"Arcee\") AI -is:retweet",
+    "x_posts_7d": 77,
+    "x_spike_7d": 77,
+    "x_points": 5,
+    "daily": [
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      2,
+      72
+    ]
+  },
+  "morn02-claude-opus-5-6-user-tracking": {
+    "query": "\"Claude Opus 5.6\" tracking -is:retweet",
+    "x_posts_7d": 112,
+    "x_spike_7d": 97,
+    "x_points": 5,
+    "daily": [
+      2,
+      7,
+      22,
+      20,
+      4,
+      11,
+      18,
+      28
+    ]
+  },
+  "morn02-china-draft-ai-law": {
+    "query": "\"China\" \"draft\" \"AI law\" -is:retweet",
+    "x_posts_7d": 616,
+    "x_spike_7d": 609,
+    "x_points": 15,
+    "daily": [
+      1,
+      2,
+      2,
+      206,
+      107,
+      28,
+      36,
+      234
+    ]
+  },
+  "morn02-ny-ai-register-six-labs": {
+    "query": "\"New York\" (\"AI register\" OR \"RAISE Act\") -is:retweet",
+    "x_posts_7d": 194,
+    "x_spike_7d": 194,
+    "x_points": 5,
+    "daily": [
+      0,
+      0,
+      3,
+      7,
+      3,
+      6,
+      11,
+      164
+    ]
+  },
+  "morn02-hakeem-jeffries-ai-pause": {
+    "query": "\"Hakeem Jeffries\" AI pause -is:retweet",
+    "x_posts_7d": 174,
+    "x_spike_7d": 174,
+    "x_points": 5,
+    "daily": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      172
+    ]
+  },
+  "morn02-musk-grok5-no-rival-limit": {
+    "query": "\"Grok 5\" (\"rival\" OR \"research\") SpaceX -is:retweet",
+    "x_posts_7d": 238,
+    "x_spike_7d": 238,
+    "x_points": 10,
+    "daily": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      100,
+      136
+    ]
+  },
+  "morn02-spacex-grok-tos-copyright": {
+    "query": "SpaceX Grok copyright -is:retweet",
+    "x_posts_7d": 51,
+    "x_spike_7d": 51,
+    "x_points": 5,
+    "daily": [
+      0,
+      0,
+      2,
+      2,
+      10,
+      21,
+      11,
+      5
+    ]
+  },
+  "morn02-grok-cursor-local-model-prompts": {
+    "query": "(Grok OR Cursor) \"local models\" prompts -is:retweet",
+    "x_posts_7d": 29,
+    "x_spike_7d": 29,
+    "x_points": 0,
+    "daily": [
+      0,
+      2,
+      6,
+      5,
+      3,
+      6,
+      2,
+      5
+    ]
+  },
+  "morn02-cisa-halopsa-ai-agents": {
+    "query": "HaloPSA CISA -is:retweet",
+    "x_posts_7d": 287,
+    "x_spike_7d": 287,
+    "x_points": 10,
+    "daily": [
+      0,
+      0,
+      1,
+      13,
+      20,
+      9,
+      66,
+      178
+    ]
+  },
+  "morn02-openai-gravity-proof-hawking-bet": {
+    "query": "OpenAI Hawking gravity proof -is:retweet",
+    "x_posts_7d": 11,
+    "x_spike_7d": 11,
+    "x_points": 0,
+    "daily": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      9
+    ]
+  },
+  "morn02-meta-ai-layoffs-judge-injunction": {
+    "query": "Meta \"AI layoffs\" judge -is:retweet",
+    "x_posts_7d": 2,
+    "x_spike_7d": 2,
+    "x_points": 0,
+    "daily": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
   }
 }
