@@ -1491,19 +1491,10 @@
     ]
   },
   "eve31-claude-chat-titles-sift": {
-    "query": "(\"Claude\" (\"Sift\" OR \"sift-beacon\" OR \"chat titles\")) -is:retweet",
-    "x_posts_7d": 1473,
-    "x_spike_7d": 1473,
-    "counts": [
-      0,
-      6,
-      32,
-      35,
-      31,
-      13,
-      357,
-      999
-    ]
+    "query": "(Claude Sift OR \"Sift Science\" Claude OR \"chat titles\" Sift) -is:retweet",
+    "x_posts_7d": 2401,
+    "x_spike_7d": 2386,
+    "x_bonus": 20
   },
   "eve31-claude-production-credential": {
     "query": "Claude \"production credential\" -is:retweet",
@@ -1596,34 +1587,16 @@
     ]
   },
   "morn01-river-1-base": {
-    "query": "(\"River-1-Base\" OR (\"River AI\" \"2.66T\")) -is:retweet",
-    "x_posts_7d": 253,
-    "x_spike_7d": 253,
-    "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      253
-    ]
+    "query": "\"River-1-Base\" -is:retweet",
+    "x_posts_7d": 1185,
+    "x_spike_7d": 1185,
+    "x_bonus": 20
   },
   "morn01-chatgpt-desktop-uploads-code": {
-    "query": "((\"ChatGPT\" OR \"Codex\") (\"Mooth\" OR \"local code\" OR \"uncommitted code\")) -is:retweet",
-    "x_posts_7d": 408,
-    "x_spike_7d": 408,
-    "counts": [
-      0,
-      2,
-      4,
-      2,
-      5,
-      2,
-      5,
-      388
-    ]
+    "query": "(Mooth ChatGPT OR \"ChatGPT\" \"uploads code\" OR \"ChatGPT desktop\" code) -is:retweet",
+    "x_posts_7d": 115,
+    "x_spike_7d": 115,
+    "x_bonus": 5
   },
   "morn01-nvidia-nemotron4-super": {
     "query": "(\"Nemotron 4\" OR \"Nemotron-4\" OR \"Nemotron4\") -is:retweet",
@@ -1791,19 +1764,10 @@
     ]
   },
   "morn01-grok-5-launch": {
-    "query": "\"Grok 5\" (release OR launch OR spacexsi OR xAI) -is:retweet",
-    "x_posts_7d": 1835,
-    "x_spike_7d": 1768,
-    "counts": [
-      9,
-      39,
-      16,
-      18,
-      19,
-      22,
-      20,
-      1692
-    ]
+    "query": "(\"Grok 5\" OR \"Grok-5\") -is:retweet",
+    "x_posts_7d": 32146,
+    "x_spike_7d": 31149,
+    "x_bonus": 30
   },
   "morn01-anthropic-house-democrats": {
     "query": "\"Anthropic\" (\"House Democrat\" OR \"campaign money\" OR \"new Democrat\") -is:retweet",
@@ -1834,5 +1798,125 @@
       27,
       64
     ]
+  },
+  "eve01-codex-desktop-git-diffs": {
+    "query": "(\"Codex Desktop\" \"Git diff\" OR \"Codex Desktop\" analytics OR \"codex/issues/71902\") -is:retweet",
+    "x_posts_7d": 177,
+    "x_spike_7d": 177,
+    "x_bonus": 5
+  },
+  "eve01-trump-connected-auto-ai-ban": {
+    "query": "(Trump car AI China Russia 15 years OR \"automotive tech\" China ban Trump) -is:retweet",
+    "x_posts_7d": 6,
+    "x_spike_7d": 6,
+    "x_bonus": 0
+  },
+  "eve01-fcc-second-orbital-ai-dc": {
+    "query": "(FCC \"orbital AI\" OR \"orbital AI data center\" FCC) -is:retweet",
+    "x_posts_7d": 87,
+    "x_spike_7d": 5,
+    "x_bonus": 0
+  },
+  "eve01-opus-5-6-anthropic-jokes": {
+    "query": "(\"Opus 5.6\" jokes Anthropic OR \"Opus\" jokes Dario Anthropic) -is:retweet",
+    "x_posts_7d": 14,
+    "x_spike_7d": 14,
+    "x_bonus": 0
+  },
+  "eve01-vllm-router-agent-scheduling": {
+    "query": "(\"vLLM-Router\" OR \"Agent-Aware Scheduling\" vLLM) -is:retweet",
+    "x_posts_7d": 26,
+    "x_spike_7d": 26,
+    "x_bonus": 0
+  },
+  "eve01-low-cost-models-beat-opus-5-5": {
+    "query": "(\"pathguided\" \"Opus 5.5\" OR \"Three low-cost models\" \"Opus 5.5\") -is:retweet",
+    "x_posts_7d": 19,
+    "x_spike_7d": 19,
+    "x_bonus": 0
+  },
+  "eve01-ai-audits-science-papers": {
+    "query": "(\"Honest errors or fraud\" AI scientific papers OR \"AI audits\" \"scientific papers\" Science) -is:retweet",
+    "x_posts_7d": 3,
+    "x_spike_7d": 3,
+    "x_bonus": 0
+  },
+  "eve01-sk-hynix-10b-ai-expansion": {
+    "query": "(\"SK Hynix\" \"10 billion\" AI) -is:retweet",
+    "x_posts_7d": 110,
+    "x_spike_7d": 0,
+    "x_bonus": 0
+  },
+  "eve01-deepmind-grid-congestion-ml": {
+    "query": "(DeepMind \"power congestion\" OR DeepMind \"grid operators\") -is:retweet",
+    "x_posts_7d": 6,
+    "x_spike_7d": 6,
+    "x_bonus": 0
+  },
+  "eve01-meta-ai-chief-apologizes": {
+    "query": "(\"Meta AI\" chief apologizes OR \"Meta A.I. Chief Apologizes\") -is:retweet",
+    "x_posts_7d": 184,
+    "x_spike_7d": 184,
+    "x_bonus": 5
+  },
+  "eve01-white-house-ai-accord-audits": {
+    "query": "(\"Jay Clayton\" \"AI accord\" OR \"White House\" \"AI accord\" independent firms) -is:retweet",
+    "x_posts_7d": 4,
+    "x_spike_7d": 4,
+    "x_bonus": 0
+  },
+  "eve01-nyt-ai-new-math-ideas": {
+    "query": "(\"tensor geometry\" OpenAI OR \"tensor geometry\" Riemann) -is:retweet",
+    "x_posts_7d": 60,
+    "x_spike_7d": 8,
+    "x_bonus": 0
+  },
+  "eve01-eth-bn254-ai-vulnerability": {
+    "query": "(\"Justin Drake\" BN254 OR BN254 \"Tornado Cash\" AI) -is:retweet",
+    "x_posts_7d": 23,
+    "x_spike_7d": 23,
+    "x_bonus": 0
+  },
+  "eve01-plaud-cybersecurity-incident": {
+    "query": "(\"Plaud\" \"Cybersecurity Incident\" OR \"security.plaud.ai\") -is:retweet",
+    "x_posts_7d": 8,
+    "x_spike_7d": 8,
+    "x_bonus": 0
+  },
+  "eve01-simonwillison-grok5-river1": {
+    "query": "(\"simonwillison.net\" \"Grok 5\" OR \"Grok 5 and River-1-Base\") -is:retweet",
+    "x_posts_7d": 0,
+    "x_spike_7d": 0,
+    "x_bonus": 0
+  },
+  "eve01-silentdiff-agent-audit": {
+    "query": "(\"SilentDiff\") -is:retweet",
+    "x_posts_7d": 11,
+    "x_spike_7d": 11,
+    "x_bonus": 0
+  },
+  "eve01-perplexity-computer-gpu": {
+    "query": "(\"Perplexity Computer\" \"Add a GPU\") -is:retweet",
+    "x_posts_7d": 4,
+    "x_spike_7d": 0,
+    "x_bonus": 0
+  },
+  "eve01-xiaomi-robotics-2": {
+    "query": "(\"Xiaomi-Robotics-2\") -is:retweet",
+    "x_posts_7d": 777,
+    "x_spike_7d": 777,
+    "x_bonus": 15
+  },
+  "eve01-sec-anthropic-ipo-compute": {
+    "query": "(SEC Anthropic \"six letters\" OR SEC Anthropic \"computing deals\" IPO) -is:retweet",
+    "x_posts_7d": 0,
+    "x_spike_7d": 0,
+    "x_bonus": 0
+  },
+  "eve01-openai-coding-chief-mocks-anthropic": {
+    "query": "(OpenAI \"coding chief\" Anthropic apology OR \"spoofs Anthropic apology\") -is:retweet",
+    "x_posts_7d": 1,
+    "x_spike_7d": 1,
+    "x_bonus": 0
   }
 }

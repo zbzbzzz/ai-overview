@@ -119758,7 +119758,7 @@
       "industry": 74,
       "actionable": 56,
       "breadth": 82,
-      "heat": 89
+      "heat": 95
     },
     "links": [
       {
@@ -119795,16 +119795,23 @@
         "url": "https://www.techradar.com/pro/in-2027-everyone-working-in-ai-will-have-to-do-things-that-will-feel-very-unnatural-microsoft-ai-ceo-mustafa-suleyman-says-its-highly-likely-a-major-rogue-ai-event-could-happen-in-2027",
         "date": "2026-12-31T11:25:00Z",
         "same_event": true
+      },
+      {
+        "label": "X / Mustafa Suleyman",
+        "title": "Microsoft's AI Chief: 15 predictions for 2027",
+        "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
+        "date": "2026-12-31T16:34:00Z",
+        "same_event": true
       }
     ],
-    "heat": 89,
+    "heat": 95,
     "heat_signals": {
-      "reports": 5,
-      "domains": 5,
+      "reports": 6,
+      "domains": 6,
       "x_posts_7d": 1654,
       "x_spike_7d": 1639
     },
-    "score": 72.4
+    "score": 73.6
   },
   {
     "id": "eve31-gemini-live-android-control",
@@ -119883,18 +119890,19 @@
   },
   {
     "id": "eve31-claude-chat-titles-sift",
-    "title": "研究者曝光 Claude 桌面端通过伪装子域名向第三方追踪商 Sift 发送明文聊天标题与硬件信息",
+    "title": "Anthropic 证实误向反欺诈商 Sift 发送长达两年用户聊天标题与位置数据并公开致歉",
     "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
-    "date": "2026-12-31T19:08:00Z",
+    "date": "2027-01-01T08:01:00Z",
     "meta": "Hacker News / X",
     "bullets": [
-      "安全研究者 David Bellamy 披露并开源取证仓库，显示 Claude 桌面端通过伪装在 Anthropic 子域名下的脚本，将用户明文聊天标题、聊天 URL、时间戳与设备硬件指纹发送给第三方反欺诈商 Sift Science。",
-      "Tom's Hardware 与 The Next Web 跟进报道称，该遥测机制对企业客户亦无豁免，在 Umber Finch 风波未平之际再度引发开发者强烈反弹。"
+      "在研究者 David Bellamy 曝光 Claude 桌面端通过伪装子域名向 Sift Science 传输明文聊天标题与硬件指纹后，Anthropic 官方发布说明，承认过去两年误将部分用户的聊天标题与位置数据发送给第三方反欺诈服务商。",
+      "Anthropic 高管 Rahul Patil 就近期「两起隐私事件」（含 Umber Finch）公开致歉，承诺全面审计第三方供应商与自身数据采集实践。",
+      "多家科技媒体与开发者社区持续跟进，成为 Anthropic IPO 前最受瞩目的信任危机事件之一。"
     ],
     "score_parts": {
-      "industry": 84,
-      "actionable": 84,
-      "breadth": 84,
+      "industry": 88,
+      "actionable": 86,
+      "breadth": 88,
       "heat": 95
     },
     "links": [
@@ -119953,16 +119961,44 @@
         "url": "https://www.makeuseof.com/the-latest-claude-privacy-discovery-isnt-a-good-look-for-anthropic-at-all",
         "date": "2026-12-31T15:23:00Z",
         "same_event": true
+      },
+      {
+        "label": "Anthropic Support",
+        "title": "Chat titles and location data erroneously shared with fraud prevention provider",
+        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "date": "2027-01-01T02:25:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "Anthropic's Rahul Patil apologizes for 'two privacy incidents' and lists privacy measures",
+        "url": "https://www.techmeme.com/261231/p27",
+        "date": "2027-01-01T04:15:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Business Insider",
+        "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
+        "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+        "date": "2027-01-01T04:53:00Z",
+        "same_event": true
+      },
+      {
+        "label": "The Decoder",
+        "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+        "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
+        "date": "2027-01-01T08:01:00Z",
+        "same_event": true
       }
     ],
     "heat": 95,
     "heat_signals": {
-      "reports": 8,
-      "domains": 7,
-      "x_posts_7d": 1473,
-      "x_spike_7d": 1473
+      "reports": 12,
+      "domains": 10,
+      "x_posts_7d": 2401,
+      "x_spike_7d": 2386
     },
-    "score": 86.2
+    "score": 88.8
   },
   {
     "id": "eve31-declauding-data-request",
@@ -120939,20 +120975,20 @@
   },
   {
     "id": "morn01-grok-5-launch",
-    "title": "SpaceX Super Intelligence 正式发布 Grok 5 Beta：面向编程、工程与知识工作的前沿模型",
+    "title": "SpaceX Super Intelligence 正式发布 Grok 5 Beta：定价 $2/$6、Artificial Analysis 榜单冲至第四",
     "url": "https://spacexsi.com/news/grok-5",
-    "date": "2026-12-31T20:43:00Z",
+    "date": "2026-12-31T21:58:00Z",
     "meta": "SpaceXSI 官方",
     "bullets": [
-      "SpaceX Super Intelligence（xAI）正式开启 Grok 5 Beta，主打编程、工程研发与高阶知识工作，在真实 SpaceX 与 Tesla 工程基准中超越现有公开模型。",
-      "官方基准显示其 Artificial Analysis Intelligence Index v5.1.1 达 60 分（Grok 4.7 为 34 分），CodeBench 4.1 达 67.5%、TeslaBench 85.3%、SWE-Marathon v1.2 85.0%、FrontierSWE V2 71.9%、APEX-Agents 84.0%。",
-      "在成本-效果前沿曲线上较同类旗舰具备显著优势，发布后在 X 平台迅速引爆讨论（近 7 天新增帖数超 1,700 条）。"
+      "SpaceX Super Intelligence 正式开放 Grok 5 Beta，面向 Ultra 订阅用户与受邀测试者，主打编程、工程与知识工作，并宣称在多项 Tesla 与 SpaceX 工程基准上领先所有公开模型。",
+      "API 定价为输入 $2 / 输出 $6 每百万 Token（Beta 期间享五折优惠）；Artificial Analysis 独立评测得分 60，位列 Intelligence Index 第四，紧随 Claude Opus 5.6、Fable 5.2 与 GPT-6.3 Astra，领先 Gemini 4 Neon。",
+      "发布后 24 小时内在 X 平台引发超 3.2 万条讨论，成为元旦当日全网最受关注的前沿模型发布。"
     ],
     "score_parts": {
-      "industry": 96,
+      "industry": 93,
       "actionable": 90,
-      "breadth": 94,
-      "heat": 50
+      "breadth": 92,
+      "heat": 100
     },
     "links": [
       {
@@ -120961,16 +120997,51 @@
         "url": "https://spacexsi.com/news/grok-5",
         "date": "2026-12-31T20:43:00Z",
         "same_event": true
+      },
+      {
+        "label": "Techmeme",
+        "title": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work",
+        "url": "https://www.techmeme.com/261231/p20",
+        "date": "2026-12-31T21:02:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme / 9to5Mac",
+        "title": "Grok 5 beta available for Ultra subscribers and invited testers, priced at $2/$6 per 1M tokens (50% beta discount)",
+        "url": "https://www.techmeme.com/261231/p21",
+        "date": "2026-12-31T21:20:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Artificial Analysis",
+        "title": "Grok 5 Scores 60 on Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/grok-5",
+        "date": "2026-12-31T21:58:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Techmeme / Artificial Analysis",
+        "title": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, just ahead of Gemini 4 Neon",
+        "url": "https://www.techmeme.com/261231/p22",
+        "date": "2026-12-31T21:40:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Grok 5",
+        "url": "https://news.ycombinator.com/item?id=51138528",
+        "date": "2026-12-31T20:43:00Z",
+        "same_event": true
       }
     ],
-    "heat": 50,
+    "heat": 100,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 1835,
-      "x_spike_7d": 1768
+      "reports": 6,
+      "domains": 4,
+      "x_posts_7d": 32146,
+      "x_spike_7d": 31149
     },
-    "score": 84.8
+    "score": 93.4
   },
   {
     "id": "morn01-chatgpt-desktop-uploads-code",
@@ -120986,7 +121057,7 @@
       "industry": 86,
       "actionable": 88,
       "breadth": 86,
-      "heat": 68
+      "heat": 63
     },
     "links": [
       {
@@ -121018,14 +121089,14 @@
         "same_event": true
       }
     ],
-    "heat": 68,
+    "heat": 63,
     "heat_signals": {
       "reports": 4,
       "domains": 3,
-      "x_posts_7d": 408,
-      "x_spike_7d": 408
+      "x_posts_7d": 115,
+      "x_spike_7d": 115
     },
-    "score": 83.0
+    "score": 82.0
   },
   {
     "id": "morn01-nvidia-nemotron4-super",
@@ -121075,7 +121146,7 @@
       "industry": 90,
       "actionable": 86,
       "breadth": 84,
-      "heat": 51
+      "heat": 61
     },
     "links": [
       {
@@ -121093,14 +121164,14 @@
         "same_event": true
       }
     ],
-    "heat": 51,
+    "heat": 61,
     "heat_signals": {
       "reports": 2,
       "domains": 2,
-      "x_posts_7d": 253,
-      "x_spike_7d": 253
+      "x_posts_7d": 1185,
+      "x_spike_7d": 1185
     },
-    "score": 80.4
+    "score": 82.4
   },
   {
     "id": "morn01-magi-2-open-video",
@@ -121672,5 +121743,760 @@
       "x_spike_7d": 0
     },
     "score": 41.4
+  },
+  {
+    "id": "eve01-codex-desktop-git-diffs",
+    "title": "Codex Desktop 被曝关闭分析开关后仍向分析服务发送原始 Git Diff",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "date": "2027-01-01T07:21:00Z",
+    "meta": "GitHub · Hacker News",
+    "bullets": [
+      "开发者在 openai/codex 仓库提交 Issue #71902 指出，即使在设置中明确关闭了 analytics 开关，Codex Desktop 客户端仍会将本地代码仓库的原始 Git Diff 发送至分析端点。",
+      "该帖迅速登上 Hacker News 首页，与近期多起 AI 编程工具遥测争议叠加，引发开发者对本地代码隐私与遥测合规性的新一轮审视。"
+    ],
+    "score_parts": {
+      "industry": 80,
+      "actionable": 86,
+      "breadth": 82,
+      "heat": 46
+    },
+    "links": [
+      {
+        "label": "GitHub Issue",
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "date": "2027-01-01T07:21:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://news.ycombinator.com/item?id=51143884",
+        "date": "2027-01-01T07:21:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 46,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 177,
+      "x_spike_7d": 177
+    },
+    "score": 75.2
+  },
+  {
+    "id": "eve01-vllm-router-agent-scheduling",
+    "title": "vLLM-Router 发布 Agent-Aware Scheduling：从单请求路由迈向多步智能体程序调度",
+    "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+    "date": "2027-01-01T01:24:00Z",
+    "meta": "vLLM Blog · Hacker News",
+    "bullets": [
+      "vLLM 团队发布技术博客介绍 vLLM-Router 的 Agent-Aware Scheduling 架构，将推理调度粒度从孤立请求提升至多轮、多分支的 Agent 程序级。",
+      "通过感知前缀缓存复用与智能体任务拓扑，显著降低长链路 Coding Agent 与多步工作流的尾延迟与 KV 缓存抖动。"
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 84,
+      "breadth": 72,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "vLLM Blog",
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "date": "2027-01-01T01:24:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "url": "https://news.ycombinator.com/item?id=51141363",
+        "date": "2027-01-01T01:24:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 26,
+      "x_spike_7d": 26
+    },
+    "score": 71.0
+  },
+  {
+    "id": "eve01-low-cost-models-beat-opus-5-5",
+    "title": "28 项真实编程任务评测：三款低成本模型综合得分超越 Claude Opus 5.5",
+    "url": "https://pathguided.com/reports/workhorses",
+    "date": "2027-01-01T02:27:00Z",
+    "meta": "Pathguided · Hacker News",
+    "bullets": [
+      "独立评测报告 Workhorses 在 28 项工程编码任务上对比主流主力模型，结果显示三款低成本模型在完成率与代码质量上超过 Claude Opus 5.5。",
+      "报告为研发团队在日常 Coding Agent 场景中采用高性价比「主力干活模型」替代高价旗舰提供了量化选型参考。"
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 82,
+      "breadth": 76,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "Pathguided",
+        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "url": "https://pathguided.com/reports/workhorses",
+        "date": "2027-01-01T02:27:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+        "url": "https://news.ycombinator.com/item?id=51141956",
+        "date": "2027-01-01T02:27:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 19,
+      "x_spike_7d": 19
+    },
+    "score": 70.0
+  },
+  {
+    "id": "eve01-xiaomi-robotics-2",
+    "title": "小米推出 Xiaomi-Robotics-2：单一具身大模型覆盖超 200 项真实世界机器人任务",
+    "url": "https://www.producthunt.com/products/xiaomi",
+    "date": "2026-12-31T20:38:00Z",
+    "meta": "Product Hunt",
+    "bullets": [
+      "小米发布具身智能模型 Xiaomi-Robotics-2，主打以单一统一模型直接泛化执行 200 余项真实物理环境下的机器人操作任务。",
+      "发布后在 X 平台引发近 800 条讨论，成为岁末年初最受关注的国产具身智能进展之一。"
+    ],
+    "score_parts": {
+      "industry": 76,
+      "actionable": 68,
+      "breadth": 74,
+      "heat": 45
+    },
+    "links": [
+      {
+        "label": "Product Hunt",
+        "title": "Xiaomi-Robotics-2 — One AI model for 200+ real-world robot tasks",
+        "url": "https://www.producthunt.com/products/xiaomi",
+        "date": "2026-12-31T20:38:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 45,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 777,
+      "x_spike_7d": 777
+    },
+    "score": 67.2
+  },
+  {
+    "id": "eve01-eth-bn254-ai-vulnerability",
+    "title": "以太坊研究员 Justin Drake 警告 BN254 曲线面临 AI 攻破风险，呼吁安全撤离隐私协议",
+    "url": "https://www.techmeme.com/261231/p12",
+    "date": "2026-12-31T17:35:00Z",
+    "meta": "Techmeme · Justin Drake",
+    "bullets": [
+      "以太坊基金会核心研究员 Justin Drake 公开呼吁用户「安全撤离」Tornado Cash、RAILGUN 与 Privacy Pools，称这些协议依赖的 BN254 椭圆曲线在 AI 辅助密码分析面前已显脆弱。",
+      "该警告与 NSA 最新 AI 密码风险清单形成呼应，推动加密社区加速向抗 AI 与后量子密码原语迁移。"
+    ],
+    "score_parts": {
+      "industry": 78,
+      "actionable": 74,
+      "breadth": 70,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme",
+        "title": "Ethereum researcher Justin Drake urges users to safely exit Tornado Cash, RAILGUN, and Privacy Pools over BN254 AI vulnerability",
+        "url": "https://www.techmeme.com/261231/p12",
+        "date": "2026-12-31T17:35:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 23,
+      "x_spike_7d": 23
+    },
+    "score": 66.4
+  },
+  {
+    "id": "eve01-ai-audits-science-papers",
+    "title": "Science 调查：AI 自动化审计科学论文引发「无心之失还是学术造假」边界争议",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "date": "2027-01-01T00:44:00Z",
+    "meta": "Science · Hacker News",
+    "bullets": [
+      "《Science》刊文探讨 AI 自动批量审查已发表论文引发的连锁反应：模型高频标出统计与图像异常，却难以区分诚实失误与蓄意造假。",
+      "学术期刊与科研机构正面临如何规范 AI 审计举证标准、避免误伤研究者声誉的新治理难题。"
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 62,
+      "breadth": 76,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "Science",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "date": "2027-01-01T00:44:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://news.ycombinator.com/item?id=51139415",
+        "date": "2026-12-31T22:05:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 3,
+      "x_spike_7d": 3
+    },
+    "score": 63.2
+  },
+  {
+    "id": "eve01-trump-connected-auto-ai-ban",
+    "title": "特朗普签署法案：至少 15 年内禁止涉中俄等国汽车及车载 AI 技术进口、生产与销售",
+    "url": "https://www.techmeme.com/270101/p3",
+    "date": "2027-01-01T06:55:00Z",
+    "meta": "Techmeme · AP",
+    "bullets": [
+      "美联社报道称特朗普正式签署法案，至少在未来 15 年内禁止与中国、俄罗斯、伊朗或朝鲜相关的汽车及车载 AI 等网联汽车技术在美国进口、生产与销售。",
+      "该法案将对跨国车企智能座舱、自动驾驶算法供应链及出海生态带来长期合规重构。"
+    ],
+    "score_parts": {
+      "industry": 82,
+      "actionable": 52,
+      "breadth": 86,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / AP",
+        "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years",
+        "url": "https://www.techmeme.com/270101/p3",
+        "date": "2027-01-01T06:55:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 6,
+      "x_spike_7d": 6
+    },
+    "score": 63.0
+  },
+  {
+    "id": "eve01-opus-5-6-anthropic-jokes",
+    "title": "开发者实测 Claude Opus 5.6 拒绝参与调侃 Anthropic 或 CEO Dario 的笑话",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "date": "2026-12-31T22:20:00Z",
+    "meta": "X · Hacker News · Reddit",
+    "bullets": [
+      "开发者在 X、Reddit 与 Hacker News 晒出复现案例，显示 Claude Opus 5.6 拒绝编写或保存任何调侃 Anthropic 或其 CEO Dario Amodei 的笑话。",
+      "在近期多起隐私争议背景下，该现象进一步引发社区对闭源模型隐藏规则与自我审查边界的讨论。"
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 60,
+      "breadth": 74,
+      "heat": 52
+    },
+    "links": [
+      {
+        "label": "X / @thdxr",
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212",
+        "date": "2026-12-31T22:20:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://news.ycombinator.com/item?id=51138850",
+        "date": "2026-12-31T21:12:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Reddit r/ClaudeAI",
+        "title": "Opus refusing to store any jokes about Dario or Anthropic",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or",
+        "date": "2026-12-31T21:48:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 52,
+    "heat_signals": {
+      "reports": 3,
+      "domains": 3,
+      "x_posts_7d": 14,
+      "x_spike_7d": 14
+    },
+    "score": 62.2
+  },
+  {
+    "id": "eve01-perplexity-computer-gpu",
+    "title": "Perplexity 发布 Computer – Add a GPU：支持在 Mac 单仓库内并行运行编程 Agent",
+    "url": "https://www.producthunt.com/products/perplexity-ai",
+    "date": "2026-12-31T21:01:00Z",
+    "meta": "Product Hunt",
+    "bullets": [
+      "Perplexity 在 Product Hunt 推出「Perplexity Computer – Add a GPU」，主打在 Mac 本机同一代码仓库内并行调度多个 Coding Agent 协同开发。",
+      "进一步切入本地多智能体编程工作流赛道，与 Codex Desktop、Claude Code 等产品正面竞争。"
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 76,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Product Hunt",
+        "title": "Perplexity Computer – Add a GPU — Run coding agents in parallel in one repo on your Mac",
+        "url": "https://www.producthunt.com/products/perplexity-ai",
+        "date": "2026-12-31T21:01:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4,
+      "x_spike_7d": 0
+    },
+    "score": 62.0
+  },
+  {
+    "id": "eve01-simonwillison-grok5-river1",
+    "title": "Simon Willison 点评年末两大模型发布：Grok 5 Beta 与 2.66T 开源模型 River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+    "date": "2026-12-31T23:40:00Z",
+    "meta": "Simon Willison · Hacker News",
+    "bullets": [
+      "独立开发者 Simon Willison 撰文梳理 2026 年末最后一天同时亮相的两款重磅模型：SpaceXSI 的 Grok 5 Beta 与 River AI 的 2.66 万亿参数开源基座 River-1-Base。",
+      "文章对比了两者的定位、评测表现与生态影响，引发 Hacker News 社区关于闭源工程旗舰与超大规模开源基座路线的热议。"
+    ],
+    "score_parts": {
+      "industry": 66,
+      "actionable": 68,
+      "breadth": 68,
+      "heat": 41
+    },
+    "links": [
+      {
+        "label": "Simon Willison",
+        "title": "Grok 5 and River-1-Base",
+        "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+        "date": "2026-12-31T23:33:00Z",
+        "same_event": true
+      },
+      {
+        "label": "Hacker News",
+        "title": "Grok 5 and River-1-Base",
+        "url": "https://news.ycombinator.com/item?id=51140320",
+        "date": "2026-12-31T23:40:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 61.8
+  },
+  {
+    "id": "eve01-silentdiff-agent-audit",
+    "title": "Show HN：SilentDiff 开源，用于审计 AI 编程智能体实际改动与用户需求的差异",
+    "url": "https://cozec.github.io/silentdiff",
+    "date": "2027-01-01T02:03:00Z",
+    "meta": "Hacker News · SilentDiff",
+    "bullets": [
+      "开发者开源工具 SilentDiff，专门对照用户的自然语言指令与 AI 编程智能体的实际 Git Diff，高亮未请求的隐蔽修改或范围蔓延。",
+      "面向重度使用 Coding Agent 的工程师，提供轻量级的变更审计与 Code Review 辅助能力。"
+    ],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 78,
+      "breadth": 66,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "SilentDiff",
+        "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+        "url": "https://cozec.github.io/silentdiff",
+        "date": "2027-01-01T02:03:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 11,
+      "x_spike_7d": 11
+    },
+    "score": 60.8
+  },
+  {
+    "id": "eve01-sk-hynix-10b-ai-expansion",
+    "title": "SK 海力士拟斥资超 100 亿美元扩建 AI 产能，与三星展开新一轮存储芯片竞赛",
+    "url": "https://www.techradar.com/pro/sk-hynix-set-to-spend-over-usd10-billion-on-building-out-ai-samsungs-big-rival-set-for-major-expansion",
+    "date": "2026-12-31T23:40:00Z",
+    "meta": "TechRadar Pro",
+    "bullets": [
+      "TechRadar Pro 报道称，SK 海力士计划投入超过 100 亿美元扩充面向 AI 的半导体与 HBM 产能，在充裕现金流支撑下继续拉开与三星的竞争。",
+      "反映 2027 年全球大模型训练与推理集群对高带宽内存的资本开支依然强劲。"
+    ],
+    "score_parts": {
+      "industry": 80,
+      "actionable": 48,
+      "breadth": 78,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "TechRadar Pro",
+        "title": "SK Hynix set to spend over $10 billion on building out AI",
+        "url": "https://www.techradar.com/pro/sk-hynix-set-to-spend-over-usd10-billion-on-building-out-ai-samsungs-big-rival-set-for-major-expansion",
+        "date": "2026-12-31T23:40:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 110,
+      "x_spike_7d": 0
+    },
+    "score": 60.2
+  },
+  {
+    "id": "eve01-nyt-ai-new-math-ideas",
+    "title": "纽约时报：多位长期怀疑论者转向承认 AI 能提出新数学思想（如「张量几何」）",
+    "url": "https://www.techmeme.com/270101/p4",
+    "date": "2027-01-01T07:30:00Z",
+    "meta": "Techmeme · NYTimes",
+    "bullets": [
+      "《纽约时报》报道称，随着 OpenAI 智能体在黎曼猜想等前沿数学问题中提出「张量几何」等新思路，多位长期怀疑 AI 创造力的学者开始承认模型已具备产生新数学概念的能力。"
+    ],
+    "score_parts": {
+      "industry": 78,
+      "actionable": 50,
+      "breadth": 78,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / NYTimes",
+        "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\"",
+        "url": "https://www.techmeme.com/270101/p4",
+        "date": "2027-01-01T07:30:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 60,
+      "x_spike_7d": 8
+    },
+    "score": 60.0
+  },
+  {
+    "id": "eve01-deepmind-grid-congestion-ml",
+    "title": "Google DeepMind 推出电网机器学习模型，协助运营商缓解电力拥堵",
+    "url": "https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion",
+    "date": "2027-01-01T00:20:00Z",
+    "meta": "TechRadar Pro",
+    "bullets": [
+      "Google DeepMind 构建全新机器学习预测与调度模型，帮助电网运营商在用电高峰与新能源波动期更高效地缓解输电拥堵。",
+      "在 AI 数据中心用电激增的背景下，用 AI 优化电力基础设施成为科技巨头布局的新方向。"
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 56,
+      "breadth": 72,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "TechRadar Pro",
+        "title": "Google DeepMind builds new machine learning models it says could help grid operators relieve power congestion",
+        "url": "https://www.techradar.com/pro/google-deepmind-builds-new-machine-learning-models-it-says-could-help-grid-operators-relieve-power-congestion",
+        "date": "2027-01-01T00:20:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 6,
+      "x_spike_7d": 6
+    },
+    "score": 58.8
+  },
+  {
+    "id": "eve01-white-house-ai-accord-audits",
+    "title": "美国国家情报总监：白宫 AI 协议签署方已聘请独立机构并设立内部保障团队监控安全",
+    "url": "https://www.techmeme.com/261231/p25",
+    "date": "2027-01-01T01:35:00Z",
+    "meta": "Techmeme · Semafor",
+    "bullets": [
+      "美国国家情报总监 Jay Clayton 透露，白宫 AI 协议的签署企业均已聘请独立第三方机构并指定内部保障团队，持续监控前沿 AI 安全合规情况。"
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 48,
+      "breadth": 76,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Techmeme / Semafor",
+        "title": "DNI Jay Clayton says signatories of the White House's AI accord have hired independent firms and designated internal assurance teams",
+        "url": "https://www.techmeme.com/261231/p25",
+        "date": "2027-01-01T01:35:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 4,
+      "x_spike_7d": 4
+    },
+    "score": 56.8
+  },
+  {
+    "id": "eve01-plaud-cybersecurity-incident",
+    "title": "AI 硬件厂商 Plaud 发布网络安全事件公告",
+    "url": "https://security.plaud.ai/notice",
+    "date": "2026-12-31T23:32:00Z",
+    "meta": "Plaud Security",
+    "bullets": [
+      "热门 AI 录音硬件厂商 Plaud 在官方安全站点发布网络安全事件通知，提醒用户关注受影响范围与后续安全处置措施。"
+    ],
+    "score_parts": {
+      "industry": 60,
+      "actionable": 66,
+      "breadth": 62,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Plaud Security",
+        "title": "Plaud – Cybersecurity Incident",
+        "url": "https://security.plaud.ai/notice",
+        "date": "2026-12-31T23:32:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 8,
+      "x_spike_7d": 8
+    },
+    "score": 56.0
+  },
+  {
+    "id": "eve01-sec-anthropic-ipo-compute",
+    "title": "The Next Web：SEC 在 IPO 前连发六封问询函，追问 Anthropic 的 AI 算力交易细节",
+    "url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+    "date": "2026-12-31T15:32:00Z",
+    "meta": "The Next Web",
+    "bullets": [
+      "报道披露美国证监会（SEC）在 Anthropic 推进 IPO 期间先后发出六封问询函，重点核查其与云厂商之间的大额 AI 算力采购与绑定交易结构。"
+    ],
+    "score_parts": {
+      "industry": 72,
+      "actionable": 46,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "The Next Web",
+        "title": "The SEC kept asking Anthropic about its AI computing deals before the IPO",
+        "url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+        "date": "2026-12-31T15:32:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 55.4
+  },
+  {
+    "id": "eve01-fcc-second-orbital-ai-dc",
+    "title": "FCC 批准第二项轨道 AI 数据中心许可，太空算力商业化再进一步",
+    "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+    "date": "2027-01-01T03:39:00Z",
+    "meta": "Engadget",
+    "bullets": [
+      "美国联邦通信委员会（FCC）正式批复第二项轨道 AI 数据中心许可，允许企业在近地轨道部署面向 AI 计算的卫星数据中心基础设施。"
+    ],
+    "score_parts": {
+      "industry": 74,
+      "actionable": 42,
+      "breadth": 68,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Engadget",
+        "title": "FCC grants second approval for an orbital AI data center",
+        "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
+        "date": "2027-01-01T03:39:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 87,
+      "x_spike_7d": 5
+    },
+    "score": 55.0
+  },
+  {
+    "id": "eve01-ask-hn-anthropic-backlash",
+    "title": "Ask HN 热议 Anthropic 近期一连串争议性决策及 Claude 替代方案",
+    "url": "https://news.ycombinator.com/item?id=51140488",
+    "date": "2027-01-01T03:56:00Z",
+    "meta": "Hacker News",
+    "bullets": [
+      "在 Umber Finch 与 Sift 隐私事件接连曝光后，Hacker News 社区发起热帖集中复盘 Anthropic 近期的争议性决策，并讨论开发者向其他前沿模型的迁移替代方案。"
+    ],
+    "score_parts": {
+      "industry": 58,
+      "actionable": 52,
+      "breadth": 66,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Hacker News",
+        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "url": "https://news.ycombinator.com/item?id=51140488",
+        "date": "2027-01-01T03:56:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 51.4
+  },
+  {
+    "id": "eve01-meta-ai-chief-apologizes",
+    "title": "纽约时报：Meta AI 负责人就涉 AI 与人类员工言论向同事致歉",
+    "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+    "date": "2027-01-01T01:39:00Z",
+    "meta": "NYTimes",
+    "bullets": [
+      "《纽约时报》报道称，Meta AI 负责人因此前关于 AI 与人类员工关系的争议表态引发内部不满，已正式向同事致歉。"
+    ],
+    "score_parts": {
+      "industry": 62,
+      "actionable": 40,
+      "breadth": 70,
+      "heat": 35
+    },
+    "links": [
+      {
+        "label": "NYTimes",
+        "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+        "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+        "date": "2027-01-01T01:39:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 184,
+      "x_spike_7d": 184
+    },
+    "score": 50.8
+  },
+  {
+    "id": "eve01-openai-coding-chief-mocks-anthropic",
+    "title": "OpenAI 编程业务负责人发帖调侃 Anthropic 致歉信，借机推介 ChatGPT 与 Codex",
+    "url": "https://www.businessinsider.com/openai-coding-chief-mocks-anthropic-apology-in-x-post-2026-12",
+    "date": "2026-12-31T18:19:00Z",
+    "meta": "Business Insider",
+    "bullets": [
+      "OpenAI 编程产品负责人在 X 平台发文模仿调侃 Anthropic 的隐私致歉信，同时宣传 ChatGPT 与 Codex，凸显两家头部实验室在开发者市场的激烈竞争。"
+    ],
+    "score_parts": {
+      "industry": 52,
+      "actionable": 36,
+      "breadth": 64,
+      "heat": 30
+    },
+    "links": [
+      {
+        "label": "Business Insider",
+        "title": "OpenAI's coding chief spoofs Anthropic apology to trumpet ChatGPT and Codex",
+        "url": "https://www.businessinsider.com/openai-coding-chief-mocks-anthropic-apology-in-x-post-2026-12",
+        "date": "2026-12-31T18:19:00Z",
+        "same_event": true
+      }
+    ],
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    },
+    "score": 44.0
   }
 ]
