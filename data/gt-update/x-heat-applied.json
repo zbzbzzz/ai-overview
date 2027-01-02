@@ -253,15 +253,15 @@
   },
   "eve31-claude-chat-titles-sift": {
     "title": "Anthropic 证实误向反欺诈商 Sift 发送长达两年用户聊天标题与位置数据并公开致歉",
-    "heat": 95,
+    "heat": 100,
     "heat_signals": {
-      "reports": 13,
-      "domains": 11,
-      "x_posts_7d": 2502,
-      "x_spike_7d": 2502
+      "reports": 14,
+      "domains": 12,
+      "x_posts_7d": 4688,
+      "x_spike_7d": 4628
     },
-    "score": 88.8,
-    "query": "Anthropic Sift Claude -is:retweet"
+    "score": 89.8,
+    "query": "(Anthropic Sift OR \"Claude\" Sift) -is:retweet"
   },
   "eve01-meta-ai-chief-apologizes": {
     "title": "纽约时报：Meta AI 负责人就涉 AI 与人类员工言论向同事致歉",
@@ -349,27 +349,27 @@
   },
   "morn02-china-draft-ai-law": {
     "title": "中国人工智能法草案引发外媒关注：涉跨行业「关键 AI」监管与违规强制销毁条款",
-    "heat": 56,
+    "heat": 47,
     "heat_signals": {
-      "reports": 2,
+      "reports": 3,
       "domains": 2,
-      "x_posts_7d": 616,
-      "x_spike_7d": 609
+      "x_posts_7d": 37,
+      "x_spike_7d": 37
     },
-    "score": 72.0,
-    "query": "\"China\" \"draft\" \"AI law\" -is:retweet"
+    "score": 70.2,
+    "query": "(\"China\" \"AI law\" OR \"AI bill\" destroy) -is:retweet"
   },
   "morn02-spacex-grok-tos-copyright": {
     "title": "X 社区热议 SpaceX Grok 服务条款：涉及用户输入内容的广泛版权授权",
-    "heat": 35,
+    "heat": 62,
     "heat_signals": {
-      "reports": 1,
-      "domains": 1,
-      "x_posts_7d": 51,
-      "x_spike_7d": 51
+      "reports": 3,
+      "domains": 2,
+      "x_posts_7d": 954,
+      "x_spike_7d": 857
     },
-    "score": 59.6,
-    "query": "SpaceX Grok copyright -is:retweet"
+    "score": 65.0,
+    "query": "(\"Grok\" \"terms of service\" OR \"Grok TOU\" OR \"Grok 5\" terms) -is:retweet"
   },
   "morn02-cisa-halopsa-ai-agents": {
     "title": "CISA 要求美国联邦机构在 1 月 3 日前修复 HaloPSA 漏洞，警惕 AI 工具自动化扫描利用",
@@ -430,5 +430,149 @@
     },
     "score": 56.2,
     "query": "OpenAI Hawking gravity proof -is:retweet"
+  },
+  "eve02-rednote-ai-dots3-note": {
+    "title": "南华早报：小红书整合内部 AI 团队并低调开源 dots3-note 等模型，加速模型与产品布局",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 128,
+      "x_spike_7d": 121
+    },
+    "score": 69.0,
+    "query": "(\"dots3-note\" OR (RedNote AI open-weight)) -is:retweet"
+  },
+  "eve02-chatgpt-escape-cambodia-scam": {
+    "title": "美联社：一名中国男子借助 ChatGPT 规划求助路径，成功逃离柬埔寨电诈园区",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 63,
+      "x_spike_7d": 63
+    },
+    "score": 50.2,
+    "query": "(ChatGPT \"Cambodian scam\" OR \"scam compound\") -is:retweet"
+  },
+  "eve02-eu-copyright-ai-training": {
+    "title": "欧盟官员拟修订版权法规，强化内容版权方与 AI 实验室就训练数据的议价权",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 9,
+      "x_spike_7d": 9
+    },
+    "score": 65.8,
+    "query": "(\"EU\" copyright \"AI labs\" \"training data\") -is:retweet"
+  },
+  "eve02-cloudflare-ai-hacking-3000pct": {
+    "title": "Cloudflare 报告：2026 年 AI 驱动网络攻击激增，安全应急响应请求暴涨 3000%",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 69,
+      "x_spike_7d": 17
+    },
+    "score": 67.8,
+    "query": "(Cloudflare \"3,000%\" AI hacking OR cyberattack) -is:retweet"
+  },
+  "eve02-gpt-63-astra-pen-sound": {
+    "title": "TechRadar：实测称 OpenAI GPT-6.3 Astra 仅凭纸笔摩擦声即可推测手写内容",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 29716,
+      "x_spike_7d": 0
+    },
+    "score": 56.6,
+    "query": "(\"GPT-6.3\" OR \"GPT 6.3 Astra\") -is:retweet"
+  },
+  "eve02-ciso-pay-surge-ai-cyber": {
+    "title": "金融时报：应对 AI 网络威胁需求激增，顶级 CISO 薪酬三年内最高上涨 50%",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    },
+    "score": 59.2,
+    "query": "(CISO pay \"50%\" AI cyber) -is:retweet"
+  },
+  "eve02-agents-md-study-228-files": {
+    "title": "实证分析 167 个仓库 228 份 AGENTS.md/CLAUDE.md：7079 条规则仅 3.5% 写明「何时不适用」",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 1,
+      "x_spike_7d": 1
+    },
+    "score": 69.0,
+    "query": "(\"AGENTS.md\" \"CLAUDE.md\" 167 OR 228) -is:retweet"
+  },
+  "eve02-gemini-4-neon-nerfcheck": {
+    "title": "社区评测站点 NerfCheck 监测称 Gemini 4 Neon 疑似处于持续降智状态",
+    "heat": 35,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 125,
+      "x_spike_7d": 110
+    },
+    "score": 67.6,
+    "query": "(\"nerfcheck\" OR (\"Gemini 4 Neon\" nerf)) -is:retweet"
+  },
+  "eve02-spotify-ai-artists-drop-42pct": {
+    "title": "数据追踪显示 Spotify 头部 AI 虚拟音乐人半年内听众流失 42%",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 3,
+      "x_spike_7d": 3
+    },
+    "score": 50.8,
+    "query": "(Spotify \"AI artists\" \"42%\") -is:retweet"
+  },
+  "eve02-simon-willison-2026-llms": {
+    "title": "Simon Willison 年度长文《2026 in LLMs》：工具循环（Tools in a Loop）成为智能体分水岭",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 44,
+      "x_spike_7d": 44
+    },
+    "score": 69.0,
+    "query": "(\"2026 in LLMs\" OR (\"Simon Willison\" \"tools in a loop\")) -is:retweet"
+  },
+  "eve02-fluid-gpu-agents": {
+    "title": "Product Hunt：Fluid 推出面向 AI 智能体的可暂停、可分叉（Fork）GPU 算力机",
+    "heat": 30,
+    "heat_signals": {
+      "reports": 1,
+      "domains": 1,
+      "x_posts_7d": 0,
+      "x_spike_7d": 0
+    },
+    "score": 62.4,
+    "query": "(\"Fluid\" \"GPU machines for AI agents\") -is:retweet"
+  },
+  "eve02-us-startups-618b-ai-80pct": {
+    "title": "PitchBook：2026 年美国初创公司融资创纪录达 6185 亿美元，AI 独揽约 80%",
+    "heat": 41,
+    "heat_signals": {
+      "reports": 2,
+      "domains": 2,
+      "x_posts_7d": 35,
+      "x_spike_7d": 35
+    },
+    "score": 70.6,
+    "query": "(PitchBook \"618.5B\" OR \"618.5 billion\" startups AI) -is:retweet"
   }
 }

@@ -1491,19 +1491,18 @@
     ]
   },
   "eve31-claude-chat-titles-sift": {
-    "query": "Anthropic Sift Claude -is:retweet",
-    "x_posts_7d": 2502,
-    "x_spike_7d": 2502,
-    "x_points": 20,
-    "daily": [
-      0,
+    "query": "(Anthropic Sift OR \"Claude\" Sift) -is:retweet",
+    "x_posts_7d": 4688,
+    "x_spike_7d": 4628,
+    "days": [
       8,
-      11,
-      20,
-      6,
-      230,
-      534,
-      1693
+      12,
+      21,
+      10,
+      305,
+      765,
+      2395,
+      1172
     ]
   },
   "eve31-claude-production-credential": {
@@ -1993,19 +1992,18 @@
     ]
   },
   "morn02-china-draft-ai-law": {
-    "query": "\"China\" \"draft\" \"AI law\" -is:retweet",
-    "x_posts_7d": 616,
-    "x_spike_7d": 609,
-    "x_points": 15,
-    "daily": [
+    "query": "(\"China\" \"AI law\" OR \"AI bill\" destroy) -is:retweet",
+    "x_posts_7d": 37,
+    "x_spike_7d": 37,
+    "days": [
+      0,
+      0,
+      0,
+      0,
       1,
       2,
-      2,
-      206,
-      107,
-      28,
-      36,
-      234
+      26,
+      8
     ]
   },
   "morn02-ny-ai-register-six-labs": {
@@ -2057,19 +2055,18 @@
     ]
   },
   "morn02-spacex-grok-tos-copyright": {
-    "query": "SpaceX Grok copyright -is:retweet",
-    "x_posts_7d": 51,
-    "x_spike_7d": 51,
-    "x_points": 5,
-    "daily": [
-      0,
-      0,
-      2,
-      2,
-      10,
-      21,
-      11,
-      5
+    "query": "(\"Grok\" \"terms of service\" OR \"Grok TOU\" OR \"Grok 5\" terms) -is:retweet",
+    "x_posts_7d": 954,
+    "x_spike_7d": 857,
+    "days": [
+      13,
+      24,
+      36,
+      37,
+      109,
+      106,
+      388,
+      241
     ]
   },
   "morn02-grok-cursor-local-model-prompts": {
@@ -2134,6 +2131,186 @@
       0,
       0,
       2
+    ]
+  },
+  "eve02-us-startups-618b-ai-80pct": {
+    "query": "(PitchBook \"618.5B\" OR \"618.5 billion\" startups AI) -is:retweet",
+    "x_posts_7d": 35,
+    "x_spike_7d": 35,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,
+      25
+    ]
+  },
+  "eve02-rednote-ai-dots3-note": {
+    "query": "(\"dots3-note\" OR (RedNote AI open-weight)) -is:retweet",
+    "x_posts_7d": 128,
+    "x_spike_7d": 121,
+    "days": [
+      1,
+      41,
+      31,
+      18,
+      6,
+      5,
+      7,
+      19
+    ]
+  },
+  "eve02-eu-copyright-ai-training": {
+    "query": "(\"EU\" copyright \"AI labs\" \"training data\") -is:retweet",
+    "x_posts_7d": 9,
+    "x_spike_7d": 9,
+    "days": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      2,
+      5
+    ]
+  },
+  "eve02-ciso-pay-surge-ai-cyber": {
+    "query": "(CISO pay \"50%\" AI cyber) -is:retweet",
+    "x_posts_7d": 1,
+    "x_spike_7d": 1,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "eve02-cloudflare-ai-hacking-3000pct": {
+    "query": "(Cloudflare \"3,000%\" AI hacking OR cyberattack) -is:retweet",
+    "x_posts_7d": 69,
+    "x_spike_7d": 17,
+    "days": [
+      10,
+      7,
+      23,
+      16,
+      2,
+      4,
+      3,
+      4
+    ]
+  },
+  "eve02-gpt-63-astra-pen-sound": {
+    "query": "(\"GPT-6.3\" OR \"GPT 6.3 Astra\") -is:retweet",
+    "x_posts_7d": 29716,
+    "x_spike_7d": 11364,
+    "days": [
+      2447,
+      4284,
+      4367,
+      4120,
+      3819,
+      4202,
+      4394,
+      2083
+    ]
+  },
+  "eve02-gemini-4-neon-nerfcheck": {
+    "query": "(\"nerfcheck\" OR (\"Gemini 4 Neon\" nerf)) -is:retweet",
+    "x_posts_7d": 125,
+    "x_spike_7d": 110,
+    "days": [
+      2,
+      3,
+      5,
+      5,
+      29,
+      30,
+      24,
+      27
+    ]
+  },
+  "eve02-simon-willison-2026-llms": {
+    "query": "(\"2026 in LLMs\" OR (\"Simon Willison\" \"tools in a loop\")) -is:retweet",
+    "x_posts_7d": 44,
+    "x_spike_7d": 44,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      44
+    ]
+  },
+  "eve02-agents-md-study-228-files": {
+    "query": "(\"AGENTS.md\" \"CLAUDE.md\" 167 OR 228) -is:retweet",
+    "x_posts_7d": 1,
+    "x_spike_7d": 1,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "eve02-fluid-gpu-agents": {
+    "query": "(\"Fluid\" \"GPU machines for AI agents\") -is:retweet",
+    "x_posts_7d": 0,
+    "x_spike_7d": 0,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "eve02-chatgpt-escape-cambodia-scam": {
+    "query": "(ChatGPT \"Cambodian scam\" OR \"scam compound\") -is:retweet",
+    "x_posts_7d": 63,
+    "x_spike_7d": 63,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      18,
+      27,
+      18
+    ]
+  },
+  "eve02-spotify-ai-artists-drop-42pct": {
+    "query": "(Spotify \"AI artists\" \"42%\") -is:retweet",
+    "x_posts_7d": 3,
+    "x_spike_7d": 3,
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
     ]
   }
 }

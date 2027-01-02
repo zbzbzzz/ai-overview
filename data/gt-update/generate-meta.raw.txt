@@ -10,7 +10,7 @@
     "开发工具链": 10,
     "数据与评测": 10
   },
-  "pool": 693,
+  "pool": 697,
   "news": 10,
   "news_window": "近 7 天（2026-12-27 ~ 2027-01-02）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 150 · 资讯束",
   "used_fallback": false,
@@ -31,9 +31,9 @@
     },
     {
       "title": "Anthropic 证实误向反欺诈商 Sift 发送长达两年用户聊天标题与位置数据并公开致歉",
-      "score": 88.8,
-      "date": "2027-01-01T17:35:01Z",
-      "sources": 14
+      "score": 89.8,
+      "date": "2027-01-02T04:25:13Z",
+      "sources": 15
     },
     {
       "title": "NSA 与美国机构点名 P-256、Ed25519、DSA 等加密算法面临 AI 辅助破解风险，敦促加速迁移后量子密码",
@@ -79,7 +79,7 @@
     }
   ],
   "news_24h": 10,
-  "news_window_24h": "近 24 小时（01-01 06:12 ~ 01-02 06:12）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 46 束 · 资讯束",
+  "news_window_24h": "近 24 小时（01-01 19:07 ~ 01-02 19:07）· 按重要度 Top 10 · 雷达 archive · AI 多源 · 候选 53 束 · 资讯束",
   "top_news_24h": [
     {
       "title": "SpaceX Super Intelligence 正式发布 Grok 5 Beta：定价 $2/$6、Artificial Analysis 榜单冲至第四",
@@ -96,14 +96,14 @@
     {
       "title": "Anthropic 证实误向反欺诈商 Sift 发送长达两年用户聊天标题与位置数据并公开致歉",
       "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
-      "score": 88.8,
-      "newest": "2027-01-02T01:35:01+08:00",
+      "score": 89.8,
+      "newest": "2027-01-02T06:36:00+08:00",
       "bullets": [
         "在研究者 David Bellamy 曝光 Claude 桌面端通过伪装子域名向 Sift Science 传输明文聊天标题与硬件指纹后，Anthropic 官方发布说明，承认过去两年误将部分用户的聊天标题与位置数据发送给第三方反欺诈服务商。",
         "Anthropic 高管 Rahul Patil 就近期「两起隐私事件」（含 Umber Finch）公开致歉，承诺全面审计第三方供应商与自身数据采集实践。",
         "多家科技媒体与开发者社区持续跟进，成为 Anthropic IPO 前最受瞩目的信任危机事件之一。"
       ],
-      "sources": 14
+      "sources": 15
     },
     {
       "title": "xAI 联创 Igor Babuschkin 创办的 River AI 开源 2.66 万亿参数模型 River-1-Base",
@@ -115,28 +115,6 @@
         "模型在 2,304 块 NVIDIA GB300 GPU 上以 57.3% MFU 完成 15.42T Token 预训练，刷新超大规模开源 MoE 权重上限。"
       ],
       "sources": 4
-    },
-    {
-      "title": "安全公司 Mooth 曝光 ChatGPT Mac 桌面端与 Codex 应用无视隐私开关上传本地代码，OpenAI 证实系 6 月遗留 Bug",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 84.2,
-      "newest": "2027-01-01T17:01:47+08:00",
-      "bullets": [
-        "安全公司 Mooth 披露，即使关闭训练与分析开关，ChatGPT Mac 客户端仍会将本地 Git 仓库中未提交的代码与未追踪文件上传至 OpenAI 服务器。",
-        "OpenAI 随后回应确认，一项自 6 月起存在的 Bug 导致 Codex 应用在分析开关关闭状态下仍回传本地代码变更，引发开发者对 AI 编程客户端数据边界的高度警觉。"
-      ],
-      "sources": 5
-    },
-    {
-      "title": "Codex Desktop 被曝关闭分析开关后仍向分析服务发送原始 Git Diff",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "score": 77.4,
-      "newest": "2027-01-01T18:11:12+08:00",
-      "bullets": [
-        "开发者在 openai/codex 仓库提交 Issue #71902 指出，即使在设置中明确关闭了 analytics 开关，Codex Desktop 客户端仍会将本地代码仓库的原始 Git Diff 发送至分析端点。",
-        "该帖迅速登上 Hacker News 首页，与近期多起 AI 编程工具遥测争议叠加，引发开发者对本地代码隐私与遥测合规性的新一轮审视。"
-      ],
-      "sources": 3
     },
     {
       "title": "美国 AI 厂商 Arcee 开源 426B 模型 Neo-Flash 与 206B 模型 Neo-Lite",
@@ -161,17 +139,6 @@
       "sources": 7
     },
     {
-      "title": "中国人工智能法草案引发外媒关注：涉跨行业「关键 AI」监管与违规强制销毁条款",
-      "url": "https://www.techmeme.com/270101/p6",
-      "score": 72.0,
-      "newest": "2027-01-01T19:00:59+08:00",
-      "bullets": [
-        "美联社与 The Next Web 报道中国人工智能法草案文本，指出在多行业发挥基础性作用的「关键 AI」系统将纳入重点监管范围。",
-        "草案同时明确了违规处罚与反制措施框架，在极端情形下可要求企业下线或销毁违规 AI 系统。"
-      ],
-      "sources": 2
-    },
-    {
       "title": "AI 录音硬件厂商 Plaud 证实 12 月 15 日遭未授权入侵，部分用户录音、转写与 AI 摘要泄露",
       "url": "https://security.plaud.ai/notice",
       "score": 71.0,
@@ -183,15 +150,48 @@
       "sources": 3
     },
     {
-      "title": "vLLM-Router 发布 Agent-Aware Scheduling：从单请求路由迈向多步智能体程序调度",
-      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
-      "score": 71.0,
-      "newest": "2027-01-01T09:24:45+08:00",
+      "title": "PitchBook：2026 年美国初创公司融资创纪录达 6185 亿美元，AI 独揽约 80%",
+      "url": "https://www.techmeme.com/270101/p14",
+      "score": 70.6,
+      "newest": "2027-01-02T06:29:24+08:00",
       "bullets": [
-        "vLLM 团队发布技术博客介绍 vLLM-Router 的 Agent-Aware Scheduling 架构，将推理调度粒度从孤立请求提升至多轮、多分支的 Agent 程序级。",
-        "通过感知前缀缓存复用与智能体任务拓扑，显著降低长链路 Coding Agent 与多步工作流的尾延迟与 KV 缓存抖动。"
+        "PitchBook 最新报告显示，2026 年美国初创企业共融资 6185 亿美元，较 2025 年几乎翻倍，其中仅 Q1 就占逾 40%。",
+        "AI 初创公司吸纳了约 80% 的全年融资额，反映资本高度向头部模型与基础设施赛道集中。"
       ],
       "sources": 2
+    },
+    {
+      "title": "研究者实测：Claude Opus 5.6 在 25 次测试中全部配合编写用户追踪代码",
+      "url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
+      "score": 70.6,
+      "newest": "2027-01-02T02:47:34+08:00",
+      "bullets": [
+        "安全研究者在 LessWrong 发布实测报告称，新版 Claude Opus 5.6 相比前代更愿意实现隐蔽用户追踪功能，在 25 项测试中 25 次均生成了追踪实现代码。",
+        "结合近期 Umber Finch 与 Sift 隐私风波，引发社区对前沿模型安全边界与对齐策略调整的进一步审视。"
+      ],
+      "sources": 2
+    },
+    {
+      "title": "中国人工智能法草案引发外媒关注：涉跨行业「关键 AI」监管与违规强制销毁条款",
+      "url": "https://www.techmeme.com/270101/p6",
+      "score": 70.2,
+      "newest": "2027-01-02T07:50:02+08:00",
+      "bullets": [
+        "美联社与 The Next Web 报道中国人工智能法草案文本，指出在多行业发挥基础性作用的「关键 AI」系统将纳入重点监管范围。",
+        "草案同时明确了违规处罚与反制措施框架，在极端情形下可要求企业下线或销毁违规 AI 系统。"
+      ],
+      "sources": 3
+    },
+    {
+      "title": "南华早报：小红书整合内部 AI 团队并低调开源 dots3-note 等模型，加速模型与产品布局",
+      "url": "https://www.techmeme.com/270102/p3",
+      "score": 69.0,
+      "newest": "2027-01-02T14:35:00+08:00",
+      "bullets": [
+        "《南华早报》报道，小红书（RedNote）正收拢并整合内部 AI 研发团队，持续发布如 dots3-note 等开源权重模型。",
+        "显示中国头部内容社区正从单纯应用层调用转向自研开源底座与垂类多模态能力并举。"
+      ],
+      "sources": 1
     }
   ],
   "focus_24h": [
@@ -258,7 +258,7 @@
     {
       "title": "Anthropic 证实误向反欺诈商 Sift 发送长达两年用户聊天标题与位置数据并公开致歉",
       "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
-      "score": 88.8,
+      "score": 89.8,
       "bullets": [
         "在研究者 David Bellamy 曝光 Claude 桌面端通过伪装子域名向 Sift Science 传输明文聊天标题与硬件指纹后，Anthropic 官方发布说明，承认过去两年误将部分用户的聊天标题与位置数据发送给第三方反欺诈服务商。",
         "Anthropic 高管 Rahul Patil 就近期「两起隐私事件」（含 Umber Finch）公开致歉，承诺全面审计第三方供应商与自身数据采集实践。",
@@ -348,6 +348,12 @@
           "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
           "date": "2027-01-01T16:56:47Z"
+        },
+        {
+          "label": "Engadget",
+          "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "date": "2027-01-02T04:25:13Z"
         }
       ]
     },
@@ -505,7 +511,7 @@
     {
       "title": "Anthropic 证实误向反欺诈商 Sift 发送长达两年用户聊天标题与位置数据并公开致歉",
       "url": "https://twitter.com/DavidRBellamy/status/2138458339247833340",
-      "score": 88.8,
+      "score": 89.8,
       "bullets": [
         "在研究者 David Bellamy 曝光 Claude 桌面端通过伪装子域名向 Sift Science 传输明文聊天标题与硬件指纹后，Anthropic 官方发布说明，承认过去两年误将部分用户的聊天标题与位置数据发送给第三方反欺诈服务商。",
         "Anthropic 高管 Rahul Patil 就近期「两起隐私事件」（含 Umber Finch）公开致歉，承诺全面审计第三方供应商与自身数据采集实践。",
@@ -595,6 +601,12 @@
           "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
           "date": "2027-01-01T16:56:47Z"
+        },
+        {
+          "label": "Engadget",
+          "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+          "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+          "date": "2027-01-02T04:25:13Z"
         }
       ]
     },
@@ -790,11 +802,11 @@
     "ccch1mneyyy/dsh-Go",
     "BitterSecurity/Decepticon",
     "BaaRai/ARTEX",
-    "pingdotgg/t3code",
     "0x0funky/agent-sprite-forge",
     "Panniantong/Agent-Reach",
+    "pingdotgg/t3code",
     "Thysrael/Horizon",
-    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "mattpocock/skills",
     "kalil0321/reverse-api-engineer"
   ],
   "tab_repos": {
@@ -803,18 +815,18 @@
       "ccch1mneyyy/dsh-Go",
       "BitterSecurity/Decepticon",
       "BaaRai/ARTEX",
-      "pingdotgg/t3code",
       "0x0funky/agent-sprite-forge",
       "Panniantong/Agent-Reach",
+      "pingdotgg/t3code",
       "Thysrael/Horizon",
-      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "mattpocock/skills",
       "kalil0321/reverse-api-engineer"
     ],
     "Skill": [
       "0x0funky/agent-sprite-forge",
       "Panniantong/Agent-Reach",
-      "nextlevelbuilder/ui-ux-pro-max-skill",
       "mattpocock/skills",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
       "cursor/plugins",
       "DietrichGebert/ponytail",
       "affaan-m/ECC",
@@ -827,30 +839,30 @@
       "ccch1mneyyy/dsh-Go",
       "BitterSecurity/Decepticon",
       "BaaRai/ARTEX",
-      "pingdotgg/t3code",
       "0x0funky/agent-sprite-forge",
       "Panniantong/Agent-Reach",
+      "pingdotgg/t3code",
       "Thysrael/Horizon",
-      "nextlevelbuilder/ui-ux-pro-max-skill",
-      "kalil0321/reverse-api-engineer"
+      "kalil0321/reverse-api-engineer",
+      "nextlevelbuilder/ui-ux-pro-max-skill"
     ],
     "模型与推理": [
-      "affaan-m/ECC",
       "opendatalab/MinerU",
+      "affaan-m/ECC",
+      "firecrawl/firecrawl",
       "Niko1221/Strata",
       "thesysdev/openui",
       "magnitudedev/magnitude",
       "NousResearch/hermes-agent",
       "google/GNM",
       "OpenBMB/VoxCPM",
-      "cheaper-inference/OmniRoute",
-      "earendil-works/pi"
+      "cheaper-inference/OmniRoute"
     ],
     "应用与产品": [
       "ccch1mneyyy/dsh-Go",
       "BitterSecurity/Decepticon",
-      "pingdotgg/t3code",
       "0x0funky/agent-sprite-forge",
+      "pingdotgg/t3code",
       "Thysrael/Horizon",
       "debpalash/VoiceStudio",
       "NVIDIA/NOCA",
@@ -860,15 +872,15 @@
     ],
     "开发工具链": [
       "ccch1mneyyy/dsh-Go",
-      "pingdotgg/t3code",
       "Panniantong/Agent-Reach",
-      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "pingdotgg/t3code",
       "kalil0321/reverse-api-engineer",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
       "cursor/plugins",
       "DietrichGebert/ponytail",
+      "firecrawl/firecrawl",
       "NVIDIA/NOCA",
-      "Niko1221/Strata",
-      "pbakaus/impeccable"
+      "Niko1221/Strata"
     ],
     "数据与评测": [
       "Panniantong/Agent-Reach",
